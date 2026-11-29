@@ -6734,6 +6734,66 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "S&P Global",
+    "company_slug": "sp-global",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": 3,
+      "eligible_batches": null,
+      "enriched_at": "2026-11-29T18:43:38.492487Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "summer"
+    },
+    "external_id": "332665-1",
+    "first_seen": "2026-11-29T18:40:51.167458Z",
+    "id": "workday:sp-global:332665-1",
+    "is_remote": false,
+    "last_seen": "2026-11-29",
+    "locations": [
+      "Mumbai, Maharastra"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Index Management - Summer Intern",
+    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Mumbai-Maharastra/Index-Management---Summer-Intern_332665-1"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "S&P Global",
+    "company_slug": "sp-global",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-11-29T18:43:38.492487Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "summer"
+    },
+    "external_id": "332682-1",
+    "first_seen": "2026-11-29T18:40:51.167458Z",
+    "id": "workday:sp-global:332682-1",
+    "is_remote": false,
+    "last_seen": "2026-11-29",
+    "locations": [
+      "Mumbai, Maharastra"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Index Design Intern",
+    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Mumbai-Maharastra/Index-Design-Intern_332682-1"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-11-27T05:40:45.025505Z",
     "company": "S&P Global",
     "company_slug": "sp-global",
