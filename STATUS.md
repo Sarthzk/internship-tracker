@@ -49,7 +49,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Twilio | greenhouse | ✅ OK | 2026-11-29 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-11-29 | 0 |
 | Visa | workday | ✅ OK | 2026-11-29 | 0 |
-| Wells Fargo | workday | 🔍 verifying a drop in postings | 2026-11-29 | 0 |
+| Wells Fargo | workday | ✅ OK | 2026-11-29 | 0 |
 | Abbott | workday | ✅ OK | 2026-11-29 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-11-29 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-11-29 | 0 |
