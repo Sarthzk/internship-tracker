@@ -108,7 +108,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Juspay | custom | ✅ OK | 2026-11-29 | 6 |
 | Kong | ashby | ✅ OK | 2026-11-29 | 0 |
 | LaunchDarkly | greenhouse | ✅ OK | 2026-11-29 | 0 |
-| LSEG | workday | ✅ OK | 2026-11-29 | 1 |
+| LSEG | workday | ✅ OK | 2026-11-29 | 0 |
 | Meesho | lever | ✅ OK | 2026-11-29 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-11-29 | 0 |
 | Mixpanel | greenhouse | ✅ OK | 2026-11-29 | 0 |
