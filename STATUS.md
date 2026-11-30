@@ -2,11 +2,10 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 161 OK · 1 failing · 12 not tracked · Last updated: 2026-11-30 (IST)
+**162 companies tracked** · 162 OK · 0 failing · 12 not tracked · Last updated: 2026-11-30 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Quadeye | custom | ⚠️ failing for 1 run: FetchError: HTTP 502 from www.quadeye.com | 2026-11-30 | 0 |
 | Adobe | phenom | ✅ OK | 2026-11-30 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-11-30 | 0 |
 | Amazon | custom | ✅ OK | 2026-11-30 | 1 |
@@ -37,6 +36,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Nvidia | workday | ✅ OK | 2026-11-30 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-11-30 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-11-30 | 0 |
+| Quadeye | custom | ✅ OK | 2026-11-30 | 0 |
 | Qualcomm | eightfold | ✅ OK | 2026-11-30 | 1 |
 | Rippling | custom | ✅ OK | 2026-11-30 | 0 |
 | Rubrik | greenhouse | ✅ OK | 2026-11-30 | 4 |
