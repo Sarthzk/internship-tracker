@@ -10,7 +10,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AlphaGrep | greenhouse | ✅ OK | 2026-11-30 | 0 |
 | Amazon | custom | ✅ OK | 2026-11-30 | 1 |
 | AMD | custom | ✅ OK | 2026-11-30 | 0 |
-| American Express | oracle_hcm | ✅ OK | 2026-11-30 | 0 |
+| American Express | oracle_hcm | ✅ OK | 2026-11-30 | 1 |
 | Analog Devices | workday | ✅ OK | 2026-11-30 | 0 |
 | Apple | custom | ✅ OK | 2026-11-30 | 0 |
 | Applied Materials | workday | ✅ OK | 2026-11-30 | 0 |
@@ -22,7 +22,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cisco | workday | ✅ OK | 2026-11-30 | 0 |
 | Cohesity | workday | ✅ OK | 2026-11-30 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-11-30 | 0 |
-| Deutsche Bank | workday | ✅ OK | 2026-11-30 | 4 |
+| Deutsche Bank | workday | ✅ OK | 2026-11-30 | 3 |
 | Goldman Sachs | custom | ✅ OK | 2026-11-30 | 0 |
 | Google | custom | ✅ OK | 2026-11-30 | 2 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-11-30 | 0 |

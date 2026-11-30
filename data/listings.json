@@ -1642,6 +1642,36 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "American Express",
+    "company_slug": "american-express",
+    "date_posted": "2026-11-30",
+    "enrichment": {
+      "degree": "Bachelor’s degree",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-11-30T06:34:11.800387Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "26017162",
+    "first_seen": "2026-11-30T06:31:05.921387Z",
+    "id": "oracle_hcm:american-express:26017162",
+    "is_remote": false,
+    "last_seen": "2026-11-30",
+    "locations": [
+      "Gurugram, HR, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Apprentice",
+    "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017162"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-11-11T00:50:42.495109Z",
     "company": "Nokia",
     "company_slug": "nokia",
@@ -4535,7 +4565,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-11-30T06:31:05.921387Z",
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": null,
@@ -4556,10 +4586,10 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "BITS Interns Jan - June 2027",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITS-Interns-Jan---June-2027_R0455693"
   },
