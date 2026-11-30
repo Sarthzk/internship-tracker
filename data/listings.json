@@ -7487,7 +7487,7 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-11-26T16:01:17.750156Z",
+    "closed_at": null,
     "company": "Zebra Technologies",
     "company_slug": "zebra-technologies",
     "date_posted": null,
@@ -7504,14 +7504,14 @@
     "first_seen": "2026-11-18T06:20:45.037459Z",
     "id": "workday:zebra-technologies:JR103480",
     "is_remote": false,
-    "last_seen": "2026-11-26",
+    "last_seen": "2026-11-30",
     "locations": [
       "Bengaluru, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103480"
   },
