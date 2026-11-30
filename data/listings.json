@@ -4707,7 +4707,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-11-30T07:31:04.532149Z",
     "company": "F5",
     "company_slug": "f5",
     "date_posted": null,
@@ -4728,10 +4728,10 @@
     "locations": [
       "Bangalore (Non-SEZ)"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Technical Intern",
     "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Bangalore-Non-SEZ/Technical-Intern_RP1039534"
   },

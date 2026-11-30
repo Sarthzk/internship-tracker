@@ -27,13 +27,12 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**60 open internships** across 23 companies · Last updated: 2026-11-30 (IST)
+**59 open internships** across 22 companies · Last updated: 2026-11-30 (IST)
 
-### Software Engineering (23)
+### Software Engineering (22)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
-| F5<br><sub>SaaS</sub> | Technical Intern<br><sub>🎓 Bachelor’s Degree in CSE/IT/ECE or a related technical disc…</sub> | Bangalore (Non-SEZ) | — | — | — | [Apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Bangalore-Non-SEZ/Technical-Intern_RP1039534) | 0d |
 | Johnson Controls<br><sub>Industrial</sub> | IT Intern | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286301) | 0d |
 | Johnson Controls<br><sub>Industrial</sub> | IT Intern | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286302-1) | 0d |
 | Airbus<br><sub>Industrial</sub> | Cyber Security Data Intern<br><sub>🎓 B.Tech / Mtech in Computer Science Engineering, BCA, MCA</sub> | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Cyber-Security-Data-Intern_JR10454573) | 4d |
