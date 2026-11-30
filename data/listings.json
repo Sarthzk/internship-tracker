@@ -1421,7 +1421,7 @@
     "is_remote": false,
     "last_seen": "2026-11-30",
     "locations": [
-      "Bangalore - WF"
+      "Bangalore - DD"
     ],
     "missed_runs": 0,
     "notified": true,
@@ -4616,7 +4616,7 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -4668,7 +4668,7 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -4728,7 +4728,7 @@
     "locations": [
       "Bangalore (Non-SEZ)"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
