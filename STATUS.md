@@ -23,7 +23,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cisco | workday | ✅ OK | 2026-11-30 | 0 |
 | Cohesity | workday | ✅ OK | 2026-11-30 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-11-30 | 0 |
-| Deutsche Bank | workday | ✅ OK | 2026-11-30 | 3 |
+| Deutsche Bank | workday | ✅ OK | 2026-11-30 | 2 |
 | Goldman Sachs | custom | ✅ OK | 2026-11-30 | 0 |
 | Google | custom | ✅ OK | 2026-11-30 | 2 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-11-30 | 0 |
@@ -103,7 +103,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Invesco | workday | ✅ OK | 2026-11-30 | 0 |
 | Ixigo | smartrecruiters | ✅ OK | 2026-11-30 | 0 |
 | JFrog | greenhouse | ✅ OK | 2026-11-30 | 0 |
-| Johnson Controls | workday | ✅ OK | 2026-11-30 | 0 |
+| Johnson Controls | workday | ✅ OK | 2026-11-30 | 2 |
 | Jump Trading | greenhouse | ✅ OK | 2026-11-30 | 0 |
 | Juspay | custom | ✅ OK | 2026-11-30 | 6 |
 | Kong | ashby | ✅ OK | 2026-11-30 | 0 |
