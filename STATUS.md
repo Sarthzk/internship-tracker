@@ -103,7 +103,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Invesco | workday | ✅ OK | 2026-11-30 | 0 |
 | Ixigo | smartrecruiters | ✅ OK | 2026-11-30 | 0 |
 | JFrog | greenhouse | ✅ OK | 2026-11-30 | 0 |
-| Johnson Controls | workday | ✅ OK | 2026-11-30 | 2 |
+| Johnson Controls | workday | ✅ OK | 2026-11-30 | 4 |
 | Jump Trading | greenhouse | ✅ OK | 2026-11-30 | 0 |
 | Juspay | custom | ✅ OK | 2026-11-30 | 6 |
 | Kong | ashby | ✅ OK | 2026-11-30 | 0 |
