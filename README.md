@@ -27,7 +27,7 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**62 open internships** across 24 companies · Last updated: 2026-11-30 (IST)
+**61 open internships** across 24 companies · Last updated: 2026-11-30 (IST)
 
 ### Software Engineering (23)
 
@@ -95,7 +95,7 @@ Term, Batch and Duration show "—" unless the posting states them.
 | Airbus<br><sub>Industrial</sub> | Intern - Maintenance Engineering & Services<br><sub>🎓 AME / degree level (or equivalent) in Engineering or a rela…</sub> | Bangalore Area | — | — | — | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517) | 14d |
 | Airbus<br><sub>Industrial</sub> | Internship- Structures | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship--Structures_JR10449142) | 25d |
 
-### Other (21)
+### Other (20)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
@@ -103,7 +103,6 @@ Term, Batch and Duration show "—" unless the posting states them.
 | Deutsche Bank<br><sub>Bank</sub> | BITs Interns Jan -June 2027 | Mumbai, Nirlon Knowledge Park | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457628) | 0d |
 | S&P Global<br><sub>Finance</sub> | Index Design Intern | Mumbai, Maharastra | Summer | — | — | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Mumbai-Maharastra/Index-Design-Intern_332682-1) | 0d |
 | S&P Global<br><sub>Finance</sub> | Index Management - Summer Intern | Mumbai, Maharastra | Summer | — | 3 mo | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Mumbai-Maharastra/Index-Management---Summer-Intern_332665-1) | 0d |
-| Deutsche Bank<br><sub>Bank</sub> | BITs Interns Jan - June 2027<br><sub>🎓 Bachelor’s degree or equivalent qualification</sub> | Pune - Business Bay | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns-Jan---June-2027_R0456805) | 3d |
 | S&P Global<br><sub>Finance</sub> | Apprentice, Capital Markets Client Support<br><sub>🎓 Graduate</sub> | Ahmedabad, Gujarat | — | — | — | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Ahmedabad-Gujarat/Apprentice--Capital-Markets-Client-Support_333054-1) | 3d |
 | Airbus<br><sub>Industrial</sub> | Internship - Flight Physics<br><sub>🎓 Bachelors & Masters in aerospace engineering</sub> | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---Flight-Physics_JR10449608) | 4d |
 | Airbus<br><sub>Industrial</sub> | System Design, modelling and Analysis : Internship | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/System-Design--modelling-and-Analysis---Internship_JR10447974) | 4d |

@@ -2,11 +2,10 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 161 OK · 1 failing · 12 not tracked · Last updated: 2026-11-30 (IST)
+**162 companies tracked** · 162 OK · 0 failing · 12 not tracked · Last updated: 2026-11-30 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Fidelity Investments | workday | ⚠️ failing for 1 run: FetchError: invalid JSON from community.workday.com | 2026-11-30 | 0 |
 | Adobe | phenom | ✅ OK | 2026-11-30 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-11-30 | 0 |
 | Amazon | custom | ✅ OK | 2026-11-30 | 1 |
@@ -23,7 +22,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cisco | workday | ✅ OK | 2026-11-30 | 0 |
 | Cohesity | workday | ✅ OK | 2026-11-30 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-11-30 | 0 |
-| Deutsche Bank | workday | ✅ OK | 2026-11-30 | 2 |
+| Deutsche Bank | workday | ✅ OK | 2026-11-30 | 1 |
 | Goldman Sachs | custom | ✅ OK | 2026-11-30 | 0 |
 | Google | custom | ✅ OK | 2026-11-30 | 2 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-11-30 | 0 |
@@ -84,6 +83,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Equifax | workday | ✅ OK | 2026-11-30 | 0 |
 | Ericsson | eightfold | ✅ OK | 2026-11-30 | 0 |
 | F5 | workday | ✅ OK | 2026-11-30 | 1 |
+| Fidelity Investments | workday | ✅ OK | 2026-11-30 | 0 |
 | Figma | greenhouse | ✅ OK | 2026-11-30 | 0 |
 | Fivetran | greenhouse | ✅ OK | 2026-11-30 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-11-30 | 0 |
