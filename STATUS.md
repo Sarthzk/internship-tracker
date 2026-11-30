@@ -82,7 +82,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Elastic | greenhouse | ✅ OK | 2026-11-30 | 0 |
 | Equifax | workday | ✅ OK | 2026-11-30 | 0 |
 | Ericsson | eightfold | ✅ OK | 2026-11-30 | 0 |
-| F5 | workday | ✅ OK | 2026-11-30 | 0 |
+| F5 | workday | ✅ OK | 2026-11-30 | 1 |
 | Fidelity Investments | workday | ✅ OK | 2026-11-30 | 0 |
 | Figma | greenhouse | ✅ OK | 2026-11-30 | 0 |
 | Fivetran | greenhouse | ✅ OK | 2026-11-30 | 0 |
