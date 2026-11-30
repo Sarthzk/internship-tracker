@@ -919,7 +919,7 @@
   },
   {
     "company_slug": "oracle",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 97,
     "last_error": "FetchError: HTTP 502 from eeho.fa.us2.oraclecloud.com",
