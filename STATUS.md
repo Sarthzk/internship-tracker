@@ -164,7 +164,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Workday | workday | ✅ OK | 2026-11-30 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-11-30 | 0 |
 | Zebra Technologies | workday | ✅ OK | 2026-11-30 | 0 |
-| Zeta | lever | ✅ OK | 2026-11-30 | 1 |
+| Zeta | lever | ✅ OK | 2026-11-30 | 0 |
 | Zeta Global | greenhouse | ✅ OK | 2026-11-30 | 0 |
 | Zscaler | greenhouse | ✅ OK | 2026-11-30 | 0 |
 | Zuora | greenhouse | ✅ OK | 2026-11-30 | 0 |

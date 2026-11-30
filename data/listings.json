@@ -1402,7 +1402,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-11-30T07:20:46.620283Z",
     "company": "Zeta",
     "company_slug": "zeta",
     "date_posted": "2026-11-26",
@@ -1423,10 +1423,10 @@
     "locations": [
       "Bangalore - DD"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "lever",
-    "status": "open",
+    "status": "closed",
     "title": "Intern",
     "url": "https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2"
   },
