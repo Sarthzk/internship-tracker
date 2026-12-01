@@ -5118,7 +5118,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -5690,7 +5690,7 @@
       "Hyderabad",
       "Bengaluru"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -5721,7 +5721,7 @@
       "Hyderabad",
       "Bengaluru"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -5751,7 +5751,7 @@
     "locations": [
       "Bengaluru"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -5781,7 +5781,7 @@
     "locations": [
       "Bengaluru"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -5811,7 +5811,7 @@
     "locations": [
       "Hyderabad"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -5841,7 +5841,7 @@
     "locations": [
       "Hyderabad"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -5901,7 +5901,7 @@
     "locations": [
       "Hyderabad"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -7784,6 +7784,36 @@
     "status": "closed",
     "title": "2027 Technology Program Intern",
     "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/XMLNAME-2027-Technology-Program-Intern_R-557386"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Wells Fargo",
+    "company_slug": "wells-fargo",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-01T18:34:19.322413Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "summer"
+    },
+    "external_id": "R-566159",
+    "first_seen": "2026-12-01T18:31:07.697053Z",
+    "id": "workday:wells-fargo:R-566159",
+    "is_remote": false,
+    "last_seen": "2026-12-01",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "2027 CRDP Summer Internship - Early Careers",
+    "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/XMLNAME-2027-CRDP-Summer-Internship---Early-Careers_R-566159"
   },
   {
     "category": "swe",

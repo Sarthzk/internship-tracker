@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 162 OK · 0 failing · 12 not tracked · Last updated: 2026-12-01 (IST)
+**162 companies tracked** · 162 OK · 0 failing · 12 not tracked · Last updated: 2026-12-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -49,7 +49,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Twilio | greenhouse | ✅ OK | 2026-12-01 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-01 | 0 |
 | Visa | workday | ✅ OK | 2026-12-01 | 0 |
-| Wells Fargo | workday | ✅ OK | 2026-12-01 | 0 |
+| Wells Fargo | workday | ✅ OK | 2026-12-01 | 1 |
 | Abbott | workday | ✅ OK | 2026-12-01 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-01 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-01 | 0 |
