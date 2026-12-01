@@ -1023,7 +1023,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-01T05:31:02.312043Z",
     "company": "Rubrik",
     "company_slug": "rubrik",
     "date_posted": "2026-09-06",
@@ -1046,10 +1046,10 @@
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "greenhouse",
-    "status": "open",
+    "status": "closed",
     "title": "ENG Project/ Program - Intern",
     "url": "https://www.rubrik.com/company/careers/departments/job.8166514?gh_jid=8166514"
   },
@@ -1087,7 +1087,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-01T05:31:02.312043Z",
     "company": "Rubrik",
     "company_slug": "rubrik",
     "date_posted": "2026-09-06",
@@ -1110,10 +1110,10 @@
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "greenhouse",
-    "status": "open",
+    "status": "closed",
     "title": "Software Engineer (CPD) - Winter Intern",
     "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537"
   },
