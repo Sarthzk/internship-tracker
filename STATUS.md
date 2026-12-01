@@ -22,7 +22,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cisco | workday | ✅ OK | 2026-12-01 | 0 |
 | Cohesity | workday | ✅ OK | 2026-12-01 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-01 | 0 |
-| Deutsche Bank | workday | ✅ OK | 2026-12-01 | 6 |
+| Deutsche Bank | workday | ✅ OK | 2026-12-01 | 5 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-01 | 0 |
 | Google | custom | ✅ OK | 2026-12-01 | 2 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-01 | 0 |
@@ -97,7 +97,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hevo Data | lever | ✅ OK | 2026-12-01 | 1 |
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-01 | 3 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-01 | 0 |
-| HP | workday | ✅ OK | 2026-12-01 | 1 |
+| HP | workday | ✅ OK | 2026-12-01 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-01 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-01 | 0 |
 | Invesco | workday | ✅ OK | 2026-12-01 | 0 |
