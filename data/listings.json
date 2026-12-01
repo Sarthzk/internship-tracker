@@ -5045,6 +5045,36 @@
       "degree": "MSc / MA / MBA / CA / CFA, BA, BSc, BTech",
       "duration_months": null,
       "eligible_batches": null,
+      "enriched_at": "2026-12-01T12:43:38.618128Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "R0457869",
+    "first_seen": "2026-12-01T12:40:49.615922Z",
+    "id": "workday:deutsche-bank:R0457869",
+    "is_remote": false,
+    "last_seen": "2026-12-01",
+    "locations": [
+      "Mumbai, Nirlon Knowledge Park"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Intern_R0457869"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Deutsche Bank",
+    "company_slug": "deutsche-bank",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "MSc / MA / MBA / CA / CFA, BA, BSc, BTech",
+      "duration_months": null,
+      "eligible_batches": null,
       "enriched_at": "2026-12-01T12:34:20.839895Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
