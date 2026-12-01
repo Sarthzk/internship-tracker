@@ -6193,6 +6193,36 @@
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
+      "enriched_at": "2026-12-01T08:43:35.144210Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "WD30286261",
+    "first_seen": "2026-12-01T08:40:44.294900Z",
+    "id": "workday:johnson-controls:WD30286261",
+    "is_remote": false,
+    "last_seen": "2026-12-01",
+    "locations": [
+      "Pune-Maharashtra-India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "IT Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286261"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
       "enriched_at": "2026-11-30T07:04:03.675060Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
@@ -6416,7 +6446,7 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -6446,7 +6476,7 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
