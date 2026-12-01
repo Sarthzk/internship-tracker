@@ -4676,7 +4676,7 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -5004,6 +5004,36 @@
     "status": "open",
     "title": "BITs Interns Jan -June 2027",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457633"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Deutsche Bank",
+    "company_slug": "deutsche-bank",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "MSc / MA / MBA / CA / CFA, BA, BSc, BTech",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-01T10:04:08.277282Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "R0457867",
+    "first_seen": "2026-12-01T10:01:17.419034Z",
+    "id": "workday:deutsche-bank:R0457867",
+    "is_remote": false,
+    "last_seen": "2026-12-01",
+    "locations": [
+      "Mumbai, Nirlon Knowledge Park"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "BITS Intern - ETRM",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITS-Intern---ETRM_R0457867"
   },
   {
     "category": "other",
