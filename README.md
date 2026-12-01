@@ -27,7 +27,7 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**71 open internships** across 23 companies · Last updated: 2026-12-02 (IST)
+**70 open internships** across 23 companies · Last updated: 2026-12-02 (IST)
 
 ### Software Engineering (22)
 
@@ -95,7 +95,7 @@ Term, Batch and Duration show "—" unless the posting states them.
 | Airbus<br><sub>Industrial</sub> | Intern - Maintenance Engineering & Services<br><sub>🎓 AME / degree level (or equivalent) in Engineering or a rela…</sub> | Bangalore Area | — | — | — | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517) | 16d |
 | Airbus<br><sub>Industrial</sub> | Internship- Structures | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship--Structures_JR10449142) | 27d |
 
-### Other (30)
+### Other (29)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
@@ -103,7 +103,6 @@ Term, Batch and Duration show "—" unless the posting states them.
 | American Express<br><sub>Fintech</sub> | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017105) | 1d |
 | American Express<br><sub>Fintech</sub> | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017107) | 1d |
 | American Express<br><sub>Fintech</sub> | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017219) | 1d |
-| Deutsche Bank<br><sub>Bank</sub> | BITS Intern<br><sub>🎓 Any BE/MSC Mathematics or Economics</sub> | Mumbai, Nirlon Knowledge Park | 6 months | — | 6 mo | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITS-Intern_R0458562) | 1d |
 | Deutsche Bank<br><sub>Bank</sub> | BITS Intern - ETRM<br><sub>🎓 MSc / MA / MBA / CA / CFA, BA, BSc, BTech</sub> | Mumbai, Nirlon Knowledge Park | — | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITS-Intern---ETRM_R0457867) | 1d |
 | Deutsche Bank<br><sub>Bank</sub> | Intern<br><sub>🎓 MSc / MA / MBA / CA / CFA, BA, BSc, BTech</sub> | Mumbai, Nirlon Knowledge Park | — | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Intern_R0457869) | 1d |
 | Deutsche Bank<br><sub>Bank</sub> | Intern<br><sub>🎓 MSc / MA / MBA / CA / CFA, BA, BSc, BTech</sub> | Mumbai, Nirlon Knowledge Park | — | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Intern_R0457906) | 1d |
