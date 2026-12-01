@@ -2,10 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 162 OK · 0 failing · 12 not tracked · Last updated: 2026-12-02 (IST)
+**162 companies tracked** · 161 OK · 1 failing · 12 not tracked · Last updated: 2026-12-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
+| F5 | workday | ⚠️ failing for 1 run: TimeoutError: no answer within 120s | 2026-12-01 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-01 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-01 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-01 | 1 |
@@ -82,7 +83,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Elastic | greenhouse | ✅ OK | 2026-12-01 | 0 |
 | Equifax | workday | ✅ OK | 2026-12-01 | 0 |
 | Ericsson | eightfold | ✅ OK | 2026-12-01 | 0 |
-| F5 | workday | ✅ OK | 2026-12-01 | 0 |
 | Fidelity Investments | workday | ✅ OK | 2026-12-01 | 0 |
 | Figma | greenhouse | ✅ OK | 2026-12-01 | 0 |
 | Fivetran | greenhouse | ✅ OK | 2026-12-01 | 0 |

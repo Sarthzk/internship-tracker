@@ -442,10 +442,10 @@
   },
   {
     "company_slug": "f5",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 24,
-    "last_error": null,
+    "last_error": "TimeoutError: no answer within 120s",
     "last_success": "2026-12-01",
     "zero_since": null
   },
