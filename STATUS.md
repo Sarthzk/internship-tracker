@@ -2,10 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 162 OK · 0 failing · 12 not tracked · Last updated: 2026-12-01 (IST)
+**162 companies tracked** · 161 OK · 1 failing · 12 not tracked · Last updated: 2026-12-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
+| Google | custom | ⚠️ failing for 1 run: FetchError: google: results page has no data block | 2026-12-01 | 2 |
 | Adobe | phenom | ✅ OK | 2026-12-01 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-01 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-01 | 1 |
@@ -22,9 +23,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cisco | workday | ✅ OK | 2026-12-01 | 0 |
 | Cohesity | workday | ✅ OK | 2026-12-01 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-01 | 0 |
-| Deutsche Bank | workday | ✅ OK | 2026-12-01 | 5 |
+| Deutsche Bank | workday | ✅ OK | 2026-12-01 | 6 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-01 | 0 |
-| Google | custom | ✅ OK | 2026-12-01 | 2 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-01 | 0 |
 | Intel | workday | ✅ OK | 2026-12-01 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-01 | 0 |

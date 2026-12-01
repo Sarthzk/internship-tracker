@@ -5006,6 +5006,36 @@
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457633"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Deutsche Bank",
+    "company_slug": "deutsche-bank",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "Any BE/MSC Mathematics or Economics",
+      "duration_months": 6,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-01T06:53:54.202873Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "six_month"
+    },
+    "external_id": "R0458562",
+    "first_seen": "2026-12-01T06:50:41.969087Z",
+    "id": "workday:deutsche-bank:R0458562",
+    "is_remote": false,
+    "last_seen": "2026-12-01",
+    "locations": [
+      "Mumbai, Nirlon Knowledge Park"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "BITS Intern",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITS-Intern_R0458562"
+  },
+  {
     "category": "swe",
     "closed_at": "2026-11-30T07:31:04.532149Z",
     "company": "F5",
