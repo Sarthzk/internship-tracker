@@ -4887,7 +4887,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-01T12:01:20.380859Z",
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": null,
@@ -4908,10 +4908,10 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "BITs Interns Jan -June 2027",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457629"
   },
