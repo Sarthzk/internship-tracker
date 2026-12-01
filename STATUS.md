@@ -10,7 +10,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-01 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-01 | 1 |
 | AMD | custom | ✅ OK | 2026-12-01 | 0 |
-| American Express | oracle_hcm | ✅ OK | 2026-12-01 | 4 |
+| American Express | oracle_hcm | ✅ OK | 2026-12-01 | 5 |
 | Analog Devices | workday | ✅ OK | 2026-12-01 | 0 |
 | Apple | custom | ✅ OK | 2026-12-01 | 0 |
 | Applied Materials | workday | ✅ OK | 2026-12-01 | 0 |
