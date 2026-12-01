@@ -10,7 +10,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-01 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-01 | 1 |
 | AMD | custom | ✅ OK | 2026-12-01 | 0 |
-| American Express | oracle_hcm | ✅ OK | 2026-12-01 | 5 |
+| American Express | oracle_hcm | ✅ OK | 2026-12-01 | 4 |
 | Analog Devices | workday | ✅ OK | 2026-12-01 | 0 |
 | Apple | custom | ✅ OK | 2026-12-01 | 0 |
 | Applied Materials | workday | ✅ OK | 2026-12-01 | 0 |
@@ -88,7 +88,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Fivetran | greenhouse | ✅ OK | 2026-12-01 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-01 | 0 |
 | GE HealthCare | workday | ✅ OK | 2026-12-01 | 2 |
-| GE Vernova | workday | ✅ OK | 2026-12-01 | 9 |
+| GE Vernova | workday | ✅ OK | 2026-12-01 | 2 |
 | GitLab | greenhouse | ✅ OK | 2026-12-01 | 0 |
 | Glance | greenhouse | ✅ OK | 2026-12-01 | 0 |
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-01 | 0 |
