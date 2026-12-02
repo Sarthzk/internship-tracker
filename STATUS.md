@@ -14,6 +14,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cohesity | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 6 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-01 | 0 |
+| Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 1 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 4 |
@@ -50,7 +51,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Wolters Kluwer | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
-| Zebra Technologies | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-02 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-02 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-02 | 0 |
@@ -85,7 +85,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-02 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-02 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-02 | 0 |
-| Visa | workday | ✅ OK | 2026-12-02 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-02 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-02 | 0 |
 | Amplitude | ashby | ✅ OK | 2026-12-02 | 0 |
@@ -164,6 +163,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Vercel | greenhouse | ✅ OK | 2026-12-02 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-02 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-02 | 0 |
+| Zebra Technologies | workday | ✅ OK | 2026-12-02 | 0 |
 | Zeta | lever | ✅ OK | 2026-12-02 | 0 |
 | Zeta Global | greenhouse | ✅ OK | 2026-12-02 | 0 |
 | Zscaler | greenhouse | ✅ OK | 2026-12-02 | 0 |
