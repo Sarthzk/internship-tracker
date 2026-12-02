@@ -63,6 +63,14 @@ def test_companies_are_spread_over_the_three_slots():
     assert len(first_due) > 1
 
 
+def test_workday_companies_are_checked_at_most_every_thirty_minutes():
+    workday = company("nvidia").model_copy(update={"ats": "workday"})
+    assert sum(slots(workday)) == 48  # one run in three, though the company asks for 10
+    slower = workday.model_copy(update={"check_every_minutes": 60})
+    assert sum(slots(slower)) == 24  # its own slower choice still wins
+    assert sum(slots(company("nvidia"))) == 144  # other platforms are not affected
+
+
 @pytest.mark.parametrize("value", [5, 15, 25, 0, -10, 2000])
 def test_invalid_interval_is_rejected(value):
     with pytest.raises(ValidationError):
