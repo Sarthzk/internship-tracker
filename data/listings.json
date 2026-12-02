@@ -5910,10 +5910,10 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-12-01T06:40:46.054257Z",
+    "closed_at": null,
     "company": "HP",
     "company_slug": "hp",
-    "date_posted": "2026-11-26",
+    "date_posted": "2026-12-01",
     "enrichment": {
       "degree": null,
       "duration_months": null,
@@ -5927,17 +5927,17 @@
     "first_seen": "2026-11-12T06:01:08.649406Z",
     "id": "workday:hp:3169164-1",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Chennai, Tamil Nadu, India",
       "Pune, Maharashtra, India",
       "Gurugram, Haryana, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "College Intern - Technical",
     "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1"
   },
@@ -6632,6 +6632,118 @@
     "status": "closed",
     "title": "IT Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286530"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-02T08:42:10.586029Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "WD30286598",
+    "first_seen": "2026-12-02T08:40:45.114578Z",
+    "id": "workday:johnson-controls:WD30286598",
+    "is_remote": false,
+    "last_seen": "2026-12-02",
+    "locations": [
+      "Pune-Maharashtra-India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "IT Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286598"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-02T08:42:10.586029Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "WD30286599",
+    "first_seen": "2026-12-02T08:40:45.114578Z",
+    "id": "workday:johnson-controls:WD30286599",
+    "is_remote": false,
+    "last_seen": "2026-12-02",
+    "locations": [
+      "Pune-Maharashtra-India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "IT Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286599"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-02T08:42:10.586029Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "WD30286654",
+    "first_seen": "2026-12-02T08:40:45.114578Z",
+    "id": "workday:johnson-controls:WD30286654",
+    "is_remote": false,
+    "last_seen": "2026-12-02",
+    "locations": [
+      "Bangalore-Karnataka-India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "IT Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Bangalore-Karnataka-India/IT-Intern_WD30286654"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "WD30286655-1",
+    "first_seen": "2026-12-02T08:40:45.114578Z",
+    "id": "workday:johnson-controls:WD30286655-1",
+    "is_remote": false,
+    "last_seen": "2026-12-02",
+    "locations": [
+      "Bangalore-Karnataka-India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "IT Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Bangalore-Karnataka-India/IT-Intern_WD30286655-1"
   },
   {
     "category": "other",
