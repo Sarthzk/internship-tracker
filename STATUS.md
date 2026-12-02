@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 122 OK · 0 failing · 40 blocked by site protection · 12 not tracked · Last updated: 2026-12-03 (IST)
+**162 companies tracked** · 121 OK · 0 failing · 41 blocked by site protection · 12 not tracked · Last updated: 2026-12-03 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 4 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
+| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | BrowserStack | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Caterpillar | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
@@ -89,7 +90,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Anyscale | ashby | ✅ OK | 2026-12-02 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-02 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-02 | 0 |
-| Baxter | workday | ✅ OK | 2026-12-02 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-02 | 0 |
 | Broadcom | workday | ✅ OK | 2026-12-02 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-02 | 0 |
@@ -115,7 +115,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Groww | greenhouse | ✅ OK | 2026-12-02 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-02 | 1 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-02 | 0 |
-| HP | workday | ✅ OK | 2026-12-02 | 1 |
+| HP | workday | ✅ OK | 2026-12-02 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-02 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-02 | 0 |
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-02 | 0 |
