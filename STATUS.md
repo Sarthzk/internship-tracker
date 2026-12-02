@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 118 OK · 0 failing · 44 blocked by site protection · 12 not tracked · Last updated: 2026-12-03 (IST)
+**162 companies tracked** · 117 OK · 0 failing · 45 blocked by site protection · 12 not tracked · Last updated: 2026-12-03 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -30,6 +30,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 2 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-01 | 2 |
+| Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-01 | 3 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 4 |
@@ -113,7 +114,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Glance | greenhouse | ✅ OK | 2026-12-02 | 0 |
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-02 | 0 |
 | Groww | greenhouse | ✅ OK | 2026-12-02 | 0 |
-| Guidewire | workday | ✅ OK | 2026-12-02 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-02 | 1 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-02 | 0 |
 | HP | workday | ✅ OK | 2026-12-02 | 0 |
