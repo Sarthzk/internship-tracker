@@ -6729,7 +6729,15 @@
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-02T09:02:32.591530Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "WD30286655-1",
     "first_seen": "2026-12-02T08:40:45.114578Z",
     "id": "workday:johnson-controls:WD30286655-1",
