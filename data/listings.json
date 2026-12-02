@@ -31,7 +31,7 @@
   },
   {
     "category": "data_ml",
-    "closed_at": null,
+    "closed_at": "2026-12-02T06:40:45.131908Z",
     "company": "Amazon",
     "company_slug": "amazon",
     "date_posted": "2026-11-24",
@@ -52,10 +52,10 @@
     "locations": [
       "Chennai, Tamil Nadu, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "custom",
-    "status": "open",
+    "status": "closed",
     "title": "Data Scientist I 6M Intern",
     "url": "https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern"
   },
