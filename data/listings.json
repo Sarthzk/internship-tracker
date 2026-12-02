@@ -719,6 +719,36 @@
   },
   {
     "category": "data_ml",
+    "closed_at": null,
+    "company": "Microsoft",
+    "company_slug": "microsoft",
+    "date_posted": "2026-12-02",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-02T10:22:05.705082Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "summer"
+    },
+    "external_id": "1970393556638637",
+    "first_seen": "2026-12-02T10:20:45.124357Z",
+    "id": "eightfold:microsoft:1970393556638637",
+    "is_remote": false,
+    "last_seen": "2026-12-02",
+    "locations": [
+      "India, Karnataka, Bangalore"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "eightfold",
+    "status": "open",
+    "title": "Research Sciences INTERN",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393556638637"
+  },
+  {
+    "category": "data_ml",
     "closed_at": "2026-11-09T13:50:43.254265Z",
     "company": "Microsoft",
     "company_slug": "microsoft",
