@@ -719,7 +719,7 @@
   },
   {
     "category": "data_ml",
-    "closed_at": null,
+    "closed_at": "2026-12-02T13:50:45.083208Z",
     "company": "Microsoft",
     "company_slug": "microsoft",
     "date_posted": "2026-12-02",
@@ -740,10 +740,10 @@
     "locations": [
       "India, Karnataka, Bangalore"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "eightfold",
-    "status": "open",
+    "status": "closed",
     "title": "Research Sciences INTERN",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393556638637"
   },
