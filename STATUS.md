@@ -9,11 +9,11 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-01 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
+| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Capital One | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Cohesity | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 6 |
-| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 5 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-01 | 0 |
@@ -69,11 +69,11 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Apple | custom | ✅ OK | 2026-12-02 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-02 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-02 | 0 |
-| Cadence | workday | ✅ OK | 2026-12-02 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-02 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-02 | 0 |
 | Google | custom | ✅ OK | 2026-12-02 | 2 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-02 | 0 |
+| Intel | workday | ✅ OK | 2026-12-02 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-02 | 0 |
 | Microsoft | eightfold | ✅ OK | 2026-12-02 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-02 | 0 |
