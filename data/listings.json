@@ -7091,7 +7091,18 @@
     "company": "Northern Trust",
     "company_slug": "northern-trust",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": "Bachelor’s degree in computer science or equivalent",
+      "duration_months": null,
+      "eligible_batches": [
+        2025,
+        2026
+      ],
+      "enriched_at": "2026-12-02T13:11:58.860025Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "R165057",
     "first_seen": "2026-12-02T13:01:23.072602Z",
     "id": "workday:northern-trust:R165057",
