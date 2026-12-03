@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 109 OK · 0 failing · 53 blocked by site protection · 12 not tracked · Last updated: 2026-12-03 (IST)
+**162 companies tracked** · 110 OK · 0 failing · 52 blocked by site protection · 12 not tracked · Last updated: 2026-12-03 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -11,7 +11,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | Capital One | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
-| Cohesity | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 6 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 5 |
@@ -68,6 +67,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Atlassian | custom | ✅ OK | 2026-12-03 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-03 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-03 | 0 |
+| Cohesity | workday | ✅ OK | 2026-12-03 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-03 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-03 | 0 |
 | Google | custom | ✅ OK | 2026-12-03 | 2 |
