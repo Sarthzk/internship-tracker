@@ -291,3 +291,13 @@ def test_exclude_titles_drops_matching_titles_for_that_company_only():
     assert len(build_listings(Company(**base), postings, T0)) == 2
     with _pytest.raises(ValidationError):
         Company(**base, exclude_titles=["(unclosed"])
+
+
+def test_digest_leaves_out_sites_that_block_us():
+    from tracker.main import RunSummary, digest_text
+
+    blocked = "BlockedError: blocked by site protection (Cloudflare challenge)"
+    summary = RunSummary(failed={"acme": blocked, "beta": "TimeoutError: slow"})
+    text = digest_text(summary, companies(), T0)
+    assert "Beta" in text and "Acme" not in text
+    assert "0 of 1 companies OK" in text  # Acme is neither counted OK nor listed

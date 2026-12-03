@@ -139,6 +139,19 @@ async def test_deliver_stops_when_telegram_refuses_message_after_message():
 
 # --- health alerts ---
 
+
+def test_a_site_blocking_us_is_never_sent_as_a_failure_or_a_recovery():
+    blocked = "BlockedError: blocked by site protection (Cloudflare challenge) at x.example"
+    health = {
+        "acme": HealthRecord(company_slug="acme", consecutive_failures=5, last_error=blocked),
+        "beta": HealthRecord(company_slug="beta", consecutive_failures=5, last_error="boom"),
+        "gamma": HealthRecord(company_slug="gamma", consecutive_failures=0, last_error=None),
+    }
+    names = {"acme": "Acme", "beta": "Beta", "gamma": "Gamma"}
+    [alert] = plan_health_alerts(health, names)
+    assert alert.slugs == ["beta"] and "Acme" not in alert.text
+
+
 NAMES = {"acme": "Acme"}
 
 
