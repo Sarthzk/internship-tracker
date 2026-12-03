@@ -1792,6 +1792,36 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "American Express",
+    "company_slug": "american-express",
+    "date_posted": "2026-12-03",
+    "enrichment": {
+      "degree": "Graduate/Postgraduate Hybrid",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-03T09:21:39.409358Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "26017421",
+    "first_seen": "2026-12-03T09:20:46.433725Z",
+    "id": "oracle_hcm:american-express:26017421",
+    "is_remote": false,
+    "last_seen": "2026-12-03",
+    "locations": [
+      "Gurugram, HR, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Apprentice",
+    "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017421"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-11-11T00:50:42.495109Z",
     "company": "Nokia",
     "company_slug": "nokia",
