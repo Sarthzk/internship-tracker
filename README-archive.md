@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**222 closed** · Last updated: 2026-12-03 (IST)
+**223 closed** · Last updated: 2026-12-03 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Philips<br><sub>Industrial</sub> | AI Engineer Intern | Bangalore | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/AI-Engineer-Intern_592419) | 2026-12-01 | 2026-12-03 |
 | S&P Global<br><sub>Finance</sub> | Apprentice, Client Support | Gurugram, Haryana | — | — | — | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice--Client-Support_332888-1) | 2026-11-17 | 2026-12-03 |
 | HP<br><sub>Big Tech</sub> | College Intern - Technical | Bengaluru, Karnataka, India; Chennai, Tamil Nadu, India; Pune, Maharashtra, India +1 more | Summer | — | — | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1) | 2026-12-01 | 2026-12-03 |
 | Microsoft<br><sub>Big Tech</sub> | Research Sciences INTERN | India, Karnataka, Bangalore | Summer | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556638637) | 2026-12-02 | 2026-12-02 |
