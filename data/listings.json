@@ -9205,7 +9205,15 @@
     "company": "Stryker",
     "company_slug": "stryker",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-03T18:02:19.769878Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "R578285",
     "first_seen": "2026-12-03T17:50:43.475070Z",
     "id": "workday:stryker:R578285",
