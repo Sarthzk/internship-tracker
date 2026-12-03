@@ -18,7 +18,7 @@ from typing import Protocol
 import httpx
 
 from tracker.models import HealthRecord, Listing
-from tracker.readme import IST
+from tracker.readme import BLOCKED_PREFIX, IST
 
 log = logging.getLogger(__name__)
 
@@ -203,6 +203,11 @@ def _common_error(errors: list[str]) -> str:
     return errors[0] if len(set(errors)) == 1 else ""
 
 
+def is_blocked(error: str | None) -> bool:
+    """True when the error is a site's bot protection (a BlockedError), not a fault of ours."""
+    return (error or "").startswith(BLOCKED_PREFIX)
+
+
 def plan_health_alerts(
     health: Mapping[str, HealthRecord], names: Mapping[str, str]
 ) -> list[HealthAlert]:
@@ -215,8 +220,8 @@ def plan_health_alerts(
     recovered: list[str] = []
     for slug in sorted(names):
         record = health.get(slug)
-        if record is None:
-            continue
+        if record is None or is_blocked(record.last_error):
+            continue  # a site's bot protection coming and going: shown in STATUS.md, never sent
         if record.consecutive_failures >= FAILURE_ALERT_AFTER and not record.failure_alerted:
             failing.append(slug)
         elif record.consecutive_failures == 0 and record.failure_alerted:
