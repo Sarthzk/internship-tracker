@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 116 OK · 0 failing · 46 blocked by site protection · 12 not tracked · Last updated: 2026-12-03 (IST)
+**162 companies tracked** · 115 OK · 0 failing · 47 blocked by site protection · 12 not tracked · Last updated: 2026-12-03 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -49,6 +49,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
+| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Wolters Kluwer | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
@@ -134,7 +135,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Notion | ashby | ✅ OK | 2026-12-03 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2026-12-03 | 0 |
 | Okta | greenhouse | ✅ OK | 2026-12-03 | 0 |
-| onsemi | oracle_hcm | 🔍 verifying a drop in postings | 2026-12-02 | 0 |
+| onsemi | oracle_hcm | ✅ OK | 2026-12-03 | 0 |
 | OpenAI | ashby | ✅ OK | 2026-12-03 | 0 |
 | Paytm | lever | ✅ OK | 2026-12-03 | 1 |
 | PhonePe | smartrecruiters | ✅ OK | 2026-12-03 | 0 |
@@ -157,7 +158,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Temporal | ashby | ✅ OK | 2026-12-03 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-03 | 0 |
 | TransUnion | workday | ✅ OK | 2026-12-03 | 0 |
-| Trimble | workday | ✅ OK | 2026-12-03 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-03 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-03 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-03 | 0 |
