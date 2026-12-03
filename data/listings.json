@@ -7444,7 +7444,7 @@
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -7474,7 +7474,7 @@
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
