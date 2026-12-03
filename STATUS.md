@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 110 OK · 0 failing · 52 blocked by site protection · 12 not tracked · Last updated: 2026-12-04 (IST)
+**162 companies tracked** · 109 OK · 0 failing · 53 blocked by site protection · 12 not tracked · Last updated: 2026-12-04 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -23,7 +23,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 1 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
-| Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 4 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-02 | 0 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
@@ -52,8 +51,10 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
+| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
+| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | Wolters Kluwer | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
@@ -88,6 +89,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Uber | oracle_hcm | ✅ OK | 2026-12-03 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-03 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-03 | 0 |
+| Airbus | workday | ✅ OK | 2026-12-03 | 5 |
 | Amplitude | ashby | ✅ OK | 2026-12-03 | 0 |
 | Anthropic | greenhouse | ✅ OK | 2026-12-03 | 0 |
 | Anyscale | ashby | ✅ OK | 2026-12-03 | 0 |
@@ -154,11 +156,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Stryker | workday | ✅ OK | 2026-12-03 | 57 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-03 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-03 | 0 |
-| Target | workday | ✅ OK | 2026-12-03 | 0 |
 | Tekion | ashby | ✅ OK | 2026-12-03 | 0 |
 | Temporal | ashby | ✅ OK | 2026-12-03 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-03 | 0 |
-| Trimble | workday | ✅ OK | 2026-12-03 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-03 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-03 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-03 | 0 |

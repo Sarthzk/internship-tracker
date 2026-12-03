@@ -2001,7 +2001,7 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-11-24T08:20:46.672749Z",
+    "closed_at": null,
     "company": "Airbus",
     "company_slug": "airbus",
     "date_posted": null,
@@ -2018,14 +2018,14 @@
     "first_seen": "2026-11-04T21:01:18.095155Z",
     "id": "workday:airbus:JR10448021",
     "is_remote": false,
-    "last_seen": "2026-11-24",
+    "last_seen": "2026-12-03",
     "locations": [
       "New Delhi"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Internship_ FSTD",
     "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/New-Delhi/Internship--FSTD_JR10448021"
   },
@@ -2108,7 +2108,7 @@
     "first_seen": "2026-11-04T22:01:13.786203Z",
     "id": "workday:airbus:JR10449142",
     "is_remote": false,
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "locations": [
       "Bangalore Area"
     ],
@@ -2318,7 +2318,7 @@
     "first_seen": "2026-11-16T13:40:43.079388Z",
     "id": "workday:airbus:JR10449517",
     "is_remote": false,
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "locations": [
       "Bangalore Area"
     ],
@@ -2438,7 +2438,7 @@
     "first_seen": "2026-11-26T10:40:48.168189Z",
     "id": "workday:airbus:JR10449608",
     "is_remote": false,
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "locations": [
       "Bangalore Area"
     ],
@@ -2472,7 +2472,7 @@
     "locations": [
       "Bangalore Area"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
