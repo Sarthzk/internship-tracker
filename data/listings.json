@@ -7817,7 +7817,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-03T07:20:44.850642Z",
     "company": "S&P Global",
     "company_slug": "sp-global",
     "date_posted": null,
@@ -7838,10 +7838,10 @@
     "locations": [
       "Gurugram, Haryana"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice, Client Support",
     "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice--Client-Support_332888-1"
   },
