@@ -7147,7 +7147,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-03T18:20:50.400683Z",
     "company": "Northern Trust",
     "company_slug": "northern-trust",
     "date_posted": null,
@@ -7171,10 +7171,10 @@
     "locations": [
       "Pune, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice",
     "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Pune-India/Apprentice_R165057"
   },
@@ -8321,7 +8321,15 @@
     "company": "Stryker",
     "company_slug": "stryker",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-03T18:22:01.870608Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "R578247",
     "first_seen": "2026-12-03T17:50:43.475070Z",
     "id": "workday:stryker:R578247",
@@ -8343,7 +8351,15 @@
     "company": "Stryker",
     "company_slug": "stryker",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-03T18:22:01.870608Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "R578248",
     "first_seen": "2026-12-03T17:50:43.475070Z",
     "id": "workday:stryker:R578248",
@@ -8365,7 +8381,15 @@
     "company": "Stryker",
     "company_slug": "stryker",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-03T18:22:01.870608Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "R578249",
     "first_seen": "2026-12-03T17:50:43.475070Z",
     "id": "workday:stryker:R578249",
@@ -8387,7 +8411,15 @@
     "company": "Stryker",
     "company_slug": "stryker",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-03T18:22:01.870608Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "R578250",
     "first_seen": "2026-12-03T17:50:43.475070Z",
     "id": "workday:stryker:R578250",
@@ -8409,7 +8441,15 @@
     "company": "Stryker",
     "company_slug": "stryker",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-03T18:22:01.870608Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "R578251",
     "first_seen": "2026-12-03T17:50:43.475070Z",
     "id": "workday:stryker:R578251",
