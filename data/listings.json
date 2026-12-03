@@ -7804,7 +7804,7 @@
     "first_seen": "2026-11-17T18:40:47.574810Z",
     "id": "workday:sp-global:332883-1",
     "is_remote": false,
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "locations": [
       "Ahmedabad, Gujarat"
     ],
@@ -7838,7 +7838,7 @@
     "locations": [
       "Gurugram, Haryana"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -7864,7 +7864,7 @@
     "first_seen": "2026-11-27T13:40:47.339292Z",
     "id": "workday:sp-global:333054-1",
     "is_remote": false,
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "locations": [
       "Ahmedabad, Gujarat"
     ],
