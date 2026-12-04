@@ -899,10 +899,10 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-11-17T01:40:41.085944Z",
+    "closed_at": null,
     "company": "PayPal",
     "company_slug": "paypal",
-    "date_posted": "2026-11-09",
+    "date_posted": "2026-12-04",
     "enrichment": {
       "degree": "Bachelor’s degree in Computer Science or related field",
       "duration_months": null,
@@ -918,15 +918,15 @@
     "first_seen": "2026-11-09T06:01:16.530921Z",
     "id": "eightfold:paypal:274923210258",
     "is_remote": false,
-    "last_seen": "2026-11-17",
+    "last_seen": "2026-12-04",
     "locations": [
       "Bangalore, Karnataka, India",
       "Chennai, Tamil Nadu, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "eightfold",
-    "status": "closed",
+    "status": "open",
     "title": "Software Engineer Intern",
     "url": "https://paypal.eightfold.ai/careers/job/274923210258"
   },
