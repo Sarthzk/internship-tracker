@@ -7206,8 +7206,8 @@
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Intern_JR108596"
   },
   {
-    "category": "other",
-    "closed_at": "2026-12-03T18:20:50.400683Z",
+    "category": "swe",
+    "closed_at": null,
     "company": "Northern Trust",
     "company_slug": "northern-trust",
     "date_posted": null,
@@ -7227,15 +7227,15 @@
     "first_seen": "2026-12-02T13:01:23.072602Z",
     "id": "workday:northern-trust:R165057",
     "is_remote": false,
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "locations": [
       "Pune, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
-    "title": "Apprentice",
+    "status": "open",
+    "title": "Technology Apprentice",
     "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Pune-India/Apprentice_R165057"
   },
   {
