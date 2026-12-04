@@ -6170,11 +6170,11 @@
     "first_seen": "2026-11-05T10:31:00.799496Z",
     "id": "workday:hpe:1215487-1",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-04",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8024,6 +8024,66 @@
     "status": "closed",
     "title": "Apprentice, Capital Markets Client Support",
     "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Ahmedabad-Gujarat/Apprentice--Capital-Markets-Client-Support_333054-1"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "State Street",
+    "company_slug": "state-street",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-04T23:12:12.268736Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "R-801914",
+    "first_seen": "2026-12-04T23:10:43.813147Z",
+    "id": "workday:state-street:R-801914",
+    "is_remote": false,
+    "last_seen": "2026-12-04",
+    "locations": [
+      "Bangalore, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern",
+    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Intern_R-801914"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "State Street",
+    "company_slug": "state-street",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-04T23:12:12.268736Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "R-801916",
+    "first_seen": "2026-12-04T23:10:43.813147Z",
+    "id": "workday:state-street:R-801916",
+    "is_remote": false,
+    "last_seen": "2026-12-04",
+    "locations": [
+      "Bangalore, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern",
+    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Intern_R-801916"
   },
   {
     "category": "other",
