@@ -27,7 +27,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 5 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-04 | 0 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
-| Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-04 | 0 |
 | BrowserStack | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | Caterpillar | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
@@ -47,6 +46,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | Palo Alto Networks | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-04 | 0 |
 | Philips | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
+| Postman | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-04 | 0 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-04 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-03 | 2 |
@@ -98,6 +98,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AQR Capital | greenhouse | ✅ OK | 2026-12-04 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-04 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-04 | 0 |
+| Broadcom | workday | ✅ OK | 2026-12-04 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-04 | 0 |
 | Cockroach Labs | greenhouse | ✅ OK | 2026-12-04 | 0 |
 | Coinbase | greenhouse | ✅ OK | 2026-12-04 | 0 |
@@ -144,7 +145,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Paytm | lever | ✅ OK | 2026-12-04 | 1 |
 | PhonePe | smartrecruiters | ✅ OK | 2026-12-04 | 0 |
 | Plane | ashby | ✅ OK | 2026-12-04 | 0 |
-| Postman | workday | ✅ OK | 2026-12-04 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2026-12-04 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-04 | 0 |
 | Roblox | greenhouse | ✅ OK | 2026-12-04 | 0 |
