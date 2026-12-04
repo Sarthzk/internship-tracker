@@ -6665,6 +6665,66 @@
   },
   {
     "category": "swe",
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-04T02:41:38.958386Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "WD30286399",
+    "first_seen": "2026-12-04T02:40:42.883981Z",
+    "id": "workday:johnson-controls:WD30286399",
+    "is_remote": false,
+    "last_seen": "2026-12-04",
+    "locations": [
+      "Pune-Maharashtra-India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "IT Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286399"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-04T02:41:38.958386Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "WD30286400",
+    "first_seen": "2026-12-04T02:40:42.883981Z",
+    "id": "workday:johnson-controls:WD30286400",
+    "is_remote": false,
+    "last_seen": "2026-12-04",
+    "locations": [
+      "Pune-Maharashtra-India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "IT Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286400"
+  },
+  {
+    "category": "swe",
     "closed_at": "2026-12-01T19:20:42.802772Z",
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
@@ -6746,7 +6806,7 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -6776,7 +6836,7 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -6806,7 +6866,7 @@
     "locations": [
       "Bangalore-Karnataka-India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -6836,7 +6896,7 @@
     "locations": [
       "Bangalore-Karnataka-India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
