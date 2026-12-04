@@ -2180,6 +2180,36 @@
     "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Technical-Data-Authoring-Intern---Airframe_JR10449374"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Airbus",
+    "company_slug": "airbus",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "Bachelors in Engineering / B- tech",
+      "duration_months": 6,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-04T16:42:11.690407Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "six_month"
+    },
+    "external_id": "JR10449379",
+    "first_seen": "2026-12-04T16:40:47.923099Z",
+    "id": "workday:airbus:JR10449379",
+    "is_remote": false,
+    "last_seen": "2026-12-04",
+    "locations": [
+      "Bangalore Area"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Internship - IIDEO",
+    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---IIDEO_JR10449379"
+  },
+  {
     "category": "data_ml",
     "closed_at": "2026-11-09T06:20:43.656072Z",
     "company": "Airbus",
@@ -2451,7 +2481,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-04T16:40:47.923099Z",
     "company": "Airbus",
     "company_slug": "airbus",
     "date_posted": null,
@@ -2472,10 +2502,10 @@
     "locations": [
       "Bangalore Area"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Internship - Digital Security",
     "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---Digital-Security_JR10449628"
   },
