@@ -6000,10 +6000,10 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-12-02T20:40:45.969481Z",
+    "closed_at": null,
     "company": "HP",
     "company_slug": "hp",
-    "date_posted": "2026-12-01",
+    "date_posted": "2026-12-03",
     "enrichment": {
       "degree": null,
       "duration_months": null,
@@ -6017,17 +6017,17 @@
     "first_seen": "2026-11-12T06:01:08.649406Z",
     "id": "workday:hp:3169164-1",
     "is_remote": false,
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Chennai, Tamil Nadu, India",
       "Pune, Maharashtra, India",
       "Gurugram, Haryana, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "College Intern - Technical",
     "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1"
   },
@@ -6275,7 +6275,7 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-11-18T14:10:49.161421Z",
+    "closed_at": null,
     "company": "Intel",
     "company_slug": "intel",
     "date_posted": null,
@@ -6292,14 +6292,14 @@
     "first_seen": "2026-11-03T09:50:42.245657Z",
     "id": "workday:intel:JR0279777",
     "is_remote": false,
-    "last_seen": "2026-11-18",
+    "last_seen": "2026-12-04",
     "locations": [
       "India, Bangalore"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Attraction Req : Intern",
     "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Intern_JR0279777"
   },
@@ -6785,7 +6785,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-04T12:40:48.050100Z",
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -6806,16 +6806,16 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "IT Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286598"
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-04T12:40:48.050100Z",
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -6836,16 +6836,16 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "IT Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286599"
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-04T12:40:48.050100Z",
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -6866,16 +6866,16 @@
     "locations": [
       "Bangalore-Karnataka-India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "IT Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Bangalore-Karnataka-India/IT-Intern_WD30286654"
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-04T12:40:48.050100Z",
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -6896,10 +6896,10 @@
     "locations": [
       "Bangalore-Karnataka-India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "IT Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Bangalore-Karnataka-India/IT-Intern_WD30286655-1"
   },
