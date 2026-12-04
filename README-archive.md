@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**225 closed** · Last updated: 2026-12-04 (IST)
+**226 closed** · Last updated: 2026-12-04 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Wells Fargo<br><sub>Bank</sub> | 2027 CRDP Summer Internship - Early Careers | Bengaluru, India | Summer 2027 | — | — | [Apply](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/XMLNAME-2027-CRDP-Summer-Internship---Early-Careers_R-566159) | 2026-12-02 | 2026-12-04 |
 | American Express<br><sub>Fintech</sub> | Apprentice<br><sub>🎓 Bachelor’s degree</sub> | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26016056) | 2026-12-02 | 2026-12-04 |
 | Northern Trust<br><sub>Bank</sub> | Apprentice<br><sub>🎓 Bachelor’s degree in computer science or equivalent</sub> | Pune, India | — | 2025, 2026 | — | [Apply](https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Pune-India/Apprentice_R165057) | 2026-12-02 | 2026-12-03 |
 | Philips<br><sub>Industrial</sub> | Engineering Intern – Software Engineering | Bangalore | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Engineering-Intern---Software-Engineering_594338) | 2026-11-25 | 2026-12-03 |

@@ -9800,7 +9800,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-04T07:10:49.441414Z",
     "company": "Wells Fargo",
     "company_slug": "wells-fargo",
     "date_posted": null,
@@ -9821,10 +9821,10 @@
     "locations": [
       "Bengaluru, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "2027 CRDP Summer Internship - Early Careers",
     "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/XMLNAME-2027-CRDP-Summer-Internship---Early-Careers_R-566159"
   },
