@@ -7924,7 +7924,7 @@
     "first_seen": "2026-11-17T18:40:47.574810Z",
     "id": "workday:sp-global:332883-1",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Ahmedabad, Gujarat"
     ],
@@ -7988,7 +7988,7 @@
     "locations": [
       "Ahmedabad, Gujarat"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
