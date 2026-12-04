@@ -6050,7 +6050,7 @@
     "first_seen": "2026-11-12T06:10:43.589728Z",
     "id": "workday:hpe:1191423",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -6080,7 +6080,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "workday:hpe:1211843-2",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -6144,7 +6144,7 @@
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -6983,7 +6983,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Hyderabad"
     ],
@@ -7013,7 +7013,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Hyderabad"
     ],
@@ -7043,7 +7043,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Hyderabad"
     ],
@@ -7073,7 +7073,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Hyderabad"
     ],
@@ -7103,7 +7103,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "Hyderabad"
     ],
@@ -7197,7 +7197,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "locations": [
       "India, Bengaluru"
     ],
