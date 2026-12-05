@@ -1,7 +1,7 @@
 [
   {
     "company_slug": "abbott",
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "failure_alerted": true,
     "last_count": 28,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -82,7 +82,7 @@
   },
   {
     "company_slug": "ameriprise-financial",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "failure_alerted": false,
     "last_count": 14,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "analog-devices",
-    "consecutive_failures": 13,
+    "consecutive_failures": 14,
     "failure_alerted": false,
     "last_count": 13,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -136,7 +136,7 @@
   },
   {
     "company_slug": "applied-materials",
-    "consecutive_failures": 13,
+    "consecutive_failures": 14,
     "failure_alerted": false,
     "last_count": 71,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -190,7 +190,7 @@
   },
   {
     "company_slug": "blackrock",
-    "consecutive_failures": 13,
+    "consecutive_failures": 14,
     "failure_alerted": false,
     "last_count": 20,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -208,7 +208,7 @@
   },
   {
     "company_slug": "broadcom",
-    "consecutive_failures": 5,
+    "consecutive_failures": 6,
     "failure_alerted": false,
     "last_count": 22,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -217,16 +217,16 @@
   },
   {
     "company_slug": "browserstack",
-    "consecutive_failures": 22,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 14,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2026-12-05",
     "zero_since": null
   },
   {
     "company_slug": "cadence",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "failure_alerted": false,
     "last_count": 29,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -244,7 +244,7 @@
   },
   {
     "company_slug": "caterpillar",
-    "consecutive_failures": 24,
+    "consecutive_failures": 25,
     "failure_alerted": true,
     "last_count": 55,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -253,7 +253,7 @@
   },
   {
     "company_slug": "ciena",
-    "consecutive_failures": 20,
+    "consecutive_failures": 21,
     "failure_alerted": false,
     "last_count": 7,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -262,7 +262,7 @@
   },
   {
     "company_slug": "cigna",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "failure_alerted": false,
     "last_count": 84,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -271,7 +271,7 @@
   },
   {
     "company_slug": "cisco",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "failure_alerted": false,
     "last_count": 125,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -379,7 +379,7 @@
   },
   {
     "company_slug": "deutsche-bank",
-    "consecutive_failures": 128,
+    "consecutive_failures": 129,
     "failure_alerted": true,
     "last_count": 117,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -442,7 +442,7 @@
   },
   {
     "company_slug": "f5",
-    "consecutive_failures": 45,
+    "consecutive_failures": 46,
     "failure_alerted": true,
     "last_count": 15,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -451,7 +451,7 @@
   },
   {
     "company_slug": "fidelity-investments",
-    "consecutive_failures": 6,
+    "consecutive_failures": 7,
     "failure_alerted": false,
     "last_count": 4,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -487,7 +487,7 @@
   },
   {
     "company_slug": "ge-healthcare",
-    "consecutive_failures": 60,
+    "consecutive_failures": 61,
     "failure_alerted": true,
     "last_count": 65,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -496,7 +496,7 @@
   },
   {
     "company_slug": "ge-vernova",
-    "consecutive_failures": 243,
+    "consecutive_failures": 244,
     "failure_alerted": true,
     "last_count": 212,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -568,7 +568,7 @@
   },
   {
     "company_slug": "guidewire",
-    "consecutive_failures": 7,
+    "consecutive_failures": 8,
     "failure_alerted": false,
     "last_count": 33,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -604,7 +604,7 @@
   },
   {
     "company_slug": "hpe",
-    "consecutive_failures": 43,
+    "consecutive_failures": 44,
     "failure_alerted": true,
     "last_count": 188,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -631,10 +631,10 @@
   },
   {
     "company_slug": "intel",
-    "consecutive_failures": 2,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 30,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2026-12-05",
     "zero_since": null
   },
@@ -721,7 +721,7 @@
   },
   {
     "company_slug": "lseg",
-    "consecutive_failures": 110,
+    "consecutive_failures": 111,
     "failure_alerted": false,
     "last_count": 91,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -730,19 +730,19 @@
   },
   {
     "company_slug": "marvell",
-    "consecutive_failures": 3,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 14,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2026-12-05",
     "zero_since": null
   },
   {
     "company_slug": "mastercard",
-    "consecutive_failures": 2,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 31,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2026-12-05",
     "zero_since": null
   },
@@ -757,7 +757,7 @@
   },
   {
     "company_slug": "micron",
-    "consecutive_failures": 454,
+    "consecutive_failures": 455,
     "failure_alerted": true,
     "last_count": 332,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -811,7 +811,7 @@
   },
   {
     "company_slug": "motorola-solutions",
-    "consecutive_failures": 6,
+    "consecutive_failures": 7,
     "failure_alerted": false,
     "last_count": 13,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -865,10 +865,10 @@
   },
   {
     "company_slug": "nvidia",
-    "consecutive_failures": 2,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 59,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2026-12-05",
     "zero_since": null
   },
@@ -1072,7 +1072,7 @@
   },
   {
     "company_slug": "sabre",
-    "consecutive_failures": 23,
+    "consecutive_failures": 24,
     "failure_alerted": true,
     "last_count": 13,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1126,7 +1126,7 @@
   },
   {
     "company_slug": "shell",
-    "consecutive_failures": 93,
+    "consecutive_failures": 94,
     "failure_alerted": false,
     "last_count": 5,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1171,10 +1171,10 @@
   },
   {
     "company_slug": "sprinklr",
-    "consecutive_failures": 3,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 6,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2026-12-05",
     "zero_since": null
   },
@@ -1189,7 +1189,7 @@
   },
   {
     "company_slug": "state-street",
-    "consecutive_failures": 27,
+    "consecutive_failures": 28,
     "failure_alerted": false,
     "last_count": 93,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1207,7 +1207,7 @@
   },
   {
     "company_slug": "stryker",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "failure_alerted": false,
     "last_count": 89,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1369,10 +1369,10 @@
   },
   {
     "company_slug": "visa",
-    "consecutive_failures": 4,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 30,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2026-12-05",
     "zero_since": null
   },
@@ -1387,7 +1387,7 @@
   },
   {
     "company_slug": "wells-fargo",
-    "consecutive_failures": 16,
+    "consecutive_failures": 17,
     "failure_alerted": false,
     "last_count": 80,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1396,7 +1396,7 @@
   },
   {
     "company_slug": "wolters-kluwer",
-    "consecutive_failures": 33,
+    "consecutive_failures": 34,
     "failure_alerted": true,
     "last_count": 21,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1405,7 +1405,7 @@
   },
   {
     "company_slug": "workday",
-    "consecutive_failures": 7,
+    "consecutive_failures": 8,
     "failure_alerted": false,
     "last_count": 8,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
