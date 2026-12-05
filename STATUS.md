@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 109 OK · 0 failing · 53 blocked by site protection · 12 not tracked · Last updated: 2026-12-05 (IST)
+**162 companies tracked** · 108 OK · 0 failing · 54 blocked by site protection · 12 not tracked · Last updated: 2026-12-05 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -56,6 +56,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-05 | 0 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-05 | 0 |
 | Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-05 | 0 |
+| Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-05 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-05 | 0 |
 | Wolters Kluwer | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-05 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-05 | 0 |
@@ -65,7 +66,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AMD | custom | ✅ OK | 2026-12-05 | 0 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-05 | 6 |
 | Apple | custom | ✅ OK | 2026-12-05 | 0 |
-| Atlassian | custom | 🔍 verifying a drop in postings | 2026-12-05 | 0 |
+| Atlassian | custom | ✅ OK | 2026-12-05 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-05 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-05 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-05 | 0 |
@@ -159,7 +160,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Temporal | ashby | ✅ OK | 2026-12-05 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-05 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-05 | 0 |
-| Unisys | workday | ✅ OK | 2026-12-05 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-05 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-05 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-05 | 0 |
