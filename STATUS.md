@@ -13,8 +13,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-05 | 0 |
 | Cohesity | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-05 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-04 | 6 |
-| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-05 | 5 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-01 | 0 |
+| Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-05 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-05 | 0 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-05 | 0 |
 | Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-05 | 5 |
@@ -70,6 +70,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-05 | 0 |
 | Intel | workday | ✅ OK | 2026-12-05 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-05 | 0 |
+| Marvell | workday | ✅ OK | 2026-12-05 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-05 | 0 |
 | Microsoft | eightfold | ✅ OK | 2026-12-05 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-05 | 0 |
@@ -88,7 +89,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-05 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-05 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-05 | 0 |
-| Visa | workday | ✅ OK | 2026-12-05 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-05 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-05 | 0 |
 | Amplitude | ashby | ✅ OK | 2026-12-05 | 0 |
