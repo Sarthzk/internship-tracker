@@ -2,14 +2,17 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 117 OK · 0 failing · 45 blocked by site protection · 12 not tracked · Last updated: 2026-12-06 (IST)
+**162 companies tracked** · 114 OK · 0 failing · 48 blocked by site protection · 12 not tracked · Last updated: 2026-12-06 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
+| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
+| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-04 | 6 |
+| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 5 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-01 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
@@ -56,11 +59,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Amazon | custom | ✅ OK | 2026-12-06 | 0 |
 | AMD | custom | ✅ OK | 2026-12-06 | 0 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-06 | 6 |
-| Analog Devices | workday | ✅ OK | 2026-12-06 | 0 |
 | Apple | custom | ✅ OK | 2026-12-06 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-06 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-06 | 0 |
-| Cadence | workday | ✅ OK | 2026-12-06 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-06 | 0 |
 | Cohesity | workday | ✅ OK | 2026-12-06 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-06 | 0 |
@@ -69,7 +70,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-06 | 0 |
 | Intel | workday | ✅ OK | 2026-12-06 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-06 | 0 |
-| Marvell | workday | ✅ OK | 2026-12-06 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-06 | 0 |
 | Microsoft | eightfold | ✅ OK | 2026-12-06 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-06 | 0 |
