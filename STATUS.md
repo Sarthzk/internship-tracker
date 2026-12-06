@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 115 OK · 0 failing · 47 blocked by site protection · 12 not tracked · Last updated: 2026-12-06 (IST)
+**162 companies tracked** · 114 OK · 0 failing · 48 blocked by site protection · 12 not tracked · Last updated: 2026-12-06 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -13,8 +13,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | Cohesity | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-04 | 6 |
-| Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
+| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-01 | 0 |
+| Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 5 |
@@ -66,9 +67,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Goldman Sachs | custom | ✅ OK | 2026-12-06 | 0 |
 | Google | custom | ✅ OK | 2026-12-06 | 2 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-06 | 0 |
-| Intel | workday | ✅ OK | 2026-12-06 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-06 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-06 | 5 |
+| Mastercard | workday | ✅ OK | 2026-12-06 | 0 |
 | Microsoft | eightfold | ✅ OK | 2026-12-06 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-06 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-06 | 1 |
@@ -86,7 +87,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-06 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-06 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-06 | 0 |
-| Visa | workday | ✅ OK | 2026-12-06 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-06 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-06 | 0 |
 | Amplitude | ashby | ✅ OK | 2026-12-06 | 0 |
