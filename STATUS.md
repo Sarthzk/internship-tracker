@@ -6,6 +6,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
+| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
@@ -13,8 +14,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cohesity | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-04 | 6 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-01 | 0 |
-| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 1 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
+| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 5 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
@@ -26,7 +27,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | Equifax | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
-| Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 2 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-01 | 2 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
@@ -55,7 +55,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Amazon | custom | ✅ OK | 2026-12-06 | 0 |
 | AMD | custom | ✅ OK | 2026-12-06 | 0 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-06 | 6 |
-| Analog Devices | workday | ✅ OK | 2026-12-06 | 0 |
 | Apple | custom | ✅ OK | 2026-12-06 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-06 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-06 | 0 |
@@ -70,6 +69,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mastercard | workday | ✅ OK | 2026-12-06 | 0 |
 | Microsoft | eightfold | ✅ OK | 2026-12-06 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-06 | 0 |
+| Nvidia | workday | ✅ OK | 2026-12-06 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-06 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-06 | 0 |
 | Quadeye | custom | ✅ OK | 2026-12-06 | 0 |
@@ -84,7 +84,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-06 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-06 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-06 | 0 |
-| Wells Fargo | workday | ✅ OK | 2026-12-06 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-06 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-06 | 0 |
 | Amplitude | ashby | ✅ OK | 2026-12-06 | 0 |
@@ -107,6 +106,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Eaton | eightfold | ✅ OK | 2026-12-06 | 3 |
 | Elastic | greenhouse | ✅ OK | 2026-12-06 | 0 |
 | Ericsson | eightfold | ✅ OK | 2026-12-06 | 0 |
+| Fidelity Investments | workday | ✅ OK | 2026-12-06 | 0 |
 | Figma | greenhouse | ✅ OK | 2026-12-06 | 0 |
 | Fivetran | greenhouse | ✅ OK | 2026-12-06 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-06 | 0 |
