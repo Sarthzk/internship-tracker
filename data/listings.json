@@ -6047,7 +6047,7 @@
     "first_seen": "2026-11-12T06:01:08.649406Z",
     "id": "workday:hp:3169164-1",
     "is_remote": false,
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Chennai, Tamil Nadu, India",
@@ -7958,7 +7958,7 @@
     "locations": [
       "Ahmedabad, Gujarat"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
