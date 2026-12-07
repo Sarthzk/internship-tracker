@@ -6110,7 +6110,7 @@
     "first_seen": "2026-11-12T06:10:43.589728Z",
     "id": "workday:hpe:1191423",
     "is_remote": false,
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -6140,7 +6140,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "workday:hpe:1211843-2",
     "is_remote": false,
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -6153,7 +6153,7 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-11-19T19:10:47.912776Z",
+    "closed_at": null,
     "company": "Hewlett Packard Enterprise",
     "company_slug": "hpe",
     "date_posted": null,
@@ -6170,14 +6170,14 @@
     "first_seen": "2026-11-18T04:50:45.448080Z",
     "id": "workday:hpe:1211844",
     "is_remote": false,
-    "last_seen": "2026-11-19",
+    "last_seen": "2026-12-07",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Intern",
     "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Intern_1211844"
   },
@@ -6200,11 +6200,11 @@
     "first_seen": "2026-11-05T10:31:00.799496Z",
     "id": "workday:hpe:1215487-1",
     "is_remote": false,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-07",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
     "status": "open",
