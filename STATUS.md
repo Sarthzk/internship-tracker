@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 107 OK · 0 failing · 55 blocked by site protection · 12 not tracked · Last updated: 2026-12-07 (IST)
+**162 companies tracked** · 110 OK · 0 failing · 52 blocked by site protection · 12 not tracked · Last updated: 2026-12-07 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -37,7 +37,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 3 |
 | HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 1 |
-| Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | LSEG | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
@@ -56,11 +55,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
-| Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 0 |
 | Wolters Kluwer | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
-| Zebra Technologies | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-07 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-07 | 0 |
@@ -124,6 +121,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | HighRadius | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-07 | 0 |
+| Invesco | workday | ✅ OK | 2026-12-07 | 0 |
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-07 | 0 |
 | JFrog | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-07 | 0 |
@@ -161,9 +159,11 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Temporal | ashby | ✅ OK | 2026-12-07 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-07 | 0 |
+| Unisys | workday | ✅ OK | 2026-12-07 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-07 | 0 |
+| Zebra Technologies | workday | ✅ OK | 2026-12-07 | 0 |
 | Zeta | lever | ✅ OK | 2026-12-07 | 0 |
 | Zeta Global | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Zscaler | greenhouse | ✅ OK | 2026-12-07 | 0 |
