@@ -27,7 +27,7 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**108 open internships** across 22 companies · Last updated: 2026-12-07 (IST)
+**109 open internships** across 22 companies · Last updated: 2026-12-07 (IST)
 
 ### Software Engineering (16)
 
@@ -86,11 +86,12 @@ Term, Batch and Duration show "—" unless the posting states them.
 | Airbus<br><sub>Industrial</sub> | Intern - Maintenance Engineering & Services<br><sub>🎓 AME / degree level (or equivalent) in Engineering or a rela…</sub> | Bangalore Area | — | — | — | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517) | 21d |
 | Airbus<br><sub>Industrial</sub> | Internship- Structures | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship--Structures_JR10449142) | 32d |
 
-### Other (76)
+### Other (77)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
 | Cadence<br><sub>Semiconductor</sub> | Intern-CST<br><sub>🎓 BE/B.Tech Or ME/M.Tech / MBA</sub> | BANGALORE | 6 months | — | 6 mo | [Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629) | 0d |
+| State Street<br><sub>Bank</sub> | Intern | Bangalore, India | — | — | — | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Intern_R-801946) | 0d |
 | State Street<br><sub>Bank</sub> | Intern | Bangalore, India | — | — | — | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Intern_R-801914) | 2d |
 | State Street<br><sub>Bank</sub> | Intern | Bangalore, India | — | — | — | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Intern_R-801916) | 2d |
 | Airbus<br><sub>Industrial</sub> | Internship - IIDEO<br><sub>🎓 Bachelors in Engineering / B- tech</sub> | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---IIDEO_JR10449379) | 3d |
