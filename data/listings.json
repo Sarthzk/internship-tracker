@@ -2712,6 +2712,36 @@
     "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Bangalore-Karnataka/Apprentice_JR-213466"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Cadence",
+    "company_slug": "cadence",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "BE/B.Tech Or ME/M.Tech / MBA",
+      "duration_months": 6,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-07T07:42:42.782279Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "six_month"
+    },
+    "external_id": "R56629",
+    "first_seen": "2026-12-07T07:40:45.651980Z",
+    "id": "workday:cadence:R56629",
+    "is_remote": false,
+    "last_seen": "2026-12-07",
+    "locations": [
+      "BANGALORE"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern-CST",
+    "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629"
+  },
+  {
     "category": "swe",
     "closed_at": "2026-11-13T13:10:46.626533Z",
     "company": "Capital One",
@@ -7257,7 +7287,7 @@
     "first_seen": "2026-12-02T13:01:23.072602Z",
     "id": "workday:northern-trust:R165057",
     "is_remote": false,
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "locations": [
       "Pune, India"
     ],
