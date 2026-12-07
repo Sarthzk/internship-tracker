@@ -12,6 +12,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 1 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
+| Cohesity | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 5 |
@@ -21,7 +22,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
-| Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 5 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
@@ -69,7 +69,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Atlassian | custom | ✅ OK | 2026-12-07 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-07 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-07 | 0 |
-| Cohesity | workday | ✅ OK | 2026-12-07 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-07 | 0 |
 | Google | custom | ✅ OK | 2026-12-07 | 2 |
@@ -92,6 +91,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Uber | oracle_hcm | ✅ OK | 2026-12-07 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-07 | 0 |
+| Airbus | workday | ✅ OK | 2026-12-07 | 8 |
 | Amplitude | ashby | ✅ OK | 2026-12-07 | 0 |
 | Anthropic | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Anyscale | ashby | ✅ OK | 2026-12-07 | 0 |

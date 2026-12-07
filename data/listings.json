@@ -2018,7 +2018,7 @@
     "first_seen": "2026-11-04T21:01:18.095155Z",
     "id": "workday:airbus:JR10448021",
     "is_remote": false,
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "locations": [
       "New Delhi"
     ],
@@ -2108,7 +2108,7 @@
     "first_seen": "2026-11-04T22:01:13.786203Z",
     "id": "workday:airbus:JR10449142",
     "is_remote": false,
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "locations": [
       "Bangalore Area"
     ],
@@ -2202,7 +2202,7 @@
     "locations": [
       "Bangalore Area"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -2271,7 +2271,7 @@
   },
   {
     "category": "data_ml",
-    "closed_at": "2026-11-23T04:20:43.030854Z",
+    "closed_at": null,
     "company": "Airbus",
     "company_slug": "airbus",
     "date_posted": null,
@@ -2288,14 +2288,14 @@
     "first_seen": "2026-11-19T07:40:44.685358Z",
     "id": "workday:airbus:JR10449392",
     "is_remote": false,
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-07",
     "locations": [
       "Bangalore Area"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Technical Data Analyst Intern",
     "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Technical-Data-Analyst-Intern_JR10449392"
   },
@@ -2348,7 +2348,7 @@
     "first_seen": "2026-11-16T13:40:43.079388Z",
     "id": "workday:airbus:JR10449517",
     "is_remote": false,
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "locations": [
       "Bangalore Area"
     ],
@@ -2468,7 +2468,7 @@
     "first_seen": "2026-11-26T10:40:48.168189Z",
     "id": "workday:airbus:JR10449608",
     "is_remote": false,
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
     "locations": [
       "Bangalore Area"
     ],
@@ -2568,6 +2568,66 @@
     "status": "closed",
     "title": "Cyber Security Data Intern",
     "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Cyber-Security-Data-Intern_JR10454573"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Airbus",
+    "company_slug": "airbus",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "BE(Mechanical or Aeronautical)",
+      "duration_months": 6,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-07T14:41:51.335668Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "six_month"
+    },
+    "external_id": "JR10462015",
+    "first_seen": "2026-12-07T14:40:42.581240Z",
+    "id": "workday:airbus:JR10462015",
+    "is_remote": false,
+    "last_seen": "2026-12-07",
+    "locations": [
+      "Bangalore Area"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Retrofit Solutions Associate Engineer - Intern",
+    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Retrofit-Solutions-Associate-Engineer---Intern_JR10462015"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Airbus",
+    "company_slug": "airbus",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "BE(Mechanical or Aeronautical)",
+      "duration_months": 6,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-07T14:41:51.335668Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "six_month"
+    },
+    "external_id": "JR10462020",
+    "first_seen": "2026-12-07T14:40:42.581240Z",
+    "id": "workday:airbus:JR10462020",
+    "is_remote": false,
+    "last_seen": "2026-12-07",
+    "locations": [
+      "Bangalore Area"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Retrofit Solutions Associate Engineer - Intern",
+    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Retrofit-Solutions-Associate-Engineer---Intern_JR10462020"
   },
   {
     "category": "hardware",
