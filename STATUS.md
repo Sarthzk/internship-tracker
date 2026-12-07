@@ -2,11 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 112 OK · 0 failing · 50 blocked by site protection · 12 not tracked · Last updated: 2026-12-08 (IST)
+**162 companies tracked** · 110 OK · 0 failing · 52 blocked by site protection · 12 not tracked · Last updated: 2026-12-08 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
+| Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 1 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
@@ -55,6 +56,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 1 |
 | Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
+| Wolters Kluwer | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-07 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-07 | 0 |
@@ -62,7 +64,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AMD | custom | ✅ OK | 2026-12-07 | 0 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-07 | 6 |
 | Apple | custom | ✅ OK | 2026-12-07 | 0 |
-| Applied Materials | workday | ✅ OK | 2026-12-07 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-07 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-07 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-07 | 0 |
@@ -161,7 +162,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Turing | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-07 | 0 |
-| Wolters Kluwer | workday | ✅ OK | 2026-12-07 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-07 | 0 |
 | Zebra Technologies | workday | ✅ OK | 2026-12-07 | 0 |
 | Zeta | lever | ✅ OK | 2026-12-07 | 0 |
