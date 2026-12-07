@@ -9109,7 +9109,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-07T22:50:44.804961Z",
     "company": "Stryker",
     "company_slug": "stryker",
     "date_posted": null,
@@ -9130,10 +9130,10 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "MAKO Intern",
     "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578262"
   },
@@ -9160,7 +9160,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9169,7 +9169,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-07T22:50:44.804961Z",
     "company": "Stryker",
     "company_slug": "stryker",
     "date_posted": null,
@@ -9190,10 +9190,10 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "MAKO Intern",
     "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578264"
   },
