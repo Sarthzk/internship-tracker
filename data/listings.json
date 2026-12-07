@@ -9916,6 +9916,36 @@
     "url": "https://transunion.wd5.myworkdayjobs.com/TransUnion/job/Hyderabad/Intern---Process-Excellence_19043345"
   },
   {
+    "category": "data_ml",
+    "closed_at": null,
+    "company": "Trimble",
+    "company_slug": "trimble",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": 6,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-07T13:41:38.704305Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "six_month"
+    },
+    "external_id": "R58553",
+    "first_seen": "2026-12-07T13:40:44.540008Z",
+    "id": "workday:trimble:R58553",
+    "is_remote": false,
+    "last_seen": "2026-12-07",
+    "locations": [
+      "India - Chennai"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "AI Automation Intern",
+    "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/India---Chennai/AI-Automation-Intern_R58553"
+  },
+  {
     "category": "swe",
     "closed_at": "2026-11-07T18:50:42.860411Z",
     "company": "Wells Fargo",
