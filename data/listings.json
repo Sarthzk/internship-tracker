@@ -2181,7 +2181,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-07T17:40:45.898107Z",
     "company": "Airbus",
     "company_slug": "airbus",
     "date_posted": null,
@@ -2202,10 +2202,10 @@
     "locations": [
       "Bangalore Area"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Internship - IIDEO",
     "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---IIDEO_JR10449379"
   },
