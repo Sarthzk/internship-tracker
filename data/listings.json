@@ -2774,6 +2774,38 @@
   {
     "category": "other",
     "closed_at": null,
+    "company": "Baxter",
+    "company_slug": "baxter",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": [
+        2022
+      ],
+      "enriched_at": "2026-12-07T15:22:21.165052Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "JR-214634",
+    "first_seen": "2026-12-07T15:20:46.150725Z",
+    "id": "workday:baxter:JR-214634",
+    "is_remote": false,
+    "last_seen": "2026-12-07",
+    "locations": [
+      "Bangalore, Karnataka"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Apprentice Trainee",
+    "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Bangalore-Karnataka/Apprentice-Trainee_JR-214634"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
     "company": "Cadence",
     "company_slug": "cadence",
     "date_posted": null,
