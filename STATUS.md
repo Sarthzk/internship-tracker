@@ -13,8 +13,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 1 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
-| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-01 | 0 |
+| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 1 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
 | Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-06 | 5 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
@@ -65,11 +65,11 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Goldman Sachs | custom | ✅ OK | 2026-12-07 | 0 |
 | Google | custom | ✅ OK | 2026-12-07 | 2 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-07 | 0 |
+| Intel | workday | ✅ OK | 2026-12-07 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-07 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-07 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-07 | 0 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-07 | 0 |
-| Nvidia | workday | ✅ OK | 2026-12-07 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-07 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-07 | 0 |
 | Quadeye | custom | ✅ OK | 2026-12-07 | 0 |
