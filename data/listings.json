@@ -9978,6 +9978,68 @@
     "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578290"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Target",
+    "company_slug": "target",
+    "date_posted": "2026-12-07",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-07T21:03:25.404027Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "R0000483032-1",
+    "first_seen": "2026-12-07T21:01:22.889927Z",
+    "id": "workday:target:R0000483032-1",
+    "is_remote": false,
+    "last_seen": "2026-12-07",
+    "locations": [
+      "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
+      "Bangalore,India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Apprentice - Technology",
+    "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Target",
+    "company_slug": "target",
+    "date_posted": "2026-12-07",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-07T21:03:25.404027Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "R0000483035",
+    "first_seen": "2026-12-07T21:01:22.889927Z",
+    "id": "workday:target:R0000483035",
+    "is_remote": false,
+    "last_seen": "2026-12-07",
+    "locations": [
+      "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
+      "Bangalore,India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Apprentice - Retail Ops",
+    "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Retail-Ops_R0000483035"
+  },
+  {
     "category": "other",
     "closed_at": "2026-11-24T19:20:45.645489Z",
     "company": "TransUnion",
