@@ -10622,6 +10622,36 @@
       "degree": "degree-seeking post-secondary educational institution",
       "duration_months": null,
       "eligible_batches": null,
+      "enriched_at": "2026-12-08T06:22:23.405900Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "JR103892",
+    "first_seen": "2026-12-08T06:20:51.036429Z",
+    "id": "workday:zebra-technologies:JR103892",
+    "is_remote": false,
+    "last_seen": "2026-12-08",
+    "locations": [
+      "Pune, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern II-1",
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II-1_JR103892"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Zebra Technologies",
+    "company_slug": "zebra-technologies",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "degree-seeking post-secondary educational institution",
+      "duration_months": null,
+      "eligible_batches": null,
       "enriched_at": "2026-12-08T05:22:17.375293Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
