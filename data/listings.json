@@ -10613,6 +10613,36 @@
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103864"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Zebra Technologies",
+    "company_slug": "zebra-technologies",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "degree-seeking post-secondary educational institution",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-08T05:22:17.375293Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "JR103893",
+    "first_seen": "2026-12-08T05:20:45.091471Z",
+    "id": "workday:zebra-technologies:JR103893",
+    "is_remote": false,
+    "last_seen": "2026-12-08",
+    "locations": [
+      "Pune, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern II",
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II-6_JR103893"
+  },
+  {
     "category": "swe",
     "closed_at": "2026-12-05T19:20:44.579228Z",
     "company": "Zebra Technologies",
