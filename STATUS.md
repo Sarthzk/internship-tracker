@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 109 OK · 0 failing · 53 blocked by site protection · 12 not tracked · Last updated: 2026-12-09 (IST)
+**162 companies tracked** · 108 OK · 0 failing · 54 blocked by site protection · 12 not tracked · Last updated: 2026-12-09 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -59,6 +59,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-08 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-08 | 0 |
 | Wolters Kluwer | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-08 | 0 |
+| Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-08 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-08 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-08 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-08 | 0 |
@@ -161,7 +162,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Turing | greenhouse | ✅ OK | 2026-12-08 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-08 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-08 | 0 |
-| Workday | workday | ✅ OK | 2026-12-08 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-08 | 0 |
 | Zebra Technologies | workday | ✅ OK | 2026-12-08 | 4 |
 | Zeta | lever | ✅ OK | 2026-12-08 | 0 |
