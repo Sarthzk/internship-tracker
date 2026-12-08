@@ -7785,7 +7785,7 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-12-03T15:20:46.156907Z",
+    "closed_at": null,
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -7802,14 +7802,14 @@
     "first_seen": "2026-11-25T10:40:48.150868Z",
     "id": "workday:philips:594338",
     "is_remote": false,
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-08",
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Engineering Intern – Software Engineering",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Engineering-Intern---Software-Engineering_594338"
   },
@@ -7872,6 +7872,28 @@
     "status": "closed",
     "title": "Software Intern",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Software-Intern_596114"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Philips",
+    "company_slug": "philips",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "596754",
+    "first_seen": "2026-12-08T15:01:18.896918Z",
+    "id": "workday:philips:596754",
+    "is_remote": false,
+    "last_seen": "2026-12-08",
+    "locations": [
+      "Bangalore"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Software Intern",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Software-Intern_596754"
   },
   {
     "category": "swe",
