@@ -7879,7 +7879,15 @@
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-08T15:41:44.630744Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": "€[Min]–€[Max pay zone 2 / check local guidelines]",
+      "term": "unknown"
+    },
     "external_id": "596754",
     "first_seen": "2026-12-08T15:01:18.896918Z",
     "id": "workday:philips:596754",
