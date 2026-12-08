@@ -898,6 +898,36 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557043380"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Microsoft",
+    "company_slug": "microsoft",
+    "date_posted": "2026-12-08",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-08T04:51:50.437053Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "1970393557114754",
+    "first_seen": "2026-12-08T04:50:40.592227Z",
+    "id": "eightfold:microsoft:1970393557114754",
+    "is_remote": false,
+    "last_seen": "2026-12-08",
+    "locations": [
+      "India, Multiple Locations, Multiple Locations"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "eightfold",
+    "status": "open",
+    "title": "AV Producer INTERN",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114754"
+  },
+  {
     "category": "swe",
     "closed_at": "2026-12-04T14:20:45.568357Z",
     "company": "PayPal",
