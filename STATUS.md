@@ -7,15 +7,15 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
 | Microsoft | eightfold | ⚠️ failing for 1 run: FetchError: HTTP 429 from microsoft.eightfold.ai | 2026-12-08 | 4 |
-| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-08 | 1 |
-| Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-08 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-08 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-08 | 1 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-08 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-07 | 0 |
+| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-08 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-08 | 5 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-08 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-01 | 0 |
+| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-08 | 1 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-08 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-08 | 0 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-08 | 0 |
@@ -63,7 +63,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Amazon | custom | ✅ OK | 2026-12-08 | 0 |
 | AMD | custom | ✅ OK | 2026-12-08 | 0 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-08 | 6 |
+| Analog Devices | workday | ✅ OK | 2026-12-08 | 1 |
 | Apple | custom | ✅ OK | 2026-12-08 | 0 |
+| Applied Materials | workday | ✅ OK | 2026-12-08 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-08 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-08 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-08 | 0 |
@@ -72,10 +74,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Goldman Sachs | custom | ✅ OK | 2026-12-08 | 0 |
 | Google | custom | ✅ OK | 2026-12-08 | 2 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-08 | 0 |
-| Intel | workday | ✅ OK | 2026-12-08 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-08 | 0 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-08 | 0 |
-| Nvidia | workday | ✅ OK | 2026-12-08 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-08 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-08 | 0 |
 | Quadeye | custom | ✅ OK | 2026-12-08 | 0 |
