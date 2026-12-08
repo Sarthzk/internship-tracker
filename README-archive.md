@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**245 closed** · Last updated: 2026-12-08 (IST)
+**246 closed** · Last updated: 2026-12-08 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Northern Trust<br><sub>Bank</sub> | Technology Apprentice<br><sub>🎓 Bachelor’s degree in computer science or equivalent</sub> | Pune, India | — | 2025, 2026 | — | [Apply](https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Pune-India/Apprentice_R165057) | 2026-12-02 | 2026-12-08 |
 | Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578263) | 2026-12-03 | 2026-12-08 |
 | Trimble<br><sub>SaaS</sub> | AI Automation Intern | India - Chennai | 6 months | — | 6 mo | [Apply](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/India---Chennai/AI-Automation-Intern_R58553) | 2026-12-07 | 2026-12-08 |
 | Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578262) | 2026-12-03 | 2026-12-08 |

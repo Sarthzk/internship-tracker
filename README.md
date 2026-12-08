@@ -27,9 +27,9 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**115 open internships** across 25 companies · Last updated: 2026-12-08 (IST)
+**114 open internships** across 24 companies · Last updated: 2026-12-08 (IST)
 
-### Software Engineering (19)
+### Software Engineering (18)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
@@ -38,7 +38,6 @@ Term, Batch and Duration show "—" unless the posting states them.
 | Target<br><sub>Consumer</sub> | Apprentice - Technology | L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065; Bangalore,India | — | — | — | [Apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1) | 1d |
 | Eaton<br><sub>Industrial</sub> | Apprentice. IT. Infrastructure Admin Program | Pune, Maharashtra, IND, 411014 | — | — | — | [Apply](https://eaton.eightfold.ai/careers/job/687239705382) | 5d |
 | HP<br><sub>Big Tech</sub> | College Intern - Technical | Bengaluru, Karnataka, India; Chennai, Tamil Nadu, India; Pune, Maharashtra, India +1 more | Summer | — | — | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1) | 5d |
-| Northern Trust<br><sub>Bank</sub> | Technology Apprentice<br><sub>🎓 Bachelor’s degree in computer science or equivalent</sub> | Pune, India | — | 2025, 2026 | — | [Apply](https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Pune-India/Apprentice_R165057) | 6d |
 | Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program<br><sub>🎓 Bachelor’s degree in engineering, IT, or related field</sub> | Pune, Maharashtra, IND, 411014 | — | — | — | [Apply](https://eaton.eightfold.ai/careers/job/687240496341) | 12d |
 | Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program<br><sub>🎓 Bachelor’s degree in engineering, IT, or related field</sub> | Pune, Maharashtra, IND, 411014 | — | — | — | [Apply](https://eaton.eightfold.ai/careers/job/687240496622) | 12d |
 | Rubrik<br><sub>Big Tech</sub> | Software Engineer (UI) - Winter Intern<br><sub>🎓 Bachelor’s or Master’s degree in Computer Science or a rela…</sub> | Bangalore | Winter | 2027 | — | [Apply](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) | 12d |

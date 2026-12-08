@@ -7389,7 +7389,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-08T08:01:18.570235Z",
     "company": "Northern Trust",
     "company_slug": "northern-trust",
     "date_posted": null,
@@ -7413,10 +7413,10 @@
     "locations": [
       "Pune, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Technology Apprentice",
     "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Pune-India/Apprentice_R165057"
   },
@@ -10026,7 +10026,7 @@
     "first_seen": "2026-12-07T21:01:22.889927Z",
     "id": "workday:target:R0000483032-1",
     "is_remote": false,
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "locations": [
       "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
       "Bangalore,India"
@@ -10057,7 +10057,7 @@
     "first_seen": "2026-12-07T21:01:22.889927Z",
     "id": "workday:target:R0000483035",
     "is_remote": false,
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "locations": [
       "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
       "Bangalore,India"
