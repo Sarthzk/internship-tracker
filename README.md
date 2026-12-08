@@ -27,7 +27,7 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**115 open internships** across 24 companies · Last updated: 2026-12-08 (IST)
+**116 open internships** across 25 companies · Last updated: 2026-12-08 (IST)
 
 ### Software Engineering (19)
 
@@ -90,10 +90,11 @@ Term, Batch and Duration show "—" unless the posting states them.
 | Airbus<br><sub>Industrial</sub> | Intern - Maintenance Engineering & Services<br><sub>🎓 AME / degree level (or equivalent) in Engineering or a rela…</sub> | Bangalore Area | — | — | — | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517) | 22d |
 | Airbus<br><sub>Industrial</sub> | Internship- Structures | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship--Structures_JR10449142) | 33d |
 
-### Other (79)
+### Other (80)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
+| Analog Devices<br><sub>Semiconductor</sub> | Product Application Intern | India, Bangalore, Nova | — | — | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Product-Application-Intern_R269140) | 0d |
 | Microsoft<br><sub>Big Tech</sub> | AV Producer INTERN | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114754) | 0d |
 | Zebra Technologies<br><sub>Big Tech</sub> | Intern II<br><sub>🎓 degree-seeking post-secondary educational institution</sub> | Pune, India | — | — | — | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II-6_JR103893) | 0d |
 | Zebra Technologies<br><sub>Big Tech</sub> | Intern II<br><sub>🎓 degree-seeking post-secondary educational institution</sub> | Pune, India | — | — | — | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II_JR103894) | 0d |

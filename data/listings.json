@@ -2773,6 +2773,36 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "Analog Devices",
+    "company_slug": "analog-devices",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-08T08:52:34.851905Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "R269140",
+    "first_seen": "2026-12-08T08:50:48.717121Z",
+    "id": "workday:analog-devices:R269140",
+    "is_remote": false,
+    "last_seen": "2026-12-08",
+    "locations": [
+      "India, Bangalore, Nova"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Product Application Intern",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Product-Application-Intern_R269140"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-11-24T11:20:49.266389Z",
     "company": "Baxter",
     "company_slug": "baxter",
