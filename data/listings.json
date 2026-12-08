@@ -10071,7 +10071,7 @@
   },
   {
     "category": "data_ml",
-    "closed_at": null,
+    "closed_at": "2026-12-08T00:40:43.618525Z",
     "company": "Trimble",
     "company_slug": "trimble",
     "date_posted": null,
@@ -10092,10 +10092,10 @@
     "locations": [
       "India - Chennai"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "AI Automation Intern",
     "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/India---Chennai/AI-Automation-Intern_R58553"
   },

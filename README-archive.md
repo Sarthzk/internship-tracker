@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**243 closed** · Last updated: 2026-12-08 (IST)
+**244 closed** · Last updated: 2026-12-08 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Trimble<br><sub>SaaS</sub> | AI Automation Intern | India - Chennai | 6 months | — | 6 mo | [Apply](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/India---Chennai/AI-Automation-Intern_R58553) | 2026-12-07 | 2026-12-08 |
 | Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578262) | 2026-12-03 | 2026-12-08 |
 | Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578264) | 2026-12-03 | 2026-12-08 |
 | Airbus<br><sub>Industrial</sub> | Internship - IIDEO<br><sub>🎓 Bachelors in Engineering / B- tech</sub> | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---IIDEO_JR10449379) | 2026-12-04 | 2026-12-07 |
