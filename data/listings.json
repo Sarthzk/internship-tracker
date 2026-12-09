@@ -2232,7 +2232,7 @@
     "locations": [
       "Bangalore Area"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -7995,7 +7995,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-09T21:01:22.301769Z",
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -8016,10 +8016,10 @@
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Software Intern",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Software-Intern_596754"
   },
