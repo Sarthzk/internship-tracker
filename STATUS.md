@@ -2,10 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 112 OK · 0 failing · 50 blocked by site protection · 12 not tracked · Last updated: 2026-12-10 (IST)
+**162 companies tracked** · 111 OK · 0 failing · 51 blocked by site protection · 12 not tracked · Last updated: 2026-12-10 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
+| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 1 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 1 |
@@ -61,7 +62,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Amazon | custom | ✅ OK | 2026-12-09 | 0 |
 | AMD | custom | ✅ OK | 2026-12-09 | 0 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-09 | 4 |
-| Analog Devices | workday | ✅ OK | 2026-12-09 | 1 |
 | Apple | custom | ✅ OK | 2026-12-09 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-09 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-09 | 0 |
