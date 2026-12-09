@@ -2,7 +2,7 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**253 closed** · Last updated: 2026-12-09 (IST)
+**252 closed** · Last updated: 2026-12-09 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
@@ -81,7 +81,6 @@ Listings that are no longer on the company's career page. [Back to the open inte
 | Deutsche Bank<br><sub>Bank</sub> | BITs Interns Jan - June 2027<br><sub>🎓 Bachelor’s degree or equivalent qualification</sub> | Pune - Business Bay | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns-Jan---June-2027_R0456805) | 2026-11-27 | 2026-11-30 |
 | Deutsche Bank<br><sub>Bank</sub> | BITs Interns Jan -June 2027 | Pune - Business Bay | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns-Jan--June-2027_R0456670) | 2026-11-27 | 2026-11-30 |
 | Deutsche Bank<br><sub>Bank</sub> | BITS Interns Jan - June 2027<br><sub>🎓 bachelor degree</sub> | Pune - Business Bay | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITS-Interns-Jan---June-2027_R0455693) | 2026-11-27 | 2026-11-30 |
-| LSEG<br><sub>Finance</sub> | Intern, Accounts Receivables<br><sub>🎓 Accounting, Finance, or a related field</sub> | Colombo, Sri Lanka; IND-Bangalore-A, RMZ Infinity | — | — | — | [Apply](https://lseg.wd3.myworkdayjobs.com/Careers/job/Colombo-Sri-Lanka/Intern--Accounts-Receivables_R0125102) | 2026-11-19 | 2026-11-30 |
 | Johnson Controls<br><sub>Industrial</sub> | IT Intern | Bangalore-Karnataka-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Bangalore-Karnataka-India/IT-Intern_WD30286181) | 2026-11-26 | 2026-11-28 |
 | Johnson Controls<br><sub>Industrial</sub> | IT Intern | Bangalore-Karnataka-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Bangalore-Karnataka-India/IT-Intern_WD30286182) | 2026-11-26 | 2026-11-28 |
 | Johnson Controls<br><sub>Industrial</sub> | IT Intern<br><sub>🎓 Bachelor's degree in engineering, Information Systems, or e…</sub> | Bengaluru-Karnataka-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Bengaluru-Karnataka-India/IT-Intern_WD30286317) | 2026-11-26 | 2026-11-28 |
