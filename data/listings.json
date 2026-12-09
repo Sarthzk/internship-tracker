@@ -5910,7 +5910,7 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-07T10:31:09.089950Z",
+    "closed_at": null,
     "company": "GE HealthCare",
     "company_slug": "ge-healthcare",
     "date_posted": null,
@@ -5927,14 +5927,14 @@
     "first_seen": "2026-11-30T11:31:05.330652Z",
     "id": "workday:ge-healthcare:R4049904-2",
     "is_remote": false,
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-09",
     "locations": [
       "IND19-01-Bengaluru-EPIP 122 (Phase II)"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Intern",
     "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Intern_R4049904-2"
   },
