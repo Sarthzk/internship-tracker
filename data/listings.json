@@ -2061,6 +2061,36 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "Ixigo",
+    "company_slug": "ixigo",
+    "date_posted": "2026-12-09",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-09T10:02:49.309761Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "744000166162589",
+    "first_seen": "2026-12-09T10:01:16.998384Z",
+    "id": "smartrecruiters:ixigo:744000166162589",
+    "is_remote": false,
+    "last_seen": "2026-12-09",
+    "locations": [
+      "Gurugram, , India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "smartrecruiters",
+    "status": "open",
+    "title": "Product Intern",
+    "url": "https://jobs.smartrecruiters.com/ixigo/744000166162589"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-12-01T06:20:51.718946Z",
     "company": "Airbus",
     "company_slug": "airbus",
@@ -2108,7 +2138,7 @@
     "first_seen": "2026-11-04T21:01:18.095155Z",
     "id": "workday:airbus:JR10448021",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "New Delhi"
     ],
@@ -2202,7 +2232,7 @@
     "locations": [
       "Bangalore Area"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -2378,7 +2408,7 @@
     "first_seen": "2026-11-19T07:40:44.685358Z",
     "id": "workday:airbus:JR10449392",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bangalore Area"
     ],
@@ -2438,7 +2468,7 @@
     "first_seen": "2026-11-16T13:40:43.079388Z",
     "id": "workday:airbus:JR10449517",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bangalore Area"
     ],
@@ -2558,7 +2588,7 @@
     "first_seen": "2026-11-26T10:40:48.168189Z",
     "id": "workday:airbus:JR10449608",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bangalore Area"
     ],
@@ -2678,7 +2708,7 @@
     "first_seen": "2026-12-07T14:40:42.581240Z",
     "id": "workday:airbus:JR10462015",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bangalore Area"
     ],
@@ -2708,7 +2738,7 @@
     "first_seen": "2026-12-07T14:40:42.581240Z",
     "id": "workday:airbus:JR10462020",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bangalore Area"
     ],
