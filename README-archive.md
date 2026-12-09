@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**252 closed** · Last updated: 2026-12-09 (IST)
+**253 closed** · Last updated: 2026-12-09 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| State Street<br><sub>Bank</sub> | Intern | Bangalore, India | — | — | — | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Intern_R-801946) | 2026-12-07 | 2026-12-09 |
 | American Express<br><sub>Fintech</sub> | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017105) | 2026-12-01 | 2026-12-09 |
 | American Express<br><sub>Fintech</sub> | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017107) | 2026-12-01 | 2026-12-09 |
 | American Express<br><sub>Fintech</sub> | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017219) | 2026-12-01 | 2026-12-09 |

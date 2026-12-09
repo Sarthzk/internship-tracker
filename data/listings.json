@@ -8286,7 +8286,7 @@
     "first_seen": "2026-12-04T23:10:43.813147Z",
     "id": "workday:state-street:R-801914",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bangalore, India"
     ],
@@ -8316,7 +8316,7 @@
     "first_seen": "2026-12-04T23:10:43.813147Z",
     "id": "workday:state-street:R-801916",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bangalore, India"
     ],
@@ -8329,7 +8329,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-09T06:31:04.341676Z",
     "company": "State Street",
     "company_slug": "state-street",
     "date_posted": null,
@@ -8350,10 +8350,10 @@
     "locations": [
       "Bangalore, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern",
     "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Intern_R-801946"
   },
