@@ -6399,7 +6399,15 @@
     "company": "Hewlett Packard Enterprise",
     "company_slug": "hpe",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-09T09:31:59.994189Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "1214673-2",
     "first_seen": "2026-12-09T08:10:50.898271Z",
     "id": "workday:hpe:1214673-2",
