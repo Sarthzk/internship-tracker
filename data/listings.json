@@ -1439,6 +1439,36 @@
     "url": "https://jobs.lever.co/paytm/0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8"
   },
   {
+    "category": "product",
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-12-09",
+    "enrichment": {
+      "degree": "Design (Communication, Visual, Interaction, UI/UX or Product Design)",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-09T06:51:51.481966Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
+    "first_seen": "2026-12-09T06:50:41.657854Z",
+    "id": "lever:paytm:c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
+    "is_remote": false,
+    "last_seen": "2026-12-09",
+    "locations": [
+      "Noida, Uttar Pradesh"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "lever",
+    "status": "open",
+    "title": "Product Design Intern - Growth & Communication",
+    "url": "https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7"
+  },
+  {
     "category": "other",
     "closed_at": null,
     "company": "Paytm",
