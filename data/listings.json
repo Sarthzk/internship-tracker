@@ -7892,11 +7892,11 @@
     "first_seen": "2026-12-08T15:01:18.896918Z",
     "id": "workday:philips:596754",
     "is_remote": false,
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 2,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
     "status": "open",
