@@ -2,10 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 107 OK · 0 failing · 55 blocked by site protection · 12 not tracked · Last updated: 2026-12-10 (IST)
+**162 companies tracked** · 106 OK · 1 failing · 55 blocked by site protection · 12 not tracked · Last updated: 2026-12-10 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
+| Quadeye | custom | ⚠️ failing for 1 run: FetchError: HTTP 502 from www.quadeye.com | 2026-12-10 | 2 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 1 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
@@ -79,7 +80,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-10 | 0 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-10 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-10 | 0 |
-| Quadeye | custom | ✅ OK | 2026-12-10 | 2 |
 | Qualcomm | eightfold | ✅ OK | 2026-12-10 | 2 |
 | Rippling | custom | ✅ OK | 2026-12-10 | 0 |
 | Rubrik | greenhouse | ✅ OK | 2026-12-10 | 2 |
