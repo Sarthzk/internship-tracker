@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 109 OK · 0 failing · 53 blocked by site protection · 12 not tracked · Last updated: 2026-12-11 (IST)
+**162 companies tracked** · 110 OK · 0 failing · 52 blocked by site protection · 12 not tracked · Last updated: 2026-12-11 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -23,7 +23,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
 | Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 6 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
-| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 1 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 0 |
 | BrowserStack | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
 | Caterpillar | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
@@ -96,6 +95,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Anyscale | ashby | ✅ OK | 2026-12-10 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-10 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-10 | 0 |
+| Baxter | workday | ✅ OK | 2026-12-10 | 1 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-10 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-10 | 0 |
 | Cockroach Labs | greenhouse | ✅ OK | 2026-12-10 | 0 |
