@@ -10483,6 +10483,29 @@
     "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/XMLNAME-2027-CRDP-Summer-Internship---Early-Careers_R-566159"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Wells Fargo",
+    "company_slug": "wells-fargo",
+    "date_posted": "2026-12-10",
+    "enrichment": null,
+    "external_id": "R-571924",
+    "first_seen": "2026-12-10T12:31:16.513630Z",
+    "id": "workday:wells-fargo:R-571924",
+    "is_remote": false,
+    "last_seen": "2026-12-10",
+    "locations": [
+      "Bengaluru, India",
+      "Hyderabad, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "2027 CIB Commercial Real Estate Internship Program – Early Careers​",
+    "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/XMLNAME-2026-CIB-Commercial-Real-Estate-Internship-Program---Early-Careers-_R-571924"
+  },
+  {
     "category": "swe",
     "closed_at": "2026-11-22T19:20:44.294817Z",
     "company": "Zebra Technologies",
