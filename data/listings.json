@@ -385,7 +385,7 @@
     "locations": [
       "Gurgaon"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "custom",
     "status": "open",
@@ -416,7 +416,7 @@
   },
   {
     "category": "quant",
-    "closed_at": null,
+    "closed_at": "2026-12-10T08:20:43.613260Z",
     "company": "Quadeye",
     "company_slug": "quadeye",
     "date_posted": null,
@@ -429,10 +429,10 @@
     "locations": [
       "Gurgaon"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "custom",
-    "status": "open",
+    "status": "closed",
     "title": "2027 Intern - Quant Researcher",
     "url": "https://quadeye.zohorecruit.in/jobs/Careers/12"
   },
