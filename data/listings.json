@@ -385,7 +385,7 @@
     "locations": [
       "Gurgaon"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "custom",
     "status": "open",
