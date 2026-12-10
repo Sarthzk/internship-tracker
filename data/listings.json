@@ -1536,7 +1536,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-10T06:20:44.709944Z",
     "company": "Paytm",
     "company_slug": "paytm",
     "date_posted": "2026-11-24",
@@ -1549,10 +1549,10 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "lever",
-    "status": "open",
+    "status": "closed",
     "title": "Learning Experience Design Intern",
     "url": "https://jobs.lever.co/paytm/c8886602-f1b7-4c08-b181-f4d36b2d0e80"
   },
