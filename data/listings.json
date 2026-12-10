@@ -151,6 +151,28 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/109976286780105414"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Google",
+    "company_slug": "google",
+    "date_posted": "2026-12-10",
+    "enrichment": null,
+    "external_id": "139460656104383174",
+    "first_seen": "2026-12-10T07:40:42.959156Z",
+    "id": "custom:google:139460656104383174",
+    "is_remote": false,
+    "last_seen": "2026-12-10",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "custom",
+    "status": "open",
+    "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174"
+  },
+  {
     "category": "product",
     "closed_at": "2026-11-04T17:56:47.793308Z",
     "company": "Google",
