@@ -372,7 +372,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-10T06:10:46.152315Z",
     "company": "Quadeye",
     "company_slug": "quadeye",
     "date_posted": null,
@@ -385,10 +385,10 @@
     "locations": [
       "Gurgaon"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "custom",
-    "status": "open",
+    "status": "closed",
     "title": "2027 Intern - Systems Engineer",
     "url": "https://quadeye.zohorecruit.in/jobs/Careers/11"
   },
@@ -1549,7 +1549,7 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "lever",
     "status": "open",
@@ -2968,7 +2968,7 @@
     "first_seen": "2026-12-08T08:50:48.717121Z",
     "id": "workday:analog-devices:R269140",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "India, Bangalore, Nova"
     ],
