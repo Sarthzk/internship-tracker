@@ -2060,6 +2060,28 @@
     "url": "https://careers.adobe.com/us/en/job/R173562"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Adobe",
+    "company_slug": "adobe",
+    "date_posted": "2026-12-10",
+    "enrichment": null,
+    "external_id": "R173956",
+    "first_seen": "2026-12-10T05:10:44.094989Z",
+    "id": "phenom:adobe:R173956",
+    "is_remote": false,
+    "last_seen": "2026-12-10",
+    "locations": [
+      "Bangalore, Karnātaka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "Apprentice Tech",
+    "url": "https://careers.adobe.com/us/en/job/R173956"
+  },
+  {
     "category": "other",
     "closed_at": null,
     "company": "Ixigo",
@@ -8500,7 +8522,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8530,7 +8552,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8620,7 +8642,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8650,7 +8672,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8680,7 +8702,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8710,7 +8732,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8740,7 +8762,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8770,7 +8792,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8800,7 +8822,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8830,7 +8852,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8860,7 +8882,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8890,7 +8912,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8920,7 +8942,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8950,7 +8972,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8980,7 +9002,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9010,7 +9032,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9040,7 +9062,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9070,7 +9092,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9100,7 +9122,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9130,7 +9152,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9160,7 +9182,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9190,7 +9212,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9220,7 +9242,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9250,7 +9272,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9280,7 +9302,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9310,7 +9332,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9430,7 +9452,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9460,7 +9482,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9490,7 +9512,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9520,7 +9542,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9550,7 +9572,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9580,7 +9602,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9610,7 +9632,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9670,7 +9692,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9700,7 +9722,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9730,7 +9752,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9760,7 +9782,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9790,7 +9812,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9820,7 +9842,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9850,7 +9872,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9880,7 +9902,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9910,7 +9932,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -10000,7 +10022,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -10030,7 +10052,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -10060,7 +10082,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -10120,7 +10142,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -10150,7 +10172,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
