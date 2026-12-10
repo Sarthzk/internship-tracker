@@ -10488,7 +10488,17 @@
     "company": "Wells Fargo",
     "company_slug": "wells-fargo",
     "date_posted": "2026-12-10",
-    "enrichment": null,
+    "enrichment": {
+      "degree": "Master's degree in accounting and finance",
+      "duration_months": null,
+      "eligible_batches": [
+        2028
+      ],
+      "enriched_at": "2026-12-10T12:42:09.527662Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "R-571924",
     "first_seen": "2026-12-10T12:31:16.513630Z",
     "id": "workday:wells-fargo:R-571924",
