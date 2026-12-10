@@ -3069,7 +3069,15 @@
     "company": "BlackRock",
     "company_slug": "blackrock",
     "date_posted": "2026-12-10",
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-10T16:11:47.875377Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "R266314-1",
     "first_seen": "2026-12-10T15:20:46.951605Z",
     "id": "workday:blackrock:R266314-1",
