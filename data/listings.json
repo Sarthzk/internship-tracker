@@ -1081,10 +1081,10 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-11-10T05:20:41.419950Z",
+    "closed_at": null,
     "company": "Qualcomm",
     "company_slug": "qualcomm",
-    "date_posted": "2026-09-15",
+    "date_posted": "2026-12-10",
     "enrichment": {
       "degree": "Masters, Bachelors: Computer Science Engineering, Communication Engineering, ECE",
       "duration_months": null,
@@ -1098,14 +1098,14 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719785836",
     "is_remote": false,
-    "last_seen": "2026-11-10",
+    "last_seen": "2026-12-10",
     "locations": [
       "Hyderabad, Telangāna, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "eightfold",
-    "status": "closed",
+    "status": "open",
     "title": "Interim Engineering Intern_2027_SW",
     "url": "https://careers.qualcomm.com/careers/job/446719785836"
   },
