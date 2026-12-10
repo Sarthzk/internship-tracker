@@ -4927,10 +4927,10 @@
   },
   {
     "category": "hardware",
-    "closed_at": "2026-11-27T04:20:43.823124Z",
+    "closed_at": null,
     "company": "Cisco",
     "company_slug": "cisco",
-    "date_posted": "2026-11-24",
+    "date_posted": "2026-12-10",
     "enrichment": {
       "degree": null,
       "duration_months": null,
@@ -4946,15 +4946,15 @@
     "first_seen": "2026-11-24T16:01:15.534541Z",
     "id": "workday:cisco:2032859-1",
     "is_remote": false,
-    "last_seen": "2026-11-27",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore, India",
       "Pune, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "ASIC Engineer - Spring Internship hiring.",
     "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/ASIC-Engineer---Spring-Internship-hiring_2032859-1"
   },
