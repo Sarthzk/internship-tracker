@@ -13,6 +13,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 1 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 0 |
+| Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
 | Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 6 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 1 |
@@ -46,7 +47,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
 | Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
 | Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
-| US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
 | Wolters Kluwer | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-10 | 2 |
@@ -72,7 +72,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Nvidia | workday | ✅ OK | 2026-12-10 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-10 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-10 | 0 |
-| Quadeye | custom | ✅ OK | 2026-12-10 | 0 |
+| Quadeye | custom | ✅ OK | 2026-12-10 | 2 |
 | Qualcomm | eightfold | ✅ OK | 2026-12-10 | 1 |
 | Rippling | custom | ✅ OK | 2026-12-10 | 0 |
 | Rubrik | greenhouse | ✅ OK | 2026-12-10 | 2 |
@@ -84,7 +84,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-10 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-10 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-10 | 0 |
-| Visa | workday | ✅ OK | 2026-12-10 | 0 |
 | Abbott | workday | ✅ OK | 2026-12-10 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-10 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-10 | 0 |
@@ -160,6 +159,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Temporal | ashby | ✅ OK | 2026-12-10 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-10 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-10 | 0 |
+| US Bank | workday | ✅ OK | 2026-12-10 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-10 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-10 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-10 | 0 |
