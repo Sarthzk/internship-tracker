@@ -27,13 +27,14 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**70 open internships** across 29 companies · Last updated: 2026-12-10 (IST)
+**71 open internships** across 30 companies · Last updated: 2026-12-10 (IST)
 
-### Software Engineering (22)
+### Software Engineering (23)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
 | Adobe<br><sub>Big Tech</sub> | Apprentice Tech | Bangalore, Karnātaka, India | — | — | — | [Apply](https://careers.adobe.com/us/en/job/R173956) | 0d |
+| BlackRock<br><sub>Bank</sub> | Technology-Intern, BlackRock | Gurugram, India; Bengaluru, India; Mumbai, India | — | — | — | [Apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Gurugram-India/Technology-Intern--BlackRock_R266314-1) | 0d |
 | Google<br><sub>Big Tech</sub> | Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English) | Bengaluru, Karnataka, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/139460656104383174) | 0d |
 | Quadeye<br><sub>Quant</sub> | 2027 Intern - Software Developer (Product) | Gurgaon | 2027 | — | — | [Apply](https://quadeye.zohorecruit.in/jobs/Careers/10) | 0d |
 | Qualcomm<br><sub>Semiconductor</sub> | Interim Engineering Intern\_2027\_SW<br><sub>🎓 Masters, Bachelors: Computer Science Engineering, Communica…</sub> | Hyderabad, Telangāna, India | 2027 | — | — | [Apply](https://careers.qualcomm.com/careers/job/446719785836) | 0d |

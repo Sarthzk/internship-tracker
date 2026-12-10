@@ -3064,6 +3064,30 @@
     "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Bangalore-Karnataka/Apprentice-Trainee_JR-214634"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "BlackRock",
+    "company_slug": "blackrock",
+    "date_posted": "2026-12-10",
+    "enrichment": null,
+    "external_id": "R266314-1",
+    "first_seen": "2026-12-10T15:20:46.951605Z",
+    "id": "workday:blackrock:R266314-1",
+    "is_remote": false,
+    "last_seen": "2026-12-10",
+    "locations": [
+      "Gurugram, India",
+      "Bengaluru, India",
+      "Mumbai, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Technology-Intern, BlackRock",
+    "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Gurugram-India/Technology-Intern--BlackRock_R266314-1"
+  },
+  {
     "category": "other",
     "closed_at": null,
     "company": "Cadence",
