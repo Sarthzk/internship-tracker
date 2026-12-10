@@ -11029,7 +11029,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-10T19:40:51.620506Z",
     "company": "Zebra Technologies",
     "company_slug": "zebra-technologies",
     "date_posted": null,
@@ -11050,16 +11050,16 @@
     "locations": [
       "Pune, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern II-1",
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II-1_JR103892"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-10T19:40:51.620506Z",
     "company": "Zebra Technologies",
     "company_slug": "zebra-technologies",
     "date_posted": null,
@@ -11080,16 +11080,16 @@
     "locations": [
       "Pune, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern II",
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II-6_JR103893"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-10T19:40:51.620506Z",
     "company": "Zebra Technologies",
     "company_slug": "zebra-technologies",
     "date_posted": null,
@@ -11110,10 +11110,10 @@
     "locations": [
       "Pune, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern II",
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II_JR103894"
   },
@@ -11179,7 +11179,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-10T19:40:51.620506Z",
     "company": "Zebra Technologies",
     "company_slug": "zebra-technologies",
     "date_posted": null,
@@ -11200,10 +11200,10 @@
     "locations": [
       "Bengaluru, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104331"
   }
