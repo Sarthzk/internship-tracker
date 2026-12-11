@@ -2,15 +2,13 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 119 OK · 0 failing · 43 blocked by site protection · 12 not tracked · Last updated: 2026-12-11 (IST)
+**162 companies tracked** · 121 OK · 0 failing · 41 blocked by site protection · 12 not tracked · Last updated: 2026-12-11 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 1 |
-| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 1 |
-| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 1 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 1 |
@@ -26,6 +24,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Equifax | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
 | F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
 | Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
+| GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 2 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 6 |
@@ -48,7 +47,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-10 | 0 |
 | Wolters Kluwer | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 0 |
-| Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-11 | 2 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-11 | 0 |
@@ -57,7 +55,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Apple | custom | ✅ OK | 2026-12-11 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-11 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-11 | 0 |
+| Cadence | workday | ✅ OK | 2026-12-11 | 1 |
 | Capital One | workday | ✅ OK | 2026-12-11 | 0 |
+| Cisco | workday | ✅ OK | 2026-12-11 | 1 |
 | Cohesity | workday | ✅ OK | 2026-12-11 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-11 | 0 |
@@ -110,7 +110,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Figma | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Fivetran | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-11 | 0 |
-| GE HealthCare | workday | ✅ OK | 2026-12-11 | 0 |
 | GitLab | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Glance | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-11 | 0 |
@@ -162,6 +161,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Turing | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-11 | 0 |
+| Workday | workday | ✅ OK | 2026-12-11 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Zebra Technologies | workday | ✅ OK | 2026-12-11 | 0 |
 | Zeta | lever | ✅ OK | 2026-12-11 | 0 |
