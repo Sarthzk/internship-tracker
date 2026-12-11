@@ -3316,6 +3316,28 @@
     "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Gurugram/C-C---Python-Jana-Intern_R031854"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Ciena",
+    "company_slug": "ciena",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R032248",
+    "first_seen": "2026-12-11T12:10:48.424697Z",
+    "id": "workday:ciena:R032248",
+    "is_remote": false,
+    "last_seen": "2026-12-11",
+    "locations": [
+      "Gurugram"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Software Engineering Applications_Intern",
+    "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Gurugram/Software-Engineering-Applications-Intern_R032248"
+  },
+  {
     "category": "other",
     "closed_at": "2026-11-11T10:10:41.413339Z",
     "company": "Cigna",
