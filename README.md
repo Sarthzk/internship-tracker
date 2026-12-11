@@ -33,7 +33,7 @@ Term, Batch and Duration show "—" unless the posting states them.
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
-| Ciena<br><sub>Big Tech</sub> | Software Engineering Applications\_Intern | Gurugram | — | — | — | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Gurugram/Software-Engineering-Applications-Intern_R032248) | 0d |
+| Ciena<br><sub>Big Tech</sub> | Software Engineering Applications\_Intern<br><sub>🎓 Electronics and Communication or Computer Science or IT or…</sub> | Gurugram | — | — | — | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Gurugram/Software-Engineering-Applications-Intern_R032248) | 0d |
 | BlackRock<br><sub>Bank</sub> | Technology-Intern, BlackRock | Gurugram, India; Bengaluru, India; Mumbai, India | — | — | — | [Apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Gurugram-India/Technology-Intern--BlackRock_R266314-1) | 1d |
 | Google<br><sub>Big Tech</sub> | Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English) | Bengaluru, Karnataka, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/139460656104383174) | 1d |
 | Quadeye<br><sub>Quant</sub> | 2027 Intern - Software Developer (Product) | Gurgaon | 2027 | — | — | [Apply](https://quadeye.zohorecruit.in/jobs/Careers/10) | 1d |

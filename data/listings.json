@@ -3321,7 +3321,15 @@
     "company": "Ciena",
     "company_slug": "ciena",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": "Electronics and Communication or Computer Science or IT or similar",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-11T12:52:01.145488Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "R032248",
     "first_seen": "2026-12-11T12:10:48.424697Z",
     "id": "workday:ciena:R032248",
