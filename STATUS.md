@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 111 OK · 1 failing · 50 blocked by site protection · 12 not tracked · Last updated: 2026-12-12 (IST)
+**162 companies tracked** · 115 OK · 1 failing · 46 blocked by site protection · 12 not tracked · Last updated: 2026-12-12 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -15,7 +15,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 5 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 0 |
-| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 1 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 1 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
@@ -40,13 +39,10 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
 | Palo Alto Networks | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
-| Philips | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 2 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
-| Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 1 |
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
 | Shell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
-| Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 2 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 2 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 2 |
@@ -75,6 +71,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-11 | 0 |
 | Mastercard | workday | ✅ OK | 2026-12-11 | 0 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-11 | 0 |
+| Nvidia | workday | ✅ OK | 2026-12-11 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-11 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-11 | 0 |
 | Quadeye | custom | ✅ OK | 2026-12-11 | 2 |
@@ -142,17 +139,20 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | onsemi | oracle_hcm | ✅ OK | 2026-12-11 | 0 |
 | OpenAI | ashby | ✅ OK | 2026-12-11 | 0 |
 | Paytm | lever | ✅ OK | 2026-12-11 | 1 |
+| Philips | workday | ✅ OK | 2026-12-11 | 2 |
 | PhonePe | smartrecruiters | ✅ OK | 2026-12-11 | 0 |
 | Plane | ashby | ✅ OK | 2026-12-11 | 0 |
 | Postman | workday | ✅ OK | 2026-12-11 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Roblox | greenhouse | ✅ OK | 2026-12-11 | 0 |
+| Rockwell Automation | workday | ✅ OK | 2026-12-11 | 0 |
 | Samsara | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-12-11 | 0 |
 | Scale AI | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Sigmoid | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | SigNoz | ashby | ✅ OK | 2026-12-11 | 0 |
+| Sprinklr | workday | ✅ OK | 2026-12-11 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-11 | 0 |
