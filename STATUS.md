@@ -2,11 +2,10 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 106 OK · 1 failing · 55 blocked by site protection · 12 not tracked · Last updated: 2026-12-12 (IST)
+**162 companies tracked** · 107 OK · 0 failing · 55 blocked by site protection · 12 not tracked · Last updated: 2026-12-12 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Microsoft | eightfold | ⚠️ failing for 3 runs: FetchError: HTTP 429 from microsoft.eightfold.ai | 2026-12-11 | 4 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 1 |
@@ -76,6 +75,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Google | custom | ✅ OK | 2026-12-11 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-11 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-11 | 0 |
+| Microsoft | eightfold | ✅ OK | 2026-12-11 | 4 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-11 | 0 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-11 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-11 | 0 |
