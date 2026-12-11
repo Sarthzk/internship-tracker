@@ -8068,7 +8068,7 @@
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8214,7 +8214,7 @@
     "first_seen": "2026-12-10T15:40:47.814540Z",
     "id": "workday:philips:596932",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Gurgaon"
     ],
