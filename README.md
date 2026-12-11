@@ -27,7 +27,7 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**60 open internships** across 28 companies · Last updated: 2026-12-11 (IST)
+**61 open internships** across 28 companies · Last updated: 2026-12-11 (IST)
 
 ### Software Engineering (21)
 
@@ -97,10 +97,11 @@ Term, Batch and Duration show "—" unless the posting states them.
 |---|---|---|---|---|---|---|---|
 | Airbus<br><sub>Industrial</sub> | Intern - Maintenance Engineering & Services<br><sub>🎓 AME / degree level (or equivalent) in Engineering or a rela…</sub> | Bangalore Area | — | — | — | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517) | 25d |
 
-### Other (22)
+### Other (23)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
+| American Express<br><sub>Fintech</sub> | Apprentice<br><sub>🎓 Bachelor’s degree</sub> | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26016514) | 0d |
 | Philips<br><sub>Industrial</sub> | Apprentice Trainee | Bangalore | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Trainee_594324) | 1d |
 | Philips<br><sub>Industrial</sub> | Intern PSQ | Gurgaon | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Gurgaon/Intern-PSQ_596932) | 1d |
 | Wells Fargo<br><sub>Bank</sub> | 2027 CIB Commercial Real Estate Internship Program – Early Careers​<br><sub>🎓 Master's degree in accounting and finance</sub> | Bengaluru, India; Hyderabad, India | 2027 | 2028 | — | [Apply](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/XMLNAME-2026-CIB-Commercial-Real-Estate-Internship-Program---Early-Careers-_R-571924) | 1d |
