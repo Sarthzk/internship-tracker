@@ -27,7 +27,7 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**66 open internships** across 29 companies · Last updated: 2026-12-11 (IST)
+**65 open internships** across 28 companies · Last updated: 2026-12-11 (IST)
 
 ### Software Engineering (22)
 
@@ -99,7 +99,7 @@ Term, Batch and Duration show "—" unless the posting states them.
 |---|---|---|---|---|---|---|---|
 | Airbus<br><sub>Industrial</sub> | Intern - Maintenance Engineering & Services<br><sub>🎓 AME / degree level (or equivalent) in Engineering or a rela…</sub> | Bangalore Area | — | — | — | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517) | 25d |
 
-### Other (26)
+### Other (25)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
@@ -111,7 +111,6 @@ Term, Batch and Duration show "—" unless the posting states them.
 | Ixigo<br><sub>Startup</sub> | Product Intern | Gurugram, , India | — | — | — | [Apply](https://jobs.smartrecruiters.com/ixigo/744000166162589) | 2d |
 | LSEG<br><sub>Finance</sub> | Intern, Accounts Receivables<br><sub>🎓 Accounting, Finance, or a related field</sub> | Colombo, Sri Lanka; IND-Bangalore-A, RMZ Infinity | — | — | — | [Apply](https://lseg.wd3.myworkdayjobs.com/Careers/job/Colombo-Sri-Lanka/Intern--Accounts-Receivables_R0125102) | 2d |
 | Microsoft<br><sub>Big Tech</sub> | AV Producer INTERN | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114754) | 3d |
-| Baxter<br><sub>Industrial</sub> | Apprentice Trainee | Bangalore, Karnataka | — | 2022 | — | [Apply](https://baxter.wd1.myworkdayjobs.com/baxter/job/Bangalore-Karnataka/Apprentice-Trainee_JR-214634) | 4d |
 | Cadence<br><sub>Semiconductor</sub> | Intern-CST<br><sub>🎓 BE/B.Tech Or ME/M.Tech / MBA</sub> | BANGALORE | 6 months | — | 6 mo | [Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629) | 4d |
 | Target<br><sub>Consumer</sub> | Apprentice - Retail Ops | L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065; Bangalore,India | — | — | — | [Apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Retail-Ops_R0000483035) | 4d |
 | State Street<br><sub>Bank</sub> | Intern | Bangalore, India | — | — | — | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Intern_R-801914) | 6d |

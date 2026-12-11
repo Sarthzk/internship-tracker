@@ -3033,7 +3033,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-11T05:01:16.222552Z",
     "company": "Baxter",
     "company_slug": "baxter",
     "date_posted": null,
@@ -3056,10 +3056,10 @@
     "locations": [
       "Bangalore, Karnataka"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice Trainee",
     "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Bangalore-Karnataka/Apprentice-Trainee_JR-214634"
   },
@@ -8064,11 +8064,11 @@
     "first_seen": "2026-12-10T16:01:30.007552Z",
     "id": "workday:philips:594324",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 2,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8488,7 +8488,7 @@
     "first_seen": "2026-11-17T18:40:47.574810Z",
     "id": "workday:sp-global:332883-1",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Ahmedabad, Gujarat"
     ],
