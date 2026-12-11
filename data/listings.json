@@ -6494,7 +6494,7 @@
     "first_seen": "2026-11-12T06:10:43.589728Z",
     "id": "workday:hpe:1191423",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -6524,7 +6524,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "workday:hpe:1211843-2",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -6554,7 +6554,7 @@
     "first_seen": "2026-11-18T04:50:45.448080Z",
     "id": "workday:hpe:1211844",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -6567,7 +6567,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-11T05:50:40.799260Z",
     "company": "Hewlett Packard Enterprise",
     "company_slug": "hpe",
     "date_posted": null,
@@ -6588,16 +6588,16 @@
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "External Intern",
     "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1214673-2"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-11T05:50:40.799260Z",
     "company": "Hewlett Packard Enterprise",
     "company_slug": "hpe",
     "date_posted": null,
@@ -6618,10 +6618,10 @@
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "External Intern",
     "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215487-1"
   },
@@ -6657,7 +6657,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-11T05:50:40.799260Z",
     "company": "Hewlett Packard Enterprise",
     "company_slug": "hpe",
     "date_posted": null,
@@ -6678,10 +6678,10 @@
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "External Intern",
     "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215491-3"
   },
