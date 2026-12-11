@@ -2149,7 +2149,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-11T08:01:16.238427Z",
     "company": "Adobe",
     "company_slug": "adobe",
     "date_posted": "2026-12-10",
@@ -2162,10 +2162,10 @@
     "locations": [
       "Bangalore, Karnātaka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "phenom",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice Tech",
     "url": "https://careers.adobe.com/us/en/job/R173956"
   },
