@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**316 closed** · Last updated: 2026-12-12 (IST)
+**317 closed** · Last updated: 2026-12-12 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Ciena<br><sub>Big Tech</sub> | Software Engineering Applications\_Intern<br><sub>🎓 Electronics and Communication or Computer Science or IT or…</sub> | Gurugram | — | — | — | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Gurugram/Software-Engineering-Applications-Intern_R032248) | 2026-12-11 | 2026-12-12 |
 | American Express<br><sub>Fintech</sub> | Apprentice<br><sub>🎓 Bachelor’s degree</sub> | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017437) | 2026-12-03 | 2026-12-12 |
 | Airbus<br><sub>Industrial</sub> | Technical Data Analyst Intern<br><sub>🎓 AME/BTech (Aerospace/Mech)</sub> | Bangalore Area | — | — | 3 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Technical-Data-Analyst-Intern_JR10449392) | 2026-11-19 | 2026-12-11 |
 | Adobe<br><sub>Big Tech</sub> | Apprentice Tech | Bangalore, Karnātaka, India | — | — | — | [Apply](https://careers.adobe.com/us/en/job/R173956) | 2026-12-10 | 2026-12-11 |

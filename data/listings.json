@@ -3317,7 +3317,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-11T23:10:42.332827Z",
     "company": "Ciena",
     "company_slug": "ciena",
     "date_posted": null,
@@ -3338,10 +3338,10 @@
     "locations": [
       "Gurugram"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Software Engineering Applications_Intern",
     "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Gurugram/Software-Engineering-Applications-Intern_R032248"
   },
