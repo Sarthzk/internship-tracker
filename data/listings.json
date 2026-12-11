@@ -2248,7 +2248,7 @@
     "first_seen": "2026-11-04T21:01:18.095155Z",
     "id": "workday:airbus:JR10448021",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "New Delhi"
     ],
@@ -2501,7 +2501,7 @@
   },
   {
     "category": "data_ml",
-    "closed_at": null,
+    "closed_at": "2026-12-11T09:01:18.598006Z",
     "company": "Airbus",
     "company_slug": "airbus",
     "date_posted": null,
@@ -2522,10 +2522,10 @@
     "locations": [
       "Bangalore Area"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Technical Data Analyst Intern",
     "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Technical-Data-Analyst-Intern_JR10449392"
   },
@@ -2578,7 +2578,7 @@
     "first_seen": "2026-11-16T13:40:43.079388Z",
     "id": "workday:airbus:JR10449517",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bangalore Area"
     ],
@@ -2698,7 +2698,7 @@
     "first_seen": "2026-11-26T10:40:48.168189Z",
     "id": "workday:airbus:JR10449608",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bangalore Area"
     ],
@@ -2818,7 +2818,7 @@
     "first_seen": "2026-12-07T14:40:42.581240Z",
     "id": "workday:airbus:JR10462015",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bangalore Area"
     ],
@@ -2848,7 +2848,7 @@
     "first_seen": "2026-12-07T14:40:42.581240Z",
     "id": "workday:airbus:JR10462020",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "locations": [
       "Bangalore Area"
     ],
