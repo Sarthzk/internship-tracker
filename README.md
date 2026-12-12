@@ -27,12 +27,13 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**56 open internships** across 27 companies · Last updated: 2026-12-12 (IST)
+**57 open internships** across 28 companies · Last updated: 2026-12-12 (IST)
 
-### Software Engineering (21)
+### Software Engineering (22)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
+| Salesforce<br><sub>Big Tech</sub> | Summer 2027 Intern- Technical Support<br><sub>🎓 Computer Science, Data Science, or AI</sub> | India - Bangalore | Summer 2027 | — | — | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) | 0d |
 | BlackRock<br><sub>Bank</sub> | Technology-Intern, BlackRock | Gurugram, India; Bengaluru, India; Mumbai, India | — | — | — | [Apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Gurugram-India/Technology-Intern--BlackRock_R266314-1) | 2d |
 | Google<br><sub>Big Tech</sub> | Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English) | Bengaluru, Karnataka, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/139460656104383174) | 2d |
 | Quadeye<br><sub>Quant</sub> | 2027 Intern - Software Developer (Product) | Gurgaon | 2027 | — | — | [Apply](https://quadeye.zohorecruit.in/jobs/Careers/10) | 2d |

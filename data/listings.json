@@ -8289,6 +8289,36 @@
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Salesforce",
+    "company_slug": "salesforce",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "Computer Science, Data Science, or AI",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-12T03:51:35.139423Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "summer"
+    },
+    "external_id": "JR369932",
+    "first_seen": "2026-12-12T03:50:38.079473Z",
+    "id": "workday:salesforce:JR369932",
+    "is_remote": false,
+    "last_seen": "2026-12-12",
+    "locations": [
+      "India - Bangalore"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Summer 2027 Intern- Technical Support",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932"
+  },
+  {
     "category": "other",
     "closed_at": "2026-11-16T21:20:42.765942Z",
     "company": "S&P Global",
