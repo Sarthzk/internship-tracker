@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 114 OK · 0 failing · 48 blocked by site protection · 12 not tracked · Last updated: 2026-12-13 (IST)
+**162 companies tracked** · 116 OK · 0 failing · 46 blocked by site protection · 12 not tracked · Last updated: 2026-12-13 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -13,7 +13,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 1 |
 | Cohesity | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
-| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 5 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 0 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 1 |
@@ -37,7 +36,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | LSEG | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 1 |
-| Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Palo Alto Networks | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Philips | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
@@ -69,6 +67,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-12 | 0 |
 | Intel | workday | ✅ OK | 2026-12-12 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-12 | 0 |
+| Marvell | workday | ✅ OK | 2026-12-12 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-12 | 0 |
 | Microsoft | eightfold | ✅ OK | 2026-12-12 | 4 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-12 | 0 |
@@ -130,6 +129,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mindtickle | lever | ✅ OK | 2026-12-12 | 0 |
 | Mixpanel | greenhouse | ✅ OK | 2026-12-12 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2026-12-12 | 0 |
+| Motorola Solutions | workday | ✅ OK | 2026-12-12 | 0 |
 | Navan | greenhouse | ✅ OK | 2026-12-12 | 0 |
 | New Relic | greenhouse | ✅ OK | 2026-12-12 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2026-12-12 | 0 |
