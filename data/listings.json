@@ -2248,7 +2248,7 @@
     "first_seen": "2026-11-04T21:01:18.095155Z",
     "id": "workday:airbus:JR10448021",
     "is_remote": false,
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "locations": [
       "New Delhi"
     ],
@@ -2561,7 +2561,7 @@
   },
   {
     "category": "core",
-    "closed_at": null,
+    "closed_at": "2026-12-12T00:40:40.693370Z",
     "company": "Airbus",
     "company_slug": "airbus",
     "date_posted": null,
@@ -2582,10 +2582,10 @@
     "locations": [
       "Bangalore Area"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern - Maintenance Engineering & Services",
     "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517"
   },
@@ -2681,7 +2681,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-12T00:40:40.693370Z",
     "company": "Airbus",
     "company_slug": "airbus",
     "date_posted": null,
@@ -2702,10 +2702,10 @@
     "locations": [
       "Bangalore Area"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Internship - Flight Physics",
     "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---Flight-Physics_JR10449608"
   },
@@ -2818,7 +2818,7 @@
     "first_seen": "2026-12-07T14:40:42.581240Z",
     "id": "workday:airbus:JR10462015",
     "is_remote": false,
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "locations": [
       "Bangalore Area"
     ],
@@ -2848,7 +2848,7 @@
     "first_seen": "2026-12-07T14:40:42.581240Z",
     "id": "workday:airbus:JR10462020",
     "is_remote": false,
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "locations": [
       "Bangalore Area"
     ],
@@ -3114,7 +3114,7 @@
     "first_seen": "2026-12-07T07:40:45.651980Z",
     "id": "workday:cadence:R56629",
     "is_remote": false,
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "locations": [
       "BANGALORE"
     ],
@@ -7547,7 +7547,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "locations": [
       "Hyderabad"
     ],
@@ -7577,7 +7577,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "locations": [
       "Hyderabad"
     ],
@@ -7607,7 +7607,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "locations": [
       "Hyderabad"
     ],
@@ -7637,7 +7637,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "locations": [
       "Hyderabad"
     ],
@@ -7667,7 +7667,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "locations": [
       "Hyderabad"
     ],
@@ -8098,7 +8098,7 @@
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8227,7 +8227,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-12T00:40:40.693370Z",
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -8248,10 +8248,10 @@
     "locations": [
       "Gurgaon"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern PSQ",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Gurgaon/Intern-PSQ_596932"
   },
@@ -8518,7 +8518,7 @@
     "first_seen": "2026-11-17T18:40:47.574810Z",
     "id": "workday:sp-global:332883-1",
     "is_remote": false,
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "locations": [
       "Ahmedabad, Gujarat"
     ],
