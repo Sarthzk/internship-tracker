@@ -3065,7 +3065,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-12T06:01:10.939468Z",
     "company": "BlackRock",
     "company_slug": "blackrock",
     "date_posted": "2026-12-10",
@@ -3088,10 +3088,10 @@
       "Bengaluru, India",
       "Mumbai, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Technology-Intern, BlackRock",
     "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Gurugram-India/Technology-Intern--BlackRock_R266314-1"
   },
@@ -8290,7 +8290,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-12T06:01:10.939468Z",
     "company": "Salesforce",
     "company_slug": "salesforce",
     "date_posted": null,
@@ -8311,10 +8311,10 @@
     "locations": [
       "India - Bangalore"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Summer 2027 Intern- Technical Support",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932"
   },
