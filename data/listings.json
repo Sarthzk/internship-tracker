@@ -8290,7 +8290,7 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-12-12T06:01:10.939468Z",
+    "closed_at": null,
     "company": "Salesforce",
     "company_slug": "salesforce",
     "date_posted": null,
@@ -8311,10 +8311,10 @@
     "locations": [
       "India - Bangalore"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Summer 2027 Intern- Technical Support",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932"
   },
