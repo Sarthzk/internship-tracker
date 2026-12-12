@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 115 OK · 1 failing · 46 blocked by site protection · 12 not tracked · Last updated: 2026-12-12 (IST)
+**162 companies tracked** · 114 OK · 1 failing · 47 blocked by site protection · 12 not tracked · Last updated: 2026-12-12 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -33,6 +33,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 2 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 3 |
+| HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
 | LSEG | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 1 |
@@ -117,7 +118,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Groww | greenhouse | ✅ OK | 2026-12-12 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-12 | 1 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-12 | 0 |
-| HP | workday | ✅ OK | 2026-12-12 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-12 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-12 | 0 |
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-12 | 1 |
