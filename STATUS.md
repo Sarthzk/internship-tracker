@@ -2,27 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 107 OK · 33 failing · 22 blocked by site protection · 12 not tracked · Last updated: 2026-12-12 (IST)
+**162 companies tracked** · 108 OK · 20 failing · 34 blocked by site protection · 12 not tracked · Last updated: 2026-12-12 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Analog Devices | workday | ⚠️ failing for 15 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
-| Applied Materials | workday | ⚠️ failing for 57 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-11 | 0 |
-| BlackRock | workday | ⚠️ failing for 11 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
-| Cadence | workday | ⚠️ failing for 48 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 1 |
-| Cisco | workday | ⚠️ failing for 15 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 1 |
 | Cohesity | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
-| Intel | workday | ⚠️ failing for 10 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
-| Marvell | workday | ⚠️ failing for 12 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 5 |
-| Mastercard | workday | ⚠️ failing for 10 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
-| Micron | workday | ⚠️ failing for 385 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-09 | 0 |
-| Microsoft | eightfold | ⚠️ failing for 1 run: FetchError: HTTP 429 from microsoft.eightfold.ai | 2026-12-12 | 4 |
-| Nvidia | workday | ⚠️ failing for 10 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 1 |
-| Visa | workday | ⚠️ failing for 13 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
-| Wells Fargo | workday | ⚠️ failing for 15 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 1 |
 | Baxter | workday | ⚠️ failing for 37 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-11 | 0 |
+| BrowserStack | workday | ⚠️ failing for 23 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
 | Equifax | workday | ⚠️ failing for 27 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-11 | 0 |
-| Fidelity Investments | workday | ⚠️ failing for 7 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
 | HP | workday | ⚠️ failing for 13 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
 | Invesco | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
 | Johnson Controls | workday | ⚠️ failing for 29 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-11 | 0 |
@@ -31,24 +18,36 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | PTC | workday | ⚠️ failing for 38 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-11 | 0 |
 | Rockwell Automation | workday | ⚠️ failing for 8 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
 | S&P Global | workday | ⚠️ failing for 15 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 1 |
-| Sprinklr | workday | ⚠️ failing for 10 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
+| Stryker | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 2 |
 | Target | workday | ⚠️ failing for 29 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-11 | 2 |
 | Thomson Reuters | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
 | TransUnion | workday | ⚠️ failing for 19 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
 | Trimble | workday | ⚠️ failing for 24 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
 | Unisys | workday | ⚠️ failing for 21 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
 | US Bank | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
-| Wolters Kluwer | workday | ⚠️ failing for 12 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
+| Workday | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from static.community.workday.com | 2026-12-12 | 0 |
+| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
+| Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
+| BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
+| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 1 |
+| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 1 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
+| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
+| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 5 |
+| Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
+| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 0 |
+| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 1 |
+| Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
+| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 1 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 3 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
-| BrowserStack | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Caterpillar | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
+| Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 2 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
@@ -58,9 +57,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Philips | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Shell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
+| Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 2 |
-| Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 2 |
-| Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
+| Wolters Kluwer | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-12 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-12 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-12 | 0 |
@@ -75,6 +74,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Google | custom | ✅ OK | 2026-12-12 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-12 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-12 | 0 |
+| Microsoft | eightfold | ✅ OK | 2026-12-12 | 4 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-12 | 0 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-12 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-12 | 0 |
