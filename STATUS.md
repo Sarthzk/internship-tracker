@@ -13,7 +13,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 1 |
 | Cohesity | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
-| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 5 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 0 |
@@ -28,6 +27,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | BrowserStack | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Caterpillar | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
+| Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Equifax | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
@@ -69,6 +69,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Goldman Sachs | custom | ✅ OK | 2026-12-12 | 0 |
 | Google | custom | ✅ OK | 2026-12-12 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-12 | 0 |
+| Intel | workday | ✅ OK | 2026-12-12 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-12 | 0 |
 | Microsoft | eightfold | ✅ OK | 2026-12-12 | 4 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-12 | 0 |
@@ -94,7 +95,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AQR Capital | greenhouse | ✅ OK | 2026-12-12 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-12 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-12 | 0 |
-| Cigna | workday | ✅ OK | 2026-12-12 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-12 | 0 |
 | Cockroach Labs | greenhouse | ✅ OK | 2026-12-12 | 0 |
 | Coinbase | greenhouse | ✅ OK | 2026-12-12 | 0 |
