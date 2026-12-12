@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**322 closed** · Last updated: 2026-12-13 (IST)
+**323 closed** · Last updated: 2026-12-13 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Salesforce<br><sub>Big Tech</sub> | Summer 2027 Intern- Technical Support<br><sub>🎓 Computer Science, Data Science, or AI</sub> | India - Bangalore | Summer 2027 | — | — | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) | 2026-12-12 | 2026-12-13 |
 | BlackRock<br><sub>Bank</sub> | Technology-Intern, BlackRock | Gurugram, India; Bengaluru, India; Mumbai, India | — | — | — | [Apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Gurugram-India/Technology-Intern--BlackRock_R266314-1) | 2026-12-10 | 2026-12-12 |
 | Philips<br><sub>Industrial</sub> | Apprentice Trainee | Bangalore | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Trainee_594324) | 2026-12-10 | 2026-12-12 |
 | Airbus<br><sub>Industrial</sub> | Intern - Maintenance Engineering & Services<br><sub>🎓 AME / degree level (or equivalent) in Engineering or a rela…</sub> | Bangalore Area | — | — | — | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517) | 2026-11-16 | 2026-12-12 |
