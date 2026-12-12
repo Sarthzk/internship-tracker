@@ -2,11 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 110 OK · 1 failing · 51 blocked by site protection · 12 not tracked · Last updated: 2026-12-12 (IST)
+**162 companies tracked** · 107 OK · 1 failing · 54 blocked by site protection · 12 not tracked · Last updated: 2026-12-12 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 21 runs: FetchError: HTTP 503 from jpmc.fa.oraclecloud.com | 2026-12-11 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 22 runs: FetchError: HTTP 503 from jpmc.fa.oraclecloud.com | 2026-12-11 | 0 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 1 |
@@ -14,9 +14,12 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 1 |
 | Cohesity | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
+| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 5 |
+| Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-09 | 0 |
 | Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 1 |
+| Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 1 |
 | Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 3 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 0 |
@@ -71,8 +74,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Goldman Sachs | custom | ✅ OK | 2026-12-12 | 0 |
 | Google | custom | ✅ OK | 2026-12-12 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-12 | 0 |
-| Intel | workday | ✅ OK | 2026-12-12 | 0 |
-| Mastercard | workday | ✅ OK | 2026-12-12 | 0 |
 | Microsoft | eightfold | ✅ OK | 2026-12-12 | 4 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-12 | 0 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-12 | 0 |
@@ -89,7 +90,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-12 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-12 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-12 | 0 |
-| Visa | workday | ✅ OK | 2026-12-12 | 0 |
 | Abbott | workday | ✅ OK | 2026-12-12 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-12 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-12 | 0 |
