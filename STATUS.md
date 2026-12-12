@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 109 OK · 0 failing · 53 blocked by site protection · 12 not tracked · Last updated: 2026-12-13 (IST)
+**162 companies tracked** · 108 OK · 0 failing · 54 blocked by site protection · 12 not tracked · Last updated: 2026-12-13 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -46,6 +46,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Philips | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
+| S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 1 |
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Shell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 0 |
@@ -147,7 +148,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Pure Storage | greenhouse | ✅ OK | 2026-12-12 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-12 | 0 |
 | Roblox | greenhouse | ✅ OK | 2026-12-12 | 0 |
-| S&P Global | workday | ✅ OK | 2026-12-12 | 1 |
 | Samsara | greenhouse | ✅ OK | 2026-12-12 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-12-12 | 0 |
 | Scale AI | greenhouse | ✅ OK | 2026-12-12 | 0 |
