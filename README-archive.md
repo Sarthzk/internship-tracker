@@ -2,7 +2,7 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**321 closed** · Last updated: 2026-12-13 (IST)
+**320 closed** · Last updated: 2026-12-13 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
@@ -23,7 +23,6 @@ Listings that are no longer on the company's career page. [Back to the open inte
 | Zebra Technologies<br><sub>Big Tech</sub> | Intern II<br><sub>🎓 degree-seeking post-secondary educational institution</sub> | Pune, India | — | — | — | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II-6_JR103893) | 2026-12-08 | 2026-12-11 |
 | Zebra Technologies<br><sub>Big Tech</sub> | Intern II<br><sub>🎓 degree-seeking post-secondary educational institution</sub> | Pune, India | — | — | — | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II_JR103894) | 2026-12-08 | 2026-12-11 |
 | Zebra Technologies<br><sub>Big Tech</sub> | 2027 (6 Month) Internship - (Bengaluru) Software Engineering | Bengaluru, India | 6 months 2027 | — | 6 mo | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104331) | 2026-12-08 | 2026-12-11 |
-| American Express<br><sub>Fintech</sub> | Apprentice<br><sub>🎓 Bachelor’s degree</sub> | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017162) | 2026-11-30 | 2026-12-11 |
 | Analog Devices<br><sub>Semiconductor</sub> | Product Application Intern | India, Bangalore, Nova | — | — | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Product-Application-Intern_R269140) | 2026-12-08 | 2026-12-10 |
 | Stryker<br><sub>Industrial</sub> | Clinical Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578231) | 2026-12-03 | 2026-12-10 |
 | Stryker<br><sub>Industrial</sub> | Clinical Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578232) | 2026-12-03 | 2026-12-10 |
