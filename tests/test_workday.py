@@ -1,11 +1,44 @@
 import json
 
+import httpx
 import pytest
 import respx
+from curl_cffi.requests.errors import CurlError
 
 from tracker.fetchers import FetchError, get_fetcher, workday
-from tracker.http import make_client
 from tracker.models import Company
+
+
+@pytest.fixture(autouse=True)
+def curl_session(monkeypatch):
+    sessions = []
+
+    class HttpxSession:
+        def __init__(self, *, impersonate, timeout, trust_env):
+            assert impersonate == "chrome"
+            assert timeout == workday.TIMEOUT_SECONDS
+            assert trust_env is True
+            self.client = httpx.AsyncClient(timeout=timeout, trust_env=trust_env)
+            self.request_count = 0
+            sessions.append(self)
+
+        async def __aenter__(self):
+            await self.client.__aenter__()
+            return self
+
+        async def __aexit__(self, *exc_info):
+            await self.client.__aexit__(*exc_info)
+
+        async def request(self, method, url, **kwargs):
+            self.request_count += 1
+            return await self.client.request(method, url, **kwargs)
+
+    monkeypatch.setattr(workday, "AsyncSession", HttpxSession)
+    monkeypatch.setattr(workday, "REQUEST_DELAY_SECONDS", 0)
+    monkeypatch.setattr(workday, "BACKOFF_SECONDS", 0)
+    monkeypatch.setattr(workday, "PACED_SUFFIXES", {})
+    return sessions
+
 
 HOST, TENANT, SITE = "acme.wd1.myworkdayjobs.com", "acme", "Careers"
 BASE = f"https://{HOST}/wday/cxs/{TENANT}/{SITE}"
@@ -85,8 +118,7 @@ def company() -> Company:
 
 
 async def run_fetch():
-    async with make_client(delay=0, backoff=0) as client:
-        return await workday.fetch(company(), client)
+    return await workday.fetch(company(), None)
 
 
 def bodies(route) -> list[dict]:
@@ -117,7 +149,8 @@ def test_external_id_is_the_requisition_id():
     assert workday._external_id("/job/Pune/NoUnderscore") == "/job/Pune/NoUnderscore"
 
 
-async def test_country_facet_is_applied_and_postings_normalized():
+async def test_country_facet_is_applied_and_postings_normalized(curl_session):
+    sessions = curl_session
     with respx.mock:
         route = respx.post(SEARCH).mock(
             side_effect=[
@@ -135,6 +168,7 @@ async def test_country_facet_is_applied_and_postings_normalized():
     assert p.title == "Software Engineer Intern 1" and p.locations == ["India, Bangalore"]
     assert p.url == f"https://{HOST}/{SITE}/job/India-Bangalore/Software-Engineer-Intern-1_JR1"
     assert p.date_posted is None and not p.is_remote
+    assert len(sessions) == 1 and sessions[0].request_count == 2
 
 
 async def test_pages_by_offset_even_though_only_page_one_has_total():
@@ -258,6 +292,39 @@ async def test_unexpected_shape_raises(payload):
 
 async def test_http_error_raises():
     with respx.mock:
-        respx.post(SEARCH).respond(403)
+        route = respx.post(SEARCH).respond(403)
         with pytest.raises(FetchError, match="403"):
             await run_fetch()
+    assert route.call_count == 1
+
+
+async def test_retries_server_errors():
+    with respx.mock:
+        route = respx.post(SEARCH).mock(
+            side_effect=[
+                respx.MockResponse(503),
+                respx.MockResponse(200, json=page([job(1)])),
+            ]
+        )
+        postings = await run_fetch()
+    assert len(postings) == 1
+    assert route.call_count == 2
+
+
+async def test_retries_network_errors(curl_session, monkeypatch):
+    session_class = workday.AsyncSession
+
+    class FailingOnceSession(session_class):
+        async def request(self, method, url, **kwargs):
+            if self.request_count == 0:
+                self.request_count += 1
+                raise CurlError("network error", code=7)
+            return await super().request(method, url, **kwargs)
+
+    monkeypatch.setattr(workday, "AsyncSession", FailingOnceSession)
+    with respx.mock:
+        route = respx.post(SEARCH).respond(200, json=page([job(1)]))
+        postings = await run_fetch()
+    assert len(postings) == 1
+    assert route.call_count == 1
+    assert len(curl_session) == 1 and curl_session[0].request_count == 2
