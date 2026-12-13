@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 109 OK · 1 failing · 52 blocked by site protection · 12 not tracked · Last updated: 2026-12-13 (IST)
+**162 companies tracked** · 107 OK · 1 failing · 54 blocked by site protection · 12 not tracked · Last updated: 2026-12-13 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -53,7 +53,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-13 | 0 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-11 | 2 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-12 | 2 |
+| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-13 | 2 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-13 | 0 |
+| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-13 | 0 |
 | Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-13 | 0 |
 | Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-13 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-13 | 0 |
@@ -154,11 +156,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-13 | 0 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-13 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-13 | 0 |
-| Target | workday | ✅ OK | 2026-12-13 | 2 |
 | Tekion | ashby | ✅ OK | 2026-12-13 | 0 |
 | Temporal | ashby | ✅ OK | 2026-12-13 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-13 | 0 |
-| TransUnion | workday | ✅ OK | 2026-12-13 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-13 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-13 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-13 | 0 |
