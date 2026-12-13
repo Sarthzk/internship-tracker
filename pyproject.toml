@@ -6,7 +6,7 @@ requires-python = ">=3.14,<3.15"
 dependencies = [
     "curl-cffi>=0.17.1",
     "groq>=1.7.0",
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
     "pydantic>=2.14.3",
     "pyyaml>=6.0.3",
 ]
