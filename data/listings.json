@@ -1940,10 +1940,10 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-10T19:10:47.333364Z",
+    "closed_at": null,
     "company": "American Express",
     "company_slug": "american-express",
-    "date_posted": "2026-12-03",
+    "date_posted": "2026-12-13",
     "enrichment": {
       "degree": "Graduate/Postgraduate Hybrid",
       "duration_months": null,
@@ -1957,23 +1957,23 @@
     "first_seen": "2026-12-03T09:20:46.433725Z",
     "id": "oracle_hcm:american-express:26017421",
     "is_remote": false,
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-13",
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "closed",
+    "status": "open",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017421"
   },
   {
     "category": "other",
-    "closed_at": "2026-12-11T19:10:42.050310Z",
+    "closed_at": null,
     "company": "American Express",
     "company_slug": "american-express",
-    "date_posted": "2026-12-03",
+    "date_posted": "2026-12-13",
     "enrichment": {
       "degree": "Bachelor’s degree",
       "duration_months": null,
@@ -1987,14 +1987,14 @@
     "first_seen": "2026-12-03T14:01:19.512860Z",
     "id": "oracle_hcm:american-express:26017437",
     "is_remote": false,
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-13",
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "closed",
+    "status": "open",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017437"
   },
