@@ -2,15 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 156 OK · 0 failing · 6 blocked by site protection · 12 not tracked · Last updated: 2026-12-14 (IST)
+**162 companies tracked** · 160 OK · 0 failing · 2 blocked by site protection · 12 not tracked · Last updated: 2026-12-14 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-13 | 1 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-13 | 0 |
-| Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-13 | 0 |
-| Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-13 | 0 |
-| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-13 | 3 |
 | Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-13 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-13 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-13 | 0 |
@@ -39,6 +35,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Micron | workday | ✅ OK | 2026-12-13 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-13 | 4 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-13 | 0 |
+| Nvidia | workday | ✅ OK | 2026-12-13 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-13 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-13 | 0 |
 | Quadeye | custom | ✅ OK | 2026-12-13 | 2 |
@@ -70,6 +67,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | BrowserStack | workday | ✅ OK | 2026-12-13 | 0 |
 | Caterpillar | workday | ✅ OK | 2026-12-13 | 0 |
 | Ciena | workday | ✅ OK | 2026-12-13 | 0 |
+| Cigna | workday | ✅ OK | 2026-12-13 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-13 | 0 |
 | Cockroach Labs | greenhouse | ✅ OK | 2026-12-13 | 0 |
 | Coinbase | greenhouse | ✅ OK | 2026-12-13 | 0 |
@@ -96,7 +94,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Glance | greenhouse | ✅ OK | 2026-12-13 | 0 |
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-13 | 0 |
 | Groww | greenhouse | ✅ OK | 2026-12-13 | 0 |
+| Guidewire | workday | ✅ OK | 2026-12-13 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-13 | 1 |
+| Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-13 | 3 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-13 | 0 |
 | HP | workday | ✅ OK | 2026-12-13 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-13 | 0 |
