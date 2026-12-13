@@ -3114,7 +3114,7 @@
     "first_seen": "2026-12-07T07:40:45.651980Z",
     "id": "workday:cadence:R56629",
     "is_remote": false,
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-13",
     "locations": [
       "BANGALORE"
     ],
@@ -6524,7 +6524,7 @@
     "first_seen": "2026-11-12T06:10:43.589728Z",
     "id": "workday:hpe:1191423",
     "is_remote": false,
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-13",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -6554,7 +6554,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "workday:hpe:1211843-2",
     "is_remote": false,
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-13",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -6584,7 +6584,7 @@
     "first_seen": "2026-11-18T04:50:45.448080Z",
     "id": "workday:hpe:1211844",
     "is_remote": false,
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-13",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
