@@ -2,11 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 161 OK · 1 failing · 12 not tracked · Last updated: 2026-12-13 (IST)
+**162 companies tracked** · 160 OK · 1 failing · 1 blocked by site protection · 12 not tracked · Last updated: 2026-12-14 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
 | Microsoft | eightfold | ⚠️ failing for 2 runs: FetchError: HTTP 429 from microsoft.eightfold.ai | 2026-12-13 | 4 |
+| Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-13 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-13 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-13 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-13 | 0 |
@@ -135,7 +136,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Roblox | greenhouse | ✅ OK | 2026-12-13 | 0 |
 | Rockwell Automation | workday | ✅ OK | 2026-12-13 | 0 |
 | S&P Global | workday | ✅ OK | 2026-12-13 | 1 |
-| Sabre | workday | ✅ OK | 2026-12-13 | 0 |
 | Samsara | greenhouse | ✅ OK | 2026-12-13 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-12-13 | 0 |
 | Scale AI | greenhouse | ✅ OK | 2026-12-13 | 0 |
