@@ -50,8 +50,8 @@ def get_fetcher(company: Company) -> FetchFn | None:
 class BlockedError(FetchError):
     """The site's bot protection (a Cloudflare challenge) answered instead of the career site.
 
-    We do not retry, imitate a browser or try to solve it: the company is simply marked as
-    blocked until the protection lets us through again."""
+    It is not retried: the company is simply marked as blocked until the protection lets us
+    through again."""
 
 
 BLOCKED_MESSAGE = "blocked by site protection (Cloudflare challenge)"
