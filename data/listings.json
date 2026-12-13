@@ -6219,7 +6219,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "workday:ge-vernova:R5027950-2",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-13",
     "locations": [
       "Chennai"
     ],
@@ -6232,10 +6232,10 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-01T19:10:45.364559Z",
+    "closed_at": null,
     "company": "GE Vernova",
     "company_slug": "ge-vernova",
-    "date_posted": "2026-11-25",
+    "date_posted": "2026-12-10",
     "enrichment": {
       "degree": "Master's degree from an accredited university in Power Systems",
       "duration_months": null,
@@ -6249,15 +6249,15 @@
     "first_seen": "2026-11-25T13:10:45.592849Z",
     "id": "workday:ge-vernova:R5049954-1",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-13",
     "locations": [
       "Hyderabad",
       "Bengaluru"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Power Systems Intern",
     "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Hyderabad/Power-Systems-Intern_R5049954-1"
   },
@@ -6435,7 +6435,7 @@
     "locations": [
       "Hyderabad"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -7499,7 +7499,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-13T18:10:41.512769Z",
     "company": "LSEG",
     "company_slug": "lseg",
     "date_posted": "2026-12-09",
@@ -7521,10 +7521,10 @@
       "Colombo, Sri Lanka",
       "IND-Bangalore-A, RMZ Infinity"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern, Accounts Receivables",
     "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/Colombo-Sri-Lanka/Intern--Accounts-Receivables_R0125102"
   },
@@ -7677,6 +7677,36 @@
     "status": "open",
     "title": "Research Intern (PhD), Autonomous Infrastructure and Telemetry",
     "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Micron",
+    "company_slug": "micron",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "B.E./ B. Tech",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-13T18:13:53.740474Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "JR107398",
+    "first_seen": "2026-12-13T18:10:41.512769Z",
+    "id": "workday:micron:JR107398",
+    "is_remote": false,
+    "last_seen": "2026-12-13",
+    "locations": [
+      "Sanand - 303A - AT/SSD/MOD, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Automation Intern",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Auotmation-Intern-Engineer_JR107398"
   },
   {
     "category": "other",
