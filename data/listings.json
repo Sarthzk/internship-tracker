@@ -6503,6 +6503,36 @@
     "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Hyderabad/Grid-Automation-Intern_R5058927-1"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "GE Vernova",
+    "company_slug": "ge-vernova",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "BE/B-Tech in any domain",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-14T07:33:16.818810Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "R5061434-2",
+    "first_seen": "2026-12-14T07:31:01.023798Z",
+    "id": "workday:ge-vernova:R5061434-2",
+    "is_remote": false,
+    "last_seen": "2026-12-14",
+    "locations": [
+      "Chennai"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/Intern_R5061434-2"
+  },
+  {
     "category": "swe",
     "closed_at": "2026-12-09T13:01:19.009865Z",
     "company": "HP",
