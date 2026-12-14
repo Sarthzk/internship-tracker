@@ -614,7 +614,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "eightfold:eaton:687239705382",
     "is_remote": false,
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -764,7 +764,7 @@
     "first_seen": "2026-11-26T10:50:50.310537Z",
     "id": "eightfold:eaton:687240496341",
     "is_remote": false,
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -794,7 +794,7 @@
     "first_seen": "2026-11-26T10:50:50.310537Z",
     "id": "eightfold:eaton:687240496622",
     "is_remote": false,
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -1493,7 +1493,7 @@
     "first_seen": "2026-11-03T06:10:41.248990Z",
     "id": "lever:hevo-data:993a3ed3-3014-432f-b0f4-28d300d58d9a",
     "is_remote": false,
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "locations": [
       "Bangalore, India"
     ],
@@ -5030,7 +5030,7 @@
     "first_seen": "2026-11-24T16:01:15.534541Z",
     "id": "workday:cisco:2032859-1",
     "is_remote": false,
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "locations": [
       "Bangalore, India",
       "Pune, India"
@@ -8668,7 +8668,7 @@
     "first_seen": "2026-12-04T23:10:43.813147Z",
     "id": "workday:state-street:R-801914",
     "is_remote": false,
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "locations": [
       "Bangalore, India"
     ],
@@ -8698,7 +8698,7 @@
     "first_seen": "2026-12-04T23:10:43.813147Z",
     "id": "workday:state-street:R-801916",
     "is_remote": false,
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "locations": [
       "Bangalore, India"
     ],
@@ -9928,7 +9928,7 @@
     "first_seen": "2026-12-03T17:50:43.475070Z",
     "id": "workday:stryker:R578272",
     "is_remote": false,
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "locations": [
       "Gurugram, India"
     ],
@@ -10468,7 +10468,7 @@
     "first_seen": "2026-12-03T17:50:43.475070Z",
     "id": "workday:stryker:R578290",
     "is_remote": false,
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "locations": [
       "Gurugram, India"
     ],
@@ -10685,7 +10685,7 @@
     "first_seen": "2026-12-10T12:31:16.513630Z",
     "id": "workday:wells-fargo:R-571924",
     "is_remote": false,
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "locations": [
       "Bengaluru, India",
       "Hyderabad, India"
