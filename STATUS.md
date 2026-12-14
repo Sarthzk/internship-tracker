@@ -2,16 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 156 OK · 0 failing · 6 blocked by site protection · 12 not tracked · Last updated: 2026-12-14 (IST)
+**162 companies tracked** · 158 OK · 0 failing · 4 blocked by site protection · 12 not tracked · Last updated: 2026-12-14 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
+| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 1 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
-| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
-| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
-| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
-| US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
+| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-14 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-14 | 0 |
@@ -25,7 +23,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | BlackRock | workday | ✅ OK | 2026-12-14 | 0 |
 | Cadence | workday | ✅ OK | 2026-12-14 | 1 |
 | Capital One | workday | ✅ OK | 2026-12-14 | 0 |
-| Cisco | workday | ✅ OK | 2026-12-14 | 1 |
 | Cohesity | workday | ✅ OK | 2026-12-14 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-14 | 0 |
@@ -107,6 +104,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | InMobi | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-14 | 1 |
 | JFrog | greenhouse | ✅ OK | 2026-12-14 | 0 |
+| Johnson Controls | workday | ✅ OK | 2026-12-14 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-14 | 6 |
 | Kong | ashby | ✅ OK | 2026-12-14 | 0 |
@@ -120,6 +118,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Navan | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | New Relic | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2026-12-14 | 0 |
+| Northern Trust | workday | ✅ OK | 2026-12-14 | 0 |
 | Notion | ashby | ✅ OK | 2026-12-14 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Okta | greenhouse | ✅ OK | 2026-12-14 | 0 |
@@ -155,9 +154,10 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Temporal | ashby | ✅ OK | 2026-12-14 | 0 |
 | Thomson Reuters | workday | ✅ OK | 2026-12-14 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-14 | 0 |
-| Trimble | workday | ✅ OK | 2026-12-14 | 0 |
+| TransUnion | workday | ✅ OK | 2026-12-14 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Unisys | workday | ✅ OK | 2026-12-14 | 0 |
+| US Bank | workday | ✅ OK | 2026-12-14 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Wolters Kluwer | workday | ✅ OK | 2026-12-14 | 0 |
