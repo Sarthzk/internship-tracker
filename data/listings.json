@@ -7800,6 +7800,36 @@
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Intern_JR108596"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Motorola Solutions",
+    "company_slug": "motorola-solutions",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "bachelor’s degree from an accredited industrial design program",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-14T09:33:28.944838Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "R71591",
+    "first_seen": "2026-12-14T09:30:59.618699Z",
+    "id": "workday:motorola-solutions:R71591",
+    "is_remote": false,
+    "last_seen": "2026-12-14",
+    "locations": [
+      "Bangalore, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Industrial Design Intern",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591"
+  },
+  {
     "category": "swe",
     "closed_at": "2026-12-08T08:01:18.570235Z",
     "company": "Northern Trust",
