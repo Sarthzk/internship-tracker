@@ -8197,7 +8197,7 @@
   },
   {
     "category": "data_ml",
-    "closed_at": null,
+    "closed_at": "2026-12-14T19:20:41.484659Z",
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -8218,10 +8218,10 @@
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "AI Engineer Intern",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/AI-Engineer-Intern_592420"
   },
