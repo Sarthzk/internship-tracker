@@ -60,6 +60,36 @@
     "url": "https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Amazon",
+    "company_slug": "amazon",
+    "date_posted": "2026-12-14",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-14T05:03:36.369955Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "10627610",
+    "first_seen": "2026-12-14T05:01:11.221980Z",
+    "id": "custom:amazon:10627610",
+    "is_remote": false,
+    "last_seen": "2026-12-14",
+    "locations": [
+      "Mumbai, Maharashtra, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "custom",
+    "status": "open",
+    "title": "Data Center Security Intern, Data Center Security",
+    "url": "https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security"
+  },
+  {
     "category": "data_ml",
     "closed_at": "2026-11-17T09:50:45.493224Z",
     "company": "Apple",
