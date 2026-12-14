@@ -2,10 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 162 OK · 0 failing · 12 not tracked · Last updated: 2026-12-14 (IST)
+**162 companies tracked** · 161 OK · 0 failing · 1 blocked by site protection · 12 not tracked · Last updated: 2026-12-14 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
+| Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-14 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-14 | 0 |
@@ -29,7 +30,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Intel | workday | ✅ OK | 2026-12-14 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-14 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-14 | 5 |
-| Mastercard | workday | ✅ OK | 2026-12-14 | 0 |
 | Micron | workday | ✅ OK | 2026-12-14 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-14 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-14 | 0 |
