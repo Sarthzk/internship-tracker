@@ -2,11 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 161 OK · 1 failing · 12 not tracked · Last updated: 2026-12-14 (IST)
+**162 companies tracked** · 160 OK · 2 failing · 12 not tracked · Last updated: 2026-12-14 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
 | Microsoft | eightfold | ⚠️ failing for 1 run: FetchError: HTTP 429 from microsoft.eightfold.ai | 2026-12-14 | 4 |
+| Postman | workday | ⚠️ failing for 1 run: Timeout: Failed to perform, curl: (28) Operation timed out after 20000 | 2026-12-14 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-14 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-14 | 0 |
@@ -128,7 +129,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Philips | workday | ✅ OK | 2026-12-14 | 0 |
 | PhonePe | smartrecruiters | ✅ OK | 2026-12-14 | 0 |
 | Plane | ashby | ✅ OK | 2026-12-14 | 0 |
-| Postman | workday | ✅ OK | 2026-12-14 | 0 |
 | PTC | workday | ✅ OK | 2026-12-14 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-14 | 0 |
