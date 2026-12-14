@@ -6,7 +6,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Caterpillar | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
+| Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-14 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-14 | 1 |
@@ -65,6 +65,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Bosch | smartrecruiters | ✅ OK | 2026-12-14 | 0 |
 | Broadcom | workday | ✅ OK | 2026-12-14 | 0 |
 | BrowserStack | workday | ✅ OK | 2026-12-14 | 0 |
+| Caterpillar | workday | ✅ OK | 2026-12-14 | 0 |
 | Ciena | workday | ✅ OK | 2026-12-14 | 0 |
 | Cigna | workday | ✅ OK | 2026-12-14 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-14 | 0 |
@@ -113,7 +114,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mindtickle | lever | ✅ OK | 2026-12-14 | 0 |
 | Mixpanel | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2026-12-14 | 0 |
-| Motorola Solutions | workday | ✅ OK | 2026-12-14 | 0 |
 | Navan | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | New Relic | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2026-12-14 | 0 |
