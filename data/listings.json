@@ -7987,7 +7987,7 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-11-16T06:20:42.991845Z",
+    "closed_at": null,
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -8004,14 +8004,14 @@
     "first_seen": "2026-11-16T04:01:15.438807Z",
     "id": "workday:philips:590165",
     "is_remote": false,
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-12-14",
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Apprentice Software Developer Trainee",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Developer-Trainee_590165"
   },
