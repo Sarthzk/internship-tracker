@@ -2201,7 +2201,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-14T11:50:44.077452Z",
     "company": "Ixigo",
     "company_slug": "ixigo",
     "date_posted": "2026-12-09",
@@ -2222,10 +2222,10 @@
     "locations": [
       "Gurugram, , India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "smartrecruiters",
-    "status": "open",
+    "status": "closed",
     "title": "Product Intern",
     "url": "https://jobs.smartrecruiters.com/ixigo/744000166162589"
   },
