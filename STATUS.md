@@ -2,16 +2,22 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 156 OK · 0 failing · 6 blocked by site protection · 12 not tracked · Last updated: 2026-12-15 (IST)
+**162 companies tracked** · 150 OK · 0 failing · 12 blocked by site protection · 12 not tracked · Last updated: 2026-12-15 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 1 |
+| Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
+| BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
+| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 1 |
+| Cohesity | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
+| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 5 |
+| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 1 |
 | Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 3 |
-| Palo Alto Networks | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
-| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
-| Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
+| Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
+| S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
+| Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
+| US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-14 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-14 | 0 |
@@ -19,11 +25,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | American Express | oracle_hcm | ✅ OK | 2026-12-14 | 5 |
 | Analog Devices | workday | ✅ OK | 2026-12-14 | 0 |
 | Apple | custom | ✅ OK | 2026-12-14 | 0 |
-| Applied Materials | workday | ✅ OK | 2026-12-14 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-14 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-14 | 0 |
-| BlackRock | workday | ✅ OK | 2026-12-14 | 0 |
-| Cadence | workday | ✅ OK | 2026-12-14 | 1 |
 | Capital One | workday | ✅ OK | 2026-12-14 | 0 |
 | Cohesity | workday | ✅ OK | 2026-12-14 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-14 | 0 |
@@ -33,9 +36,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Intel | workday | ✅ OK | 2026-12-14 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-14 | 0 |
-| Marvell | workday | ✅ OK | 2026-12-14 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-14 | 0 |
-| Micron | workday | ✅ OK | 2026-12-14 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-14 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-14 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-14 | 1 |
@@ -135,8 +136,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Pure Storage | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Roblox | greenhouse | ✅ OK | 2026-12-14 | 0 |
-| Rockwell Automation | workday | ✅ OK | 2026-12-14 | 0 |
-| S&P Global | workday | ✅ OK | 2026-12-14 | 0 |
 | Sabre | workday | ✅ OK | 2026-12-14 | 0 |
 | Samsara | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-12-14 | 0 |
@@ -155,9 +154,10 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Temporal | ashby | ✅ OK | 2026-12-14 | 0 |
 | Thomson Reuters | workday | ✅ OK | 2026-12-14 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-14 | 0 |
+| TransUnion | workday | ✅ OK | 2026-12-14 | 0 |
 | Trimble | workday | ✅ OK | 2026-12-14 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-14 | 0 |
-| US Bank | workday | ✅ OK | 2026-12-14 | 0 |
+| Unisys | workday | ✅ OK | 2026-12-14 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Wolters Kluwer | workday | ✅ OK | 2026-12-14 | 0 |
