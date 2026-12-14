@@ -6,7 +6,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Microsoft | eightfold | ⚠️ failing for 4 runs: FetchError: HTTP 429 from microsoft.eightfold.ai | 2026-12-14 | 3 |
+| Microsoft | eightfold | ⚠️ failing for 5 runs: FetchError: HTTP 429 from microsoft.eightfold.ai | 2026-12-14 | 3 |
 | Adobe | phenom | ✅ OK | 2026-12-14 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-14 | 0 |
