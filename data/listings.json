@@ -7770,10 +7770,10 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-11-27T05:50:52.615147Z",
+    "closed_at": null,
     "company": "Micron",
     "company_slug": "micron",
-    "date_posted": "2026-11-23",
+    "date_posted": "2026-12-14",
     "enrichment": {
       "degree": null,
       "duration_months": null,
@@ -7787,15 +7787,15 @@
     "first_seen": "2026-11-11T07:20:44.575675Z",
     "id": "workday:micron:JR108596",
     "is_remote": false,
-    "last_seen": "2026-11-27",
+    "last_seen": "2026-12-14",
     "locations": [
       "Hyderabad - Phoenix Aquila, India",
       "Bengaluru, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Intern",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Intern_JR108596"
   },
