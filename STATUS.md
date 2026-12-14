@@ -2,10 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 162 OK · 0 failing · 12 not tracked · Last updated: 2026-12-15 (IST)
+**162 companies tracked** · 160 OK · 0 failing · 2 blocked by site protection · 12 not tracked · Last updated: 2026-12-15 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
+| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 5 |
+| HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-14 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-14 | 0 |
@@ -28,7 +30,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Intel | workday | ✅ OK | 2026-12-14 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-14 | 0 |
-| Marvell | workday | ✅ OK | 2026-12-14 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-14 | 0 |
 | Micron | workday | ✅ OK | 2026-12-14 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-14 | 3 |
@@ -97,7 +98,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hevo Data | lever | ✅ OK | 2026-12-14 | 1 |
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-14 | 5 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-14 | 0 |
-| HP | workday | ✅ OK | 2026-12-14 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Invesco | workday | ✅ OK | 2026-12-14 | 0 |
