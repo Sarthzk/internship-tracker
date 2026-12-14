@@ -2,25 +2,27 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 159 OK · 1 failing · 2 blocked by site protection · 12 not tracked · Last updated: 2026-12-14 (IST)
+**162 companies tracked** · 158 OK · 1 failing · 3 blocked by site protection · 12 not tracked · Last updated: 2026-12-14 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
 | Microsoft | eightfold | ⚠️ failing for 2 runs: FetchError: HTTP 429 from microsoft.eightfold.ai | 2026-12-14 | 4 |
-| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
-| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 1 |
+| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 1 |
+| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
+| Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-14 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-14 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-14 | 0 |
 | AMD | custom | ✅ OK | 2026-12-14 | 0 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-14 | 4 |
+| Analog Devices | workday | ✅ OK | 2026-12-14 | 0 |
 | Apple | custom | ✅ OK | 2026-12-14 | 0 |
 | Applied Materials | workday | ✅ OK | 2026-12-14 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-14 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-14 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-14 | 0 |
-| Cadence | workday | ✅ OK | 2026-12-14 | 1 |
 | Capital One | workday | ✅ OK | 2026-12-14 | 0 |
+| Cisco | workday | ✅ OK | 2026-12-14 | 1 |
 | Cohesity | workday | ✅ OK | 2026-12-14 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-14 | 0 |
@@ -60,7 +62,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Anyscale | ashby | ✅ OK | 2026-12-14 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-14 | 0 |
-| Baxter | workday | ✅ OK | 2026-12-14 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-14 | 0 |
 | Broadcom | workday | ✅ OK | 2026-12-14 | 0 |
 | BrowserStack | workday | ✅ OK | 2026-12-14 | 0 |
@@ -133,7 +134,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Pure Storage | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-14 | 0 |
 | Roblox | greenhouse | ✅ OK | 2026-12-14 | 0 |
-| Rockwell Automation | workday | ✅ OK | 2026-12-14 | 0 |
 | S&P Global | workday | ✅ OK | 2026-12-14 | 0 |
 | Sabre | workday | ✅ OK | 2026-12-14 | 0 |
 | Samsara | greenhouse | ✅ OK | 2026-12-14 | 0 |
