@@ -1966,3 +1966,13 @@ companies:
     careers_url: https://pega.wd5.myworkdayjobs.com/pega_external
     enabled: false
     notes: 'Added 2026-12-15 (scale to 200); Workday board, left disabled: cloud check failed (HTTP 422 from the Workday site; site name may be wrong).'
+  - name: John Deere
+    slug: john-deere
+    tier: 2
+    tag: Industrial
+    ats: eightfold
+    ats_config: {host: johndeere.eightfold.ai, domain: johndeere.com}
+    careers_url: https://johndeere.eightfold.ai/careers
+    link_hosts: [jobs.deere.com]
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); Eightfold board verified by fingerprint (280 postings), fetched OK.'
