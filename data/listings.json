@@ -6534,6 +6534,36 @@
   },
   {
     "category": "swe",
+    "closed_at": null,
+    "company": "Guidewire",
+    "company_slug": "guidewire",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": 6,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-15T05:34:16.543795Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "six_month"
+    },
+    "external_id": "15569",
+    "first_seen": "2026-12-15T05:31:02.478882Z",
+    "id": "workday:guidewire:15569",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "India - Bangalore"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Marketplace and Technology Alliance Operations Intern",
+    "url": "https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569"
+  },
+  {
+    "category": "swe",
     "closed_at": "2026-12-09T13:01:19.009865Z",
     "company": "HP",
     "company_slug": "hp",

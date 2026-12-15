@@ -93,7 +93,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Glance | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Groww | greenhouse | ✅ OK | 2026-12-15 | 0 |
-| Guidewire | workday | ✅ OK | 2026-12-15 | 0 |
+| Guidewire | workday | ✅ OK | 2026-12-15 | 1 |
 | Hevo Data | lever | ✅ OK | 2026-12-15 | 1 |
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-15 | 5 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-15 | 0 |
