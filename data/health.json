@@ -604,10 +604,10 @@
   },
   {
     "company_slug": "hpe",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 150,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-15",
     "zero_since": null
   },
@@ -1369,10 +1369,10 @@
   },
   {
     "company_slug": "visa",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 30,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-15",
     "zero_since": null
   },
