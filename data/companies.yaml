@@ -1789,11 +1789,12 @@ companies:
     slug: honeywell
     tier: 2
     tag: Industrial
-    ats: phenom
-    ats_config: {host: careers.honeywell.com}
+    ats: oracle_hcm
+    ats_config: {host: ibqbjb.fa.ocs.oraclecloud.com, site: CX_1}
     careers_url: https://careers.honeywell.com/en/sites/Honeywell
-    enabled: false
-    notes: 'Added 2026-12-15 (scale to 200); platform found by fingerprint, left disabled: the site returned invalid JSON to the Phenom widgets call on 2026-12-15 (may use another platform).'
+    link_hosts: [careers.honeywell.com]
+    enabled: true
+    notes: 'Added 2026-12-15. Its page says Phenom but the job search runs on Oracle HCM (ibqbjb.fa.ocs.oraclecloud.com, site CX_1); the Phenom widgets call returned invalid JSON.'
   - name: ABB
     slug: abb
     tier: 2
