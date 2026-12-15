@@ -2,10 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 162 OK · 0 failing · 12 not tracked · Last updated: 2026-12-15 (IST)
+**162 companies tracked** · 161 OK · 0 failing · 1 blocked by site protection · 12 not tracked · Last updated: 2026-12-15 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
+| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-15 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-15 | 1 |
@@ -117,7 +118,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Navan | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | New Relic | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2026-12-15 | 0 |
-| Northern Trust | workday | ✅ OK | 2026-12-15 | 0 |
 | Notion | ashby | ✅ OK | 2026-12-15 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Okta | greenhouse | ✅ OK | 2026-12-15 | 0 |
