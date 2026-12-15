@@ -2981,6 +2981,36 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "Analog Devices",
+    "company_slug": "analog-devices",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-15T11:34:30.373425Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "R269128",
+    "first_seen": "2026-12-15T11:31:03.207602Z",
+    "id": "workday:analog-devices:R269128",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "India, Bangalore, Nova"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Design Evaluation Intern",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Design-Evaluation-Intern_R269128"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-11-25T19:31:04.413768Z",
     "company": "Analog Devices",
     "company_slug": "analog-devices",
