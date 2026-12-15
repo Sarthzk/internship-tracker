@@ -6797,7 +6797,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-15T19:31:00.209651Z",
     "company": "GE Vernova",
     "company_slug": "ge-vernova",
     "date_posted": null,
@@ -6818,10 +6818,10 @@
     "locations": [
       "Bengaluru"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Research Intern",
     "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Intern_R5057853-1"
   },
