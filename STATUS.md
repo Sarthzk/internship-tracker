@@ -6,7 +6,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 1 |
+| Equifax | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 3 |
 | Adobe | phenom | ✅ OK | 2026-12-15 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-15 | 0 |
@@ -19,6 +19,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Atlassian | custom | ✅ OK | 2026-12-15 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-15 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-15 | 0 |
+| Cadence | workday | ✅ OK | 2026-12-15 | 1 |
 | Capital One | workday | ✅ OK | 2026-12-15 | 0 |
 | Cisco | workday | ✅ OK | 2026-12-15 | 1 |
 | Cohesity | workday | ✅ OK | 2026-12-15 | 0 |
@@ -81,7 +82,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Duolingo | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Eaton | eightfold | ✅ OK | 2026-12-15 | 3 |
 | Elastic | greenhouse | ✅ OK | 2026-12-15 | 0 |
-| Equifax | workday | ✅ OK | 2026-12-15 | 0 |
 | Ericsson | eightfold | ✅ OK | 2026-12-15 | 0 |
 | F5 | workday | ✅ OK | 2026-12-15 | 0 |
 | Fidelity Investments | workday | ✅ OK | 2026-12-15 | 0 |
