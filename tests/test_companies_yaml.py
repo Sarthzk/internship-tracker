@@ -90,7 +90,7 @@ def test_every_enabled_company_has_a_tag():
     assert not missing, missing
 
 
-def test_no_ten_minute_run_queues_too_many_companies_on_one_platform():
+def test_no_run_queues_too_many_companies_on_one_platform():
     """All due companies start together and share one request slot per host, so a run where
     too many are due at once could push the last ones past the per-company timeout."""
     from collections import Counter
@@ -101,11 +101,16 @@ def test_no_ten_minute_run_queues_too_many_companies_on_one_platform():
     enabled = [c for c in load_companies(COMPANIES_YAML) if c.enabled]
     start = datetime(2026, 11, 3, tzinfo=UTC)
     worst = 0
-    for slot in range(144):  # every 10-minute slot of a day
-        now = start + timedelta(minutes=10 * slot)
+    for slot in range(96):  # every 15-minute slot of a day
+        now = start + timedelta(minutes=15 * slot)
         per_platform = Counter(c.ats for c in enabled if is_due(c, now))
         worst = max(worst, max(per_platform.values()))
     assert worst <= 60, worst
+
+
+def test_every_company_uses_the_default_interval():
+    """All companies are checked in every run: no per-company slower interval."""
+    assert {c.check_every_minutes for c in load_companies(COMPANIES_YAML)} == {15}
 
 
 def test_phase_10_entries_from_the_platform_report():

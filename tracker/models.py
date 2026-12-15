@@ -125,9 +125,9 @@ class Company(_Model):
     careers_url: str | None = Field(default=None, pattern=r"^https?://\S+$")
     enabled: bool = False
     notes: str | None = None
-    # How often to check this company, in minutes: a multiple of 10 (the run interval). Heavy or
-    # rate-limited sites use a larger value; see tracker/schedule.py.
-    check_every_minutes: int = Field(default=10, ge=10, le=1440)
+    # How often to check this company, in minutes: a multiple of 15 (the run interval). All
+    # companies use the default; a larger value would be for a site that rate-limits us.
+    check_every_minutes: int = Field(default=15, ge=15, le=1440)
     # Regular expressions (case-insensitive) for titles to drop at this company, for roles that
     # look like tech internships but are not (e.g. a bank's non-technology apprenticeship program).
     exclude_titles: list[str] = Field(default_factory=list)
@@ -149,8 +149,8 @@ class Company(_Model):
         for host in self.link_hosts:
             if not HOSTNAME.fullmatch(host):
                 raise ValueError(f"company {self.slug!r}: bad link_hosts entry {host!r}")
-        if self.check_every_minutes % 10:
-            raise ValueError(f"company {self.slug!r}: check_every_minutes must be a multiple of 10")
+        if self.check_every_minutes % 15:
+            raise ValueError(f"company {self.slug!r}: check_every_minutes must be a multiple of 15")
         if self.enabled and self.ats == AtsType.unknown:
             raise ValueError(f"company {self.slug!r} is enabled but ats is 'unknown'")
         missing = [k for k in REQUIRED_ATS_CONFIG.get(self.ats, ()) if not self.ats_config.get(k)]

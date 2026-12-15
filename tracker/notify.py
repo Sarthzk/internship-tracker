@@ -279,12 +279,13 @@ DIGEST_HOUR_IST = 9
 
 
 def digest_due(now: datetime, previous_start: datetime | None) -> bool:
-    """True for the first run of the day inside 09:00-09:09 IST.
+    """True for the first run of the day inside 09:00-09:14 IST.
 
-    No stored state: with a run every 10 minutes the window holds one or two runs, so the digest
-    is skipped when the previous run already started inside this window or later."""
+    No stored state: the window is one run interval (15 minutes) wide, so it holds one run, or two
+    when the runs are close together; the digest is skipped when the previous run already started
+    inside this window or later."""
     local = now.astimezone(IST)
-    if local.hour != DIGEST_HOUR_IST or local.minute >= 10:
+    if local.hour != DIGEST_HOUR_IST or local.minute >= 15:
         return False
     window_start = local.replace(minute=0, second=0, microsecond=0)
     return previous_start is None or previous_start.astimezone(IST) < window_start

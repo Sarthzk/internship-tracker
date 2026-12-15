@@ -75,7 +75,7 @@ def record_fetch(
     return record, True
 
 
-# The outside timer starts a run every 10 minutes; a longer gap means it stopped for a while.
+# The outside timer starts a run every 15 minutes; a longer gap means it stopped for a while.
 RUN_GAP_ALERT = timedelta(minutes=60)
 
 
@@ -89,15 +89,15 @@ def run_gap_message(previous_start: datetime | None, now: datetime, event: str) 
     minutes = int((now - previous_start).total_seconds() // 60)
     gap = f"{minutes // 60} h {minutes % 60} min" if minutes >= 60 else f"{minutes} min"
     if event == "schedule":
-        cause = "This run came from GitHub's backup cron, so the 10-minute timer looks down."
+        cause = "This run came from GitHub's backup cron, so the 15-minute timer looks down."
     else:
-        cause = "Runs are back now; check the 10-minute timer (cron-job.org) if this repeats."
+        cause = "Runs are back now; check the 15-minute timer (cron-job.org) if this repeats."
     return f"⏰ internship-tracker did not run for {gap}. {cause}"
 
 
 def should_send_crash_alert(previous_conclusion: str | None) -> bool:
     """Alert on the first failed run only: while the previous run also failed, stay quiet so a
-    persistent crash does not send a message every 10 minutes."""
+    persistent crash does not send a message every 15 minutes."""
     return previous_conclusion != "failure"
 
 

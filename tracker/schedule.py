@@ -7,14 +7,14 @@ from datetime import datetime
 
 from tracker.models import Company
 
-RUN_INTERVAL_MINUTES = 10
+RUN_INTERVAL_MINUTES = 15
 
 
 def is_due(company: Company, now: datetime) -> bool:
     """True if `company` should be fetched in the run that starts at `now`.
 
-    The day is cut into 10-minute slots; a company with `check_every_minutes: 30` runs in one slot
-    out of three. A per-company offset (a stable hash of its slug) spreads such companies over
+    The day is cut into 15-minute slots; a company with `check_every_minutes: 30` runs in one slot
+    out of two. A per-company offset (a stable hash of its slug) spreads such companies over
     the slots so they do not all land in the same run. Companies on the default interval are
     always due."""
     every = company.check_every_minutes // RUN_INTERVAL_MINUTES

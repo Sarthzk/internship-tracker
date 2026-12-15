@@ -12,7 +12,8 @@
 # exclude_titles: optional list of regexes; titles matching one are dropped for this company
 # link_hosts:  optional extra hostnames posting links may use (the company's own careers site);
 #              links on any other host are held for the owner's review (tracker/linkcheck.py)
-# check_every_minutes: optional, a multiple of 10 (default 10); for sites that rate-limit us
+# check_every_minutes: optional, a multiple of 15 (the run interval, default 15). All companies use
+#              the default; leave it out.
 
 companies:
   - name: Google
@@ -29,7 +30,6 @@ companies:
     slug: microsoft
     tier: 1
     tag: Big Tech
-    check_every_minutes: 30
     ats: eightfold
     ats_config: {host: microsoft.eightfold.ai, domain: microsoft.com, public_host: apply.careers.microsoft.com}
     careers_url: https://apply.careers.microsoft.com
@@ -130,7 +130,6 @@ companies:
     slug: qualcomm
     tier: 1
     tag: Semiconductor
-    check_every_minutes: 30
     ats: eightfold
     ats_config: {host: qualcomm.eightfold.ai, domain: qualcomm.com, public_host: careers.qualcomm.com}
     careers_url: https://careers.qualcomm.com
@@ -201,7 +200,6 @@ companies:
     slug: cohesity
     tier: 1
     tag: SaaS
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: cohesity.wd5.myworkdayjobs.com, tenant: cohesity, site: Cohesity_Careers}
     careers_url: https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers
@@ -1043,7 +1041,6 @@ companies:
     slug: hevo-data
     tier: 2
     tag: SaaS
-    check_every_minutes: 20
     ats: lever
     ats_config: {site: hevodata}
     careers_url: https://jobs.lever.co/hevodata
@@ -1053,7 +1050,6 @@ companies:
     slug: highradius
     tier: 2
     tag: SaaS
-    check_every_minutes: 20
     ats: greenhouse
     ats_config: {board_token: highradius}
     careers_url: https://boards.greenhouse.io/highradius
@@ -1063,7 +1059,6 @@ companies:
     slug: turing
     tier: 2
     tag: Startup
-    check_every_minutes: 20
     ats: greenhouse
     ats_config: {board_token: turing}
     careers_url: https://boards.greenhouse.io/turing
@@ -1073,7 +1068,6 @@ companies:
     slug: signoz
     tier: 2
     tag: Startup
-    check_every_minutes: 20
     ats: ashby
     ats_config: {site: signoz}
     careers_url: https://jobs.ashbyhq.com/signoz
@@ -1083,7 +1077,6 @@ companies:
     slug: plane
     tier: 2
     tag: Startup
-    check_every_minutes: 20
     ats: ashby
     ats_config: {site: plane}
     careers_url: https://jobs.ashbyhq.com/plane
@@ -1093,7 +1086,6 @@ companies:
     slug: atlan
     tier: 2
     tag: SaaS
-    check_every_minutes: 20
     ats: ashby
     ats_config: {site: atlan}
     careers_url: https://jobs.ashbyhq.com/atlan
@@ -1103,7 +1095,6 @@ companies:
     slug: zuora
     tier: 2
     tag: SaaS
-    check_every_minutes: 20
     ats: greenhouse
     ats_config: {board_token: zuora}
     careers_url: https://boards.greenhouse.io/zuora
@@ -1113,7 +1104,6 @@ companies:
     slug: contentstack
     tier: 2
     tag: SaaS
-    check_every_minutes: 20
     ats: greenhouse
     ats_config: {board_token: contentstack}
     careers_url: https://boards.greenhouse.io/contentstack
@@ -1123,7 +1113,6 @@ companies:
     slug: tekion
     tier: 2
     tag: Startup
-    check_every_minutes: 20
     ats: ashby
     ats_config: {site: tekion}
     careers_url: https://jobs.ashbyhq.com/tekion
@@ -1133,7 +1122,6 @@ companies:
     slug: glance
     tier: 2
     tag: Startup
-    check_every_minutes: 20
     ats: greenhouse
     ats_config: {board_token: glance}
     careers_url: https://boards.greenhouse.io/glance
@@ -1143,7 +1131,6 @@ companies:
     slug: commvault
     tier: 2
     tag: SaaS
-    check_every_minutes: 20
     ats: greenhouse
     ats_config: {board_token: commvault}
     careers_url: https://boards.greenhouse.io/commvault
@@ -1153,7 +1140,6 @@ companies:
     slug: sigmoid
     tier: 2
     tag: AI
-    check_every_minutes: 20
     ats: greenhouse
     ats_config: {board_token: sigmoid}
     careers_url: https://boards.greenhouse.io/sigmoid
@@ -1163,7 +1149,6 @@ companies:
     slug: toast
     tier: 2
     tag: SaaS
-    check_every_minutes: 20
     ats: greenhouse
     ats_config: {board_token: toast}
     careers_url: https://boards.greenhouse.io/toast
@@ -1173,7 +1158,6 @@ companies:
     slug: samsara
     tier: 2
     tag: SaaS
-    check_every_minutes: 20
     ats: greenhouse
     ats_config: {board_token: samsara}
     careers_url: https://boards.greenhouse.io/samsara
@@ -1183,7 +1167,6 @@ companies:
     slug: zeta-global
     tier: 2
     tag: SaaS
-    check_every_minutes: 20
     ats: greenhouse
     ats_config: {board_token: zetaglobal}
     careers_url: https://boards.greenhouse.io/zetaglobal
@@ -1193,7 +1176,6 @@ companies:
     slug: squarepoint-capital
     tier: 2
     tag: Quant
-    check_every_minutes: 20
     ats: greenhouse
     ats_config: {board_token: squarepointcapital}
     careers_url: https://boards.greenhouse.io/squarepointcapital
@@ -1203,7 +1185,6 @@ companies:
     slug: hp
     tier: 2
     tag: Big Tech
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: hp.wd5.myworkdayjobs.com, tenant: hp, site: ExternalCareerSite}
     careers_url: https://hp.wd5.myworkdayjobs.com/ExternalCareerSite
@@ -1213,7 +1194,6 @@ companies:
     slug: broadcom
     tier: 2
     tag: Semiconductor
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: broadcom.wd1.myworkdayjobs.com, tenant: broadcom, site: External_Career}
     careers_url: https://broadcom.wd1.myworkdayjobs.com/External_Career
@@ -1223,7 +1203,6 @@ companies:
     slug: ptc
     tier: 2
     tag: SaaS
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: ptc.wd1.myworkdayjobs.com, tenant: ptc, site: PTC}
     careers_url: https://ptc.wd1.myworkdayjobs.com/PTC
@@ -1233,7 +1212,6 @@ companies:
     slug: palo-alto-networks
     tier: 2
     tag: SaaS
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: paloaltonetworks.wd5.myworkdayjobs.com, tenant: paloaltonetworks, site: panwexternalcareers}
     careers_url: https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers
@@ -1243,7 +1221,6 @@ companies:
     slug: workday
     tier: 2
     tag: SaaS
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: workday.wd5.myworkdayjobs.com, tenant: workday, site: Workday}
     careers_url: https://workday.wd5.myworkdayjobs.com/Workday
@@ -1253,7 +1230,6 @@ companies:
     slug: fidelity-investments
     tier: 2
     tag: Finance
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: fmr.wd1.myworkdayjobs.com, tenant: fmr, site: FidelityCareers}
     careers_url: https://fmr.wd1.myworkdayjobs.com/FidelityCareers
@@ -1263,7 +1239,6 @@ companies:
     slug: state-street
     tier: 2
     tag: Bank
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: statestreet.wd1.myworkdayjobs.com, tenant: statestreet, site: Global}
     careers_url: https://statestreet.wd1.myworkdayjobs.com/Global
@@ -1274,7 +1249,6 @@ companies:
     slug: northern-trust
     tier: 2
     tag: Bank
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: ntrs.wd1.myworkdayjobs.com, tenant: ntrs, site: northerntrust}
     careers_url: https://ntrs.wd1.myworkdayjobs.com/northerntrust
@@ -1284,7 +1258,6 @@ companies:
     slug: sp-global
     tier: 2
     tag: Finance
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: spgi.wd5.myworkdayjobs.com, tenant: spgi, site: SPGI_Careers}
     careers_url: https://spgi.wd5.myworkdayjobs.com/SPGI_Careers
@@ -1294,7 +1267,6 @@ companies:
     slug: lseg
     tier: 2
     tag: Finance
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: lseg.wd3.myworkdayjobs.com, tenant: lseg, site: Careers}
     careers_url: https://lseg.wd3.myworkdayjobs.com/Careers
@@ -1304,7 +1276,6 @@ companies:
     slug: transunion
     tier: 2
     tag: Finance
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: transunion.wd5.myworkdayjobs.com, tenant: transunion, site: TransUnion}
     careers_url: https://transunion.wd5.myworkdayjobs.com/TransUnion
@@ -1314,7 +1285,6 @@ companies:
     slug: equifax
     tier: 2
     tag: Finance
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: equifax.wd5.myworkdayjobs.com, tenant: equifax, site: External}
     careers_url: https://equifax.wd5.myworkdayjobs.com/External
@@ -1324,7 +1294,6 @@ companies:
     slug: citi
     tier: 2
     tag: Bank
-    check_every_minutes: 20
     ats: eightfold
     ats_config: {host: citi.eightfold.ai, domain: citi.com}
     careers_url: https://citi.eightfold.ai/careers
@@ -1335,7 +1304,6 @@ companies:
     slug: target
     tier: 2
     tag: Consumer
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: target.wd5.myworkdayjobs.com, tenant: target, site: targetcareers}
     careers_url: https://target.wd5.myworkdayjobs.com/targetcareers
@@ -1345,7 +1313,6 @@ companies:
     slug: thomson-reuters
     tier: 2
     tag: Finance
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: thomsonreuters.wd5.myworkdayjobs.com, tenant: thomsonreuters, site: External_Career_Site}
     careers_url: https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
@@ -1355,7 +1322,6 @@ companies:
     slug: wolters-kluwer
     tier: 2
     tag: SaaS
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: wk.wd3.myworkdayjobs.com, tenant: wk, site: External}
     careers_url: https://wk.wd3.myworkdayjobs.com/External
@@ -1365,7 +1331,6 @@ companies:
     slug: sabre
     tier: 2
     tag: Consumer
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: sabre.wd1.myworkdayjobs.com, tenant: sabre, site: SabreJobs}
     careers_url: https://sabre.wd1.myworkdayjobs.com/SabreJobs
@@ -1375,7 +1340,6 @@ companies:
     slug: bosch
     tier: 2
     tag: Industrial
-    check_every_minutes: 20
     ats: smartrecruiters
     ats_config: {company_id: BoschGroup}
     careers_url: https://jobs.smartrecruiters.com/BoschGroup
@@ -1385,7 +1349,6 @@ companies:
     slug: philips
     tier: 2
     tag: Industrial
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: philips.wd3.myworkdayjobs.com, tenant: philips, site: jobs-and-careers}
     careers_url: https://philips.wd3.myworkdayjobs.com/jobs-and-careers
@@ -1395,7 +1358,6 @@ companies:
     slug: ge-healthcare
     tier: 2
     tag: Industrial
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: gehc.wd5.myworkdayjobs.com, tenant: gehc, site: GEHC_ExternalSite}
     careers_url: https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite
@@ -1405,7 +1367,6 @@ companies:
     slug: ge-vernova
     tier: 2
     tag: Industrial
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: gevernova.wd5.myworkdayjobs.com, tenant: gevernova, site: Vernova_ExternalSite}
     careers_url: https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite
@@ -1416,7 +1377,6 @@ companies:
     slug: caterpillar
     tier: 2
     tag: Industrial
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: cat.wd5.myworkdayjobs.com, tenant: cat, site: CaterpillarCareers}
     careers_url: https://cat.wd5.myworkdayjobs.com/CaterpillarCareers
@@ -1427,7 +1387,6 @@ companies:
     slug: shell
     tier: 2
     tag: Industrial
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: shell.wd3.myworkdayjobs.com, tenant: shell, site: ShellCareers}
     careers_url: https://shell.wd3.myworkdayjobs.com/ShellCareers
@@ -1438,7 +1397,6 @@ companies:
     slug: eaton
     tier: 2
     tag: Industrial
-    check_every_minutes: 20
     ats: eightfold
     ats_config: {host: eaton.eightfold.ai, domain: eaton.com}
     careers_url: https://eaton.eightfold.ai/careers
@@ -1448,7 +1406,6 @@ companies:
     slug: cummins
     tier: 2
     tag: Industrial
-    check_every_minutes: 20
     ats: oracle_hcm
     ats_config: {host: fa-espx-saasfaprod1.fa.ocs.oraclecloud.com, site: CX_1}
     careers_url: https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1
@@ -1459,7 +1416,6 @@ companies:
     slug: johnson-controls
     tier: 2
     tag: Industrial
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: jci.wd5.myworkdayjobs.com, tenant: jci, site: JCI}
     careers_url: https://jci.wd5.myworkdayjobs.com/JCI
@@ -1470,7 +1426,6 @@ companies:
     slug: rockwell-automation
     tier: 2
     tag: Industrial
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: rockwellautomation.wd1.myworkdayjobs.com, tenant: rockwellautomation, site: External_Rockwell_Automation}
     careers_url: https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation
@@ -1480,7 +1435,6 @@ companies:
     slug: airbus
     tier: 2
     tag: Industrial
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: ag.wd3.myworkdayjobs.com, tenant: ag, site: Airbus}
     careers_url: https://ag.wd3.myworkdayjobs.com/Airbus
@@ -1491,7 +1445,6 @@ companies:
     slug: ericsson
     tier: 2
     tag: Big Tech
-    check_every_minutes: 20
     ats: eightfold
     ats_config: {host: jobs.ericsson.com, domain: ericsson.com}
     careers_url: https://jobs.ericsson.com/careers
@@ -1501,7 +1454,6 @@ companies:
     slug: nokia
     tier: 2
     tag: Big Tech
-    check_every_minutes: 20
     ats: oracle_hcm
     ats_config: {host: fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com, site: CX_1}
     careers_url: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1
@@ -1511,7 +1463,6 @@ companies:
     slug: motorola-solutions
     tier: 2
     tag: Big Tech
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: motorolasolutions.wd5.myworkdayjobs.com, tenant: motorolasolutions, site: Careers}
     careers_url: https://motorolasolutions.wd5.myworkdayjobs.com/Careers
@@ -1521,7 +1472,6 @@ companies:
     slug: ciena
     tier: 2
     tag: Big Tech
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: ciena.wd5.myworkdayjobs.com, tenant: ciena, site: Careers}
     careers_url: https://ciena.wd5.myworkdayjobs.com/Careers
@@ -1531,7 +1481,6 @@ companies:
     slug: hpe
     tier: 2
     tag: Big Tech
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: hpe.wd5.myworkdayjobs.com, tenant: hpe, site: Jobsathpe}
     careers_url: https://hpe.wd5.myworkdayjobs.com/Jobsathpe
@@ -1541,7 +1490,6 @@ companies:
     slug: f5
     tier: 2
     tag: SaaS
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: ffive.wd5.myworkdayjobs.com, tenant: ffive, site: f5jobs}
     careers_url: https://ffive.wd5.myworkdayjobs.com/f5jobs
@@ -1551,7 +1499,6 @@ companies:
     slug: unisys
     tier: 2
     tag: Big Tech
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: unisys.wd5.myworkdayjobs.com, tenant: unisys, site: External}
     careers_url: https://unisys.wd5.myworkdayjobs.com/External
@@ -1561,7 +1508,6 @@ companies:
     slug: guidewire
     tier: 2
     tag: SaaS
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: guidewire.wd5.myworkdayjobs.com, tenant: guidewire, site: External}
     careers_url: https://guidewire.wd5.myworkdayjobs.com/External
@@ -1571,7 +1517,6 @@ companies:
     slug: trimble
     tier: 2
     tag: SaaS
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: trimble.wd1.myworkdayjobs.com, tenant: trimble, site: TrimbleCareers}
     careers_url: https://trimble.wd1.myworkdayjobs.com/TrimbleCareers
@@ -1581,7 +1526,6 @@ companies:
     slug: onsemi
     tier: 2
     tag: Semiconductor
-    check_every_minutes: 20
     ats: oracle_hcm
     ats_config: {host: hctz.fa.us2.oraclecloud.com, site: CX_1001}
     careers_url: https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001
@@ -1591,7 +1535,6 @@ companies:
     slug: zebra-technologies
     tier: 2
     tag: Big Tech
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: zebra.wd501.myworkdayjobs.com, tenant: zebra, site: Zebra_careers}
     careers_url: https://zebra.wd501.myworkdayjobs.com/Zebra_careers
@@ -1601,7 +1544,6 @@ companies:
     slug: abbott
     tier: 2
     tag: Industrial
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: abbott.wd5.myworkdayjobs.com, tenant: abbott, site: abbottcareers}
     careers_url: https://abbott.wd5.myworkdayjobs.com/abbottcareers
@@ -1611,7 +1553,6 @@ companies:
     slug: stryker
     tier: 2
     tag: Industrial
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: stryker.wd1.myworkdayjobs.com, tenant: stryker, site: StrykerCareers}
     careers_url: https://stryker.wd1.myworkdayjobs.com/StrykerCareers
@@ -1621,7 +1562,6 @@ companies:
     slug: baxter
     tier: 2
     tag: Industrial
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: baxter.wd1.myworkdayjobs.com, tenant: baxter, site: baxter}
     careers_url: https://baxter.wd1.myworkdayjobs.com/baxter
@@ -1631,7 +1571,6 @@ companies:
     slug: ameriprise-financial
     tier: 2
     tag: Finance
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: ameriprise.wd5.myworkdayjobs.com, tenant: ameriprise, site: Ameriprise}
     careers_url: https://ameriprise.wd5.myworkdayjobs.com/Ameriprise
@@ -1641,7 +1580,6 @@ companies:
     slug: invesco
     tier: 2
     tag: Finance
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: invesco.wd1.myworkdayjobs.com, tenant: invesco, site: IVZ}
     careers_url: https://invesco.wd1.myworkdayjobs.com/IVZ
@@ -1651,7 +1589,6 @@ companies:
     slug: us-bank
     tier: 2
     tag: Bank
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: usbank.wd1.myworkdayjobs.com, tenant: usbank, site: US_Bank_Careers}
     careers_url: https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers
@@ -1661,7 +1598,6 @@ companies:
     slug: cigna
     tier: 2
     tag: Consumer
-    check_every_minutes: 20
     ats: workday
     ats_config: {host: cigna.wd5.myworkdayjobs.com, tenant: cigna, site: cignacareers}
     careers_url: https://cigna.wd5.myworkdayjobs.com/cignacareers

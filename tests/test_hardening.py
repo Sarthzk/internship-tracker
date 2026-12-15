@@ -168,7 +168,7 @@ async def test_digest_is_sent_when_due(monkeypatch, data_dir):
     assert "1 of 1 companies OK" in sender.sent[0]
 
 
-# --- A7: when the digest is due (09:00-09:09 IST = 03:30-03:39 UTC) ---
+# --- A7: when the digest is due (09:00-09:14 IST = 03:30-03:44 UTC) ---
 
 IST_NINE = datetime(2026, 10, 29, 3, 35, tzinfo=UTC)
 
@@ -176,6 +176,7 @@ IST_NINE = datetime(2026, 10, 29, 3, 35, tzinfo=UTC)
 def test_digest_due_only_in_the_nine_am_window():
     assert digest_due(IST_NINE, IST_NINE - timedelta(minutes=10))
     assert digest_due(IST_NINE, None)
+    assert digest_due(IST_NINE + timedelta(minutes=9), None)  # 09:14
     assert not digest_due(IST_NINE + timedelta(minutes=10), None)  # 09:15
     assert not digest_due(IST_NINE - timedelta(hours=1), None)  # 08:05
 
