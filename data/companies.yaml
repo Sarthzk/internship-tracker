@@ -1603,3 +1603,113 @@ companies:
     careers_url: https://cigna.wd5.myworkdayjobs.com/cignacareers
     enabled: true
     notes: Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search.
+  - name: Zenoti
+    slug: zenoti
+    tier: 2
+    tag: SaaS
+    ats: greenhouse
+    ats_config: {board_token: zenoti}
+    careers_url: https://job-boards.greenhouse.io/zenoti
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); found by fingerprint + live API probe, India jobs present.'
+  - name: Nasdaq
+    slug: nasdaq
+    tier: 2
+    tag: Finance
+    ats: greenhouse
+    ats_config: {board_token: nasdaq}
+    careers_url: https://job-boards.greenhouse.io/nasdaq
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); found by fingerprint + live API probe, India jobs present.'
+  - name: Tenstorrent
+    slug: tenstorrent
+    tier: 2
+    tag: Semiconductor
+    ats: greenhouse
+    ats_config: {board_token: tenstorrent}
+    careers_url: https://job-boards.greenhouse.io/tenstorrent
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); found by fingerprint + live API probe, India jobs present.'
+  - name: Netskope
+    slug: netskope
+    tier: 2
+    tag: SaaS
+    ats: greenhouse
+    ats_config: {board_token: netskope}
+    careers_url: https://job-boards.greenhouse.io/netskope
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); found by fingerprint + live API probe, India jobs present.'
+  - name: Extreme Networks
+    slug: extreme-networks
+    tier: 2
+    tag: SaaS
+    ats: lever
+    ats_config: {site: extremenetworks}
+    careers_url: https://jobs.lever.co/extremenetworks
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); found by fingerprint + live API probe, India jobs present.'
+  - name: Veeva Systems
+    slug: veeva
+    tier: 2
+    tag: SaaS
+    ats: lever
+    ats_config: {site: veeva}
+    careers_url: https://jobs.lever.co/veeva
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); found by fingerprint + live API probe, India jobs present.'
+  - name: Cerebras
+    slug: cerebras
+    tier: 2
+    tag: Semiconductor
+    ats: ashby
+    ats_config: {site: cerebras}
+    careers_url: https://jobs.ashbyhq.com/cerebras
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); found by fingerprint + live API probe, India jobs present.'
+  - name: Western Digital
+    slug: western-digital
+    tier: 2
+    tag: Semiconductor
+    ats: smartrecruiters
+    ats_config: {company_id: WesternDigital}
+    careers_url: https://jobs.smartrecruiters.com/WesternDigital
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); found by fingerprint + live API probe, India jobs present.'
+  - name: Wise
+    slug: wise
+    tier: 2
+    tag: Fintech
+    ats: smartrecruiters
+    ats_config: {company_id: wise}
+    careers_url: https://wise.jobs
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); found by fingerprint + live API probe, India jobs present.'
+  - name: Lam Research
+    slug: lam-research
+    tier: 2
+    tag: Semiconductor
+    ats: eightfold
+    ats_config: {host: app.eightfold.ai, domain: lamresearch.com}
+    careers_url: https://careers.lamresearch.com/careers
+    link_hosts: [careers.lamresearch.com]
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); found by fingerprint + live API probe, India jobs present.'
+  - name: Boston Scientific
+    slug: boston-scientific
+    tier: 2
+    tag: Industrial
+    ats: eightfold
+    ats_config: {host: bostonscientific.eightfold.ai, domain: bostonscientific.com}
+    careers_url: https://bostonscientific.eightfold.ai/careers
+    link_hosts: [jobs.bostonscientific.com]
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); found by fingerprint + live API probe, India jobs present.'
+  - name: EXL
+    slug: exl
+    tier: 2
+    tag: Finance
+    ats: oracle_hcm
+    ats_config: {host: fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com, site: CX_2}
+    careers_url: https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); found by fingerprint + live API probe, India jobs present.'
