@@ -1079,6 +1079,39 @@
     "url": "https://paypal.eightfold.ai/careers/job/274923210258"
   },
   {
+    "category": "data_ml",
+    "closed_at": null,
+    "company": "PayPal",
+    "company_slug": "paypal",
+    "date_posted": "2026-12-15",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": [
+        2028,
+        2029
+      ],
+      "enriched_at": "2026-12-15T13:35:31.889123Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "274924005687",
+    "first_seen": "2026-12-15T13:31:00.310173Z",
+    "id": "eightfold:paypal:274924005687",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "Chennai, Tamil Nadu, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "eightfold",
+    "status": "open",
+    "title": "Data Science Intern",
+    "url": "https://paypal.eightfold.ai/careers/job/274924005687"
+  },
+  {
     "category": "hardware",
     "closed_at": null,
     "company": "Qualcomm",
@@ -2051,7 +2084,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "oracle_hcm",
     "status": "open",
@@ -5817,7 +5850,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-15T13:31:00.310173Z",
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": null,
@@ -5838,10 +5871,10 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "BITS Intern",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITS-Intern_R0458562"
   },
@@ -7984,6 +8017,96 @@
     "status": "closed",
     "title": "Intern",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Intern_JR108596"
+  },
+  {
+    "category": "data_ml",
+    "closed_at": null,
+    "company": "Motorola Solutions",
+    "company_slug": "motorola-solutions",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-15T13:35:31.889123Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "R69256",
+    "first_seen": "2026-12-15T13:31:00.310173Z",
+    "id": "workday:motorola-solutions:R69256",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "Bangalore offsite, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "GenAI & Machine Learning Intern",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Motorola Solutions",
+    "company_slug": "motorola-solutions",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-15T13:35:31.889123Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "R69551",
+    "first_seen": "2026-12-15T13:31:00.310173Z",
+    "id": "workday:motorola-solutions:R69551",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "Bangalore offsite, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Business Analyst - Intern",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Business-Analyst---Intern_R69551"
+  },
+  {
+    "category": "data_ml",
+    "closed_at": null,
+    "company": "Motorola Solutions",
+    "company_slug": "motorola-solutions",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-15T13:35:31.889123Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "R71000",
+    "first_seen": "2026-12-15T13:31:00.310173Z",
+    "id": "workday:motorola-solutions:R71000",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "Bangalore, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "AI Automation - Intern",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/AI-Automation---Intern_R71000"
   },
   {
     "category": "other",
