@@ -91,21 +91,21 @@ def test_every_enabled_company_has_a_tag():
 
 
 def test_no_run_queues_too_many_companies_on_one_platform():
-    """All due companies start together and share one request slot per host, so a run where
-    too many are due at once could push the last ones past the per-company timeout."""
+    """Companies of a platform without a gate (tracker.main.PLATFORM_CONCURRENCY) share one request
+    slot per host, so too many of them would push the last ones past the per-company timeout.
+    Gated platforms cannot time out that way, but Workday dominates the run time: 58 companies
+    take about 290 s of the 600 s job limit, so 80 (about 400 s) is the alarm line."""
     from collections import Counter
-    from datetime import UTC, datetime, timedelta
 
-    from tracker.schedule import is_due
+    from tracker.main import PLATFORM_CONCURRENCY
 
     enabled = [c for c in load_companies(COMPANIES_YAML) if c.enabled]
-    start = datetime(2026, 11, 3, tzinfo=UTC)
-    worst = 0
-    for slot in range(96):  # every 15-minute slot of a day
-        now = start + timedelta(minutes=15 * slot)
-        per_platform = Counter(c.ats for c in enabled if is_due(c, now))
-        worst = max(worst, max(per_platform.values()))
-    assert worst <= 60, worst
+    for ats, n in Counter(c.ats for c in enabled).items():
+        if ats in PLATFORM_CONCURRENCY:
+            continue
+        assert n <= 60, (ats, n)
+    workday = sum(1 for c in enabled if c.ats == "workday")
+    assert workday <= 80, workday
 
 
 def test_every_company_uses_the_default_interval():

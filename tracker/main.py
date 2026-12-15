@@ -72,7 +72,17 @@ FETCH_TIMEOUT = 120.0  # seconds one company may take, including paging and retr
 # Workday: its servers answer HTTP 429 to bursts (see tracker.http.PACED_SUFFIXES).
 # Eightfold: all its companies already share one request queue (tracker.http.SHARED_HOST_SUFFIXES),
 # so one at a time costs no time, and a company waiting in that queue no longer runs its timeout.
-PLATFORM_CONCURRENCY = {AtsType.workday: 3, AtsType.eightfold: 1}
+# Greenhouse, Lever, Ashby, SmartRecruiters: each serves all its companies from one API host, which
+# tracker.http serializes with a 1 s gap, so without a gate the last of ~100 companies would wait
+# longer than FETCH_TIMEOUT. Three at a time keeps the host busy and the wait short.
+PLATFORM_CONCURRENCY = {
+    AtsType.workday: 3,
+    AtsType.eightfold: 1,
+    AtsType.greenhouse: 3,
+    AtsType.lever: 3,
+    AtsType.ashby: 3,
+    AtsType.smartrecruiters: 3,
+}
 
 
 @dataclass
