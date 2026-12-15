@@ -32,3 +32,6 @@ tests/test_detect_ats.py
 tests/test_fingerprint.py
 tests/fixtures/fingerprint/
 .claude/
+
+# Local only: business planning (founder pack)
+founder/
