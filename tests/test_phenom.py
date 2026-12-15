@@ -1,11 +1,12 @@
 from datetime import date
 
+import httpx
 import pytest
 import respx
+from curl_cffi.requests.errors import CurlError
 
-from tracker.fetchers import FetchError, get_fetcher
+from tracker.fetchers import FetchError, get_fetcher, phenom
 from tracker.fetchers.phenom import fetch
-from tracker.http import make_client
 from tracker.models import Company
 
 COMPANY = Company(
@@ -17,6 +18,37 @@ COMPANY = Company(
     enabled=True,
 )
 URL = "https://careers.adobe.com/widgets"
+
+
+@pytest.fixture(autouse=True)
+def curl_session(monkeypatch):
+    sessions = []
+
+    class HttpxSession:
+        def __init__(self, *, impersonate, timeout, trust_env):
+            assert impersonate == "chrome"
+            assert timeout == phenom.TIMEOUT_SECONDS
+            assert trust_env is True
+            self.client = httpx.AsyncClient(timeout=timeout, trust_env=trust_env)
+            self.request_count = 0
+            sessions.append(self)
+
+        async def __aenter__(self):
+            await self.client.__aenter__()
+            return self
+
+        async def __aexit__(self, *exc_info):
+            await self.client.__aexit__(*exc_info)
+
+        async def request(self, method, url, **kwargs):
+            self.request_count += 1
+            return await self.client.request(method, url, **kwargs)
+
+    monkeypatch.setattr(phenom, "AsyncSession", HttpxSession)
+    monkeypatch.setattr(phenom, "REQUEST_DELAY_SECONDS", 0)
+    monkeypatch.setattr(phenom, "BACKOFF_SECONDS", 0)
+    monkeypatch.setattr(phenom, "PACED_SUFFIXES", {})
+    return sessions
 
 
 def job(n: int, **overrides) -> dict:
@@ -38,8 +70,7 @@ def reply(jobs: list[dict], total: int | None = None) -> dict:
 
 
 async def run():
-    async with make_client(delay=0, backoff=0) as client:
-        return await fetch(COMPANY, client)
+    return await fetch(COMPANY, None)
 
 
 def test_registered_for_phenom():
@@ -65,8 +96,7 @@ async def test_falls_back_to_single_location_and_custom_locale():
     )
     with respx.mock:
         respx.post(URL).respond(200, json=reply([job(1, multi_location=None)]))
-        async with make_client(delay=0, backoff=0) as client:
-            [p] = await fetch(company, client)
+        [p] = await fetch(company, None)
     assert p.locations == ["Bangalore, Karnātaka, India"]
     assert p.url == "https://careers.adobe.com/in/en/job/R1"
 
@@ -105,3 +135,53 @@ async def test_unexpected_shape_raises(payload):
         respx.post(URL).respond(200, json=payload)
         with pytest.raises(FetchError):
             await run()
+
+
+async def test_http_error_is_not_retried():
+    with respx.mock:
+        route = respx.post(URL).respond(403)
+        with pytest.raises(FetchError, match="403"):
+            await run()
+    assert route.call_count == 1
+
+
+async def test_retries_server_errors():
+    with respx.mock:
+        route = respx.post(URL).mock(
+            side_effect=[
+                respx.MockResponse(503),
+                respx.MockResponse(200, json=reply([job(1)])),
+            ]
+        )
+        postings = await run()
+    assert len(postings) == 1
+    assert route.call_count == 2
+
+
+async def test_retries_network_errors(curl_session, monkeypatch):
+    session_class = phenom.AsyncSession
+
+    class FailingOnceSession(session_class):
+        async def request(self, method, url, **kwargs):
+            if self.request_count == 0:
+                self.request_count += 1
+                raise CurlError("network error", code=7)
+            return await super().request(method, url, **kwargs)
+
+    monkeypatch.setattr(phenom, "AsyncSession", FailingOnceSession)
+    with respx.mock:
+        route = respx.post(URL).respond(200, json=reply([job(1)]))
+        postings = await run()
+    assert len(postings) == 1
+    assert route.call_count == 1
+    assert len(curl_session) == 1 and curl_session[0].request_count == 2
+
+
+async def test_cloudflare_challenge_is_not_retried():
+    with respx.mock:
+        route = respx.post(URL).respond(
+            429, headers={"cf-mitigated": "challenge"}, text="<html>Just a moment</html>"
+        )
+        with pytest.raises(FetchError, match="Cloudflare challenge"):
+            await run()
+    assert route.call_count == 1
