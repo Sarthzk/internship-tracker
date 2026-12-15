@@ -2,13 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 158 OK · 1 failing · 3 blocked by site protection · 12 not tracked · Last updated: 2026-12-15 (IST)
+**162 companies tracked** · 160 OK · 1 failing · 1 blocked by site protection · 12 not tracked · Last updated: 2026-12-15 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
 | Microsoft | eightfold | ⚠️ failing for 1 run: FetchError: HTTP 429 from microsoft.eightfold.ai | 2026-12-15 | 3 |
-| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 1 |
-| Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
 | Palo Alto Networks | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-15 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-15 | 0 |
@@ -36,6 +34,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mastercard | workday | ✅ OK | 2026-12-15 | 0 |
 | Micron | workday | ✅ OK | 2026-12-15 | 1 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-15 | 0 |
+| Nvidia | workday | ✅ OK | 2026-12-15 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-15 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-15 | 0 |
 | Quadeye | custom | ✅ OK | 2026-12-15 | 2 |
@@ -68,6 +67,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | BrowserStack | workday | ✅ OK | 2026-12-15 | 0 |
 | Caterpillar | workday | ✅ OK | 2026-12-15 | 0 |
 | Ciena | workday | ✅ OK | 2026-12-15 | 0 |
+| Cigna | workday | ✅ OK | 2026-12-15 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-15 | 0 |
 | Cockroach Labs | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Coinbase | greenhouse | ✅ OK | 2026-12-15 | 0 |
