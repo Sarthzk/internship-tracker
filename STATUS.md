@@ -2,12 +2,10 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 150 OK · 1 failing · 11 blocked by site protection · 12 not tracked · Last updated: 2026-12-15 (IST)
+**162 companies tracked** · 153 OK · 0 failing · 9 blocked by site protection · 12 not tracked · Last updated: 2026-12-15 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Microsoft | eightfold | ⚠️ failing for 1 run: FetchError: HTTP 429 from microsoft.eightfold.ai | 2026-12-15 | 3 |
-| Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
 | Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
 | F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
@@ -15,7 +13,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 3 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 1 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 5 |
-| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
 | Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 1 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-15 | 1 |
@@ -41,7 +38,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Intel | workday | ✅ OK | 2026-12-15 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-15 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-15 | 5 |
+| Mastercard | workday | ✅ OK | 2026-12-15 | 0 |
 | Micron | workday | ✅ OK | 2026-12-15 | 1 |
+| Microsoft | eightfold | ✅ OK | 2026-12-15 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-15 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-15 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-15 | 0 |
@@ -106,6 +105,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Invesco | workday | ✅ OK | 2026-12-15 | 0 |
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-15 | 0 |
 | JFrog | greenhouse | ✅ OK | 2026-12-15 | 0 |
+| Johnson Controls | workday | ✅ OK | 2026-12-15 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-15 | 6 |
 | Kong | ashby | ✅ OK | 2026-12-15 | 0 |
@@ -126,7 +126,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | OpenAI | ashby | ✅ OK | 2026-12-15 | 0 |
 | Palo Alto Networks | workday | ✅ OK | 2026-12-15 | 0 |
 | Paytm | lever | ✅ OK | 2026-12-15 | 1 |
-| Philips | workday | ✅ OK | 2026-12-15 | 1 |
+| Philips | workday | ✅ OK | 2026-12-15 | 2 |
 | PhonePe | smartrecruiters | ✅ OK | 2026-12-15 | 0 |
 | Plane | ashby | ✅ OK | 2026-12-15 | 0 |
 | Postman | workday | ✅ OK | 2026-12-15 | 0 |
