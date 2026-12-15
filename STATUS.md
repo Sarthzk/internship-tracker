@@ -2,11 +2,10 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**191 companies tracked** · 190 OK · 0 failing · 1 blocked by site protection · 24 not tracked · Last updated: 2026-12-16 (IST)
+**191 companies tracked** · 191 OK · 0 failing · 24 not tracked · Last updated: 2026-12-16 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-15 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-15 | 1 |
@@ -27,6 +26,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Goldman Sachs | custom | ✅ OK | 2026-12-15 | 0 |
 | Google | custom | ✅ OK | 2026-12-15 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-15 | 0 |
+| Intel | workday | ✅ OK | 2026-12-15 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-15 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-15 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-15 | 0 |
