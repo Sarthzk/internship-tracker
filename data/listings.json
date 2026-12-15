@@ -6540,6 +6540,36 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "GE Vernova",
+    "company_slug": "ge-vernova",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "Master's or Ph.D.",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-15T10:35:01.963760Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "R5057853-1",
+    "first_seen": "2026-12-15T10:31:00.890053Z",
+    "id": "workday:ge-vernova:R5057853-1",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "Bengaluru"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Research Intern",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Intern_R5057853-1"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-12-13T19:10:41.033524Z",
     "company": "GE Vernova",
     "company_slug": "ge-vernova",
@@ -10942,7 +10972,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-15T10:31:00.890053Z",
     "company": "Wells Fargo",
     "company_slug": "wells-fargo",
     "date_posted": "2026-12-10",
@@ -10966,10 +10996,10 @@
       "Bengaluru, India",
       "Hyderabad, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "2027 CIB Commercial Real Estate Internship Program – Early Careers​",
     "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/XMLNAME-2026-CIB-Commercial-Real-Estate-Internship-Program---Early-Careers-_R-571924"
   },
