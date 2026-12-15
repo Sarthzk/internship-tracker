@@ -2,10 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 161 OK · 0 failing · 1 blocked by site protection · 12 not tracked · Last updated: 2026-12-15 (IST)
+**162 companies tracked** · 157 OK · 0 failing · 5 blocked by site protection · 12 not tracked · Last updated: 2026-12-15 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
+| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 1 |
+| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
+| Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
+| GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 3 |
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-15 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-15 | 0 |
@@ -20,14 +24,12 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | BlackRock | workday | ✅ OK | 2026-12-15 | 0 |
 | Cadence | workday | ✅ OK | 2026-12-15 | 1 |
 | Capital One | workday | ✅ OK | 2026-12-15 | 0 |
-| Cisco | workday | ✅ OK | 2026-12-15 | 1 |
 | Cohesity | workday | ✅ OK | 2026-12-15 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-15 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-15 | 0 |
 | Google | custom | ✅ OK | 2026-12-15 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-15 | 0 |
-| Intel | workday | ✅ OK | 2026-12-15 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-15 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-15 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-15 | 0 |
@@ -84,12 +86,10 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Equifax | workday | ✅ OK | 2026-12-15 | 0 |
 | Ericsson | eightfold | ✅ OK | 2026-12-15 | 0 |
 | F5 | workday | ✅ OK | 2026-12-15 | 0 |
-| Fidelity Investments | workday | ✅ OK | 2026-12-15 | 0 |
 | Figma | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Fivetran | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-15 | 0 |
 | GE HealthCare | workday | ✅ OK | 2026-12-15 | 0 |
-| GE Vernova | workday | ✅ OK | 2026-12-15 | 3 |
 | GitLab | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Glance | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-15 | 0 |
