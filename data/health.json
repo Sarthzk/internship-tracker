@@ -1,5 +1,14 @@
 [
   {
+    "company_slug": "abb",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 0,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
     "company_slug": "abbott",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -9,10 +18,28 @@
     "zero_since": null
   },
   {
+    "company_slug": "accenture",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 499,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
     "company_slug": "adobe",
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 4,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
+    "company_slug": "adyen",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 234,
     "last_error": null,
     "last_success": "2026-12-15",
     "zero_since": null
@@ -171,6 +198,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "bank-of-america",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 0,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
     "company_slug": "barclays",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -189,6 +225,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "binance",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 239,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
     "company_slug": "blackrock",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -198,10 +243,28 @@
     "zero_since": null
   },
   {
+    "company_slug": "boeing",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 2,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
     "company_slug": "bosch",
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 181,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
+    "company_slug": "boston-scientific",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 1,
     "last_error": null,
     "last_success": "2026-12-15",
     "zero_since": null
@@ -243,10 +306,28 @@
     "zero_since": null
   },
   {
+    "company_slug": "cars24",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 0,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
     "company_slug": "caterpillar",
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 46,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
+    "company_slug": "cerebras",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 114,
     "last_error": null,
     "last_success": "2026-12-15",
     "zero_since": null
@@ -423,6 +504,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "epicor",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 3,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
     "company_slug": "equifax",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -441,10 +531,37 @@
     "zero_since": null
   },
   {
+    "company_slug": "exl",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 544,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
+    "company_slug": "extreme-networks",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 69,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
     "company_slug": "f5",
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 15,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
+    "company_slug": "fastly",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 53,
     "last_error": null,
     "last_success": "2026-12-15",
     "zero_since": null
@@ -468,10 +585,37 @@
     "zero_since": null
   },
   {
+    "company_slug": "fis",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 31,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
+    "company_slug": "fiserv",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 1,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
     "company_slug": "fivetran",
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 197,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
+    "company_slug": "freecharge",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 0,
     "last_error": null,
     "last_success": "2026-12-15",
     "zero_since": null
@@ -499,6 +643,15 @@
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 212,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
+    "company_slug": "genpact",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 500,
     "last_error": null,
     "last_success": "2026-12-15",
     "zero_since": null
@@ -604,10 +757,10 @@
   },
   {
     "company_slug": "hpe",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 150,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2026-12-15",
     "zero_since": null
   },
@@ -687,7 +840,7 @@
     "company_slug": "jump-trading",
     "consecutive_failures": 0,
     "failure_alerted": false,
-    "last_count": 77,
+    "last_count": 60,
     "last_error": null,
     "last_success": "2026-12-15",
     "zero_since": null
@@ -711,10 +864,28 @@
     "zero_since": null
   },
   {
+    "company_slug": "lam-research",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 2,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
     "company_slug": "launchdarkly",
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 31,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
+    "company_slug": "lowes",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 0,
     "last_error": null,
     "last_success": "2026-12-15",
     "zero_since": null
@@ -819,6 +990,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "nasdaq",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 133,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
     "company_slug": "navan",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -828,10 +1008,37 @@
     "zero_since": null
   },
   {
+    "company_slug": "ncr-voyix",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 16,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
+    "company_slug": "netskope",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 137,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
     "company_slug": "new-relic",
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 39,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
+    "company_slug": "newton-school",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 0,
     "last_error": null,
     "last_success": "2026-12-15",
     "zero_since": null
@@ -1062,6 +1269,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "rtx",
+    "consecutive_failures": 1,
+    "failure_alerted": false,
+    "last_count": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_success": null,
+    "zero_since": null
+  },
+  {
     "company_slug": "rubrik",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -1093,6 +1309,15 @@
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 330,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
+    "company_slug": "samsung",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 3,
     "last_error": null,
     "last_success": "2026-12-15",
     "zero_since": null
@@ -1260,10 +1485,28 @@
     "zero_since": null
   },
   {
+    "company_slug": "tenstorrent",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 138,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
     "company_slug": "texas-instruments",
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 51,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
+    "company_slug": "thermo-fisher",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 0,
     "last_error": null,
     "last_success": "2026-12-15",
     "zero_since": null
@@ -1341,6 +1584,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "unacademy",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 0,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
     "company_slug": "unisys",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -1359,6 +1611,24 @@
     "zero_since": null
   },
   {
+    "company_slug": "valeo",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 197,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
+    "company_slug": "veeva",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 874,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
     "company_slug": "vercel",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -1369,10 +1639,10 @@
   },
   {
     "company_slug": "visa",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 30,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2026-12-15",
     "zero_since": null
   },
@@ -1390,6 +1660,24 @@
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 62,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
+    "company_slug": "western-digital",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 1,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
+    "company_slug": "wise",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 14,
     "last_error": null,
     "last_success": "2026-12-15",
     "zero_since": null
@@ -1422,10 +1710,28 @@
     "zero_since": null
   },
   {
+    "company_slug": "zapier",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 5,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
     "company_slug": "zebra-technologies",
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 14,
+    "last_error": null,
+    "last_success": "2026-12-15",
+    "zero_since": null
+  },
+  {
+    "company_slug": "zenoti",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 51,
     "last_error": null,
     "last_success": "2026-12-15",
     "zero_since": null

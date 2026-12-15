@@ -2233,6 +2233,28 @@
     "url": "https://careers.adobe.com/us/en/job/R173956"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Fiserv",
+    "company_slug": "fiserv",
+    "date_posted": "2026-12-14",
+    "enrichment": null,
+    "external_id": "R-10406926",
+    "first_seen": "2026-12-15T15:01:16.714533Z",
+    "id": "phenom:fiserv:R-10406926",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "Pune, Mahārāshtra, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "Technology Analyst Trainee (Apprentice)",
+    "url": "https://careers.fiserv.com/us/en/job/R-10406926"
+  },
+  {
     "category": "other",
     "closed_at": "2026-12-14T11:50:44.077452Z",
     "company": "Ixigo",
@@ -6722,6 +6744,186 @@
     "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/Intern_R5061434-2"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Genpact",
+    "company_slug": "genpact",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-15T15:07:27.896797Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "JR10035701",
+    "first_seen": "2026-12-15T15:01:16.714533Z",
+    "id": "workday:genpact:JR10035701",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "1401-G-India: Stellar, STPI, Noida"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Interns",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Interns_JR10035701"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Genpact",
+    "company_slug": "genpact",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-15T15:07:27.896797Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "JR10039723",
+    "first_seen": "2026-12-15T15:01:16.714533Z",
+    "id": "workday:genpact:JR10039723",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "1401-G-India: JLN Marg, STPI, Jaipur"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Interns",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Interns_JR10039723"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Genpact",
+    "company_slug": "genpact",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-15T15:07:27.896797Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "JR10039804",
+    "first_seen": "2026-12-15T15:01:16.714533Z",
+    "id": "workday:genpact:JR10039804",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "1401-G-India: Imagine Tech Park, Plot no 6,Kolkata"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Interns",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Imagine-Tech-Park-Plot-no-6Kolkata/Interns_JR10039804"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Genpact",
+    "company_slug": "genpact",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-15T15:07:27.896797Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "JR10039807",
+    "first_seen": "2026-12-15T15:01:16.714533Z",
+    "id": "workday:genpact:JR10039807",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "1401-G-India: Imagine Tech Park, Plot no 6,Kolkata"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Interns",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Imagine-Tech-Park-Plot-no-6Kolkata/Interns_JR10039807"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Genpact",
+    "company_slug": "genpact",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-15T15:07:27.896797Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "JR10040079",
+    "first_seen": "2026-12-15T15:01:16.714533Z",
+    "id": "workday:genpact:JR10040079",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Interns",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Interns_JR10040079"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Genpact",
+    "company_slug": "genpact",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-15T15:07:27.896797Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "JR10040440",
+    "first_seen": "2026-12-15T15:01:16.714533Z",
+    "id": "workday:genpact:JR10040440",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "1401-G-India: JLN Marg, STPI, Jaipur"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Interns",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Interns_JR10040440"
+  },
+  {
     "category": "swe",
     "closed_at": null,
     "company": "Guidewire",
@@ -11121,6 +11323,118 @@
     "status": "closed",
     "title": "AI Automation Intern",
     "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/India---Chennai/AI-Automation-Intern_R58553"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Valeo",
+    "company_slug": "valeo",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-15T15:07:27.896797Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "REQ2024048083",
+    "first_seen": "2026-12-15T15:01:16.714533Z",
+    "id": "workday:valeo:REQ2024048083",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "Chennai"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern - System Contributor",
+    "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---System-Contributor_REQ2024048083"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Valeo",
+    "company_slug": "valeo",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-15T15:07:27.896797Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "REQ2025057657",
+    "first_seen": "2026-12-15T15:01:16.714533Z",
+    "id": "workday:valeo:REQ2025057657",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "Ahmedabad"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern - HSE",
+    "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Ahmedabad/Intern---HSE_REQ2025057657"
+  },
+  {
+    "category": "data_ml",
+    "closed_at": null,
+    "company": "Valeo",
+    "company_slug": "valeo",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "REQ2025061319",
+    "first_seen": "2026-12-15T15:01:16.714533Z",
+    "id": "workday:valeo:REQ2025061319",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "Chennai"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern - AI",
+    "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---AI_REQ2025061319"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Valeo",
+    "company_slug": "valeo",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-15T15:07:27.896797Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "REQ2026082042",
+    "first_seen": "2026-12-15T15:01:16.714533Z",
+    "id": "workday:valeo:REQ2026082042",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "Chennai"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern",
+    "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern_REQ2026082042"
   },
   {
     "category": "swe",
