@@ -2,16 +2,19 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 162 OK · 0 failing · 12 not tracked · Last updated: 2026-12-15 (IST)
+**162 companies tracked** · 158 OK · 2 failing · 2 blocked by site protection · 12 not tracked · Last updated: 2026-12-15 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
+| Microsoft | eightfold | ⚠️ failing for 1 run: FetchError: HTTP 429 from microsoft.eightfold.ai | 2026-12-15 | 3 |
+| Wells Fargo | workday | ⚠️ failing for 1 run: FetchError: invalid JSON from wf.wd1.myworkdayjobs.com | 2026-12-15 | 1 |
+| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
+| Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-15 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-15 | 1 |
 | AMD | custom | ✅ OK | 2026-12-15 | 0 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-15 | 5 |
-| Analog Devices | workday | ✅ OK | 2026-12-15 | 0 |
 | Apple | custom | ✅ OK | 2026-12-15 | 0 |
 | Applied Materials | workday | ✅ OK | 2026-12-15 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-15 | 0 |
@@ -29,9 +32,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Intel | workday | ✅ OK | 2026-12-15 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-15 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-15 | 5 |
-| Mastercard | workday | ✅ OK | 2026-12-15 | 0 |
 | Micron | workday | ✅ OK | 2026-12-15 | 1 |
-| Microsoft | eightfold | ✅ OK | 2026-12-15 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-15 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-15 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-15 | 0 |
@@ -49,7 +50,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Twilio | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-15 | 0 |
 | Visa | workday | ✅ OK | 2026-12-15 | 0 |
-| Wells Fargo | workday | ✅ OK | 2026-12-15 | 1 |
 | Abbott | workday | ✅ OK | 2026-12-15 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-15 | 0 |
