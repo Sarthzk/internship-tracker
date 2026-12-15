@@ -1,14 +1,47 @@
 from datetime import date
 
+import httpx
 import pytest
 import respx
+from curl_cffi.requests.errors import CurlError
 
 from tracker.fetchers import FetchError, eightfold, get_fetcher
-from tracker.http import make_client
+from tracker.http import USER_AGENT, make_client
 from tracker.models import Company
 
 HOST, DOMAIN = "careers.acme.com", "acme.com"
 SEARCH = f"https://{HOST}/api/pcsx/search"
+
+
+@pytest.fixture(autouse=True)
+def curl_session(monkeypatch):
+    sessions = []
+
+    class HttpxSession:
+        def __init__(self, *, impersonate, timeout, trust_env, headers):
+            assert impersonate == "chrome"
+            assert timeout == eightfold.TIMEOUT_SECONDS
+            assert trust_env is True
+            assert headers == {"User-Agent": USER_AGENT}
+            self.client = httpx.AsyncClient(timeout=timeout, trust_env=trust_env, headers=headers)
+            self.request_count = 0
+            sessions.append(self)
+
+        async def __aenter__(self):
+            await self.client.__aenter__()
+            return self
+
+        async def __aexit__(self, *exc_info):
+            await self.client.__aexit__(*exc_info)
+
+        async def get(self, url, **kwargs):
+            self.request_count += 1
+            return await self.client.get(url, **kwargs)
+
+    monkeypatch.setattr(eightfold, "AsyncSession", HttpxSession)
+    monkeypatch.setattr(eightfold, "REQUEST_DELAY_SECONDS", 0)
+    monkeypatch.setattr(eightfold, "BACKOFF_SECONDS", 0)
+    return sessions
 
 
 def position(n: int, **overrides) -> dict:
@@ -118,9 +151,52 @@ async def test_plain_text_rate_limit_message_raises():
 
 async def test_http_error_raises():
     with respx.mock:
-        respx.get(SEARCH).respond(403)
+        route = respx.get(SEARCH).respond(403)
         with pytest.raises(FetchError, match="403"):
             await run_fetch()
+    assert route.call_count == 1
+
+
+async def test_retries_server_errors():
+    with respx.mock:
+        route = respx.get(SEARCH).mock(
+            side_effect=[
+                respx.MockResponse(503),
+                respx.MockResponse(200, json=body([position(1)])),
+            ]
+        )
+        postings = await run_fetch()
+    assert len(postings) == 1
+    assert route.call_count == 2
+
+
+async def test_retries_network_errors(curl_session, monkeypatch):
+    session_class = eightfold.AsyncSession
+
+    class FailingOnceSession(session_class):
+        async def get(self, url, **kwargs):
+            if self.request_count == 0:
+                self.request_count += 1
+                raise CurlError("network error", code=7)
+            return await super().get(url, **kwargs)
+
+    monkeypatch.setattr(eightfold, "AsyncSession", FailingOnceSession)
+    with respx.mock:
+        route = respx.get(SEARCH).respond(200, json=body([position(1)]))
+        postings = await run_fetch()
+    assert len(postings) == 1
+    assert route.call_count == 1
+    assert len(curl_session) == 1 and curl_session[0].request_count == 2
+
+
+async def test_cloudflare_challenge_is_not_retried():
+    with respx.mock:
+        route = respx.get(SEARCH).respond(
+            429, headers={"cf-mitigated": "challenge"}, text="<html>Just a moment</html>"
+        )
+        with pytest.raises(FetchError, match="Cloudflare challenge"):
+            await run_fetch()
+    assert route.call_count == 1
 
 
 async def test_posting_links_use_public_host_while_search_uses_the_search_host():
