@@ -27,12 +27,13 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**60 open internships** across 26 companies · Last updated: 2026-12-15 (IST)
+**61 open internships** across 27 companies · Last updated: 2026-12-15 (IST)
 
-### Software Engineering (20)
+### Software Engineering (21)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
+| Philips<br><sub>Industrial</sub> | Software Intern | Bangalore | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Software-Intern_596849) | 0d |
 | Amazon<br><sub>Big Tech</sub> | Data Center Security Intern, Data Center Security | Mumbai, Maharashtra, India | — | — | — | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) | 1d |
 | Google<br><sub>Big Tech</sub> | Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English) | Bengaluru, Karnataka, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/139460656104383174) | 5d |
 | Quadeye<br><sub>Quant</sub> | 2027 Intern - Software Developer (Product) | Gurgaon | 2027 | — | — | [Apply](https://quadeye.zohorecruit.in/jobs/Careers/10) | 5d |

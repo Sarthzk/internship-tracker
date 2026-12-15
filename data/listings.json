@@ -8376,6 +8376,28 @@
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Software-Intern_596754"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Philips",
+    "company_slug": "philips",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "596849",
+    "first_seen": "2026-12-15T05:20:40.512860Z",
+    "id": "workday:philips:596849",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "Bangalore"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Software Intern",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Software-Intern_596849"
+  },
+  {
     "category": "other",
     "closed_at": "2026-12-12T00:40:40.693370Z",
     "company": "Philips",
