@@ -27,9 +27,9 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**83 open internships** across 33 companies · Last updated: 2026-12-15 (IST)
+**82 open internships** across 33 companies · Last updated: 2026-12-15 (IST)
 
-### Software Engineering (26)
+### Software Engineering (25)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
@@ -38,7 +38,6 @@ Term, Batch and Duration show "—" unless the posting states them.
 | Motorola Solutions<br><sub>Big Tech</sub> | Internship Trainee - Data Infrastructure | Bangalore offsite, India | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-Trainee---Data-Infrastructure_R69295) | 0d |
 | Motorola Solutions<br><sub>Big Tech</sub> | Sales Cloud Intern | Bangalore offsite, India | 6 months | 2026 | 6 mo | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Sales-Cloud-Intern_R69626) | 0d |
 | Amazon<br><sub>Big Tech</sub> | Data Center Security Intern, Data Center Security | Mumbai, Maharashtra, India | — | — | — | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) | 1d |
-| Fiserv<br><sub>Fintech</sub> | Technology Analyst Trainee (Apprentice) | Pune, Mahārāshtra, India | — | — | — | [Apply](https://careers.fiserv.com/us/en/job/R-10406926) | 1d |
 | HP<br><sub>Big Tech</sub> | College Intern - Technical | Bengaluru, Karnataka, India; Chennai, Tamil Nadu, India; Pune, Maharashtra, India +1 more | Summer | — | — | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1) | 1d |
 | Google<br><sub>Big Tech</sub> | Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English) | Bengaluru, Karnataka, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/139460656104383174) | 5d |
 | Quadeye<br><sub>Quant</sub> | 2027 Intern - Software Developer (Product) | Gurgaon | 2027 | — | — | [Apply](https://quadeye.zohorecruit.in/jobs/Careers/10) | 5d |
