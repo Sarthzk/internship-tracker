@@ -6,7 +6,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
+| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-15 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-15 | 0 |
@@ -14,6 +14,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | American Express | oracle_hcm | ✅ OK | 2026-12-15 | 5 |
 | Analog Devices | workday | ✅ OK | 2026-12-15 | 0 |
 | Apple | custom | ✅ OK | 2026-12-15 | 0 |
+| Applied Materials | workday | ✅ OK | 2026-12-15 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-15 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-15 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-15 | 0 |
@@ -31,13 +32,13 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Marvell | workday | ✅ OK | 2026-12-15 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-15 | 0 |
 | Micron | workday | ✅ OK | 2026-12-15 | 1 |
-| Microsoft | eightfold | ✅ OK | 2026-12-14 | 3 |
+| Microsoft | eightfold | ✅ OK | 2026-12-15 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-15 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-15 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-15 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-15 | 0 |
 | Quadeye | custom | ✅ OK | 2026-12-15 | 2 |
-| Qualcomm | eightfold | ✅ OK | 2026-12-14 | 2 |
+| Qualcomm | eightfold | ✅ OK | 2026-12-15 | 2 |
 | Rippling | custom | ✅ OK | 2026-12-15 | 0 |
 | Rubrik | greenhouse | ✅ OK | 2026-12-15 | 2 |
 | Salesforce | workday | ✅ OK | 2026-12-15 | 0 |
@@ -60,7 +61,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Anyscale | ashby | ✅ OK | 2026-12-15 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-15 | 0 |
-| Baxter | workday | ✅ OK | 2026-12-15 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-15 | 0 |
 | Broadcom | workday | ✅ OK | 2026-12-15 | 0 |
 | BrowserStack | workday | ✅ OK | 2026-12-15 | 0 |
