@@ -95,7 +95,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Fastly | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Fidelity Investments | workday | ✅ OK | 2026-12-15 | 0 |
 | Figma | greenhouse | ✅ OK | 2026-12-15 | 0 |
-| Fiserv | phenom | 🔍 verifying a drop in postings | 2026-12-15 | 1 |
+| Fiserv | phenom | ✅ OK | 2026-12-15 | 1 |
 | Fivetran | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Freecharge | smartrecruiters | ✅ OK | 2026-12-15 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-15 | 0 |
