@@ -2084,7 +2084,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "oracle_hcm",
     "status": "open",
@@ -5203,7 +5203,7 @@
     "closed_at": null,
     "company": "Cisco",
     "company_slug": "cisco",
-    "date_posted": "2026-12-10",
+    "date_posted": "2026-12-15",
     "enrichment": {
       "degree": null,
       "duration_months": null,
@@ -8049,6 +8049,36 @@
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Motorola Solutions",
+    "company_slug": "motorola-solutions",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-15T13:49:52.317411Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "R69295",
+    "first_seen": "2026-12-15T13:45:41.892055Z",
+    "id": "workday:motorola-solutions:R69295",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "Bangalore offsite, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Internship Trainee - Data Infrastructure",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-Trainee---Data-Infrastructure_R69295"
+  },
+  {
     "category": "other",
     "closed_at": null,
     "company": "Motorola Solutions",
@@ -8077,6 +8107,38 @@
     "status": "open",
     "title": "Business Analyst - Intern",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Business-Analyst---Intern_R69551"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Motorola Solutions",
+    "company_slug": "motorola-solutions",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": 6,
+      "eligible_batches": [
+        2026
+      ],
+      "enriched_at": "2026-12-15T13:49:52.317411Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "six_month"
+    },
+    "external_id": "R69626",
+    "first_seen": "2026-12-15T13:45:41.892055Z",
+    "id": "workday:motorola-solutions:R69626",
+    "is_remote": false,
+    "last_seen": "2026-12-15",
+    "locations": [
+      "Bangalore offsite, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Sales Cloud Intern",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Sales-Cloud-Intern_R69626"
   },
   {
     "category": "data_ml",
