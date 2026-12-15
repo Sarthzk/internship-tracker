@@ -2,17 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**191 companies tracked** · 184 OK · 0 failing · 7 blocked by site protection · 24 not tracked · Last updated: 2026-12-15 (IST)
+**191 companies tracked** · 189 OK · 0 failing · 2 blocked by site protection · 24 not tracked · Last updated: 2026-12-15 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
-| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
-| Palo Alto Networks | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
-| Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
+| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 6 |
 | RTX | phenom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
-| Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
-| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-15 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-15 | 1 |
@@ -55,6 +50,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-15 | 0 |
+| Visa | workday | ✅ OK | 2026-12-15 | 0 |
+| Wells Fargo | workday | ✅ OK | 2026-12-15 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-15 | 0 |
 | Abbott | workday | ✅ OK | 2026-12-15 | 0 |
 | Adyen | greenhouse | ✅ OK | 2026-12-15 | 0 |
@@ -112,7 +109,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Groww | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Guidewire | workday | ✅ OK | 2026-12-15 | 1 |
 | Hevo Data | lever | ✅ OK | 2026-12-15 | 1 |
-| Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-15 | 6 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-15 | 5 |
 | HP | workday | ✅ OK | 2026-12-15 | 1 |
@@ -148,6 +144,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Okta | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | onsemi | oracle_hcm | ✅ OK | 2026-12-15 | 0 |
 | OpenAI | ashby | ✅ OK | 2026-12-15 | 0 |
+| Palo Alto Networks | workday | ✅ OK | 2026-12-15 | 0 |
 | Paytm | lever | ✅ OK | 2026-12-15 | 1 |
 | Philips | workday | ✅ OK | 2026-12-15 | 0 |
 | PhonePe | smartrecruiters | ✅ OK | 2026-12-15 | 0 |
@@ -157,6 +154,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Pure Storage | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Roblox | greenhouse | ✅ OK | 2026-12-15 | 0 |
+| Rockwell Automation | workday | ✅ OK | 2026-12-15 | 0 |
 | S&P Global | workday | ✅ OK | 2026-12-15 | 0 |
 | Sabre | workday | ✅ OK | 2026-12-15 | 0 |
 | Samsara | greenhouse | ✅ OK | 2026-12-15 | 0 |
@@ -165,6 +163,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Shell | workday | ✅ OK | 2026-12-15 | 0 |
 | Sigmoid | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | SigNoz | ashby | ✅ OK | 2026-12-15 | 0 |
+| Sprinklr | workday | ✅ OK | 2026-12-15 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | State Street | workday | ✅ OK | 2026-12-15 | 2 |
 | Stryker | workday | ✅ OK | 2026-12-15 | 1 |
@@ -178,6 +177,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thomson Reuters | workday | ✅ OK | 2026-12-15 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | TransUnion | workday | ✅ OK | 2026-12-15 | 0 |
+| Trimble | workday | ✅ OK | 2026-12-15 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-15 | 0 |
 | Unisys | workday | ✅ OK | 2026-12-15 | 0 |
