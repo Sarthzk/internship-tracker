@@ -2,10 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**196 companies tracked** · 195 OK · 0 failing · 1 blocked by site protection · 14 not tracked · Last updated: 2026-12-15 (IST)
+**196 companies tracked** · 194 OK · 0 failing · 2 blocked by site protection · 14 not tracked · Last updated: 2026-12-15 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
+| Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
 | RTX | phenom | 🛡️ blocked by the site's bot protection, will retry | — | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-15 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-15 | 0 |
@@ -30,7 +31,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Intel | workday | ✅ OK | 2026-12-15 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-15 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-15 | 5 |
-| Mastercard | workday | ✅ OK | 2026-12-15 | 0 |
 | Micron | workday | ✅ OK | 2026-12-15 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-15 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-15 | 0 |
@@ -100,7 +100,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Fidelity Investments | workday | ✅ OK | 2026-12-15 | 0 |
 | Figma | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | FIS | workday | ✅ OK | 2026-12-15 | 0 |
-| Fiserv | phenom | ✅ OK | 2026-12-15 | 1 |
+| Fiserv | phenom | ✅ OK | 2026-12-15 | 2 |
 | Fivetran | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Freecharge | smartrecruiters | ✅ OK | 2026-12-15 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-15 | 0 |
