@@ -2247,7 +2247,7 @@
     "locations": [
       "Pune, Mahārāshtra, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "phenom",
     "status": "open",
@@ -11412,7 +11412,15 @@
     "company": "Valeo",
     "company_slug": "valeo",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-15T15:37:10.622943Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "REQ2025061319",
     "first_seen": "2026-12-15T15:01:16.714533Z",
     "id": "workday:valeo:REQ2025061319",
