@@ -6564,10 +6564,10 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-12-09T13:01:19.009865Z",
+    "closed_at": null,
     "company": "HP",
     "company_slug": "hp",
-    "date_posted": "2026-12-03",
+    "date_posted": "2026-12-14",
     "enrichment": {
       "degree": null,
       "duration_months": null,
@@ -6581,17 +6581,17 @@
     "first_seen": "2026-11-12T06:01:08.649406Z",
     "id": "workday:hp:3169164-1",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-15",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Chennai, Tamil Nadu, India",
       "Pune, Maharashtra, India",
       "Gurugram, Haryana, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "College Intern - Technical",
     "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1"
   },
