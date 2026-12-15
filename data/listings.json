@@ -2213,7 +2213,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-15T20:15:49.870553Z",
     "company": "Honeywell",
     "company_slug": "honeywell",
     "date_posted": "2026-12-15",
@@ -2234,10 +2234,10 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Intern Bachelors Cyber Sec",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163962"
   },
@@ -6886,7 +6886,7 @@
     "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Hyderabad/Grid-Automation-Intern_R5058927-1"
   },
   {
-    "category": "other",
+    "category": "swe",
     "closed_at": null,
     "company": "GE Vernova",
     "company_slug": "ge-vernova",
@@ -6908,11 +6908,11 @@
     "locations": [
       "Chennai"
     ],
-    "missed_runs": 1,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
     "status": "open",
-    "title": "Intern",
+    "title": "Software Intern",
     "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/Intern_R5061434-2"
   },
   {
