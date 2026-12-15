@@ -6,7 +6,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
+| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 1 |
 | Adobe | phenom | ✅ OK | 2026-12-15 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-15 | 0 |
@@ -50,7 +50,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Twilio | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-15 | 0 |
 | Visa | workday | ✅ OK | 2026-12-15 | 0 |
-| Wells Fargo | workday | ✅ OK | 2026-12-15 | 1 |
 | Abbott | workday | ✅ OK | 2026-12-15 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-15 | 0 |
@@ -61,6 +60,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Anyscale | ashby | ✅ OK | 2026-12-15 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-15 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-15 | 0 |
+| Baxter | workday | ✅ OK | 2026-12-15 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-15 | 0 |
 | Broadcom | workday | ✅ OK | 2026-12-15 | 0 |
 | BrowserStack | workday | ✅ OK | 2026-12-15 | 0 |
