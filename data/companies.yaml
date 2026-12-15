@@ -1713,3 +1713,129 @@ companies:
     careers_url: https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2
     enabled: true
     notes: 'Added 2026-12-15 (scale to 200); found by fingerprint + live API probe, India jobs present.'
+  - name: Unacademy
+    slug: unacademy
+    tier: 2
+    tag: Startup
+    ats: smartrecruiters
+    ats_config: {company_id: unacademy}
+    careers_url: https://jobs.smartrecruiters.com/unacademy
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); platform found by fingerprint, live fetch checked before enabling.'
+  - name: Newton School
+    slug: newton-school
+    tier: 2
+    tag: Startup
+    ats: smartrecruiters
+    ats_config: {company_id: newtonschool}
+    careers_url: https://jobs.smartrecruiters.com/newtonschool
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); platform found by fingerprint, live fetch checked before enabling.'
+  - name: Cars24
+    slug: cars24
+    tier: 2
+    tag: Consumer
+    ats: smartrecruiters
+    ats_config: {company_id: cars24}
+    careers_url: https://jobs.smartrecruiters.com/cars24
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); platform found by fingerprint, live fetch checked before enabling.'
+  - name: Freecharge
+    slug: freecharge
+    tier: 2
+    tag: Fintech
+    ats: smartrecruiters
+    ats_config: {company_id: freecharge}
+    careers_url: https://jobs.smartrecruiters.com/freecharge
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); platform found by fingerprint, live fetch checked before enabling.'
+  - name: Fastly
+    slug: fastly
+    tier: 2
+    tag: SaaS
+    ats: greenhouse
+    ats_config: {board_token: fastly}
+    careers_url: https://job-boards.greenhouse.io/fastly
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); platform found by fingerprint, live fetch checked before enabling.'
+  - name: Adyen
+    slug: adyen
+    tier: 2
+    tag: Fintech
+    ats: greenhouse
+    ats_config: {board_token: adyen}
+    careers_url: https://job-boards.greenhouse.io/adyen
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); platform found by fingerprint, live fetch checked before enabling.'
+  - name: Binance
+    slug: binance
+    tier: 2
+    tag: Fintech
+    ats: greenhouse
+    ats_config: {board_token: binance}
+    careers_url: https://job-boards.greenhouse.io/binance
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); platform found by fingerprint, live fetch checked before enabling.'
+  - name: Zapier
+    slug: zapier
+    tier: 2
+    tag: SaaS
+    ats: ashby
+    ats_config: {site: zapier}
+    careers_url: https://jobs.ashbyhq.com/zapier
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); platform found by fingerprint, live fetch checked before enabling.'
+  - name: Honeywell
+    slug: honeywell
+    tier: 2
+    tag: Industrial
+    ats: phenom
+    ats_config: {host: careers.honeywell.com}
+    careers_url: https://careers.honeywell.com/en/sites/Honeywell
+    enabled: false
+    notes: 'Added 2026-12-15 (scale to 200); platform found by fingerprint, left disabled: the site returned invalid JSON to the Phenom widgets call on 2026-12-15 (may use another platform).'
+  - name: ABB
+    slug: abb
+    tier: 2
+    tag: Industrial
+    ats: phenom
+    ats_config: {host: careers.abb, locale: global/en}
+    careers_url: https://careers.abb/global/en
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); platform found by fingerprint, live fetch checked before enabling.'
+  - name: Fiserv
+    slug: fiserv
+    tier: 2
+    tag: Fintech
+    ats: phenom
+    ats_config: {host: careers.fiserv.com}
+    careers_url: https://careers.fiserv.com
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); platform found by fingerprint, live fetch checked before enabling.'
+  - name: Lowe's
+    slug: lowes
+    tier: 2
+    tag: Consumer
+    ats: phenom
+    ats_config: {host: talent.lowes.com}
+    careers_url: https://talent.lowes.com
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); platform found by fingerprint, live fetch checked before enabling.'
+  - name: Thermo Fisher Scientific
+    slug: thermo-fisher
+    tier: 2
+    tag: Industrial
+    ats: phenom
+    ats_config: {host: jobs.thermofisher.com}
+    careers_url: https://jobs.thermofisher.com
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); platform found by fingerprint, live fetch checked before enabling.'
+  - name: RTX
+    slug: rtx
+    tier: 2
+    tag: Industrial
+    ats: phenom
+    ats_config: {host: careers.rtx.com, locale: global/en}
+    careers_url: https://careers.rtx.com
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); platform found by fingerprint, live fetch checked before enabling.'
