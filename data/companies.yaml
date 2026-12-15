@@ -1936,8 +1936,8 @@ companies:
     ats: workday
     ats_config: {host: broadridge.wd5.myworkdayjobs.com, tenant: broadridge, site: Careers}
     careers_url: https://broadridge.wd5.myworkdayjobs.com/Careers
-    enabled: false
-    notes: 'Added 2026-12-15 (scale to 200); Workday board, cloud-check pending.'
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); Workday board, cloud-checked OK 2026-12-15.'
   - name: Medtronic
     slug: medtronic
     tier: 2
@@ -1945,8 +1945,8 @@ companies:
     ats: workday
     ats_config: {host: medtronic.wd1.myworkdayjobs.com, tenant: medtronic, site: MedtronicCareers}
     careers_url: https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers
-    enabled: false
-    notes: 'Added 2026-12-15 (scale to 200); Workday board, cloud-check pending.'
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); Workday board, cloud-checked OK 2026-12-15.'
   - name: Informatica
     slug: informatica
     tier: 2
@@ -1955,7 +1955,7 @@ companies:
     ats_config: {host: informatica.wd1.myworkdayjobs.com, tenant: informatica, site: Informatica}
     careers_url: https://informatica.wd1.myworkdayjobs.com/Informatica
     enabled: false
-    notes: 'Added 2026-12-15 (scale to 200); Workday board, cloud-check pending.'
+    notes: 'Added 2026-12-15 (scale to 200); Workday board, left disabled: cloud check failed (HTTP 401 from the Workday site; site name may be wrong).'
   - name: Pegasystems
     slug: pegasystems
     tier: 2
@@ -1964,4 +1964,4 @@ companies:
     ats_config: {host: pega.wd5.myworkdayjobs.com, tenant: pega, site: pega_external}
     careers_url: https://pega.wd5.myworkdayjobs.com/pega_external
     enabled: false
-    notes: 'Added 2026-12-15 (scale to 200); Workday board, cloud-check pending.'
+    notes: 'Added 2026-12-15 (scale to 200); Workday board, left disabled: cloud check failed (HTTP 422 from the Workday site; site name may be wrong).'
