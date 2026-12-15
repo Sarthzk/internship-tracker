@@ -136,6 +136,7 @@ def test_cli_dry_run_prints_summary(tmp_path, capsys):
     )
     with respx.mock:
         respx.get(GH).respond(200, json=gh_jobs(("Software Engineer Intern", "Pune")))
+        respx.get("https://api.ipify.org").respond(200, text="203.0.113.7")
         code = main(["run", "--dry-run", "--data-dir", str(tmp_path)])
     out = capsys.readouterr().out
     assert code == 0 and "companies OK: 1" in out and "NEW Acme" in out
