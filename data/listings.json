@@ -2416,6 +2416,28 @@
   },
   {
     "category": "swe",
+    "closed_at": null,
+    "company": "Fiserv",
+    "company_slug": "fiserv",
+    "date_posted": "2026-12-16",
+    "enrichment": null,
+    "external_id": "R-10406911",
+    "first_seen": "2026-12-16T09:15:44.539725Z",
+    "id": "phenom:fiserv:R-10406911",
+    "is_remote": false,
+    "last_seen": "2026-12-16",
+    "locations": [
+      "Pune, Mahārāshtra, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "Technology Analyst Trainee (Apprentice)",
+    "url": "https://careers.fiserv.com/us/en/job/R-10406911"
+  },
+  {
+    "category": "swe",
     "closed_at": "2026-12-15T15:45:43.205598Z",
     "company": "Fiserv",
     "company_slug": "fiserv",
@@ -8629,7 +8651,7 @@
     "locations": [
       "Bangalore, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9328,7 +9350,7 @@
     "locations": [
       "India - Bangalore"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
