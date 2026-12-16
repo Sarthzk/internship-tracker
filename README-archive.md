@@ -2,7 +2,7 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**332 closed** · Last updated: 2026-12-16 (IST)
+**331 closed** · Last updated: 2026-12-16 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
@@ -11,7 +11,6 @@ Listings that are no longer on the company's career page. [Back to the open inte
 | Fiserv<br><sub>Fintech</sub> | Technology Analyst Trainee (Apprentice) | Pune, Mahārāshtra, India | — | — | — | [Apply](https://careers.fiserv.com/us/en/job/R-10406930) | 2026-12-15 | 2026-12-16 |
 | Honeywell<br><sub>Industrial</sub> | Intern Bachelors Cyber Sec | Bengaluru, Karnataka, India | — | — | — | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163962) | 2026-12-15 | 2026-12-16 |
 | GE Vernova<br><sub>Industrial</sub> | Research Intern<br><sub>🎓 Master's or Ph.D.</sub> | Bengaluru | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Intern_R5057853-1) | 2026-12-15 | 2026-12-16 |
-| Cigna<br><sub>Consumer</sub> | HIH - Co-Op/Intern (Non-US Only) | Hyderabad, India | — | 2027 | — | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015245) | 2026-12-15 | 2026-12-16 |
 | Cigna<br><sub>Consumer</sub> | HIH - Co-Op/Intern (Non-US Only) | Hyderabad, India | — | 2027 | — | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015246) | 2026-12-15 | 2026-12-16 |
 | Fiserv<br><sub>Fintech</sub> | Technology Analyst Trainee (Apprentice) | Pune, Mahārāshtra, India | — | — | — | [Apply](https://careers.fiserv.com/us/en/job/R-10406926) | 2026-12-14 | 2026-12-15 |
 | American Express<br><sub>Fintech</sub> | Apprentice<br><sub>🎓 Bachelor’s degree</sub> | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017698) | 2026-12-09 | 2026-12-15 |
