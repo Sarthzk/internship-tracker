@@ -2,11 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**191 companies tracked** · 190 OK · 0 failing · 1 blocked by site protection · 24 not tracked · Last updated: 2026-12-16 (IST)
+**191 companies tracked** · 189 OK · 0 failing · 2 blocked by site protection · 24 not tracked · Last updated: 2026-12-16 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 1 |
+| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 1 |
+| Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-16 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-16 | 1 |
@@ -20,6 +21,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | BlackRock | workday | ✅ OK | 2026-12-16 | 0 |
 | Cadence | workday | ✅ OK | 2026-12-16 | 1 |
 | Capital One | workday | ✅ OK | 2026-12-16 | 0 |
+| Cisco | workday | ✅ OK | 2026-12-16 | 1 |
 | Cohesity | workday | ✅ OK | 2026-12-16 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-16 | 0 |
@@ -33,7 +35,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Micron | workday | ✅ OK | 2026-12-16 | 3 |
 | Microsoft | eightfold | ✅ OK | 2026-12-16 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-16 | 0 |
-| Nvidia | workday | ✅ OK | 2026-12-16 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-16 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-16 | 1 |
 | Quadeye | custom | ✅ OK | 2026-12-16 | 2 |
@@ -56,7 +57,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Agoda | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Airbus | workday | ✅ OK | 2026-12-16 | 2 |
-| Ameriprise Financial | workday | ✅ OK | 2026-12-16 | 0 |
 | Amplitude | ashby | ✅ OK | 2026-12-16 | 0 |
 | Anthropic | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Anyscale | ashby | ✅ OK | 2026-12-16 | 0 |
