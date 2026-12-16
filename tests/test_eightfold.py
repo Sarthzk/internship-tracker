@@ -95,6 +95,7 @@ async def test_normalizes_and_asks_server_for_india_interns():
     assert p.title == "Software Engineer Intern 1"
     assert p.locations == ["Bangalore, India", "Hyderabad, Telangāna, India"]
     assert p.url == f"https://{HOST}/careers/job/1001"
+    assert p.department is None  # the sample position carries no department
     assert p.date_posted == date(2026, 9, 9) and not p.is_remote
 
 
@@ -219,3 +220,13 @@ async def test_posting_links_use_public_host_while_search_uses_the_search_host()
             [p] = await eightfold.fetch(company, client)
     assert route.called  # the search went to the plain Eightfold host
     assert p.url.startswith("https://careers.acme.com/")
+
+
+@pytest.mark.parametrize(
+    "value, expected", [("Finance", "Finance"), (None, None), ({"x": 1}, None)]
+)
+async def test_department_is_kept_only_when_it_is_text(value, expected):
+    with respx.mock:
+        respx.get(SEARCH).respond(200, json=body([position(1, department=value)]))
+        [p] = await run_fetch()
+    assert p.department == expected

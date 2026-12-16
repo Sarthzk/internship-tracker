@@ -146,3 +146,11 @@ def test_postings_labelled_non_technology_in_their_link_are_dropped():
     assert keep(posting("https://db.example/job/Mumbai/Apprentice---Non-Technology_R1")) is None
     assert keep(posting("https://db.example/job/Mumbai/Apprentice---Technology_R1")) is not None
     assert keep(posting("https://db.example/job/Pune/Nontechnical-Intern_R2")) is None
+
+
+def test_department_only_decides_when_the_title_says_nothing():
+    assert classify_category("Intern", "Software Engineering") is Category.swe
+    assert classify_category("Intern", "Data Science") is Category.data_ml
+    assert classify_category("Intern", "Sales") is Category.other
+    assert classify_category("Intern", None) is Category.other
+    assert classify_category("Data Science Intern", "Software Engineering") is Category.data_ml

@@ -35,6 +35,7 @@ def normalize(company: Company, payload: object) -> list[RawPosting]:
                 url=job["jobUrl"],
                 date_posted=parse_iso_date(job.get("publishedAt")),
                 description=job.get("descriptionPlain"),
+                department=job.get("department") or job.get("team"),
             )
         )
     return postings
