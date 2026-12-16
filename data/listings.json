@@ -2509,7 +2509,7 @@
     "locations": [
       "New Delhi"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8398,7 +8398,15 @@
     "company": "Micron",
     "company_slug": "micron",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-16T05:20:20.369658Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "JR112321",
     "first_seen": "2026-12-16T04:45:40.752331Z",
     "id": "workday:micron:JR112321",
@@ -8413,6 +8421,28 @@
     "status": "open",
     "title": "Intern , DRAM PE",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---DRAM-PE_JR112321"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Micron",
+    "company_slug": "micron",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "JR113021",
+    "first_seen": "2026-12-16T05:15:42.237271Z",
+    "id": "workday:micron:JR113021",
+    "is_remote": false,
+    "last_seen": "2026-12-16",
+    "locations": [
+      "Sanand - 303A - AT/SSD/MOD, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern - AT Supply Management, Capital",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---AT-Supply-Management--Capital_JR113021"
   },
   {
     "category": "data_ml",
