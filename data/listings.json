@@ -8417,10 +8417,10 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-14T14:50:47.043630Z",
+    "closed_at": null,
     "company": "Micron",
     "company_slug": "micron",
-    "date_posted": "2026-12-14",
+    "date_posted": "2026-12-16",
     "enrichment": {
       "degree": null,
       "duration_months": null,
@@ -8434,15 +8434,15 @@
     "first_seen": "2026-11-11T07:20:44.575675Z",
     "id": "workday:micron:JR108596",
     "is_remote": false,
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "locations": [
       "Hyderabad - Phoenix Aquila, India",
       "Bengaluru, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Intern",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Intern_JR108596"
   },
@@ -8630,7 +8630,7 @@
   },
   {
     "category": "data_ml",
-    "closed_at": null,
+    "closed_at": "2026-12-16T09:31:04.018269Z",
     "company": "Motorola Solutions",
     "company_slug": "motorola-solutions",
     "date_posted": null,
@@ -8651,10 +8651,10 @@
     "locations": [
       "Bangalore, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "AI Automation - Intern",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/AI-Automation---Intern_R71000"
   },
@@ -9350,7 +9350,7 @@
     "locations": [
       "India - Bangalore"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
