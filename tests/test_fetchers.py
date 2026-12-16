@@ -99,3 +99,27 @@ async def test_a_cloudflare_challenge_becomes_a_blocked_error():
             with pytest.raises(BlockedError, match="blocked by site protection") as info:
                 await get_json(client, "https://jobs.example.com/api")
     assert isinstance(info.value, FetchError)  # an ordinary failure for health: nothing closes
+
+
+def test_lever_and_ashby_keep_the_department_in_memory_only():
+    lever_job = {
+        "id": "1",
+        "text": "Intern",
+        "hostedUrl": "https://jobs.lever.co/acme/1",
+        "categories": {"department": "Engineering", "team": "Platform", "location": "Pune"},
+    }
+    [p] = lever.normalize(company("lever", {"site": "acme"}), [lever_job])
+    assert p.department == "Engineering" and "department" not in p.model_dump()
+    lever_job["categories"].pop("department")
+    [p] = lever.normalize(company("lever", {"site": "acme"}), [lever_job])
+    assert p.department == "Platform"
+    ashby_job = {
+        "id": "2",
+        "title": "Intern",
+        "jobUrl": "https://jobs.ashbyhq.com/acme/2",
+        "location": "Pune",
+        "department": "Data",
+        "team": "Growth",
+    }
+    [p] = ashby.normalize(company("ashby", {"site": "acme"}), {"jobs": [ashby_job]})
+    assert p.department == "Data"

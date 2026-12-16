@@ -172,6 +172,8 @@ class RawPosting(_Model):
     date_posted: date | None = None
     # In-memory only, for enrichment. Excluded from serialization.
     description: str | None = Field(default=None, exclude=True, repr=False)
+    # The site's own department or team label, used only to classify a vague title.
+    department: str | None = Field(default=None, exclude=True, repr=False)
 
 
 class Enrichment(_Model):

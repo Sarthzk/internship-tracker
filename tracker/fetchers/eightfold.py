@@ -63,6 +63,7 @@ def normalize(company: Company, host: str, positions: list[object]) -> list[RawP
                 date_posted=parse_epoch_ms_date(posted * 1000)
                 if isinstance(posted, int | float) and not isinstance(posted, bool)
                 else None,
+                department=job["department"] if isinstance(job.get("department"), str) else None,
             )
         )
     return postings

@@ -286,8 +286,10 @@ def is_tech(title: str) -> bool:
     return _tech_category(title) is not None or not NON_TECH.search(title)
 
 
-def classify_category(title: str) -> Category:
-    return _tech_category(title) or Category.other
+def classify_category(title: str, department: str | None = None) -> Category:
+    """The title decides; the site's department label only helps when the title says nothing
+    ("Intern" in the "Software Engineering" department)."""
+    return _tech_category(title) or (department and _tech_category(department)) or Category.other
 
 
 # Some career sites label a posting's category in its own link ("Apprentice---Non-Technology").
@@ -304,4 +306,4 @@ def keep(posting: RawPosting) -> Category | None:
         return None
     if not is_tech(posting.title):
         return None
-    return classify_category(posting.title)
+    return classify_category(posting.title, posting.department)
