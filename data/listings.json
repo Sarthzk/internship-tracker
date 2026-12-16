@@ -2268,7 +2268,7 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "oracle_hcm",
     "status": "open",
@@ -8619,6 +8619,28 @@
     "status": "open",
     "title": "Internship Trainee - Data Infrastructure",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-Trainee---Data-Infrastructure_R69295"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Motorola Solutions",
+    "company_slug": "motorola-solutions",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R69490",
+    "first_seen": "2026-12-16T16:01:23.628549Z",
+    "id": "workday:motorola-solutions:R69490",
+    "is_remote": false,
+    "last_seen": "2026-12-16",
+    "locations": [
+      "Bangalore offsite, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Internship for Oracle CPQ Cloud",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-for-Oracle-CPQ-Cloud_R69490"
   },
   {
     "category": "other",

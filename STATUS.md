@@ -130,7 +130,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mindtickle | lever | ✅ OK | 2026-12-16 | 0 |
 | Mixpanel | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2026-12-16 | 0 |
-| Motorola Solutions | workday | ✅ OK | 2026-12-16 | 5 |
+| Motorola Solutions | workday | ✅ OK | 2026-12-16 | 6 |
 | Nasdaq | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Navan | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Netskope | greenhouse | ✅ OK | 2026-12-16 | 0 |
