@@ -2488,7 +2488,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-16T05:30:59.083258Z",
     "company": "Airbus",
     "company_slug": "airbus",
     "date_posted": null,
@@ -2509,10 +2509,10 @@
     "locations": [
       "New Delhi"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Internship_ FSTD",
     "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/New-Delhi/Internship--FSTD_JR10448021"
   },
@@ -8428,7 +8428,15 @@
     "company": "Micron",
     "company_slug": "micron",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-16T05:35:35.095042Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "JR113021",
     "first_seen": "2026-12-16T05:15:42.237271Z",
     "id": "workday:micron:JR113021",

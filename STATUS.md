@@ -2,10 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**191 companies tracked** · 191 OK · 0 failing · 24 not tracked · Last updated: 2026-12-16 (IST)
+**191 companies tracked** · 190 OK · 0 failing · 1 blocked by site protection · 24 not tracked · Last updated: 2026-12-16 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
+| US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-16 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-16 | 1 |
@@ -55,7 +56,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Adyen | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-16 | 0 |
-| Airbus | workday | ✅ OK | 2026-12-16 | 3 |
+| Airbus | workday | ✅ OK | 2026-12-16 | 2 |
 | Ameriprise Financial | workday | ✅ OK | 2026-12-16 | 0 |
 | Amplitude | ashby | ✅ OK | 2026-12-16 | 0 |
 | Anthropic | greenhouse | ✅ OK | 2026-12-16 | 0 |
@@ -181,7 +182,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Turing | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-16 | 0 |
 | Unisys | workday | ✅ OK | 2026-12-16 | 0 |
-| US Bank | workday | ✅ OK | 2026-12-16 | 0 |
 | Veeva Systems | lever | ✅ OK | 2026-12-16 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-16 | 0 |

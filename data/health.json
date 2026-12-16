@@ -1639,10 +1639,10 @@
   },
   {
     "company_slug": "us-bank",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 30,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-16",
     "zero_since": null
   },
