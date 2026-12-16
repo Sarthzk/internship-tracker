@@ -14,10 +14,11 @@ def curl_session(monkeypatch):
     sessions = []
 
     class HttpxSession:
-        def __init__(self, *, impersonate, timeout, trust_env):
+        def __init__(self, *, impersonate, timeout, trust_env, proxies=None):
             assert impersonate == "chrome"
             assert timeout == workday.TIMEOUT_SECONDS
             assert trust_env is True
+            self.proxies = proxies
             self.client = httpx.AsyncClient(timeout=timeout, trust_env=trust_env)
             self.request_count = 0
             sessions.append(self)
@@ -169,6 +170,15 @@ async def test_country_facet_is_applied_and_postings_normalized(curl_session):
     assert p.url == f"https://{HOST}/{SITE}/job/India-Bangalore/Software-Engineer-Intern-1_JR1"
     assert p.date_posted is None and not p.is_remote
     assert len(sessions) == 1 and sessions[0].request_count == 2
+
+
+async def test_workday_proxy_is_passed_to_session(curl_session, monkeypatch):
+    proxy_url = "socks5h://127.0.0.1:40000"
+    monkeypatch.setenv("WORKDAY_PROXY", proxy_url)
+    with respx.mock:
+        respx.post(SEARCH).respond(200, json=page([job(1)]))
+        await run_fetch()
+    assert curl_session[0].proxies == {"http": proxy_url, "https": proxy_url}
 
 
 async def test_pages_by_offset_even_though_only_page_one_has_total():
