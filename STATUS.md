@@ -2,12 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**194 companies tracked** · 192 OK · 0 failing · 2 blocked by site protection · 21 not tracked · Last updated: 2026-12-17 (IST)
+**194 companies tracked** · 193 OK · 0 failing · 1 blocked by site protection · 21 not tracked · Last updated: 2026-12-17 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
-| Equifax | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
+| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 3 |
 | Adobe | phenom | ✅ OK | 2026-12-16 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-16 | 1 |
@@ -32,7 +31,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-16 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-16 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-16 | 0 |
-| Micron | workday | ✅ OK | 2026-12-16 | 3 |
 | Microsoft | eightfold | ✅ OK | 2026-12-16 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-16 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-16 | 1 |
@@ -68,6 +66,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Binance | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-16 | 0 |
 | Boston Scientific | eightfold | ✅ OK | 2026-12-16 | 0 |
+| Broadcom | workday | ✅ OK | 2026-12-16 | 0 |
 | Broadridge | workday | ✅ OK | 2026-12-16 | 0 |
 | BrowserStack | workday | ✅ OK | 2026-12-16 | 0 |
 | Cars24 | smartrecruiters | ✅ OK | 2026-12-16 | 0 |
@@ -88,6 +87,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Duolingo | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Eaton | eightfold | ✅ OK | 2026-12-16 | 3 |
 | Elastic | greenhouse | ✅ OK | 2026-12-16 | 0 |
+| Equifax | workday | ✅ OK | 2026-12-16 | 0 |
 | Ericsson | eightfold | ✅ OK | 2026-12-16 | 0 |
 | EXL | oracle_hcm | ✅ OK | 2026-12-16 | 0 |
 | Extreme Networks | lever | ✅ OK | 2026-12-16 | 0 |
