@@ -2,13 +2,10 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**191 companies tracked** · 188 OK · 0 failing · 3 blocked by site protection · 24 not tracked · Last updated: 2026-12-16 (IST)
+**191 companies tracked** · 191 OK · 0 failing · 24 not tracked · Last updated: 2026-12-16 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
-| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 6 |
-| Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 6 |
 | Adobe | phenom | ✅ OK | 2026-12-16 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-16 | 1 |
@@ -94,6 +91,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ericsson | eightfold | ✅ OK | 2026-12-16 | 0 |
 | EXL | oracle_hcm | ✅ OK | 2026-12-16 | 0 |
 | Extreme Networks | lever | ✅ OK | 2026-12-16 | 0 |
+| F5 | workday | ✅ OK | 2026-12-16 | 0 |
 | Fastly | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Fidelity Investments | workday | ✅ OK | 2026-12-16 | 0 |
 | Figma | greenhouse | ✅ OK | 2026-12-16 | 0 |
@@ -109,8 +107,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Groww | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Guidewire | workday | ✅ OK | 2026-12-16 | 1 |
 | Hevo Data | lever | ✅ OK | 2026-12-16 | 1 |
+| Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-16 | 6 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-16 | 0 |
-| Honeywell | oracle_hcm | ✅ OK | 2026-12-16 | 5 |
+| Honeywell | oracle_hcm | 🔍 verifying a drop in postings | 2026-12-16 | 5 |
 | HP | workday | ✅ OK | 2026-12-16 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-16 | 0 |
@@ -131,6 +130,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mindtickle | lever | ✅ OK | 2026-12-16 | 0 |
 | Mixpanel | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2026-12-16 | 0 |
+| Motorola Solutions | workday | ✅ OK | 2026-12-16 | 6 |
 | Nasdaq | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Navan | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Netskope | greenhouse | ✅ OK | 2026-12-16 | 0 |
