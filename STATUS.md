@@ -109,7 +109,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hevo Data | lever | ✅ OK | 2026-12-16 | 1 |
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-16 | 6 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-16 | 0 |
-| Honeywell | oracle_hcm | ✅ OK | 2026-12-16 | 6 |
+| Honeywell | oracle_hcm | ✅ OK | 2026-12-16 | 5 |
 | HP | workday | ✅ OK | 2026-12-16 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-16 | 0 |

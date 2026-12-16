@@ -2247,7 +2247,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-16T16:15:46.468910Z",
     "company": "Honeywell",
     "company_slug": "honeywell",
     "date_posted": "2026-12-11",
@@ -2268,10 +2268,10 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Intern (Bachelor's) Strat Plan",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163887"
   },
@@ -8626,7 +8626,15 @@
     "company": "Motorola Solutions",
     "company_slug": "motorola-solutions",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": "Bachelor's Student in Computer Science or Business",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-16T16:20:27.468450Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "R69490",
     "first_seen": "2026-12-16T16:01:23.628549Z",
     "id": "workday:motorola-solutions:R69490",
