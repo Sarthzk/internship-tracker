@@ -2,13 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**194 companies tracked** · 191 OK · 1 failing · 2 blocked by site protection · 21 not tracked · Last updated: 2026-12-17 (IST)
+**194 companies tracked** · 192 OK · 1 failing · 1 blocked by site protection · 21 not tracked · Last updated: 2026-12-17 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 8 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
-| F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
-| Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 9 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
+| Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-16 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-16 | 1 |
@@ -93,7 +92,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ericsson | eightfold | ✅ OK | 2026-12-16 | 0 |
 | EXL | oracle_hcm | ✅ OK | 2026-12-16 | 0 |
 | Extreme Networks | lever | ✅ OK | 2026-12-16 | 0 |
+| F5 | workday | ✅ OK | 2026-12-16 | 0 |
 | Fastly | greenhouse | ✅ OK | 2026-12-16 | 0 |
+| Fidelity Investments | workday | ✅ OK | 2026-12-16 | 0 |
 | Figma | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Fiserv | phenom | ✅ OK | 2026-12-16 | 1 |
 | Fivetran | greenhouse | ✅ OK | 2026-12-16 | 0 |
@@ -157,7 +158,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Rockwell Automation | workday | ✅ OK | 2026-12-16 | 0 |
 | RTX | phenom | ✅ OK | 2026-12-16 | 0 |
 | S&P Global | workday | ✅ OK | 2026-12-16 | 0 |
-| Sabre | workday | ✅ OK | 2026-12-16 | 0 |
 | Samsara | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Samsung | workday | ✅ OK | 2026-12-16 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-12-16 | 0 |
