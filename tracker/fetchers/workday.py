@@ -16,7 +16,6 @@ from __future__ import annotations
 
 import asyncio
 import logging
-import os
 import re
 from collections import defaultdict
 from urllib.parse import urlsplit
@@ -213,11 +212,9 @@ async def fetch(company: Company, client: object) -> list[RawPosting]:
     cfg = company.ats_config
     host, tenant, site = cfg["host"], cfg["tenant"], cfg["site"]
     base = f"https://{host}/wday/cxs/{tenant}/{site}"
-    proxy_url = os.environ.get("WORKDAY_PROXY") or None
-    proxies = {"http": proxy_url, "https": proxy_url} if proxy_url else None
 
     async with AsyncSession(
-        impersonate="chrome", timeout=TIMEOUT_SECONDS, trust_env=True, proxies=proxies
+        impersonate="chrome", timeout=TIMEOUT_SECONDS, trust_env=True
     ) as session:
         page = await _search(session, base, {}, 0)
         total = page.get("total")
