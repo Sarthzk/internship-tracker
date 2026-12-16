@@ -361,10 +361,10 @@
   },
   {
     "company_slug": "cisco",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 125,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-16",
     "zero_since": null
   },
@@ -649,10 +649,10 @@
   },
   {
     "company_slug": "ge-vernova",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 212,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-16",
     "zero_since": null
   },
@@ -766,10 +766,10 @@
   },
   {
     "company_slug": "hp",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 39,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-16",
     "zero_since": null
   },
@@ -964,10 +964,10 @@
   },
   {
     "company_slug": "micron",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 332,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-16",
     "zero_since": null
   },
@@ -1450,10 +1450,10 @@
   },
   {
     "company_slug": "state-street",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 113,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-16",
     "zero_since": null
   },
@@ -1630,10 +1630,10 @@
   },
   {
     "company_slug": "unisys",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 27,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-16",
     "zero_since": null
   },
@@ -1675,10 +1675,10 @@
   },
   {
     "company_slug": "visa",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 30,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-16",
     "zero_since": null
   },
@@ -1693,10 +1693,10 @@
   },
   {
     "company_slug": "wells-fargo",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 49,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-16",
     "zero_since": null
   },
@@ -1729,10 +1729,10 @@
   },
   {
     "company_slug": "workday",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 8,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-16",
     "zero_since": null
   },
