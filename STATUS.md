@@ -2,11 +2,10 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**191 companies tracked** · 190 OK · 0 failing · 1 blocked by site protection · 24 not tracked · Last updated: 2026-12-16 (IST)
+**191 companies tracked** · 191 OK · 0 failing · 24 not tracked · Last updated: 2026-12-16 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 2 |
 | Adobe | phenom | ✅ OK | 2026-12-16 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-16 | 1 |
@@ -20,7 +19,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | BlackRock | workday | ✅ OK | 2026-12-16 | 0 |
 | Cadence | workday | ✅ OK | 2026-12-16 | 1 |
 | Capital One | workday | ✅ OK | 2026-12-16 | 0 |
-| Cisco | workday | ✅ OK | 2026-12-16 | 1 |
+| Cisco | workday | ✅ OK | 2026-12-16 | 0 |
 | Cohesity | workday | ✅ OK | 2026-12-16 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-16 | 0 |
@@ -170,6 +169,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Stryker | workday | ✅ OK | 2026-12-16 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-16 | 0 |
+| Target | workday | ✅ OK | 2026-12-16 | 2 |
 | Tekion | ashby | ✅ OK | 2026-12-16 | 0 |
 | Temporal | ashby | ✅ OK | 2026-12-16 | 0 |
 | Tenstorrent | greenhouse | ✅ OK | 2026-12-16 | 0 |
