@@ -1847,8 +1847,8 @@ companies:
     ats: workday
     ats_config: {host: genpact.wd108.myworkdayjobs.com, tenant: genpact, site: External_Careers}
     careers_url: https://genpact.wd108.myworkdayjobs.com/External_Careers
-    enabled: false
-    notes: 'Added 2026-12-15 (scale to 200); Workday board found by fingerprint, cloud-checked OK 2026-12-15. Paused 2026-12-15: Workday bot blocks rose from 9 to 42 of 69 once these were added; re-enable after blocks settle.'
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); Workday board found by fingerprint, cloud-checked OK 2026-12-15.'
   - name: NCR Voyix
     slug: ncr-voyix
     tier: 2
@@ -1865,8 +1865,8 @@ companies:
     ats: workday
     ats_config: {host: valeo.wd3.myworkdayjobs.com, tenant: valeo, site: valeo_jobs}
     careers_url: https://valeo.wd3.myworkdayjobs.com/valeo_jobs
-    enabled: false
-    notes: 'Added 2026-12-15 (scale to 200); Workday board found by fingerprint, cloud-checked OK 2026-12-15. Paused 2026-12-15: Workday bot blocks rose from 9 to 42 of 69 once these were added; re-enable after blocks settle.'
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); Workday board found by fingerprint, cloud-checked OK 2026-12-15.'
   - name: Samsung
     slug: samsung
     tier: 2
@@ -1874,8 +1874,8 @@ companies:
     ats: workday
     ats_config: {host: sec.wd3.myworkdayjobs.com, tenant: sec, site: Samsung_Careers}
     careers_url: https://sec.wd3.myworkdayjobs.com/Samsung_Careers
-    enabled: false
-    notes: 'Added 2026-12-15 (scale to 200); Workday board found by fingerprint, cloud-checked OK 2026-12-15. Paused 2026-12-15: Workday bot blocks rose from 9 to 42 of 69 once these were added; re-enable after blocks settle.'
+    enabled: true
+    notes: 'Added 2026-12-15 (scale to 200); Workday board found by fingerprint, cloud-checked OK 2026-12-15.'
   - name: Epicor
     slug: epicor
     tier: 2
