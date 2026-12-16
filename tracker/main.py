@@ -54,7 +54,6 @@ from tracker.notify import (
     format_held,
     format_recovered,
     format_tracking_started,
-    is_blocked,
     plan_alerts,
     plan_health_alerts,
 )
@@ -453,18 +452,12 @@ async def previous_run(
 def digest_text(summary: RunSummary, companies: Sequence[Company], now: datetime) -> str:
     """The 9 AM message built from this run's results."""
     names = {c.slug: c.name for c in companies}
-    # Sites that block us are left out of the report (STATUS.md lists them), not counted as OK.
-    blocked = {slug for slug, error in summary.failed.items() if is_blocked(error)}
-    failing = {
-        names.get(slug, slug): error
-        for slug, error in summary.failed.items()
-        if slug not in blocked
-    }
+    failing = {names.get(slug, slug): error for slug, error in summary.failed.items()}
     since = now - timedelta(hours=24)
     new_last_day = sum(
         1 for li in summary.merge.listings if li.status == Status.open and li.first_seen >= since
     )
-    enabled = sum(1 for c in companies if c.enabled and c.slug not in blocked)
+    enabled = sum(1 for c in companies if c.enabled)
     return format_daily_digest(enabled, failing, summary.open_count, new_last_day)
 
 
@@ -473,20 +466,9 @@ def _this_run_number() -> int | None:
     return int(value) if value.isdigit() else None
 
 
-async def log_runner_ip(client: httpx.AsyncClient) -> None:
-    """Log this runner's public IP so blocked-company counts can be compared across runs."""
-    try:
-        ip = (await client.get("https://api.ipify.org", timeout=10)).text.strip()
-    except (httpx.HTTPError, OSError) as exc:  # diagnostics only, never affects a run
-        log.warning("runner ip: unknown (%s)", type(exc).__name__)
-        return
-    log.warning("runner ip: %s", ip)
-
-
 async def _run_cli(dry_run: bool, data_dir: Path) -> int:
     companies = load_companies(data_dir / "companies.yaml")
     async with make_client() as client:
-        await log_runner_ip(client)
         sender = None if dry_run else Telegram.from_env(client)
         channel = None if dry_run else Telegram.channel_from_env(client)
         previous = await previous_run(client) if sender is not None else None
@@ -520,10 +502,6 @@ async def _run_cli(dry_run: bool, data_dir: Path) -> int:
                 await sender.send(format_recovered())
             if digest_due(now, previous.started if previous else None):
                 await sender.send(digest_text(summary, companies, now))
-    blocked = sum(1 for error in summary.failed.values() if is_blocked(error))
-    log.warning(
-        "run result: runner blocked %d of %d failed companies", blocked, len(summary.failed)
-    )
     print_summary(summary, dry_run)
     return 0
 
