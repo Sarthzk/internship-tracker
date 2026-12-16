@@ -2,11 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**194 companies tracked** · 193 OK · 0 failing · 1 blocked by site protection · 21 not tracked · Last updated: 2026-12-17 (IST)
+**194 companies tracked** · 190 OK · 0 failing · 4 blocked by site protection · 21 not tracked · Last updated: 2026-12-17 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 3 |
+| Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
+| HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
+| Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
+| US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-16 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-16 | 1 |
@@ -14,7 +17,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | American Express | oracle_hcm | ✅ OK | 2026-12-16 | 2 |
 | Analog Devices | workday | ✅ OK | 2026-12-16 | 1 |
 | Apple | custom | ✅ OK | 2026-12-16 | 0 |
-| Applied Materials | workday | ✅ OK | 2026-12-16 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-16 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-16 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-16 | 0 |
@@ -31,6 +33,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-16 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-16 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-16 | 0 |
+| Micron | workday | ✅ OK | 2026-12-16 | 3 |
 | Microsoft | eightfold | ✅ OK | 2026-12-16 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-16 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-16 | 1 |
@@ -111,7 +114,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-16 | 4 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-16 | 5 |
-| HP | workday | ✅ OK | 2026-12-16 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Invesco | workday | ✅ OK | 2026-12-16 | 0 |
@@ -182,8 +184,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Trimble | workday | ✅ OK | 2026-12-16 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-16 | 0 |
-| Unisys | workday | ✅ OK | 2026-12-16 | 0 |
-| US Bank | workday | ✅ OK | 2026-12-16 | 0 |
 | Valeo | workday | ✅ OK | 2026-12-16 | 4 |
 | Veeva Systems | lever | ✅ OK | 2026-12-16 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-16 | 0 |
