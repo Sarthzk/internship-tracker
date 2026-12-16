@@ -2,13 +2,10 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**191 companies tracked** · 188 OK · 0 failing · 3 blocked by site protection · 24 not tracked · Last updated: 2026-12-16 (IST)
+**191 companies tracked** · 191 OK · 0 failing · 24 not tracked · Last updated: 2026-12-16 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
-| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 2 |
-| Zebra Technologies | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-16 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-16 | 1 |
@@ -65,6 +62,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Anyscale | ashby | ✅ OK | 2026-12-16 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-16 | 0 |
+| Baxter | workday | ✅ OK | 2026-12-16 | 0 |
 | Binance | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-16 | 0 |
 | Boston Scientific | eightfold | ✅ OK | 2026-12-16 | 0 |
@@ -171,6 +169,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Stryker | workday | ✅ OK | 2026-12-16 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-16 | 0 |
+| Target | workday | ✅ OK | 2026-12-16 | 2 |
 | Tekion | ashby | ✅ OK | 2026-12-16 | 0 |
 | Temporal | ashby | ✅ OK | 2026-12-16 | 0 |
 | Tenstorrent | greenhouse | ✅ OK | 2026-12-16 | 0 |
@@ -192,6 +191,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Workday | workday | ✅ OK | 2026-12-16 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Zapier | ashby | ✅ OK | 2026-12-16 | 0 |
+| Zebra Technologies | workday | ✅ OK | 2026-12-16 | 0 |
 | Zenoti | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Zeta | lever | ✅ OK | 2026-12-16 | 0 |
 | Zeta Global | greenhouse | ✅ OK | 2026-12-16 | 0 |
