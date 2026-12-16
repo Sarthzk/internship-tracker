@@ -100,7 +100,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freecharge | smartrecruiters | ✅ OK | 2026-12-16 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-16 | 0 |
 | GE HealthCare | workday | ✅ OK | 2026-12-16 | 0 |
-| GE Vernova | workday | ✅ OK | 2026-12-16 | 4 |
+| GE Vernova | workday | ✅ OK | 2026-12-16 | 5 |
 | GitLab | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Glance | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-16 | 0 |
