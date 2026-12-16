@@ -8393,6 +8393,28 @@
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Intern_JR108596"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Micron",
+    "company_slug": "micron",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "JR112321",
+    "first_seen": "2026-12-16T04:45:40.752331Z",
+    "id": "workday:micron:JR112321",
+    "is_remote": false,
+    "last_seen": "2026-12-16",
+    "locations": [
+      "Sanand - 303A - AT/SSD/MOD, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern , DRAM PE",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---DRAM-PE_JR112321"
+  },
+  {
     "category": "data_ml",
     "closed_at": null,
     "company": "Motorola Solutions",
