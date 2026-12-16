@@ -54,7 +54,6 @@ from tracker.notify import (
     format_held,
     format_recovered,
     format_tracking_started,
-    is_blocked,
     plan_alerts,
     plan_health_alerts,
 )
@@ -453,18 +452,12 @@ async def previous_run(
 def digest_text(summary: RunSummary, companies: Sequence[Company], now: datetime) -> str:
     """The 9 AM message built from this run's results."""
     names = {c.slug: c.name for c in companies}
-    # Sites that block us are left out of the report (STATUS.md lists them), not counted as OK.
-    blocked = {slug for slug, error in summary.failed.items() if is_blocked(error)}
-    failing = {
-        names.get(slug, slug): error
-        for slug, error in summary.failed.items()
-        if slug not in blocked
-    }
+    failing = {names.get(slug, slug): error for slug, error in summary.failed.items()}
     since = now - timedelta(hours=24)
     new_last_day = sum(
         1 for li in summary.merge.listings if li.status == Status.open and li.first_seen >= since
     )
-    enabled = sum(1 for c in companies if c.enabled and c.slug not in blocked)
+    enabled = sum(1 for c in companies if c.enabled)
     return format_daily_digest(enabled, failing, summary.open_count, new_last_day)
 
 
