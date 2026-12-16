@@ -163,10 +163,10 @@
   },
   {
     "company_slug": "applied-materials",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 71,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-16",
     "zero_since": null
   },
@@ -662,7 +662,7 @@
     "failure_alerted": false,
     "last_count": 500,
     "last_error": null,
-    "last_success": "2026-12-15",
+    "last_success": "2026-12-16",
     "zero_since": null
   },
   {
@@ -1355,7 +1355,7 @@
     "failure_alerted": false,
     "last_count": 3,
     "last_error": null,
-    "last_success": "2026-12-15",
+    "last_success": "2026-12-16",
     "zero_since": null
   },
   {
@@ -1652,7 +1652,7 @@
     "failure_alerted": false,
     "last_count": 197,
     "last_error": null,
-    "last_success": "2026-12-15",
+    "last_success": "2026-12-16",
     "zero_since": null
   },
   {

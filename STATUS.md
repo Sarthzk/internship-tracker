@@ -2,10 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**191 companies tracked** · 191 OK · 0 failing · 24 not tracked · Last updated: 2026-12-16 (IST)
+**194 companies tracked** · 193 OK · 0 failing · 1 blocked by site protection · 21 not tracked · Last updated: 2026-12-16 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
+| Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-16 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-16 | 1 |
@@ -13,7 +14,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | American Express | oracle_hcm | ✅ OK | 2026-12-16 | 4 |
 | Analog Devices | workday | ✅ OK | 2026-12-16 | 1 |
 | Apple | custom | ✅ OK | 2026-12-16 | 0 |
-| Applied Materials | workday | ✅ OK | 2026-12-16 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-16 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-16 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-16 | 0 |
@@ -101,6 +101,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-16 | 0 |
 | GE HealthCare | workday | ✅ OK | 2026-12-16 | 0 |
 | GE Vernova | workday | ✅ OK | 2026-12-16 | 5 |
+| Genpact | workday | ✅ OK | 2026-12-16 | 6 |
 | GitLab | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Glance | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-16 | 0 |
@@ -158,6 +159,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | S&P Global | workday | ✅ OK | 2026-12-16 | 0 |
 | Sabre | workday | ✅ OK | 2026-12-16 | 0 |
 | Samsara | greenhouse | ✅ OK | 2026-12-16 | 0 |
+| Samsung | workday | ✅ OK | 2026-12-16 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-12-16 | 0 |
 | Scale AI | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Shell | workday | ✅ OK | 2026-12-16 | 0 |
@@ -182,6 +184,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-16 | 0 |
 | Unisys | workday | ✅ OK | 2026-12-16 | 0 |
 | US Bank | workday | ✅ OK | 2026-12-16 | 0 |
+| Valeo | workday | ✅ OK | 2026-12-16 | 4 |
 | Veeva Systems | lever | ✅ OK | 2026-12-16 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-16 | 0 |
@@ -209,15 +212,12 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Epicor | workday | ⏸ not tracked | 2026-12-15 | 0 |
 | FIS | workday | ⏸ not tracked | 2026-12-15 | 0 |
 | Flipkart | unknown | ⏸ not tracked | — | 0 |
-| Genpact | workday | ⏸ not tracked | 2026-12-15 | 6 |
 | Informatica | workday | ⏸ not tracked | — | 0 |
 | KLA | workday | ⏸ not tracked | — | 0 |
 | Media.net | unknown | ⏸ not tracked | — | 0 |
 | NCR Voyix | workday | ⏸ not tracked | 2026-12-15 | 0 |
 | Pegasystems | workday | ⏸ not tracked | — | 0 |
 | Persistent Systems | unknown | ⏸ not tracked | — | 0 |
-| Samsung | workday | ⏸ not tracked | 2026-12-15 | 0 |
-| Valeo | workday | ⏸ not tracked | 2026-12-15 | 4 |
 | Zepto | unknown | ⏸ not tracked | — | 0 |
 | Zoho | unknown | ⏸ not tracked | — | 0 |
 | Zomato | unknown | ⏸ not tracked | — | 0 |
