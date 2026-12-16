@@ -473,20 +473,9 @@ def _this_run_number() -> int | None:
     return int(value) if value.isdigit() else None
 
 
-async def log_runner_ip(client: httpx.AsyncClient) -> None:
-    """Log this runner's public IP so blocked-company counts can be compared across runs."""
-    try:
-        ip = (await client.get("https://api.ipify.org", timeout=10)).text.strip()
-    except (httpx.HTTPError, OSError) as exc:  # diagnostics only, never affects a run
-        log.warning("runner ip: unknown (%s)", type(exc).__name__)
-        return
-    log.warning("runner ip: %s", ip)
-
-
 async def _run_cli(dry_run: bool, data_dir: Path) -> int:
     companies = load_companies(data_dir / "companies.yaml")
     async with make_client() as client:
-        await log_runner_ip(client)
         sender = None if dry_run else Telegram.from_env(client)
         channel = None if dry_run else Telegram.channel_from_env(client)
         previous = await previous_run(client) if sender is not None else None
@@ -520,10 +509,6 @@ async def _run_cli(dry_run: bool, data_dir: Path) -> int:
                 await sender.send(format_recovered())
             if digest_due(now, previous.started if previous else None):
                 await sender.send(digest_text(summary, companies, now))
-    blocked = sum(1 for error in summary.failed.values() if is_blocked(error))
-    log.warning(
-        "run result: runner blocked %d of %d failed companies", blocked, len(summary.failed)
-    )
     print_summary(summary, dry_run)
     return 0
 
