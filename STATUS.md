@@ -6,8 +6,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 14 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
-| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 15 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
+| Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-16 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-16 | 1 |
@@ -21,6 +21,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | BlackRock | workday | ✅ OK | 2026-12-16 | 0 |
 | Cadence | workday | ✅ OK | 2026-12-16 | 1 |
 | Capital One | workday | ✅ OK | 2026-12-16 | 0 |
+| Cisco | workday | ✅ OK | 2026-12-16 | 0 |
 | Cohesity | workday | ✅ OK | 2026-12-16 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-16 | 0 |
@@ -176,7 +177,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Temporal | ashby | ✅ OK | 2026-12-16 | 0 |
 | Tenstorrent | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | Thermo Fisher Scientific | phenom | ✅ OK | 2026-12-16 | 0 |
-| Thomson Reuters | workday | ✅ OK | 2026-12-16 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-16 | 0 |
 | TransUnion | workday | ✅ OK | 2026-12-16 | 0 |
 | Trimble | workday | ✅ OK | 2026-12-16 | 0 |
