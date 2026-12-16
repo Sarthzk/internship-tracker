@@ -6785,7 +6785,7 @@
   },
   {
     "category": "core",
-    "closed_at": "2026-12-01T19:10:45.364559Z",
+    "closed_at": null,
     "company": "GE Vernova",
     "company_slug": "ge-vernova",
     "date_posted": null,
@@ -6802,14 +6802,14 @@
     "first_seen": "2026-11-25T13:31:03.353489Z",
     "id": "workday:ge-vernova:R5053778-1",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-16",
     "locations": [
       "Bengaluru"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Intern – Aero-Thermal Science",
     "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Intern---Aero-Thermal-Science_R5053778-1"
   },
@@ -9350,10 +9350,10 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-12-14T18:50:43.111444Z",
+    "closed_at": null,
     "company": "Salesforce",
     "company_slug": "salesforce",
-    "date_posted": "2026-12-14",
+    "date_posted": "2026-12-16",
     "enrichment": {
       "degree": "B.E/ B.Tech in Computer Science, Information Technology and Circuit Branch",
       "duration_months": null,
@@ -9369,15 +9369,15 @@
     "first_seen": "2026-11-11T11:30:59.844496Z",
     "id": "workday:salesforce:JR337715",
     "is_remote": false,
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "locations": [
       "India - Bangalore",
       "India - Hyderabad"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Summer 2027 Intern - Software Engineer",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715"
   },
