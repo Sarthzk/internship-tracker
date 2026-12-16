@@ -30,6 +30,7 @@ from tracker.http import (
     RATE_LIMIT_FACTOR,
     is_challenge,
     pace_group,
+    pace_interval,
     throttle_key,
 )
 from tracker.models import AtsType, Company, RawPosting
@@ -118,7 +119,9 @@ async def _pace(host: str) -> None:
         wait = _next_start.get(group, float("-inf")) - loop.time()
         if wait > 0:
             await asyncio.sleep(wait)
-        _next_start[group] = loop.time() + PACED_SUFFIXES[group]
+        interval = pace_interval(host, PACED_SUFFIXES)
+        assert interval is not None
+        _next_start[group] = loop.time() + interval
 
 
 async def _request_json(session: AsyncSession, method: str, url: str, **kwargs) -> object:

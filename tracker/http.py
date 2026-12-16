@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import asyncio
 import logging
+import random
 from collections import defaultdict
 
 import httpx
@@ -30,17 +31,25 @@ SHARED_HOST_SUFFIXES = ("eightfold.ai",)
 
 
 # Platforms whose servers throttle one client across all their customers' sites: request starts to
-# any host under the suffix are spaced at least this many seconds apart, even though each company
-# has its own host. Workday (behind Cloudflare) answers HTTP 429 to a burst of requests from one
-# address but accepts a steady one-per-second trickle (40 in a row measured OK).
-PACED_SUFFIXES = {"myworkdayjobs.com": 1.2}
+# any host under the suffix are spaced apart, even though each company has its own host.
+PACED_SUFFIXES: dict[str, float | tuple[float, float]] = {"myworkdayjobs.com": (2.0, 4.5)}
 
 
-def pace_group(host: str, paced: dict[str, float]) -> str | None:
+def pace_group(host: str, paced: dict[str, float | tuple[float, float]]) -> str | None:
     for suffix in paced:
         if host == suffix or host.endswith("." + suffix):
             return suffix
     return None
+
+
+def pace_interval(host: str, paced: dict[str, float | tuple[float, float]]) -> float | None:
+    group = pace_group(host, paced)
+    if group is None:
+        return None
+    interval = paced[group]
+    if isinstance(interval, tuple):
+        return random.uniform(*interval)
+    return interval
 
 
 def throttle_key(host: str) -> str:
@@ -103,7 +112,7 @@ class PoliteTransport(httpx.AsyncBaseTransport):
         backoff: float = 1.0,
         max_attempts: int = MAX_ATTEMPTS,
         max_bytes: int = MAX_RESPONSE_BYTES,
-        paced: dict[str, float] | None = None,
+        paced: dict[str, float | tuple[float, float]] | None = None,
     ) -> None:
         self._inner = inner or httpx.AsyncHTTPTransport()
         self._max_bytes = max_bytes
@@ -133,7 +142,9 @@ class PoliteTransport(httpx.AsyncBaseTransport):
             wait = self._next_start.get(group, float("-inf")) - loop.time()
             if wait > 0:
                 await asyncio.sleep(wait)
-            self._next_start[group] = loop.time() + self._paced[group]
+            interval = pace_interval(host, self._paced)
+            assert interval is not None
+            self._next_start[group] = loop.time() + interval
 
     def _mark(self, host: str) -> None:
         self._last_request[host] = asyncio.get_running_loop().time()

@@ -207,6 +207,21 @@ def test_pace_group():
     assert pace_group("notmyworkdayjobs.com", PACED_SUFFIXES) is None
 
 
+def test_workday_pace_interval_is_randomized_within_configured_bounds(monkeypatch):
+    from tracker.http import PACED_SUFFIXES, pace_interval
+
+    sampled = []
+
+    def uniform(minimum, maximum):
+        sampled.append((minimum, maximum))
+        return minimum
+
+    monkeypatch.setattr("tracker.http.random.uniform", uniform)
+    assert pace_interval("nvidia.wd5.myworkdayjobs.com", PACED_SUFFIXES) == 2.0
+    assert sampled == [(2.0, 4.5)]
+    assert pace_interval("boards-api.greenhouse.io", PACED_SUFFIXES) is None
+
+
 async def test_tests_with_no_delay_are_never_paced():
     import time
 
