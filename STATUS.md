@@ -2,19 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**200 companies tracked** · 191 OK · 1 failing · 8 blocked by site protection · 24 not tracked · Last updated: 2026-12-17 (IST)
+**200 companies tracked** · 199 OK · 1 failing · 24 not tracked · Last updated: 2026-12-17 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 76 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
-| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
-| Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
-| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
-| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 4 |
-| PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
-| State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 2 |
-| Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
-| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 77 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-17 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-17 | 1 |
@@ -57,7 +49,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Twilio | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-17 | 0 |
 | Visa | workday | ✅ OK | 2026-12-17 | 0 |
+| Wells Fargo | workday | ✅ OK | 2026-12-17 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-17 | 0 |
+| Abbott | workday | ✅ OK | 2026-12-17 | 0 |
 | Adyen | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-17 | 0 |
@@ -70,6 +64,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-17 | 0 |
+| Baxter | workday | ✅ OK | 2026-12-17 | 0 |
 | Binance | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | BitGo | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-17 | 0 |
@@ -118,6 +113,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Guidewire | workday | ✅ OK | 2026-12-17 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-17 | 1 |
+| Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-17 | 4 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-17 | 3 |
 | HP | workday | ✅ OK | 2026-12-17 | 0 |
@@ -161,6 +157,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Plane | ashby | ✅ OK | 2026-12-17 | 0 |
 | Pocket FM | lever | ✅ OK | 2026-12-17 | 0 |
 | Postman | workday | ✅ OK | 2026-12-17 | 0 |
+| PTC | workday | ✅ OK | 2026-12-17 | 0 |
 | PubMatic | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-17 | 0 |
@@ -177,6 +174,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | SigNoz | ashby | ✅ OK | 2026-12-17 | 0 |
 | Sprinklr | workday | ✅ OK | 2026-12-17 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-17 | 0 |
+| State Street | workday | ✅ OK | 2026-12-17 | 2 |
 | Stryker | workday | ✅ OK | 2026-12-17 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-17 | 0 |
@@ -185,8 +183,10 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Temporal | ashby | ✅ OK | 2026-12-17 | 0 |
 | Tenstorrent | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Thermo Fisher Scientific | phenom | ✅ OK | 2026-12-17 | 0 |
+| Thomson Reuters | workday | ✅ OK | 2026-12-17 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | TransUnion | workday | ✅ OK | 2026-12-17 | 0 |
+| Trimble | workday | ✅ OK | 2026-12-17 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-17 | 0 |
 | Unisys | workday | ✅ OK | 2026-12-17 | 0 |
