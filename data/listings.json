@@ -2596,6 +2596,36 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "PhonePe",
+    "company_slug": "phonepe",
+    "date_posted": "2026-12-17",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-17T06:20:21.680391Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "1000000000008818",
+    "first_seen": "2026-12-17T06:15:40.985643Z",
+    "id": "smartrecruiters:phonepe:1000000000008818",
+    "is_remote": false,
+    "last_seen": "2026-12-17",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "smartrecruiters",
+    "status": "open",
+    "title": "Visual Design Intern",
+    "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008818"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-12-01T06:20:51.718946Z",
     "company": "Airbus",
     "company_slug": "airbus",
