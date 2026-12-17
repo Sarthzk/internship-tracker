@@ -1392,7 +1392,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-17T08:15:48.186081Z",
     "company": "Rubrik",
     "company_slug": "rubrik",
     "date_posted": "2026-11-26",
@@ -1415,10 +1415,10 @@
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "greenhouse",
-    "status": "open",
+    "status": "closed",
     "title": "Software Engineer (UI) - Winter Intern",
     "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157"
   },
@@ -1506,6 +1506,36 @@
     "status": "closed",
     "title": "Intern - AI/ML",
     "url": "https://www.tower-research.com/open-positions/?gh_jid=8143756"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "FamPay",
+    "company_slug": "fampay",
+    "date_posted": "2026-09-23",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-17T08:20:15.491224Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "bbbbbfd2-1855-4991-82d5-84ef57607c24",
+    "first_seen": "2026-12-17T08:15:48.186081Z",
+    "id": "lever:fampay:bbbbbfd2-1855-4991-82d5-84ef57607c24",
+    "is_remote": false,
+    "last_seen": "2026-12-17",
+    "locations": [
+      "Bengaluru"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "lever",
+    "status": "open",
+    "title": "Security Engineer Intern",
+    "url": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24"
   },
   {
     "category": "product",
@@ -2581,7 +2611,7 @@
     "locations": [
       "Noida, Uttar Pradesh, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "phenom",
     "status": "open",
