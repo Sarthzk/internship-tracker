@@ -91,7 +91,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 14,
+    "consecutive_failures": 15,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -640,12 +640,12 @@
   },
   {
     "company_slug": "fiserv",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 1,
-    "last_error": null,
+    "last_error": "returned 0 postings (previously 1)",
     "last_success": "2026-12-17",
-    "zero_since": null
+    "zero_since": "2026-12-17T20:30:57.383161Z"
   },
   {
     "company_slug": "fivetran",
@@ -910,7 +910,7 @@
   },
   {
     "company_slug": "jpmorgan-chase",
-    "consecutive_failures": 97,
+    "consecutive_failures": 98,
     "failure_alerted": true,
     "last_count": 129,
     "last_error": "FetchError: HTTP 302 from jpmc.fa.oraclecloud.com",
