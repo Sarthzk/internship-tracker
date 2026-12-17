@@ -6,8 +6,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 79 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
-| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 1 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 80 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
+| Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-17 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-17 | 1 |
@@ -30,7 +30,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Intel | workday | ✅ OK | 2026-12-17 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-17 | 5 |
-| Mastercard | workday | ✅ OK | 2026-12-17 | 0 |
+| Micron | workday | ✅ OK | 2026-12-17 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-17 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-17 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-17 | 1 |
