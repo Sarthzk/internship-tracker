@@ -8950,7 +8950,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-17T13:50:52.359738Z",
     "company": "Motorola Solutions",
     "company_slug": "motorola-solutions",
     "date_posted": null,
@@ -8971,10 +8971,10 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Internship for Oracle CPQ Cloud",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-for-Oracle-CPQ-Cloud_R69490"
   },

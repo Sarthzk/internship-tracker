@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**347 closed** · Last updated: 2026-12-17 (IST)
+**348 closed** · Last updated: 2026-12-17 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Motorola Solutions<br><sub>Big Tech</sub> | Internship for Oracle CPQ Cloud<br><sub>🎓 Bachelor's Student in Computer Science or Business</sub> | Bangalore offsite, India | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-for-Oracle-CPQ-Cloud_R69490) | 2026-12-16 | 2026-12-17 |
 | Motorola Solutions<br><sub>Big Tech</sub> | Internship Trainee - Data Infrastructure | Bangalore offsite, India | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-Trainee---Data-Infrastructure_R69295) | 2026-12-15 | 2026-12-17 |
 | Honeywell<br><sub>Industrial</sub> | Intern (Bachelor's)<br><sub>🎓 Bachelor's</sub> | Bengaluru, Karnataka, India | — | 2028 | 12 mo | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164279) | 2026-12-17 | 2026-12-17 |
 | Honeywell<br><sub>Industrial</sub> | Intern (Bachelor's)<br><sub>🎓 Bachelor's</sub> | Gurugram, Haryana, India | — | 2028 | 12 mo | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163543) | 2026-12-16 | 2026-12-17 |
