@@ -27,7 +27,7 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**82 open internships** across 34 companies · Last updated: 2026-12-17 (IST)
+**84 open internships** across 35 companies · Last updated: 2026-12-17 (IST)
 
 ### Software Engineering (32)
 
@@ -111,10 +111,12 @@ Term, Batch and Duration show "—" unless the posting states them.
 |---|---|---|---|---|---|---|---|
 | Honeywell<br><sub>Industrial</sub> | Intern Bachelors Chemical Eng | Bengaluru, Karnataka, India | — | — | — | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161162) | 49d |
 
-### Other (30)
+### Other (32)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
+| Cigna<br><sub>Consumer</sub> | HIH - Co-Op/Intern (Non-US Only) | Hyderabad, India | — | — | — | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013802) | 0d |
+| Cigna<br><sub>Consumer</sub> | HIH - Co-Op/Intern (Non-US Only) | Hyderabad, India | — | — | — | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013803) | 0d |
 | Honeywell<br><sub>Industrial</sub> | Intern (Bachelor's)<br><sub>🎓 Bachelor's</sub> | Bengaluru, Karnataka, India | — | 2028 | 12 mo | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163545) | 0d |
 | PhonePe<br><sub>Fintech</sub> | Visual Design Intern | Bengaluru, Karnataka, India | — | — | — | [Apply](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008818) | 0d |
 | Micron<br><sub>Semiconductor</sub> | Intern , DRAM PE | Sanand - 303A - AT/SSD/MOD, India | — | — | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---DRAM-PE_JR112321) | 1d |
