@@ -1847,8 +1847,8 @@ companies:
     ats: workday
     ats_config: {host: genpact.wd108.myworkdayjobs.com, tenant: genpact, site: External_Careers}
     careers_url: https://genpact.wd108.myworkdayjobs.com/External_Careers
-    enabled: true
-    notes: 'Added 2026-12-15 (scale to 200); Workday board found by fingerprint, cloud-checked OK 2026-12-15.'
+    enabled: false
+    notes: 'Added 2026-12-15 (scale to 200); Workday board found by fingerprint, cloud-checked OK 2026-12-15. Disabled 2026-12-17: Workday bot blocks; swapped for non-Workday companies.'
   - name: NCR Voyix
     slug: ncr-voyix
     tier: 2
@@ -1865,8 +1865,8 @@ companies:
     ats: workday
     ats_config: {host: valeo.wd3.myworkdayjobs.com, tenant: valeo, site: valeo_jobs}
     careers_url: https://valeo.wd3.myworkdayjobs.com/valeo_jobs
-    enabled: true
-    notes: 'Added 2026-12-15 (scale to 200); Workday board found by fingerprint, cloud-checked OK 2026-12-15.'
+    enabled: false
+    notes: 'Added 2026-12-15 (scale to 200); Workday board found by fingerprint, cloud-checked OK 2026-12-15. Disabled 2026-12-17: Workday bot blocks; swapped for non-Workday companies.'
   - name: Samsung
     slug: samsung
     tier: 2
@@ -1874,8 +1874,8 @@ companies:
     ats: workday
     ats_config: {host: sec.wd3.myworkdayjobs.com, tenant: sec, site: Samsung_Careers}
     careers_url: https://sec.wd3.myworkdayjobs.com/Samsung_Careers
-    enabled: true
-    notes: 'Added 2026-12-15 (scale to 200); Workday board found by fingerprint, cloud-checked OK 2026-12-15.'
+    enabled: false
+    notes: 'Added 2026-12-15 (scale to 200); Workday board found by fingerprint, cloud-checked OK 2026-12-15. Disabled 2026-12-17: Workday bot blocks; swapped for non-Workday companies.'
   - name: Epicor
     slug: epicor
     tier: 2
@@ -1976,3 +1976,84 @@ companies:
     link_hosts: [jobs.deere.com]
     enabled: true
     notes: 'Added 2026-12-15 (scale to 200); Eightfold board verified by fingerprint (280 postings), fetched OK.'
+  - name: PubMatic
+    slug: pubmatic
+    tier: 2
+    tag: SaaS
+    ats: greenhouse
+    ats_config: {board_token: pubmatic}
+    careers_url: https://job-boards.greenhouse.io/pubmatic
+    enabled: true
+    notes: 'Added 2026-12-17 (swap for Workday group 1); public greenhouse board, 25 India postings, found by live API probe.'
+  - name: HackerRank
+    slug: hackerrank
+    tier: 2
+    tag: SaaS
+    ats: greenhouse
+    ats_config: {board_token: hackerrank}
+    careers_url: https://job-boards.greenhouse.io/hackerrank
+    enabled: true
+    notes: 'Added 2026-12-17 (swap for Workday group 1); public greenhouse board, 17 India postings, found by live API probe.'
+  - name: Anaplan
+    slug: anaplan
+    tier: 2
+    tag: SaaS
+    ats: greenhouse
+    ats_config: {board_token: anaplan}
+    careers_url: https://job-boards.greenhouse.io/anaplan
+    enabled: true
+    notes: 'Added 2026-12-17 (swap for Workday group 1); public greenhouse board, 35 India postings, found by live API probe.'
+  - name: AppsFlyer
+    slug: appsflyer
+    tier: 2
+    tag: SaaS
+    ats: greenhouse
+    ats_config: {board_token: appsflyer}
+    careers_url: https://job-boards.greenhouse.io/appsflyer
+    enabled: true
+    notes: 'Added 2026-12-17 (swap for Workday group 1); public greenhouse board, 5 India postings, found by live API probe.'
+  - name: BitGo
+    slug: bitgo
+    tier: 2
+    tag: Fintech
+    ats: greenhouse
+    ats_config: {board_token: bitgo}
+    careers_url: https://job-boards.greenhouse.io/bitgo
+    enabled: true
+    notes: 'Added 2026-12-17 (swap for Workday group 1); public greenhouse board, 4 India postings, found by live API probe.'
+  - name: Netomi
+    slug: netomi
+    tier: 2
+    tag: AI
+    ats: lever
+    ats_config: {site: netomi}
+    careers_url: https://jobs.lever.co/netomi
+    enabled: true
+    notes: 'Added 2026-12-17 (swap for Workday group 1); public lever board, 6 India postings, found by live API probe.'
+  - name: Pocket FM
+    slug: pocketfm
+    tier: 2
+    tag: Consumer
+    ats: lever
+    ats_config: {site: pocketfm}
+    careers_url: https://jobs.lever.co/pocketfm
+    enabled: true
+    notes: 'Added 2026-12-17 (swap for Workday group 1); public lever board, 2 India postings, found by live API probe.'
+  - name: FamPay
+    slug: fampay
+    tier: 2
+    tag: Fintech
+    ats: lever
+    ats_config: {site: fampay}
+    careers_url: https://jobs.lever.co/fampay
+    enabled: true
+    notes: 'Added 2026-12-17 (swap for Workday group 1); public lever board, 9 India postings, 2 internships, found by live API probe.'
+  - name: Gainsight
+    slug: gainsight
+    tier: 2
+    tag: SaaS
+    ats: ashby
+    ats_config: {site: gainsight}
+    careers_url: https://jobs.ashbyhq.com/gainsight
+    enabled: true
+    notes: 'Added 2026-12-17 (swap for Workday group 1); public ashby board, 4 India postings, found by live API probe.'
