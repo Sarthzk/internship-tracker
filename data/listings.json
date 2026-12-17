@@ -5482,7 +5482,17 @@
     "company": "Cigna",
     "company_slug": "cigna",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": "B.E./B.Tech",
+      "duration_months": null,
+      "eligible_batches": [
+        2027
+      ],
+      "enriched_at": "2026-12-17T13:20:19.872225Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "26013793",
     "first_seen": "2026-12-17T13:01:16.226302Z",
     "id": "workday:cigna:26013793",
@@ -5632,7 +5642,17 @@
     "company": "Cigna",
     "company_slug": "cigna",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": "B.E./B.Tech",
+      "duration_months": null,
+      "eligible_batches": [
+        2027
+      ],
+      "enriched_at": "2026-12-17T13:20:19.872225Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "26013802",
     "first_seen": "2026-12-17T12:45:40.496008Z",
     "id": "workday:cigna:26013802",
@@ -5654,7 +5674,17 @@
     "company": "Cigna",
     "company_slug": "cigna",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": "B.E./B.Tech",
+      "duration_months": null,
+      "eligible_batches": [
+        2027
+      ],
+      "enriched_at": "2026-12-17T13:20:19.872225Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "26013803",
     "first_seen": "2026-12-17T12:45:40.496008Z",
     "id": "workday:cigna:26013803",
@@ -8890,7 +8920,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-17T13:15:42.858968Z",
     "company": "Motorola Solutions",
     "company_slug": "motorola-solutions",
     "date_posted": null,
@@ -8911,10 +8941,10 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Internship Trainee - Data Infrastructure",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-Trainee---Data-Infrastructure_R69295"
   },
@@ -8941,7 +8971,7 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
