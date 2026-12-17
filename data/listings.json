@@ -5638,7 +5638,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-17T19:01:18.712239Z",
     "company": "Cigna",
     "company_slug": "cigna",
     "date_posted": null,
@@ -5661,16 +5661,16 @@
     "locations": [
       "Hyderabad, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "HIH - Co-Op/Intern (Non-US Only)",
     "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013802"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-17T19:01:18.712239Z",
     "company": "Cigna",
     "company_slug": "cigna",
     "date_posted": null,
@@ -5693,10 +5693,10 @@
     "locations": [
       "Hyderabad, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "HIH - Co-Op/Intern (Non-US Only)",
     "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013803"
   },
@@ -9708,7 +9708,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-17T19:01:18.712239Z",
     "company": "Salesforce",
     "company_slug": "salesforce",
     "date_posted": "2026-12-16",
@@ -9732,10 +9732,10 @@
       "India - Bangalore",
       "India - Hyderabad"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Summer 2027 Intern - Software Engineer",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715"
   },
@@ -10072,7 +10072,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-17T19:01:18.712239Z",
     "company": "State Street",
     "company_slug": "state-street",
     "date_posted": null,
@@ -10093,16 +10093,16 @@
     "locations": [
       "Bangalore, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern",
     "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Intern_R-801914"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-17T19:01:18.712239Z",
     "company": "State Street",
     "company_slug": "state-street",
     "date_posted": null,
@@ -10123,10 +10123,10 @@
     "locations": [
       "Bangalore, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern",
     "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Intern_R-801916"
   },
