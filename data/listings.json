@@ -1415,7 +1415,7 @@
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "greenhouse",
     "status": "open",
@@ -2153,7 +2153,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-17T07:45:41.940615Z",
     "company": "Honeywell",
     "company_slug": "honeywell",
     "date_posted": "2026-12-08",
@@ -2174,10 +2174,10 @@
     "locations": [
       "Gurugram, Haryana, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Intern (Bachelor's)",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163541"
   },
@@ -8555,7 +8555,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-17T07:45:41.940615Z",
     "company": "Micron",
     "company_slug": "micron",
     "date_posted": null,
@@ -8576,10 +8576,10 @@
     "locations": [
       "Sanand - 303A - AT/SSD/MOD, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Automation Intern",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Auotmation-Intern-Engineer_JR107398"
   },
