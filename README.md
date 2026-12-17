@@ -27,14 +27,15 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**82 open internships** across 34 companies · Last updated: 2026-12-17 (IST)
+**83 open internships** across 34 companies · Last updated: 2026-12-17 (IST)
 
-### Software Engineering (30)
+### Software Engineering (31)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
 | Fiserv<br><sub>Fintech</sub> | Technology Analyst Trainee (Apprentice) | Pune, Mahārāshtra, India | — | — | — | [Apply](https://careers.fiserv.com/us/en/job/R-10406912) | 0d |
 | Fiserv<br><sub>Fintech</sub> | Technology Analyst Trainee (Apprentice) | Pune, Mahārāshtra, India | — | — | — | [Apply](https://careers.fiserv.com/us/en/job/R-10406915) | 0d |
+| Fiserv<br><sub>Fintech</sub> | Technology Analyst Trainee (Apprentice) | Pune, Mahārāshtra, India | — | — | — | [Apply](https://careers.fiserv.com/us/en/job/R-10406918) | 0d |
 | Fiserv<br><sub>Fintech</sub> | Technology Analyst Trainee (Apprentice) | Pune, Mahārāshtra, India | — | — | — | [Apply](https://careers.fiserv.com/us/en/job/R-10406926) | 0d |
 | Fiserv<br><sub>Fintech</sub> | Technology Analyst Trainee (Apprentice) | Pune, Mahārāshtra, India | — | — | — | [Apply](https://careers.fiserv.com/us/en/job/R-10406911) | 1d |
 | Motorola Solutions<br><sub>Big Tech</sub> | Internship for Oracle CPQ Cloud<br><sub>🎓 Bachelor's Student in Computer Science or Business</sub> | Bangalore offsite, India | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-for-Oracle-CPQ-Cloud_R69490) | 1d |
