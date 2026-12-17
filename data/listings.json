@@ -8532,7 +8532,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-17T05:45:43.535468Z",
     "company": "Micron",
     "company_slug": "micron",
     "date_posted": null,
@@ -8553,10 +8553,10 @@
     "locations": [
       "Sanand - 303A - AT/SSD/MOD, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern - AT Supply Management, Capital",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---AT-Supply-Management--Capital_JR113021"
   },
