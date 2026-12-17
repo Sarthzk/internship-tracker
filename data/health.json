@@ -856,7 +856,7 @@
   },
   {
     "company_slug": "jpmorgan-chase",
-    "consecutive_failures": 23,
+    "consecutive_failures": 24,
     "failure_alerted": true,
     "last_count": 129,
     "last_error": "FetchError: HTTP 302 from jpmc.fa.oraclecloud.com",
