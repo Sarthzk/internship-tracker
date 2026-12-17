@@ -2565,6 +2565,36 @@
     "url": "https://jobs.smartrecruiters.com/ixigo/744000166162589"
   },
   {
+    "category": "product",
+    "closed_at": null,
+    "company": "PhonePe",
+    "company_slug": "phonepe",
+    "date_posted": "2026-12-17",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-17T06:06:39.600184Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "1000000000008812",
+    "first_seen": "2026-12-17T06:01:09.410726Z",
+    "id": "smartrecruiters:phonepe:1000000000008812",
+    "is_remote": false,
+    "last_seen": "2026-12-17",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "smartrecruiters",
+    "status": "open",
+    "title": "Product Design Intern",
+    "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812"
+  },
+  {
     "category": "other",
     "closed_at": "2026-12-01T06:20:51.718946Z",
     "company": "Airbus",
