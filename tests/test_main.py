@@ -1,11 +1,12 @@
+import json
 from datetime import UTC, datetime, timedelta
 
 import respx
 
 from tracker.http import make_client
-from tracker.main import main, run
-from tracker.models import Company
-from tracker.storage import load_health, load_listings
+from tracker.main import FetchOutcome, main, run
+from tracker.models import Company, RawPosting
+from tracker.storage import load_health, load_listings, save_listings
 
 T0 = datetime(2026, 10, 20, 12, 0, tzinfo=UTC)
 
@@ -30,6 +31,28 @@ def companies() -> list[Company]:
             name="Off", slug="off", tier=1, ats="lever", ats_config={"site": "off"}, enabled=False
         ),
     ]
+
+
+def workday_company(slug: str, *, enabled: bool = True) -> Company:
+    return Company(
+        name=slug.title(),
+        slug=slug,
+        tier=1,
+        ats="workday",
+        ats_config={"host": f"{slug}.wd1.myworkdayjobs.com", "tenant": slug, "site": "Careers"},
+        enabled=enabled,
+    )
+
+
+def workday_posting(slug: str, external_id: str = "JR1") -> RawPosting:
+    return RawPosting(
+        company_slug=slug,
+        source="workday",
+        external_id=external_id,
+        title="Software Engineer Intern",
+        locations=["Pune, India"],
+        url=f"https://{slug}.wd1.myworkdayjobs.com/Careers/job/{external_id}",
+    )
 
 
 def gh_jobs(*jobs: tuple[str, str], first_id: int = 100) -> dict:
@@ -393,3 +416,121 @@ def test_eightfold_companies_wait_for_a_slot_instead_of_running_their_timeout_in
 
     assert main.PLATFORM_CONCURRENCY[AtsType.eightfold] == 1
     assert AtsType.eightfold in main.make_gates()
+
+
+def test_workday_shards_partition_enabled_companies_exactly_once():
+    from tracker.main import workday_shard_companies
+
+    companies = [
+        workday_company(slug)
+        for slug in ("zeta", "alpha", "gamma", "beta", "delta", "epsilon", "eta")
+    ]
+    companies.append(workday_company("disabled", enabled=False))
+    companies.append(non_workday_company())
+
+    shards = [workday_shard_companies(companies, shard, 4) for shard in range(4)]
+    assigned = [company.slug for shard in shards for company in shard]
+    expected = sorted(
+        company.slug for company in companies if company.enabled and company.ats == "workday"
+    )
+    assert sorted(assigned) == expected
+    assert len(assigned) == len(set(assigned))
+    assert [[company.slug for company in shard] for shard in shards] == [
+        expected[shard::4] for shard in range(4)
+    ]
+
+
+def non_workday_company() -> Company:
+    return Company(
+        name="Non Workday",
+        slug="non-workday",
+        tier=1,
+        ats="lever",
+        ats_config={"site": "non-workday"},
+        enabled=True,
+    )
+
+
+async def test_imported_workday_artifacts_merge_and_missing_results_do_not_close(tmp_path):
+    from tracker import main as tracker_main
+
+    companies = [workday_company(slug) for slug in ("alpha", "bravo", "charlie")]
+    shard_dir = tmp_path / "workday-shards"
+    tracker_main._write_workday_artifact(
+        shard_dir / "shard-0.json",
+        0,
+        2,
+        [FetchOutcome(companies[0], postings=[workday_posting("alpha")])],
+    )
+    tracker_main._write_workday_artifact(
+        shard_dir / "shard-1.json",
+        1,
+        2,
+        [FetchOutcome(companies[1], error="Workday site unavailable")],
+    )
+    existing = tracker_main.build_listings(companies[2], [workday_posting("charlie")], T0)
+    save_listings(tmp_path / "listings.json", existing)
+
+    imported = tracker_main._load_workday_artifacts(shard_dir, companies, T0, total_shards=2)
+    async with make_client(delay=0, backoff=0) as client:
+        summary = await run(
+            companies,
+            client,
+            tmp_path,
+            now=T0,
+            workday_outcomes=imported,
+        )
+
+    assert [outcome.company.slug for outcome in imported] == ["alpha", "bravo", "charlie"]
+    assert imported[0].postings and imported[0].postings[0].external_id == "JR1"
+    assert imported[1].error == "Workday site unavailable"
+    assert "missing Workday shard artifact" in imported[2].error
+    assert summary.ok == ["alpha"]
+    assert set(summary.failed) == {"bravo", "charlie"}
+    charlie = next(li for li in summary.merge.listings if li.company_slug == "charlie")
+    assert charlie.status == "open" and charlie.missed_runs == 0
+
+
+def test_workday_only_cli_writes_shard_artifact_without_state_or_readme_changes(
+    tmp_path, monkeypatch
+):
+    from tracker import main as tracker_main
+
+    (tmp_path / "companies.yaml").write_text(
+        "companies:\n"
+        "  - {name: Alpha, slug: alpha, tier: 1, ats: workday, enabled: true,"
+        " ats_config: {host: alpha.wd1.myworkdayjobs.com, tenant: alpha, site: Careers}}\n"
+        "  - {name: Beta, slug: beta, tier: 1, ats: workday, enabled: true,"
+        " ats_config: {host: beta.wd1.myworkdayjobs.com, tenant: beta, site: Careers}}\n",
+        encoding="utf-8",
+    )
+
+    async def fake_fetch_company(company, client, timeout=120.0, gate=None):
+        return FetchOutcome(company, postings=[workday_posting(company.slug)])
+
+    monkeypatch.setattr(tracker_main, "fetch_company", fake_fetch_company)
+    output = tmp_path / "shard-0.json"
+    assert (
+        main(
+            [
+                "run",
+                "--workday-only",
+                "--workday-shard",
+                "0",
+                "--workday-total-shards",
+                "2",
+                "--output",
+                str(output),
+                "--data-dir",
+                str(tmp_path),
+            ]
+        )
+        == 0
+    )
+
+    artifact = json.loads(output.read_text(encoding="utf-8"))
+    assert artifact["shard"] == 0 and artifact["total_shards"] == 2
+    assert [entry["slug"] for entry in artifact["companies"]] == ["alpha"]
+    assert not (tmp_path / "listings.json").exists()
+    assert not (tmp_path / "health.json").exists()
+    assert not (tmp_path / "README.md").exists()

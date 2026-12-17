@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 import contextlib
+import json
 import logging
 import os
 import re
@@ -66,6 +67,7 @@ log = logging.getLogger(__name__)
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 GITHUB_API = "https://api.github.com"
 FETCH_TIMEOUT = 120.0  # seconds one company may take, including paging and retries
+WORKDAY_TOTAL_SHARDS = 4
 # At most this many companies of a platform are fetched at once. The wait for a free slot does not
 # count against FETCH_TIMEOUT, so a long queue never makes the companies at its back time out.
 # Workday: its servers answer HTTP 429 to bursts (see tracker.http.PACED_SUFFIXES).
@@ -107,6 +109,139 @@ class RunSummary:
 
 def make_gates() -> dict[AtsType, asyncio.Semaphore]:
     return {ats: asyncio.Semaphore(n) for ats, n in PLATFORM_CONCURRENCY.items()}
+
+
+def workday_shard_companies(
+    companies: Sequence[Company], shard: int, total_shards: int
+) -> list[Company]:
+    if total_shards < 1 or shard < 0 or shard >= total_shards:
+        raise ValueError("shard must be between 0 and total_shards - 1")
+    workday = sorted(
+        (c for c in companies if c.enabled and c.ats == AtsType.workday),
+        key=lambda c: c.slug,
+    )
+    return workday[shard::total_shards]
+
+
+def _write_workday_artifact(
+    path: Path, shard: int, total_shards: int, outcomes: Sequence[FetchOutcome]
+) -> None:
+    payload = {
+        "shard": shard,
+        "total_shards": total_shards,
+        "companies": [
+            {
+                "slug": outcome.company.slug,
+                "error": outcome.error,
+                "postings": (
+                    [posting.model_dump(mode="json") for posting in outcome.postings]
+                    if outcome.postings is not None
+                    else None
+                ),
+            }
+            for outcome in sorted(outcomes, key=lambda item: item.company.slug)
+        ],
+    }
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(
+        json.dumps(payload, indent=2, sort_keys=True, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
+
+
+def _load_workday_artifacts(
+    directory: Path,
+    companies: Sequence[Company],
+    now: datetime,
+    total_shards: int = WORKDAY_TOTAL_SHARDS,
+) -> list[FetchOutcome]:
+    due_workday = [
+        c for c in companies if c.enabled and c.ats == AtsType.workday and is_due(c, now)
+    ]
+    expected = {c.slug: c for c in due_workday}
+    expected_by_shard = {
+        shard: {
+            company.slug
+            for company in workday_shard_companies(companies, shard, total_shards)
+            if company.slug in expected
+        }
+        for shard in range(total_shards)
+    }
+    loaded: dict[str, FetchOutcome] = {}
+    shard_errors: dict[int, str] = {}
+    seen_shards: set[int] = set()
+
+    for path in sorted(directory.glob("*.json")):
+        artifact_shard: int | None = None
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+            if not isinstance(data, dict):
+                raise TypeError("artifact root must be an object")
+            value = data.get("shard")
+            if type(value) is not int:
+                raise ValueError("artifact shard must be an integer")
+            artifact_shard = value
+            if not 0 <= artifact_shard < total_shards:
+                raise ValueError("artifact shard is out of range")
+            if data.get("total_shards") != total_shards:
+                raise ValueError(f"artifact total_shards must be {total_shards}")
+            if artifact_shard in seen_shards:
+                shard_errors[artifact_shard] = "duplicate Workday shard artifacts"
+                for slug in expected_by_shard[artifact_shard]:
+                    loaded.pop(slug, None)
+                continue
+            seen_shards.add(artifact_shard)
+
+            entries = data.get("companies")
+            if not isinstance(entries, list):
+                raise TypeError("artifact companies must be a list")
+            shard_outcomes: dict[str, FetchOutcome] = {}
+            for entry in entries:
+                if not isinstance(entry, dict):
+                    raise TypeError("company result must be an object")
+                slug = entry.get("slug")
+                if not isinstance(slug, str) or slug not in expected_by_shard[artifact_shard]:
+                    raise ValueError(f"unexpected company in shard {artifact_shard}")
+                if slug in shard_outcomes or slug in loaded:
+                    raise ValueError(f"duplicate company result for {slug}")
+                company = expected[slug]
+                error = entry.get("error")
+                if error is not None:
+                    if not isinstance(error, str) or not error:
+                        raise ValueError(f"invalid fetch error for {slug}")
+                    if entry.get("postings") is not None:
+                        raise ValueError(f"failed fetch for {slug} must not include postings")
+                    shard_outcomes[slug] = FetchOutcome(company, error=error)
+                    continue
+                postings_data = entry.get("postings")
+                if not isinstance(postings_data, list):
+                    raise TypeError(f"successful fetch for {slug} must include postings")
+                postings = [RawPosting.model_validate(item) for item in postings_data]
+                if any(p.company_slug != slug or p.source != "workday" for p in postings):
+                    raise ValueError(f"posting company or source does not match {slug}")
+                shard_outcomes[slug] = FetchOutcome(company, postings=postings)
+            loaded.update(shard_outcomes)
+        except (OSError, json.JSONDecodeError, TypeError, ValueError) as exc:
+            reason = f"invalid Workday shard artifact: {type(exc).__name__}: {exc}"
+            log.warning("%s: %s", path.name, reason)
+            if artifact_shard is not None and 0 <= artifact_shard < total_shards:
+                shard_errors[artifact_shard] = reason
+                for slug in expected_by_shard[artifact_shard]:
+                    loaded.pop(slug, None)
+
+    outcomes = []
+    for company in due_workday:
+        outcome = loaded.get(company.slug)
+        if outcome is None:
+            shard = next(
+                shard for shard, slugs in expected_by_shard.items() if company.slug in slugs
+            )
+            reason = shard_errors.get(
+                shard, f"missing Workday shard artifact (shard {shard} of {total_shards})"
+            )
+            outcome = FetchOutcome(company, error=reason)
+        outcomes.append(outcome)
+    return outcomes
 
 
 async def fetch_company(
@@ -190,12 +325,32 @@ async def run(
     pause: float = 2.0,
     channel: Sender | None = None,
     enricher: tuple[enrichment.Completer, str, int] | None = None,
+    workday_outcomes: Sequence[FetchOutcome] | None = None,
 ) -> RunSummary:
     now = now or datetime.now(UTC)
     enabled = [c for c in companies if c.enabled]
     due = [c for c in enabled if is_due(c, now)]  # the others are left untouched this run
     gates = make_gates()
-    outcomes = await asyncio.gather(*(fetch_company(c, client, gate=gates.get(c.ats)) for c in due))
+    if workday_outcomes is None:
+        outcomes = await asyncio.gather(
+            *(fetch_company(c, client, gate=gates.get(c.ats)) for c in due)
+        )
+    else:
+        non_workday = [c for c in due if c.ats != AtsType.workday]
+        outcomes = list(
+            await asyncio.gather(
+                *(fetch_company(c, client, gate=gates.get(c.ats)) for c in non_workday)
+            )
+        )
+        imported = {outcome.company.slug: outcome for outcome in workday_outcomes}
+        outcomes.extend(
+            imported.get(
+                company.slug,
+                FetchOutcome(company, error="missing imported Workday fetch result"),
+            )
+            for company in due
+            if company.ats == AtsType.workday
+        )
 
     listings_path, health_path = data_dir / "listings.json", data_dir / "health.json"
     existing = load_listings(listings_path)
@@ -466,7 +621,26 @@ def _this_run_number() -> int | None:
     return int(value) if value.isdigit() else None
 
 
-async def _run_cli(dry_run: bool, data_dir: Path) -> int:
+async def _workday_only_cli(data_dir: Path, output: Path, shard: int, total_shards: int) -> int:
+    companies = load_companies(data_dir / "companies.yaml")
+    now = datetime.now(UTC)
+    selected = [
+        company
+        for company in workday_shard_companies(companies, shard, total_shards)
+        if is_due(company, now)
+    ]
+    async with make_client() as client:
+        gates = make_gates()
+        outcomes = await asyncio.gather(
+            *(fetch_company(c, client, gate=gates.get(c.ats)) for c in selected)
+        )
+    _write_workday_artifact(output, shard, total_shards, outcomes)
+    failures = sum(outcome.error is not None for outcome in outcomes)
+    print(f"Workday shard {shard}/{total_shards}: {len(outcomes) - failures} OK, {failures} failed")
+    return 0
+
+
+async def _run_cli(dry_run: bool, data_dir: Path, import_workday_dir: Path | None = None) -> int:
     companies = load_companies(data_dir / "companies.yaml")
     async with make_client() as client:
         sender = None if dry_run else Telegram.from_env(client)
@@ -482,14 +656,22 @@ async def _run_cli(dry_run: bool, data_dir: Path) -> int:
             if gap:
                 await sender.send(gap)
         try:
+            now = datetime.now(UTC)
+            workday_outcomes = (
+                _load_workday_artifacts(import_workday_dir, companies, now)
+                if import_workday_dir is not None
+                else None
+            )
             summary = await run(
                 companies,
                 client,
                 data_dir,
                 dry_run=dry_run,
+                now=now,
                 sender=sender,
                 channel=channel,
                 enricher=None if dry_run else enrichment.from_env(),
+                workday_outcomes=workday_outcomes,
             )
         except Exception as exc:
             # Only the first failed run alerts; while it keeps failing, stay quiet.
@@ -557,6 +739,17 @@ def main(argv: Sequence[str] | None = None) -> int:
     run_parser = sub.add_parser("run", help="fetch, filter, diff and save")
     run_parser.add_argument("--dry-run", action="store_true", help="do not write any files")
     run_parser.add_argument("--data-dir", type=Path, default=DATA_DIR)
+    run_parser.add_argument(
+        "--workday-only", action="store_true", help="fetch this Workday shard to an artifact"
+    )
+    run_parser.add_argument("--workday-shard", type=int, default=0)
+    run_parser.add_argument("--workday-total-shards", type=int, default=WORKDAY_TOTAL_SHARDS)
+    run_parser.add_argument("--output", type=Path, help="path for the Workday shard JSON artifact")
+    run_parser.add_argument(
+        "--import-workday-dir",
+        type=Path,
+        help="directory containing Workday shard JSON artifacts to merge",
+    )
     check_parser = sub.add_parser("check", help="fetch some companies and print counts only")
     check_parser.add_argument("--companies", required=True, help="comma-separated company slugs")
     check_parser.add_argument("--data-dir", type=Path, default=DATA_DIR)
@@ -570,6 +763,19 @@ def main(argv: Sequence[str] | None = None) -> int:
     for p in (run_parser, check_parser, readme_parser, validate_parser, channel_parser):
         p.add_argument("-v", "--verbose", action="store_true")
     args = parser.parse_args(argv)
+    if args.command == "run":
+        if args.workday_total_shards < 1:
+            parser.error("--workday-total-shards must be at least 1")
+        if not 0 <= args.workday_shard < args.workday_total_shards:
+            parser.error("--workday-shard must be between 0 and total_shards - 1")
+        if args.workday_only and args.output is None:
+            parser.error("--output is required with --workday-only")
+        if args.output is not None and not args.workday_only:
+            parser.error("--output can only be used with --workday-only")
+        if args.workday_only and args.import_workday_dir is not None:
+            parser.error("--workday-only cannot be combined with --import-workday-dir")
+        if args.workday_only and args.dry_run:
+            parser.error("--dry-run cannot be combined with --workday-only")
 
     logging.basicConfig(
         level=logging.INFO if args.verbose else logging.WARNING,
@@ -595,4 +801,10 @@ def main(argv: Sequence[str] | None = None) -> int:
     if args.command == "check":
         slugs = [s.strip() for s in args.companies.split(",") if s.strip()]
         return asyncio.run(_check_cli(slugs, args.data_dir))
-    return asyncio.run(_run_cli(args.dry_run, args.data_dir))
+    if args.workday_only:
+        return asyncio.run(
+            _workday_only_cli(
+                args.data_dir, args.output, args.workday_shard, args.workday_total_shards
+            )
+        )
+    return asyncio.run(_run_cli(args.dry_run, args.data_dir, args.import_workday_dir))

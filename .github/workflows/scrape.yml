@@ -20,8 +20,42 @@ concurrency:
 permissions: {}
 
 jobs:
+  workday-shards:
+    name: Fetch Workday shard ${{ matrix.shard }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    permissions:
+      contents: read
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+
+      - run: uv sync --frozen
+
+      - name: Fetch Workday shard
+        run: >-
+          uv run python -m tracker run --workday-only
+          --workday-shard ${{ matrix.shard }}
+          --workday-total-shards 4
+          --output shard-${{ matrix.shard }}.json
+
+      - name: Upload Workday shard
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: workday-shard-${{ matrix.shard }}
+          path: shard-${{ matrix.shard }}.json
+          if-no-files-found: error
+
   scrape:
     name: Check career sites and publish
+    needs: workday-shards
+    if: always() && !cancelled()
     runs-on: ubuntu-latest
     permissions:
       contents: write  # commit the updated data/ and README files
@@ -39,6 +73,14 @@ jobs:
       - name: Validate data
         run: uv run python -m tracker validate
 
+      - name: Download Workday shards
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: workday-shard-*
+          path: workday-shards/
+          merge-multiple: true
+
       # Missing secrets are fine: the run still updates data/, it just skips Telegram.
       - name: Simulated failure (demo only)
         if: ${{ inputs.simulate_failure }}
@@ -55,7 +97,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GROQ_MODEL: ${{ secrets.GROQ_MODEL }}
-        run: uv run python -m tracker run
+        run: uv run python -m tracker run --import-workday-dir workday-shards/
 
       - name: Regenerate README
         run: uv run python -m tracker readme
@@ -82,10 +124,10 @@ jobs:
           done
           exit 1
 
-      # Covers failures Python never sees (checkout, install, validation, commit). When the tracker
-      # step itself failed it already sent its own crash message. Only the first failure alerts.
+      # Covers failures Python never sees (including a failed Workday shard). When the tracker step
+      # itself failed it already sent its own crash message. Only the first failure alerts.
       - name: Alert if the workflow itself failed
-        if: failure() && steps.tracker.outcome != 'failure'
+        if: (failure() || needs.workday-shards.result == 'failure') && steps.tracker.outcome != 'failure'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
