@@ -2213,7 +2213,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-17T10:15:44.879209Z",
     "company": "Honeywell",
     "company_slug": "honeywell",
     "date_posted": "2026-12-16",
@@ -2236,10 +2236,10 @@
     "locations": [
       "Gurugram, Haryana, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Intern (Bachelor's)",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163543"
   },
