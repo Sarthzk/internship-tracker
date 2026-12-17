@@ -91,7 +91,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 25,
+    "consecutive_failures": 26,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -451,7 +451,7 @@
   },
   {
     "company_slug": "coursera",
-    "consecutive_failures": 4,
+    "consecutive_failures": 5,
     "failure_alerted": true,
     "last_count": 7,
     "last_error": "returned 0 postings (previously 7)",
@@ -910,7 +910,7 @@
   },
   {
     "company_slug": "jpmorgan-chase",
-    "consecutive_failures": 108,
+    "consecutive_failures": 109,
     "failure_alerted": true,
     "last_count": 129,
     "last_error": "FetchError: HTTP 302 from jpmc.fa.oraclecloud.com",
