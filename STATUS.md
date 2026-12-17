@@ -2,28 +2,30 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**194 companies tracked** · 190 OK · 1 failing · 3 blocked by site protection · 21 not tracked · Last updated: 2026-12-17 (IST)
+**194 companies tracked** · 185 OK · 1 failing · 8 blocked by site protection · 21 not tracked · Last updated: 2026-12-17 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 45 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
-| Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 46 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
+| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 1 |
+| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 1 |
+| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
+| Cohesity | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 2 |
-| Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
+| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
+| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
+| US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-17 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-17 | 1 |
 | AMD | custom | ✅ OK | 2026-12-17 | 0 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-17 | 2 |
-| Analog Devices | workday | ✅ OK | 2026-12-17 | 1 |
 | Apple | custom | ✅ OK | 2026-12-17 | 0 |
+| Applied Materials | workday | ✅ OK | 2026-12-17 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-17 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-17 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-17 | 0 |
-| Cadence | workday | ✅ OK | 2026-12-17 | 1 |
 | Capital One | workday | ✅ OK | 2026-12-17 | 0 |
-| Cisco | workday | ✅ OK | 2026-12-17 | 0 |
-| Cohesity | workday | ✅ OK | 2026-12-17 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-17 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-17 | 0 |
@@ -94,6 +96,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Extreme Networks | lever | ✅ OK | 2026-12-17 | 0 |
 | F5 | workday | ✅ OK | 2026-12-17 | 0 |
 | Fastly | greenhouse | ✅ OK | 2026-12-17 | 0 |
+| Fidelity Investments | workday | ✅ OK | 2026-12-17 | 0 |
 | Figma | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Fiserv | phenom | ✅ OK | 2026-12-17 | 1 |
 | Fivetran | greenhouse | ✅ OK | 2026-12-17 | 0 |
@@ -126,7 +129,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | LaunchDarkly | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Lowe's | phenom | ✅ OK | 2026-12-17 | 0 |
 | LSEG | workday | ✅ OK | 2026-12-17 | 0 |
-| Medtronic | workday | ✅ OK | 2026-12-17 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-17 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-17 | 0 |
 | Mixpanel | greenhouse | ✅ OK | 2026-12-17 | 0 |
@@ -179,11 +181,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thomson Reuters | workday | ✅ OK | 2026-12-17 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | TransUnion | workday | ✅ OK | 2026-12-17 | 0 |
-| Trimble | workday | ✅ OK | 2026-12-17 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-17 | 0 |
 | Unisys | workday | ✅ OK | 2026-12-17 | 0 |
-| US Bank | workday | ✅ OK | 2026-12-17 | 0 |
 | Valeo | workday | ✅ OK | 2026-12-17 | 4 |
 | Veeva Systems | lever | ✅ OK | 2026-12-17 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-17 | 0 |
