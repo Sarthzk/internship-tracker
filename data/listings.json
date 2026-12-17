@@ -2307,6 +2307,38 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "Honeywell",
+    "company_slug": "honeywell",
+    "date_posted": "2026-12-17",
+    "enrichment": {
+      "degree": "Bachelor's",
+      "duration_months": 12,
+      "eligible_batches": [
+        2028
+      ],
+      "enriched_at": "2026-12-17T06:36:31.777173Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": "40 K monthly",
+      "term": "unknown"
+    },
+    "external_id": "164279",
+    "first_seen": "2026-12-17T06:31:02.047549Z",
+    "id": "oracle_hcm:honeywell:164279",
+    "is_remote": false,
+    "last_seen": "2026-12-17",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Intern (Bachelor's)",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164279"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-11-11T00:50:42.495109Z",
     "company": "Nokia",
     "company_slug": "nokia",
