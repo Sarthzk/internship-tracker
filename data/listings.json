@@ -2236,7 +2236,7 @@
     "locations": [
       "Gurugram, Haryana, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "oracle_hcm",
     "status": "open",
@@ -2248,7 +2248,7 @@
     "closed_at": null,
     "company": "Honeywell",
     "company_slug": "honeywell",
-    "date_posted": "2026-12-16",
+    "date_posted": "2026-12-17",
     "enrichment": {
       "degree": "Bachelor's",
       "duration_months": 12,
@@ -2268,7 +2268,7 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 0,
     "notified": true,
     "source": "oracle_hcm",
     "status": "open",
