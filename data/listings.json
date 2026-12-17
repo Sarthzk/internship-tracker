@@ -2537,6 +2537,50 @@
     "company_slug": "fiserv",
     "date_posted": "2026-12-17",
     "enrichment": null,
+    "external_id": "R-10406912",
+    "first_seen": "2026-12-17T08:45:47.826309Z",
+    "id": "phenom:fiserv:R-10406912",
+    "is_remote": false,
+    "last_seen": "2026-12-17",
+    "locations": [
+      "Pune, Mahārāshtra, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "Technology Analyst Trainee (Apprentice)",
+    "url": "https://careers.fiserv.com/us/en/job/R-10406912"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Fiserv",
+    "company_slug": "fiserv",
+    "date_posted": "2026-12-17",
+    "enrichment": null,
+    "external_id": "R-10406915",
+    "first_seen": "2026-12-17T08:45:47.826309Z",
+    "id": "phenom:fiserv:R-10406915",
+    "is_remote": false,
+    "last_seen": "2026-12-17",
+    "locations": [
+      "Pune, Mahārāshtra, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "Technology Analyst Trainee (Apprentice)",
+    "url": "https://careers.fiserv.com/us/en/job/R-10406915"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Fiserv",
+    "company_slug": "fiserv",
+    "date_posted": "2026-12-17",
+    "enrichment": null,
     "external_id": "R-10406926",
     "first_seen": "2026-12-15T15:01:16.714533Z",
     "id": "phenom:fiserv:R-10406926",
@@ -2598,7 +2642,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-17T08:45:47.826309Z",
     "company": "Fiserv",
     "company_slug": "fiserv",
     "date_posted": "2026-12-17",
@@ -2611,10 +2655,10 @@
     "locations": [
       "Noida, Uttar Pradesh, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "phenom",
-    "status": "open",
+    "status": "closed",
     "title": "Technology Analyst Trainee (Apprentice)",
     "url": "https://careers.fiserv.com/us/en/job/R-10408771"
   },
