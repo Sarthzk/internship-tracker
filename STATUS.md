@@ -2,28 +2,20 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**200 companies tracked** · 191 OK · 1 failing · 8 blocked by site protection · 24 not tracked · Last updated: 2026-12-17 (IST)
+**200 companies tracked** · 198 OK · 2 failing · 24 not tracked · Last updated: 2026-12-17 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 83 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
-| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
-| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 1 |
-| Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
-| Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
-| Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
-| PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
-| S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
-| US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1 run: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 84 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-17 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-17 | 1 |
-| AMD | custom | ✅ OK | 2026-12-17 | 0 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-17 | 2 |
 | Analog Devices | workday | ✅ OK | 2026-12-17 | 1 |
 | Apple | custom | ✅ OK | 2026-12-17 | 0 |
 | Applied Materials | workday | ✅ OK | 2026-12-17 | 0 |
-| Atlassian | custom | ✅ OK | 2026-12-17 | 0 |
+| Atlassian | custom | 🔍 verifying a drop in postings | 2026-12-17 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-17 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-17 | 0 |
 | Cadence | workday | ✅ OK | 2026-12-17 | 1 |
@@ -35,11 +27,13 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Goldman Sachs | custom | ✅ OK | 2026-12-17 | 0 |
 | Google | custom | ✅ OK | 2026-12-17 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-17 | 0 |
+| Intel | workday | ✅ OK | 2026-12-17 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-17 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-17 | 0 |
 | Micron | workday | ✅ OK | 2026-12-17 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-17 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-17 | 0 |
+| Nvidia | workday | ✅ OK | 2026-12-17 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-17 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-17 | 1 |
 | Quadeye | custom | ✅ OK | 2026-12-17 | 2 |
@@ -54,12 +48,15 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-17 | 0 |
+| Visa | workday | ✅ OK | 2026-12-17 | 0 |
 | Wells Fargo | workday | ✅ OK | 2026-12-17 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-17 | 0 |
+| Abbott | workday | ✅ OK | 2026-12-17 | 0 |
 | Adyen | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Airbus | workday | ✅ OK | 2026-12-17 | 2 |
+| Ameriprise Financial | workday | ✅ OK | 2026-12-17 | 0 |
 | Amplitude | ashby | ✅ OK | 2026-12-17 | 0 |
 | Anaplan | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Anthropic | greenhouse | ✅ OK | 2026-12-17 | 0 |
@@ -160,12 +157,14 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Plane | ashby | ✅ OK | 2026-12-17 | 0 |
 | Pocket FM | lever | ✅ OK | 2026-12-17 | 0 |
 | Postman | workday | ✅ OK | 2026-12-17 | 0 |
+| PTC | workday | ✅ OK | 2026-12-17 | 0 |
 | PubMatic | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Roblox | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Rockwell Automation | workday | ✅ OK | 2026-12-17 | 0 |
 | RTX | phenom | ✅ OK | 2026-12-17 | 0 |
+| S&P Global | workday | ✅ OK | 2026-12-17 | 0 |
 | Sabre | workday | ✅ OK | 2026-12-17 | 0 |
 | Samsara | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-12-17 | 0 |
@@ -191,6 +190,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Turing | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-17 | 0 |
 | Unisys | workday | ✅ OK | 2026-12-17 | 0 |
+| US Bank | workday | ✅ OK | 2026-12-17 | 0 |
 | Veeva Systems | lever | ✅ OK | 2026-12-17 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-17 | 0 |
