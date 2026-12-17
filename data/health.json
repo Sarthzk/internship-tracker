@@ -91,7 +91,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 21,
+    "consecutive_failures": 22,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -451,12 +451,12 @@
   },
   {
     "company_slug": "coursera",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 7,
-    "last_error": null,
+    "last_error": "returned 0 postings (previously 7)",
     "last_success": "2026-12-17",
-    "zero_since": null
+    "zero_since": "2026-12-17T22:15:59.975488Z"
   },
   {
     "company_slug": "cred",
@@ -910,7 +910,7 @@
   },
   {
     "company_slug": "jpmorgan-chase",
-    "consecutive_failures": 104,
+    "consecutive_failures": 105,
     "failure_alerted": true,
     "last_count": 129,
     "last_error": "FetchError: HTTP 302 from jpmc.fa.oraclecloud.com",
@@ -991,10 +991,10 @@
   },
   {
     "company_slug": "mastercard",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 31,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-17",
     "zero_since": null
   },
@@ -1018,10 +1018,10 @@
   },
   {
     "company_slug": "micron",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 332,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-17",
     "zero_since": null
   },

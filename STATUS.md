@@ -2,12 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**200 companies tracked** · 198 OK · 2 failing · 24 not tracked · Last updated: 2026-12-18 (IST)
+**200 companies tracked** · 196 OK · 2 failing · 2 blocked by site protection · 24 not tracked · Last updated: 2026-12-18 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 21 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 104 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
+| AMD | custom | ⚠️ failing for 22 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 105 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
+| Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
+| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 1 |
 | Adobe | phenom | ✅ OK | 2026-12-17 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-17 | 1 |
@@ -29,8 +31,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Intel | workday | ✅ OK | 2026-12-17 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-17 | 5 |
-| Mastercard | workday | ✅ OK | 2026-12-17 | 0 |
-| Micron | workday | ✅ OK | 2026-12-17 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-17 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-17 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-17 | 1 |
@@ -82,7 +82,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Coinbase | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Commvault | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Contentstack | greenhouse | ✅ OK | 2026-12-17 | 0 |
-| Coursera | greenhouse | ✅ OK | 2026-12-17 | 0 |
+| Coursera | greenhouse | 🔍 verifying a drop in postings | 2026-12-17 | 0 |
 | CRED | lever | ✅ OK | 2026-12-17 | 0 |
 | Cummins | oracle_hcm | ✅ OK | 2026-12-17 | 0 |
 | Datadog | greenhouse | ✅ OK | 2026-12-17 | 0 |
@@ -99,7 +99,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Fastly | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Fidelity Investments | workday | ✅ OK | 2026-12-17 | 0 |
 | Figma | greenhouse | ✅ OK | 2026-12-17 | 0 |
-| Fiserv | phenom | ✅ OK | 2026-12-17 | 6 |
+| Fiserv | phenom | ✅ OK | 2026-12-17 | 0 |
 | Fivetran | greenhouse | ✅ OK | 2026-12-17 | 0 |
 | Freecharge | smartrecruiters | ✅ OK | 2026-12-17 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-17 | 0 |
