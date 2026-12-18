@@ -2086,10 +2086,10 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-16T19:01:16.560472Z",
+    "closed_at": null,
     "company": "American Express",
     "company_slug": "american-express",
-    "date_posted": "2026-12-13",
+    "date_posted": "2026-12-18",
     "enrichment": {
       "degree": "Graduate/Postgraduate Hybrid",
       "duration_months": null,
@@ -2103,14 +2103,14 @@
     "first_seen": "2026-12-03T09:20:46.433725Z",
     "id": "oracle_hcm:american-express:26017421",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-18",
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "closed",
+    "status": "open",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017421"
   },
