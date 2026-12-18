@@ -2,12 +2,13 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**200 companies tracked** · 198 OK · 2 failing · 24 not tracked · Last updated: 2026-12-18 (IST)
+**200 companies tracked** · 197 OK · 2 failing · 1 blocked by site protection · 24 not tracked · Last updated: 2026-12-18 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 30 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 113 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
+| AMD | custom | ⚠️ failing for 31 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 114 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
+| Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-18 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-18 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-18 | 1 |
@@ -38,7 +39,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | PayPal | eightfold | ✅ OK | 2026-12-18 | 1 |
 | Quadeye | custom | ✅ OK | 2026-12-18 | 2 |
 | Qualcomm | eightfold | ✅ OK | 2026-12-18 | 2 |
-| Rippling | custom | ✅ OK | 2026-12-18 | 0 |
 | Rubrik | greenhouse | ✅ OK | 2026-12-18 | 1 |
 | Salesforce | workday | ✅ OK | 2026-12-18 | 0 |
 | ServiceNow | smartrecruiters | ✅ OK | 2026-12-18 | 0 |
