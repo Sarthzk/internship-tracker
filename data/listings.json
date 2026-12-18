@@ -1590,7 +1590,7 @@
     "locations": [
       "Bangalore, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "lever",
     "status": "open",
@@ -1670,6 +1670,37 @@
     "status": "closed",
     "title": "Learning Experience Design Intern",
     "url": "https://jobs.lever.co/paytm/c8886602-f1b7-4c08-b181-f4d36b2d0e80"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-12-18",
+    "enrichment": {
+      "degree": "MBA",
+      "duration_months": 2,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-18T08:34:33.425292Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "e3c540e6-83f6-442e-a8ad-4943d0e49aba",
+    "first_seen": "2026-12-18T08:31:00.601913Z",
+    "id": "lever:paytm:e3c540e6-83f6-442e-a8ad-4943d0e49aba",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "Mumbai, Maharashtra",
+      "Bangalore, Karnataka"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "lever",
+    "status": "open",
+    "title": "Intern - Business Growth(Broking) - Paytm Money",
+    "url": "https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba"
   },
   {
     "category": "other",
@@ -2705,6 +2736,182 @@
     "status": "closed",
     "title": "Technology Analyst Trainee (Apprentice)",
     "url": "https://careers.fiserv.com/us/en/job/R-10408771"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "RTX",
+    "company_slug": "rtx",
+    "date_posted": "2026-12-18",
+    "enrichment": null,
+    "external_id": "01893690",
+    "first_seen": "2026-12-18T08:31:00.601913Z",
+    "id": "phenom:rtx:01893690",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "bengaluru, Karnātaka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "ServiceNow Intern",
+    "url": "https://careers.rtx.com/global/en/job/01893690"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "RTX",
+    "company_slug": "rtx",
+    "date_posted": "2026-12-18",
+    "enrichment": null,
+    "external_id": "01894651",
+    "first_seen": "2026-12-18T08:31:00.601913Z",
+    "id": "phenom:rtx:01894651",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "bengaluru, Karnātaka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "Intern - US Offboarding",
+    "url": "https://careers.rtx.com/global/en/job/01894651"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "RTX",
+    "company_slug": "rtx",
+    "date_posted": "2026-12-18",
+    "enrichment": null,
+    "external_id": "01894880",
+    "first_seen": "2026-12-18T08:31:00.601913Z",
+    "id": "phenom:rtx:01894880",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "bengaluru, Karnātaka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "Intern",
+    "url": "https://careers.rtx.com/global/en/job/01894880"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "RTX",
+    "company_slug": "rtx",
+    "date_posted": "2026-12-18",
+    "enrichment": null,
+    "external_id": "01894891",
+    "first_seen": "2026-12-18T08:31:00.601913Z",
+    "id": "phenom:rtx:01894891",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "bengaluru, Karnātaka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "Intern",
+    "url": "https://careers.rtx.com/global/en/job/01894891"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "RTX",
+    "company_slug": "rtx",
+    "date_posted": "2026-12-18",
+    "enrichment": null,
+    "external_id": "01895177",
+    "first_seen": "2026-12-18T08:31:00.601913Z",
+    "id": "phenom:rtx:01895177",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "bengaluru, Karnātaka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "Workday Integration Intern",
+    "url": "https://careers.rtx.com/global/en/job/01895177"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "RTX",
+    "company_slug": "rtx",
+    "date_posted": "2026-12-18",
+    "enrichment": null,
+    "external_id": "01895180",
+    "first_seen": "2026-12-18T08:31:00.601913Z",
+    "id": "phenom:rtx:01895180",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "bengaluru, Karnātaka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "Intern",
+    "url": "https://careers.rtx.com/global/en/job/01895180"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "RTX",
+    "company_slug": "rtx",
+    "date_posted": "2026-12-18",
+    "enrichment": null,
+    "external_id": "01895425",
+    "first_seen": "2026-12-18T08:31:00.601913Z",
+    "id": "phenom:rtx:01895425",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "bengaluru, Karnātaka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "SAP BTP Integration Suite Intern",
+    "url": "https://careers.rtx.com/global/en/job/01895425"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "RTX",
+    "company_slug": "rtx",
+    "date_posted": "2026-12-18",
+    "enrichment": null,
+    "external_id": "01895426",
+    "first_seen": "2026-12-18T08:31:00.601913Z",
+    "id": "phenom:rtx:01895426",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "bengaluru, Karnātaka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "SAP ABAP Development Intern",
+    "url": "https://careers.rtx.com/global/en/job/01895426"
   },
   {
     "category": "other",
@@ -8920,7 +9127,7 @@
   },
   {
     "category": "data_ml",
-    "closed_at": null,
+    "closed_at": "2026-12-18T08:31:00.601913Z",
     "company": "Motorola Solutions",
     "company_slug": "motorola-solutions",
     "date_posted": null,
@@ -8941,10 +9148,10 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "GenAI & Machine Learning Intern",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256"
   },
@@ -9040,7 +9247,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-18T08:31:00.601913Z",
     "company": "Motorola Solutions",
     "company_slug": "motorola-solutions",
     "date_posted": null,
@@ -9063,10 +9270,10 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Sales Cloud Intern",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Sales-Cloud-Intern_R69626"
   },
