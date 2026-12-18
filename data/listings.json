@@ -2703,6 +2703,28 @@
   },
   {
     "category": "swe",
+    "closed_at": null,
+    "company": "Fiserv",
+    "company_slug": "fiserv",
+    "date_posted": "2026-12-18",
+    "enrichment": null,
+    "external_id": "R-10406927",
+    "first_seen": "2026-12-18T17:15:50.575760Z",
+    "id": "phenom:fiserv:R-10406927",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "Noida, Uttar Pradesh, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "Technology Analyst Trainee (Apprentice)",
+    "url": "https://careers.fiserv.com/us/en/job/R-10406927"
+  },
+  {
+    "category": "swe",
     "closed_at": "2026-12-16T21:01:15.028606Z",
     "company": "Fiserv",
     "company_slug": "fiserv",
