@@ -8498,6 +8498,28 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "WD30286889-1",
+    "first_seen": "2026-12-18T04:46:00.181599Z",
+    "id": "workday:johnson-controls:WD30286889-1",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "Pune-Maharashtra-India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286889-1"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-11-09T19:10:44.552415Z",
     "company": "LSEG",
     "company_slug": "lseg",

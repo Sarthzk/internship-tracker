@@ -2,16 +2,13 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**200 companies tracked** · 194 OK · 2 failing · 4 blocked by site protection · 24 not tracked · Last updated: 2026-12-18 (IST)
+**200 companies tracked** · 197 OK · 2 failing · 1 blocked by site protection · 24 not tracked · Last updated: 2026-12-18 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 47 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 130 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
-| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 1 |
-| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
+| AMD | custom | ⚠️ failing for 48 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 131 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
-| Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-18 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-18 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-18 | 1 |
@@ -22,7 +19,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Atlassian | custom | ✅ OK | 2026-12-18 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-18 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-18 | 0 |
+| Cadence | workday | ✅ OK | 2026-12-18 | 1 |
 | Capital One | workday | ✅ OK | 2026-12-18 | 0 |
+| Cisco | workday | ✅ OK | 2026-12-18 | 0 |
 | Cohesity | workday | ✅ OK | 2026-12-18 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-18 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-18 | 0 |
@@ -124,7 +123,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-18 | 0 |
 | JFrog | greenhouse | ✅ OK | 2026-12-18 | 0 |
 | John Deere | eightfold | ✅ OK | 2026-12-18 | 0 |
-| Johnson Controls | workday | ✅ OK | 2026-12-18 | 0 |
+| Johnson Controls | workday | ✅ OK | 2026-12-18 | 1 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-18 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-18 | 6 |
 | Kong | ashby | ✅ OK | 2026-12-18 | 0 |
@@ -190,6 +189,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Trimble | workday | ✅ OK | 2026-12-18 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-18 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-18 | 0 |
+| Unisys | workday | ✅ OK | 2026-12-18 | 0 |
 | US Bank | workday | ✅ OK | 2026-12-18 | 0 |
 | Veeva Systems | lever | ✅ OK | 2026-12-18 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-18 | 0 |
