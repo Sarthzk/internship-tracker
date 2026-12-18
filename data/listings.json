@@ -2368,7 +2368,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-18T12:01:11.720283Z",
     "company": "Honeywell",
     "company_slug": "honeywell",
     "date_posted": "2026-12-18",
@@ -2389,10 +2389,10 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Intern (Bachelor's) Strat Plan",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164226"
   },
