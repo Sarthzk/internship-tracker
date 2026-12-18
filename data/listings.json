@@ -1569,7 +1569,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-18T08:45:45.835117Z",
     "company": "Hevo Data",
     "company_slug": "hevo-data",
     "date_posted": "2026-09-21",
@@ -1590,10 +1590,10 @@
     "locations": [
       "Bangalore, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "lever",
-    "status": "open",
+    "status": "closed",
     "title": "Associate Software Development Engineer (SDE) Intern",
     "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a"
   },
