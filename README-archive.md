@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**364 closed** · Last updated: 2026-12-18 (IST)
+**365 closed** · Last updated: 2026-12-18 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Cigna<br><sub>Consumer</sub> | Software Engineering Intern | Bengaluru, India | — | — | — | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bengaluru-India/Software-Engineering-Intern_26014915) | 2026-12-18 | 2026-12-18 |
 | Johnson Controls<br><sub>Industrial</sub> | Intern | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286889-1) | 2026-12-18 | 2026-12-18 |
 | Honeywell<br><sub>Industrial</sub> | Intern (Bachelor's) Strat Plan<br><sub>🎓 Bachelor's degree program in Business, Economics, Finance,…</sub> | Bengaluru, Karnataka, India | — | — | — | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164226) | 2026-12-18 | 2026-12-18 |
 | Hevo Data<br><sub>SaaS</sub> | Associate Software Development Engineer (SDE) Intern<br><sub>🎓 B Tech in Computer Science or equivalent</sub> | Bangalore, India | — | — | — | [Apply](https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a) | 2026-09-21 | 2026-12-18 |
