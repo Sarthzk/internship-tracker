@@ -1320,7 +1320,7 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-12-01T05:31:02.312043Z",
+    "closed_at": null,
     "company": "Rubrik",
     "company_slug": "rubrik",
     "date_posted": "2026-09-06",
@@ -1339,14 +1339,14 @@
     "first_seen": "2026-11-03T04:40:40.226192Z",
     "id": "greenhouse:rubrik:8166537",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-18",
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "greenhouse",
-    "status": "closed",
+    "status": "open",
     "title": "Software Engineer (CPD) - Winter Intern",
     "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537"
   },
