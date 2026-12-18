@@ -91,7 +91,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 33,
+    "consecutive_failures": 34,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -910,7 +910,7 @@
   },
   {
     "company_slug": "jpmorgan-chase",
-    "consecutive_failures": 116,
+    "consecutive_failures": 117,
     "failure_alerted": true,
     "last_count": 129,
     "last_error": "FetchError: HTTP 302 from jpmc.fa.oraclecloud.com",
@@ -1360,7 +1360,7 @@
   },
   {
     "company_slug": "rippling",
-    "consecutive_failures": 3,
+    "consecutive_failures": 4,
     "failure_alerted": true,
     "last_count": 9,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
