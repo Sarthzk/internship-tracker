@@ -5638,7 +5638,7 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-17T19:01:18.712239Z",
+    "closed_at": null,
     "company": "Cigna",
     "company_slug": "cigna",
     "date_posted": null,
@@ -5657,14 +5657,14 @@
     "first_seen": "2026-12-17T12:45:40.496008Z",
     "id": "workday:cigna:26013802",
     "is_remote": false,
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "locations": [
       "Hyderabad, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "HIH - Co-Op/Intern (Non-US Only)",
     "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013802"
   },
@@ -8941,7 +8941,7 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9063,7 +9063,7 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
