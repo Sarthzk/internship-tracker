@@ -2368,6 +2368,36 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "Honeywell",
+    "company_slug": "honeywell",
+    "date_posted": "2026-12-18",
+    "enrichment": {
+      "degree": "Bachelor's degree program in Business, Economics, Finance, or a related field",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-18T11:03:55.638282Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "164226",
+    "first_seen": "2026-12-18T11:01:13.927729Z",
+    "id": "oracle_hcm:honeywell:164226",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Intern (Bachelor's) Strat Plan",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164226"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-12-17T11:01:11.628595Z",
     "company": "Honeywell",
     "company_slug": "honeywell",
