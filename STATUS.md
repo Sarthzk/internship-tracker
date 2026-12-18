@@ -6,16 +6,16 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 112 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 195 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
+| AMD | custom | ⚠️ failing for 113 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 196 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-16 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
 | Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 2 |
 | BrowserStack | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
-| LSEG | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
-| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
 | Philips | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
 | Shell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
+| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 2 |
+| Wolters Kluwer | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-18 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-18 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-18 | 1 |
@@ -134,6 +134,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lam Research | eightfold | ✅ OK | 2026-12-18 | 0 |
 | LaunchDarkly | greenhouse | ✅ OK | 2026-12-18 | 0 |
 | Lowe's | phenom | ✅ OK | 2026-12-18 | 0 |
+| LSEG | workday | ✅ OK | 2026-12-18 | 0 |
 | Medtronic | workday | ✅ OK | 2026-12-18 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-18 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-18 | 0 |
@@ -147,6 +148,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | New Relic | greenhouse | ✅ OK | 2026-12-18 | 0 |
 | Newton School | smartrecruiters | ✅ OK | 2026-12-18 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2026-12-18 | 0 |
+| Northern Trust | workday | ✅ OK | 2026-12-18 | 0 |
 | Notion | ashby | ✅ OK | 2026-12-18 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2026-12-18 | 0 |
 | Okta | greenhouse | ✅ OK | 2026-12-18 | 0 |
@@ -178,7 +180,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Stryker | workday | ✅ OK | 2026-12-18 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-18 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-18 | 0 |
-| Target | workday | ✅ OK | 2026-12-18 | 2 |
 | Tekion | ashby | ✅ OK | 2026-12-18 | 0 |
 | Temporal | ashby | ✅ OK | 2026-12-18 | 0 |
 | Tenstorrent | greenhouse | ✅ OK | 2026-12-18 | 0 |
@@ -196,7 +197,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Waymo | greenhouse | ✅ OK | 2026-12-18 | 0 |
 | Western Digital | smartrecruiters | ✅ OK | 2026-12-18 | 0 |
 | Wise | smartrecruiters | ✅ OK | 2026-12-18 | 0 |
-| Wolters Kluwer | workday | ✅ OK | 2026-12-18 | 0 |
 | Workday | workday | ✅ OK | 2026-12-18 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-18 | 0 |
 | Zapier | ashby | ✅ OK | 2026-12-18 | 0 |
