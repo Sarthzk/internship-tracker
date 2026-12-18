@@ -181,6 +181,28 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/109976286780105414"
   },
   {
+    "category": "data_ml",
+    "closed_at": null,
+    "company": "Google",
+    "company_slug": "google",
+    "date_posted": "2026-12-18",
+    "enrichment": null,
+    "external_id": "116926126638408390",
+    "first_seen": "2026-12-18T12:15:46.295139Z",
+    "id": "custom:google:116926126638408390",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "Hyderabad, Telangana, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "custom",
+    "status": "open",
+    "title": "Research Scientist PhD Intern, Summer 2027",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/116926126638408390"
+  },
+  {
     "category": "swe",
     "closed_at": null,
     "company": "Google",
@@ -3782,6 +3804,36 @@
     "status": "closed",
     "title": "Product Application Intern",
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Product-Application-Intern_R267676"
+  },
+  {
+    "category": "hardware",
+    "closed_at": null,
+    "company": "Analog Devices",
+    "company_slug": "analog-devices",
+    "date_posted": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-18T12:18:56.154470Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
+    "external_id": "R269117",
+    "first_seen": "2026-12-18T12:15:46.295139Z",
+    "id": "workday:analog-devices:R269117",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "India, Bangalore, Nova"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Embedded Intern",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117"
   },
   {
     "category": "other",
