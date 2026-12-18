@@ -5945,7 +5945,15 @@
     "company": "Cigna",
     "company_slug": "cigna",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-18T10:34:50.383995Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown"
+    },
     "external_id": "26014915",
     "first_seen": "2026-12-18T10:15:42.628960Z",
     "id": "workday:cigna:26014915",
