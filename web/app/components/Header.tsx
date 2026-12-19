@@ -12,9 +12,9 @@ export function Header({ user }: { user: { name: string } | null }) {
 					<a className="btn btn-sm" href={GITHUB_URL} rel="noopener noreferrer">
 						GitHub
 					</a>
-					<a className="btn btn-sm" href={TELEGRAM_URL} rel="noopener noreferrer">
-						Telegram alerts
-					</a>
+					<Link className="btn btn-sm btn-keep" to="/alerts">
+						Personal alerts
+					</Link>
 					{user ? (
 						<Link className="btn btn-sm btn-keep" to="/saved">
 							Saved

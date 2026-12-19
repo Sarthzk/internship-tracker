@@ -3,6 +3,7 @@ import { data } from "react-router";
 import { getUser } from "./auth";
 import type { Db } from "./db";
 import { ingestLog, listings, trackerHealth, user } from "./schema";
+import { waitlistCount } from "./waitlist";
 
 /** Admin gate for every admin loader and action. Anyone else gets a plain 404 so the area is not advertised. */
 export function assertAdmin<T extends { role: string }>(u: T | null): T {
@@ -15,11 +16,12 @@ export async function requireAdmin(request: Request, env: Env) {
 }
 
 export async function adminOverview(db: Db) {
-	const [health, log, users, open] = await Promise.all([
+	const [health, log, users, open, waiting] = await Promise.all([
 		db.select().from(trackerHealth).orderBy(desc(trackerHealth.consecutiveFailures)),
 		db.select().from(ingestLog).orderBy(desc(ingestLog.id)).limit(30),
 		db.select({ n: count() }).from(user),
 		db.select({ n: count() }).from(listings).where(eq(listings.status, "open")),
+		waitlistCount(db),
 	]);
 	const failing = health.filter((h) => h.consecutiveFailures > 0 || h.zeroSince);
 	return {
@@ -40,6 +42,7 @@ export async function adminOverview(db: Db) {
 		})),
 		users: users[0]?.n ?? 0,
 		open: open[0]?.n ?? 0,
+		waiting,
 	};
 }
 
