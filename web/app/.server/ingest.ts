@@ -1,7 +1,7 @@
-import { inArray } from "drizzle-orm";
+import { eq, inArray } from "drizzle-orm";
 import type { Health, IngestPayload, Listing } from "~/lib/listing";
 import type { Db } from "./db";
-import { ingestLog, listings, trackerHealth } from "./schema";
+import { ingestLog, listings, meta, trackerHealth } from "./schema";
 
 /** D1 allows 100 bound parameters per statement and a bounded batch; stay well inside both. */
 const BATCH = 40;
@@ -116,6 +116,10 @@ export async function applyIngest(
 	}
 
 	await applyHealth(db, payload.health, now);
+	await db
+		.insert(meta)
+		.values({ key: "last_ingest", value: now })
+		.onConflictDoUpdate({ target: meta.key, set: { value: now } });
 
 	if (writes.length || gone.length) {
 		await db.insert(ingestLog).values({
@@ -173,4 +177,10 @@ export async function readListings(db: Db): Promise<Listing[]> {
 		.filter((r) => !r.hidden)
 		.sort((a, b) => b.firstSeen.localeCompare(a.firstSeen) || a.id.localeCompare(b.id))
 		.map(fromRow);
+}
+
+/** When the tracker last delivered data (even a quiet run), for "updated 12 min ago". */
+export async function lastIngestAt(db: Db): Promise<string | null> {
+	const [row] = await db.select().from(meta).where(eq(meta.key, "last_ingest"));
+	return row?.value ?? null;
 }

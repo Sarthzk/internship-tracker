@@ -1,0 +1,308 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Personal Alerts — Internship Tracker</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#8C4A32',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#733B26',
+        'light-on-primary-container': '#F9EBE6',
+        'light-secondary': '#63615B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F2E7E2',
+        'light-on-secondary-container': '#6B3623',
+        'light-tertiary': '#5E5A52',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#ECEAE4',
+        'light-on-tertiary-container': '#181816',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAFAF8',
+        'light-on-background': '#181816',
+        'light-surface': '#FAFAF8',
+        'light-surface-dim': '#E8E6E0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FAFAF8',
+        'light-surface-container-low': '#F4F3EF',
+        'light-surface-container': '#ECEAE4',
+        'light-surface-container-high': '#E2DFD7',
+        'light-surface-container-highest': '#D8D4CA',
+        'light-on-surface': '#181816',
+        'light-surface-variant': '#ECEAE4',
+        'light-on-surface-variant': '#63615B',
+        'light-outline': '#8A877F',
+        'light-outline-variant': '#E5E3DC',
+        'light-inverse-surface': '#181816',
+        'light-inverse-on-surface': '#FAFAF8',
+        'light-inverse-primary': '#D69F8A',
+        'dark-primary': '#C87D62',
+        'dark-on-primary': '#1C110D',
+        'dark-primary-container': '#8C4A32',
+        'dark-on-primary-container': '#F9EBE6',
+        'dark-secondary': '#A8A59E',
+        'dark-on-secondary': '#141412',
+        'dark-secondary-container': '#2D211C',
+        'dark-on-secondary-container': '#E8CFC6',
+        'dark-tertiary': '#A8A59E',
+        'dark-on-tertiary': '#141412',
+        'dark-tertiary-container': '#252420',
+        'dark-on-tertiary-container': '#F2F0EB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141412',
+        'dark-on-background': '#F2F0EB',
+        'dark-surface': '#141412',
+        'dark-surface-dim': '#0E0E0C',
+        'dark-surface-bright': '#2E2D28',
+        'dark-surface-container-lowest': '#141412',
+        'dark-surface-container-low': '#1C1B18',
+        'dark-surface-container': '#252420',
+        'dark-surface-container-high': '#2E2D28',
+        'dark-surface-container-highest': '#3A3832',
+        'dark-on-surface': '#F2F0EB',
+        'dark-surface-variant': '#2E2D28',
+        'dark-on-surface-variant': '#A8A59E',
+        'dark-outline': '#78756E',
+        'dark-outline-variant': '#2E2D28',
+        'dark-inverse-surface': '#F2F0EB',
+        'dark-inverse-on-surface': '#141412',
+        'dark-inverse-primary': '#C87D62',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Newsreader"', 'sans-serif'],
+        'headline': ['"Newsreader"', 'sans-serif'],
+        'title': ['"Newsreader"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '500' }],
+        'headline-lg': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '500' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500;600;700&amp;display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col max-w-[390px] mx-auto bg-light-surface dark:bg-dark-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Bar -->
+    <header class="sticky top-0 z-20 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-lg">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <a href="../listings-home/ListingsHome.html" class="flex items-center gap-gutter-sm min-w-0">
+          <span class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface whitespace-nowrap" data-design-text-token="title-md">Internship Tracker</span>
+        </a>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle dark mode" class="inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+            <span id="theme-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">dark_mode</span>
+          </button>
+
+          <a href="../listings-home/ListingsHome.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-xs min-h-8 text-light-primary dark:text-dark-primary hover:underline transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Join Telegram ↗</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col gap-gutter-xl px-page-margin py-section">
+
+      <div>
+        <a href="../listings-home/ListingsHome.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors" data-design-text-token="label-md">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+          All internships
+        </a>
+      </div>
+
+      <!-- Headline & Explainer -->
+      <section class="flex flex-col gap-gutter-sm">
+        <span class="font-mono text-mono-sm text-light-primary dark:text-dark-primary" data-design-text-token="mono-sm">
+          EARLY ACCESS
+        </span>
+        <h1 class="font-headline text-display-md-mobile text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-md-mobile">
+          Get only the internships that fit you
+        </h1>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Pick your batch, cities and role types, and get a Telegram message when a match opens.
+        </p>
+      </section>
+
+      <!-- Waitlist Form (borderless, open on canvas) -->
+      <form id="waitlist-form" class="flex flex-col gap-gutter-xl pt-gutter-sm">
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="input-name" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Name</label>
+          <input id="input-name" type="text" required placeholder="Ananya Sharma" class="w-full min-h-10 px-0 py-gutter-sm border-0 border-b border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/60 dark:placeholder:text-dark-on-surface-variant/60 font-body text-body-md focus:border-light-primary dark:focus:border-dark-primary focus:ring-0 focus:outline-none rounded-none">
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="input-college" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">College</label>
+          <input id="input-college" type="text" required placeholder="NIT Surathkal / IIIT Hyderabad" class="w-full min-h-10 px-0 py-gutter-sm border-0 border-b border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/60 dark:placeholder:text-dark-on-surface-variant/60 font-body text-body-md focus:border-light-primary dark:focus:border-dark-primary focus:ring-0 focus:outline-none rounded-none">
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="input-year" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Graduation year</label>
+          <select id="input-year" class="w-full min-h-10 px-0 py-gutter-sm border-0 border-b border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface dark:text-dark-on-surface font-body text-body-md focus:border-light-primary dark:focus:border-dark-primary focus:ring-0 focus:outline-none rounded-none">
+            <option value="2027" selected>2027 batch</option>
+            <option value="2028">2028 batch</option>
+            <option value="2029">2029 batch</option>
+            <option value="2026">2026 batch</option>
+          </select>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Preferred categories</span>
+          <div class="flex flex-wrap gap-gutter-sm" role="group" aria-label="Preferred categories">
+            <button type="button" aria-pressed="true" class="multi-chip px-gutter-md py-gutter-xs rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md">SWE</button>
+            <button type="button" aria-pressed="false" class="multi-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">Data/ML</button>
+            <button type="button" aria-pressed="false" class="multi-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">Quant</button>
+            <button type="button" aria-pressed="false" class="multi-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">Hardware</button>
+            <button type="button" aria-pressed="false" class="multi-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">Product</button>
+            <button type="button" aria-pressed="false" class="multi-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">Core Engineering</button>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Preferred cities</span>
+          <div class="flex flex-wrap gap-gutter-sm" role="group" aria-label="Preferred cities">
+            <button type="button" aria-pressed="true" class="multi-chip px-gutter-md py-gutter-xs rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md">Bengaluru</button>
+            <button type="button" aria-pressed="true" class="multi-chip px-gutter-md py-gutter-xs rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md">Hyderabad</button>
+            <button type="button" aria-pressed="false" class="multi-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">Pune</button>
+            <button type="button" aria-pressed="false" class="multi-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">Gurugram</button>
+            <button type="button" aria-pressed="false" class="multi-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">Mumbai</button>
+            <button type="button" aria-pressed="false" class="multi-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">Chennai</button>
+            <button type="button" aria-pressed="false" class="multi-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">Noida</button>
+            <button type="button" aria-pressed="false" class="multi-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">Remote</button>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="input-telegram" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Telegram username</label>
+          <input id="input-telegram" type="text" required placeholder="@ananya_dev" class="w-full min-h-10 px-0 py-gutter-sm border-0 border-b border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/60 dark:placeholder:text-dark-on-surface-variant/60 font-mono text-mono-sm focus:border-light-primary dark:focus:border-dark-primary focus:ring-0 focus:outline-none rounded-none">
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm pt-gutter-sm">
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-10 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-light-primary-container dark:hover:bg-dark-primary-container transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Join the waitlist</span>
+          </button>
+          <p class="text-center font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm">
+            Free during early access
+          </p>
+        </div>
+
+        <div id="waitlist-success" hidden class="py-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant text-light-primary dark:text-dark-primary font-body text-body-sm">
+          You&#39;re on the early-access waitlist. We&#39;ll message you on Telegram as soon as personal alerts roll out to your batch.
+        </div>
+
+      </form>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="mt-auto border-t border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-xl flex flex-col gap-gutter-md">
+      <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-sm">
+        We only link to official company career pages. We never ask for your password or payment to apply.
+      </p>
+      <nav aria-label="Footer links" class="flex flex-wrap items-center gap-x-gutter-lg gap-y-gutter-sm">
+        <a href="#" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface hover:underline" data-design-text-token="label-md">About</a>
+        <a href="#" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface hover:underline" data-design-text-token="label-md">Telegram channel</a>
+        <a href="#" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface hover:underline" data-design-text-token="label-md">GitHub</a>
+        <a href="#" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface hover:underline" data-design-text-token="label-md">Contact</a>
+      </nav>
+    </footer>
+
+  </div>
+
+  <script>
+    document.querySelectorAll(".multi-chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const isOn = btn.getAttribute("aria-pressed") === "true";
+        const next = !isOn;
+        btn.setAttribute("aria-pressed", next ? "true" : "false");
+        btn.className = next
+          ? "multi-chip px-gutter-md py-gutter-xs rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md"
+          : "multi-chip px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md";
+      });
+    });
+
+    document.getElementById("waitlist-form").addEventListener("submit", e => {
+      e.preventDefault();
+      document.getElementById("waitlist-success").hidden = false;
+    });
+
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+      const isDark = document.documentElement.classList.toggle("dark");
+      document.getElementById("theme-icon").textContent = isDark ? "light_mode" : "dark_mode";
+    });
+  </script>
+
+
+</body></html>
