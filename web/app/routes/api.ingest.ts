@@ -1,4 +1,5 @@
 import { getDb } from "~/.server/db";
+import { notifyHub } from "~/.server/hub";
 import { applyIngest, IngestRefused } from "~/.server/ingest";
 import { verifySignature } from "~/.server/signature";
 import { ingestSchema } from "~/lib/listing";
@@ -35,6 +36,7 @@ export async function action({ request, context }: Route.ActionArgs) {
 	}
 	try {
 		const result = await applyIngest(getDb(env.DB), parsed.data);
+		notifyHub(env, context.cloudflare.ctx, result.newIds.length);
 		return Response.json({ ok: true, ...result, newIds: undefined, new: result.newIds.length });
 	} catch (error) {
 		if (error instanceof IngestRefused)

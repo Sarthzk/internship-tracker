@@ -132,3 +132,20 @@ describe("routes", () => {
 		expect((await post(JSON.stringify({ listings: many(2), health: [] }))).status).toBe(409);
 	});
 });
+
+describe("hub notification", async () => {
+	const { notifyHub } = await import("~/.server/hub");
+	it("broadcasts the new count, and never throws when the hub is missing or broken", async () => {
+		const calls: number[] = [];
+		const jobs: Promise<unknown>[] = [];
+		const hub = { idFromName: () => "id", get: () => ({ broadcast: async (n: number) => calls.push(n) }) };
+		notifyHub({ LISTINGS_HUB: hub as never }, { waitUntil: (p) => jobs.push(p) }, 3);
+		await Promise.all(jobs);
+		expect(calls).toEqual([3]);
+		notifyHub({}, undefined, 3);
+		notifyHub({ LISTINGS_HUB: { idFromName: () => "x", get: () => ({ broadcast: async () => { throw new Error("down"); } }) } as never }, { waitUntil: (p) => jobs.push(p) }, 1);
+		await expect(Promise.all(jobs)).resolves.toBeDefined();
+		notifyHub({ LISTINGS_HUB: hub as never }, undefined, 0);
+		expect(calls).toEqual([3]);
+	});
+});

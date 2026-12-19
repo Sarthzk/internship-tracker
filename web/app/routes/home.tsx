@@ -22,6 +22,7 @@ import {
 } from "~/lib/filters";
 import { plural, timeAgo } from "~/lib/format";
 import { SITE_NAME, TELEGRAM_URL } from "~/lib/site";
+import { useLive } from "~/lib/use-live";
 import type { Route } from "./+types/home";
 
 export function meta(_: Route.MetaArgs) {
@@ -120,6 +121,7 @@ function SearchForm({ filters }: { filters: Filters }) {
 export default function Home({ loaderData }: Route.ComponentProps) {
 	const { items, total, openCount, companyCount, updated, filters, facets, forYou } = loaderData;
 	const navigation = useNavigation();
+	const live = useLive();
 	const pending = navigation.state === "loading";
 	const more = total > items.length;
 	const sortTo = toSearch({ ...filters, sort: filters.sort === "new" ? "company" : "new" }) || ".";
@@ -138,6 +140,14 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 					{updated ? <span>Updated {updated}</span> : null}
 				</p>
 			</div>
+			{live.pending > 0 ? (
+				<div className="notice-bar" role="status">
+					<span>{plural(live.pending, "new internship")}</span>
+					<button type="button" className="btn btn-sm btn-primary" onClick={live.show}>
+						Show
+					</button>
+				</div>
+			) : null}
 			<div className="layout">
 				<section aria-label="Internships">
 					<div className="toolbar">
