@@ -1,5 +1,6 @@
 import { eq } from "drizzle-orm";
 import { Form, redirect } from "react-router";
+import { alertsOn, hasTelegram } from "~/.server/alerts";
 import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { getProfile } from "~/.server/personal";
@@ -24,11 +25,13 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		user,
 		providers: [...new Set(rows.map((r) => r.providerId))],
 		profile: await getProfile(getDb(context.cloudflare.env.DB), user.id),
+		telegram: await hasTelegram(getDb(context.cloudflare.env.DB), user.id),
+		alertsOn: await alertsOn(getDb(context.cloudflare.env.DB), user.id),
 	};
 }
 
 export default function Account({ loaderData }: Route.ComponentProps) {
-	const { user, providers, profile } = loaderData;
+	const { user, providers, profile, telegram, alertsOn: on } = loaderData;
 	return (
 		<main className="container page narrow">
 			<div className="page-head">
@@ -101,6 +104,23 @@ export default function Account({ loaderData }: Route.ComponentProps) {
 						Save profile
 					</button>
 				</Form>
+				{telegram ? (
+					<Form method="post" action="/api/me" className="stack">
+						<input type="hidden" name="intent" value="alerts" />
+						<input type="hidden" name="on" value={on ? "0" : "1"} />
+						<h2>Telegram alerts</h2>
+						<p className="notice">
+							{profile
+								? "Get a message when a new internship matches your profile. At most 20 a day."
+								: "Save your profile above first, then switch alerts on."}
+						</p>
+						<button type="submit" className={on ? "btn" : "btn btn-primary"} disabled={!profile}>
+							{on ? "Turn alerts off" : "Turn alerts on"}
+						</button>
+					</Form>
+				) : (
+					<p className="notice">Sign in with Telegram to get personal alerts there.</p>
+				)}
 				<button
 					type="button"
 					className="btn"
