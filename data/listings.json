@@ -658,10 +658,11 @@
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-04T20:52:15.614030Z",
+      "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "687239705382",
     "first_seen": "2026-11-04T20:51:05.533083Z",
@@ -808,10 +809,11 @@
       "degree": "Bachelor’s degree in engineering, IT, or related field",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-26T10:54:12.673545Z",
+      "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "687240496341",
     "first_seen": "2026-11-26T10:50:50.310537Z",
@@ -838,10 +840,11 @@
       "degree": "Bachelor’s degree in engineering, IT, or related field",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-26T10:54:12.673545Z",
+      "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "687240496622",
     "first_seen": "2026-11-26T10:50:50.310537Z",
@@ -925,13 +928,15 @@
     "company_slug": "microsoft",
     "date_posted": "2026-12-14",
     "enrichment": {
+      "category": "data_ml",
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-10-31T17:21:26.425732Z",
+      "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "1970393556917519",
     "first_seen": "2026-10-28T14:56:24.864120Z",
@@ -955,13 +960,15 @@
     "company_slug": "microsoft",
     "date_posted": "2026-08-25",
     "enrichment": {
+      "category": "product",
       "degree": "Master of Business Administration (MBA)",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-10-31T17:21:26.425732Z",
+      "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "1970393556978896",
     "first_seen": "2026-10-28T14:56:24.864120Z",
@@ -1145,13 +1152,15 @@
     "company_slug": "qualcomm",
     "date_posted": "2026-09-09",
     "enrichment": {
+      "category": "hardware",
       "degree": "Masters, Bachelors: Electrical Engineering , VLSI , Embedded and VLSI , ECE",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-10-31T17:21:26.425732Z",
+      "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "446719784824",
     "first_seen": "2026-10-28T14:56:24.864120Z",
@@ -1176,13 +1185,15 @@
     "company_slug": "qualcomm",
     "date_posted": "2026-12-10",
     "enrichment": {
+      "category": "swe",
       "degree": "Masters, Bachelors: Computer Science Engineering, Communication Engineering, ECE",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-10-31T17:21:26.425732Z",
+      "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "446719785836",
     "first_seen": "2026-10-28T14:56:24.864120Z",
@@ -1330,15 +1341,18 @@
     "company_slug": "rubrik",
     "date_posted": "2026-09-06",
     "enrichment": {
+      "category": "swe",
       "degree": "Bachelor’s or Master’s degree, preferably in Computer Science",
       "duration_months": null,
       "eligible_batches": [
         2027
       ],
-      "enriched_at": "2026-11-03T04:41:25.760030Z",
+      "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
+      "start_year": 2027,
       "stipend": null,
-      "term": "winter"
+      "term": "winter",
+      "version": 2
     },
     "external_id": "8166537",
     "first_seen": "2026-11-03T04:40:40.226192Z",
@@ -1392,15 +1406,17 @@
     "company_slug": "rubrik",
     "date_posted": "2026-11-04",
     "enrichment": {
+      "category": "product",
       "degree": "MBA/management program",
       "duration_months": 2,
       "eligible_batches": [
         2027
       ],
-      "enriched_at": "2026-11-04T07:41:40.326278Z",
+      "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "8345283",
     "first_seen": "2026-11-04T07:40:46.618761Z",
@@ -1864,10 +1880,12 @@
       "degree": "Bachelor’s degree",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-12T17:02:13.604941Z",
+      "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
+      "non_tech": true,
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "26016514",
     "first_seen": "2026-11-12T17:01:16.958272Z",
@@ -2044,10 +2062,12 @@
       "degree": "Bachelor’s degree",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-30T06:34:11.800387Z",
+      "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
+      "non_tech": true,
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "26017162",
     "first_seen": "2026-11-30T06:31:05.921387Z",
@@ -2104,10 +2124,12 @@
       "degree": "Graduate/Postgraduate Hybrid",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-03T09:21:39.409358Z",
+      "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
+      "non_tech": true,
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "26017421",
     "first_seen": "2026-12-03T09:20:46.433725Z",
@@ -8089,10 +8111,12 @@
       "degree": "College/University Graduate",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-05T10:32:24.143020Z",
+      "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
+      "non_tech": true,
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "1215487-1",
     "first_seen": "2026-11-05T10:31:00.799496Z",
@@ -9539,13 +9563,16 @@
     "company_slug": "nvidia",
     "date_posted": null,
     "enrichment": {
+      "category": "data_ml",
       "degree": "PhD",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-10-31T17:21:26.425732Z",
+      "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
+      "start_year": 2026,
       "stipend": null,
-      "term": "six_month"
+      "term": "six_month",
+      "version": 2
     },
     "external_id": "JR2024423",
     "first_seen": "2026-10-28T14:56:24.864120Z",
@@ -12339,13 +12366,15 @@
     "company_slug": "target",
     "date_posted": "2026-12-07",
     "enrichment": {
+      "category": "swe",
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-07T21:03:25.404027Z",
+      "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "R0000483035",
     "first_seen": "2026-12-07T21:01:22.889927Z",

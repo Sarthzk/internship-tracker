@@ -729,7 +729,7 @@
     "first_seen": "2026-11-03T04:40:40.226192+00:00",
     "id": "greenhouse:rubrik:8166537",
     "is_remote": false,
-    "start_year": null,
+    "start_year": 2027,
     "status": "open",
     "term": "winter",
     "title": "Software Engineer (CPD) - Winter Intern",
@@ -946,26 +946,6 @@
     "cities": [
       "Gurugram"
     ],
-    "closed_at": null,
-    "company": "American Express",
-    "company_slug": "american-express",
-    "date_posted": "2026-12-14",
-    "duration_months": null,
-    "first_seen": "2026-11-12T17:01:16.958272+00:00",
-    "id": "oracle_hcm:american-express:26016514",
-    "is_remote": false,
-    "start_year": null,
-    "status": "open",
-    "term": "unknown",
-    "title": "Apprentice",
-    "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016514"
-  },
-  {
-    "batches": [],
-    "category": "other",
-    "cities": [
-      "Gurugram"
-    ],
     "closed_at": "2026-11-26T05:40:44.306515+00:00",
     "company": "American Express",
     "company_slug": "american-express",
@@ -1066,26 +1046,6 @@
     "cities": [
       "Gurugram"
     ],
-    "closed_at": null,
-    "company": "American Express",
-    "company_slug": "american-express",
-    "date_posted": "2026-12-13",
-    "duration_months": null,
-    "first_seen": "2026-11-30T06:31:05.921387+00:00",
-    "id": "oracle_hcm:american-express:26017162",
-    "is_remote": false,
-    "start_year": null,
-    "status": "open",
-    "term": "unknown",
-    "title": "Apprentice",
-    "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017162"
-  },
-  {
-    "batches": [],
-    "category": "other",
-    "cities": [
-      "Gurugram"
-    ],
     "closed_at": "2026-12-09T05:34:30.988928+00:00",
     "company": "American Express",
     "company_slug": "american-express",
@@ -1099,26 +1059,6 @@
     "term": "unknown",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017219"
-  },
-  {
-    "batches": [],
-    "category": "other",
-    "cities": [
-      "Gurugram"
-    ],
-    "closed_at": null,
-    "company": "American Express",
-    "company_slug": "american-express",
-    "date_posted": "2026-12-18",
-    "duration_months": null,
-    "first_seen": "2026-12-03T09:20:46.433725+00:00",
-    "id": "oracle_hcm:american-express:26017421",
-    "is_remote": false,
-    "start_year": null,
-    "status": "open",
-    "term": "unknown",
-    "title": "Apprentice",
-    "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017421"
   },
   {
     "batches": [],
@@ -3374,26 +3314,6 @@
     "term": "unknown",
     "title": "External Intern",
     "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1214673-2"
-  },
-  {
-    "batches": [],
-    "category": "other",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": null,
-    "company": "Hewlett Packard Enterprise",
-    "company_slug": "hpe",
-    "date_posted": null,
-    "duration_months": null,
-    "first_seen": "2026-11-05T10:31:00.799496+00:00",
-    "id": "workday:hpe:1215487-1",
-    "is_remote": false,
-    "start_year": null,
-    "status": "open",
-    "term": "unknown",
-    "title": "External Intern",
-    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215487-1"
   },
   {
     "batches": [],
@@ -6030,7 +5950,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "swe",
     "cities": [
       "Bengaluru"
     ],
