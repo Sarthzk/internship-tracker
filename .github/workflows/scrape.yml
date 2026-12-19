@@ -85,6 +85,13 @@ jobs:
           done
           exit 1
 
+      # Sends the new data to the website. Skips itself when the secrets are not set.
+      - name: Publish to the website
+        env:
+          SITE_INGEST_URL: ${{ secrets.SITE_INGEST_URL }}
+          INGEST_SECRET: ${{ secrets.INGEST_SECRET }}
+        run: uv run python -m tracker publish
+
       # Covers failures Python never sees (checkout, install, validation, commit). When the tracker
       # step itself failed it already sent its own crash message. Only the first failure alerts.
       - name: Alert if the workflow itself failed
