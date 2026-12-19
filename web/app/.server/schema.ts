@@ -51,3 +51,9 @@ export const ingestLog = sqliteTable("ingest_log", {
 	removedCount: integer("removed_count").notNull(),
 	newIds: text("new_ids").notNull(), // JSON array
 });
+
+/** Small key/value facts, e.g. when the tracker last delivered data ("updated 12 min ago"). */
+export const meta = sqliteTable("meta", {
+	key: text("key").primaryKey(),
+	value: text("value").notNull(),
+});

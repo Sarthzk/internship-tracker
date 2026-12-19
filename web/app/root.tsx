@@ -6,8 +6,8 @@ import {
 	Scripts,
 	ScrollRestoration,
 } from "react-router";
-
 import type { Route } from "./+types/root";
+import { Footer, Header } from "./components/Header";
 import "./app.css";
 
 export function Layout({ children }: { children: React.ReactNode }) {
@@ -16,11 +16,14 @@ export function Layout({ children }: { children: React.ReactNode }) {
 			<head>
 				<meta charSet="utf-8" />
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
+				<meta name="color-scheme" content="light dark" />
 				<Meta />
 				<Links />
 			</head>
 			<body>
+				<Header />
 				{children}
+				<Footer />
 				<ScrollRestoration />
 				<Scripts />
 			</body>
@@ -47,11 +50,16 @@ export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
 	}
 
 	return (
-		<main className="pt-16 p-4 container mx-auto">
+		<main className="container error-box">
 			<h1>{message}</h1>
 			<p>{details}</p>
+			<p>
+				<a className="btn" href="/">
+					Back to all internships
+				</a>
+			</p>
 			{stack && (
-				<pre className="w-full p-4 overflow-x-auto">
+				<pre style={{ overflowX: "auto" }}>
 					<code>{stack}</code>
 				</pre>
 			)}
