@@ -2,6 +2,8 @@ import { createRequestHandler } from "react-router";
 
 export { ListingsHub } from "./hub";
 
+import { withSecurityHeaders } from "./security";
+
 declare module "react-router" {
 	export interface AppLoadContext {
 		cloudflare: {
@@ -23,6 +25,6 @@ export default {
 		}
 		return requestHandler(request, {
 			cloudflare: { env, ctx },
-		});
+		}).then(withSecurityHeaders);
 	},
 } satisfies ExportedHandler<Env>;
