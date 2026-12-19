@@ -2,69 +2,69 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**200 companies tracked** · 141 OK · 49 failing · 10 blocked by site protection · 24 not tracked · Last updated: 2026-12-19 (IST)
+**200 companies tracked** · 141 OK · 24 failing · 35 blocked by site protection · 24 not tracked · Last updated: 2026-12-19 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 158 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Analog Devices | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from analogdevices.wd1.myworkdayjobs.com | 2026-12-19 | 2 |
-| Applied Materials | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from amat.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
-| BlackRock | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from blackrock.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
-| Cadence | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from cadence.wd1.myworkdayjobs.com | 2026-12-19 | 1 |
-| Cisco | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from cisco.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
-| Cohesity | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from cohesity.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
-| Deutsche Bank | workday | ⚠️ failing for 7 runs: FetchError: invalid JSON from db.wd3.myworkdayjobs.com | 2026-12-19 | 0 |
-| Intel | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from intel.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
-| Marvell | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from marvell.wd1.myworkdayjobs.com | 2026-12-19 | 5 |
-| Mastercard | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from mastercard.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
-| Micron | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from micron.wd1.myworkdayjobs.com | 2026-12-19 | 1 |
-| Nvidia | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from nvidia.wd5.myworkdayjobs.com | 2026-12-19 | 1 |
-| Visa | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from visa.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
-| Wells Fargo | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from wf.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
-| Abbott | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from abbott.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
-| Airbus | workday | ⚠️ failing for 7 runs: FetchError: invalid JSON from ag.wd3.myworkdayjobs.com | 2026-12-19 | 2 |
-| Ameriprise Financial | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from ameriprise.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
-| Broadcom | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from broadcom.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
-| BrowserStack | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from browserstack.wd3.myworkdayjobs.com | 2026-12-19 | 0 |
-| Caterpillar | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from cat.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
-| Ciena | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from ciena.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
-| Cigna | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from cigna.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
-| Equifax | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from equifax.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
-| F5 | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from ffive.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
-| Fidelity Investments | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from fmr.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
-| GE HealthCare | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from gehc.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
-| GE Vernova | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from gevernova.wd5.myworkdayjobs.com | 2026-12-19 | 3 |
-| Hewlett Packard Enterprise | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from hpe.wd5.myworkdayjobs.com | 2026-12-19 | 3 |
-| HP | workday | ⚠️ failing for 7 runs: FetchError: invalid JSON from hp.wd5.myworkdayjobs.com | 2026-12-19 | 1 |
-| Johnson Controls | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from jci.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
-| LSEG | workday | ⚠️ failing for 7 runs: FetchError: invalid JSON from lseg.wd3.myworkdayjobs.com | 2026-12-19 | 0 |
-| Medtronic | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from medtronic.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
-| Motorola Solutions | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from motorolasolutions.wd5.myworkdayjobs.com | 2026-12-19 | 1 |
-| Palo Alto Networks | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from paloaltonetworks.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
-| Philips | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from philips.wd3.myworkdayjobs.com | 2026-12-19 | 1 |
-| PTC | workday | ⚠️ failing for 7 runs: FetchError: invalid JSON from ptc.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
-| Rockwell Automation | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from rockwellautomation.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
-| S&P Global | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from spgi.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
-| Sabre | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from sabre.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
-| Shell | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from shell.wd3.myworkdayjobs.com | 2026-12-19 | 0 |
-| Sprinklr | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from sprinklr.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
-| State Street | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from statestreet.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
-| Target | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from target.wd5.myworkdayjobs.com | 2026-12-19 | 2 |
-| Thomson Reuters | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from thomsonreuters.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
-| TransUnion | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from transunion.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
-| Trimble | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from trimble.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
-| Wolters Kluwer | workday | ⚠️ failing for 5 runs: FetchError: invalid JSON from wk.wd3.myworkdayjobs.com | 2026-12-19 | 0 |
-| Workday | workday | ⚠️ failing for 7 runs: FetchError: invalid JSON from workday.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
+| AMD | custom | ⚠️ failing for 159 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| BlackRock | workday | ⚠️ failing for 7 runs: FetchError: invalid JSON from blackrock.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
+| Cisco | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from cisco.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
+| Deutsche Bank | workday | ⚠️ failing for 8 runs: FetchError: invalid JSON from db.wd3.myworkdayjobs.com | 2026-12-19 | 0 |
+| Intel | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from intel.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
+| Mastercard | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from mastercard.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
+| Nvidia | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from nvidia.wd5.myworkdayjobs.com | 2026-12-19 | 1 |
+| Abbott | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from abbott.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
+| Airbus | workday | ⚠️ failing for 8 runs: FetchError: invalid JSON from ag.wd3.myworkdayjobs.com | 2026-12-19 | 2 |
+| Ameriprise Financial | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from ameriprise.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
+| Broadcom | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from broadcom.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
+| Broadridge | workday | ⚠️ failing for 7 runs: FetchError: invalid JSON from broadridge.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
+| BrowserStack | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from browserstack.wd3.myworkdayjobs.com | 2026-12-19 | 0 |
+| Caterpillar | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from cat.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
+| Cigna | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from cigna.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
+| GE HealthCare | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from gehc.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
+| Johnson Controls | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from jci.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
+| Medtronic | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from medtronic.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
+| Motorola Solutions | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from motorolasolutions.wd5.myworkdayjobs.com | 2026-12-19 | 1 |
+| Rockwell Automation | workday | ⚠️ failing for 7 runs: FetchError: invalid JSON from rockwellautomation.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
+| Shell | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from shell.wd3.myworkdayjobs.com | 2026-12-19 | 0 |
+| Unisys | workday | ⚠️ failing for 8 runs: FetchError: invalid JSON from unisys.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
+| US Bank | workday | ⚠️ failing for 6 runs: FetchError: invalid JSON from usbank.wd1.myworkdayjobs.com | 2026-12-19 | 0 |
+| Workday | workday | ⚠️ failing for 8 runs: FetchError: invalid JSON from workday.wd5.myworkdayjobs.com | 2026-12-19 | 0 |
+| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 2 |
+| Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
+| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 1 |
+| Cohesity | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
+| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 5 |
+| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 1 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
+| Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
+| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
-| Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
+| Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
+| Equifax | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
+| F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
+| Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
+| GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 3 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 1 |
+| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 3 |
+| HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 1 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
+| LSEG | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
+| Palo Alto Networks | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
+| Philips | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 1 |
+| PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
 | RTX | phenom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 8 |
+| S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
+| Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
+| Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
+| State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 1 |
-| Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
-| US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
+| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 2 |
+| Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
+| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
+| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
+| Wolters Kluwer | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-19 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-19 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-19 | 1 |
