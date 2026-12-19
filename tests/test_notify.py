@@ -6,18 +6,18 @@ import httpx
 import respx
 
 from tracker.http import make_client
-from tracker.models import HealthRecord, Listing
+from tracker.models import Listing
 from tracker.notify import (
     COMBINE_AT,
     TELEGRAM_API,
     Alert,
     Telegram,
     deliver,
-    deliver_health_alerts,
+    format_health_check,
     format_listing,
     format_tracking_started,
+    is_health_request,
     plan_alerts,
-    plan_health_alerts,
 )
 
 NOW = datetime(2026, 10, 20, 12, 0, tzinfo=UTC)
@@ -137,48 +137,6 @@ async def test_deliver_stops_when_telegram_refuses_message_after_message():
     assert len(sender.sent) == 3  # not ten calls every run when the chat id is wrong
 
 
-# --- health alerts ---
-
-NAMES = {"acme": "Acme"}
-
-
-def test_failure_alert_after_three_failures_only_once():
-    health = {"acme": HealthRecord(company_slug="acme", consecutive_failures=2)}
-    assert plan_health_alerts(health, NAMES) == []
-    health["acme"].consecutive_failures = 3
-    health["acme"].last_error = "HTTP 500"
-    [alert] = plan_health_alerts(health, NAMES)
-    assert alert.alerted is True and "Acme" in alert.text and "HTTP 500" in alert.text
-    health["acme"].failure_alerted = True
-    health["acme"].consecutive_failures = 4
-    assert plan_health_alerts(health, NAMES) == []
-
-
-def test_recovery_alert_once():
-    health = {"acme": HealthRecord(company_slug="acme", failure_alerted=True)}
-    [alert] = plan_health_alerts(health, NAMES)
-    assert alert.alerted is False and "working again" in alert.text
-    health["acme"].failure_alerted = False
-    assert plan_health_alerts(health, NAMES) == []
-
-
-def test_healthy_company_and_unlisted_company_get_no_alerts():
-    health = {
-        "acme": HealthRecord(company_slug="acme"),
-        "gone": HealthRecord(company_slug="gone", consecutive_failures=9),
-    }
-    assert plan_health_alerts(health, NAMES) == []
-
-
-async def test_flag_only_set_when_alert_was_delivered():
-    health = {"acme": HealthRecord(company_slug="acme", consecutive_failures=3)}
-    alerts = plan_health_alerts(health, NAMES)
-    await deliver_health_alerts(FakeSender(fail_from=0), alerts, health, pause=0)
-    assert health["acme"].failure_alerted is False
-    await deliver_health_alerts(FakeSender(), alerts, health, pause=0)
-    assert health["acme"].failure_alerted is True
-
-
 # --- Telegram client ---
 
 OK = {"ok": True, "result": {"message_id": 1}}
@@ -275,46 +233,61 @@ def test_churn_and_recovered_messages():
     assert "running normally" in format_recovered()
 
 
-def test_shared_outage_is_one_failure_message_and_one_recovery_message():
-    names = {"a": "Alpha", "b": "Beta", "c": "Gamma"}
-    health = {
-        slug: HealthRecord(
-            company_slug=slug, consecutive_failures=3, last_error="FetchError: invalid JSON"
-        )
-        for slug in names
-    }
-    [alert] = plan_health_alerts(health, names)
-    assert alert.slugs == ["a", "b", "c"] and alert.alerted is True
-    assert "3 companies" in alert.text and "Alpha, Beta, Gamma" in alert.text
-    assert alert.text.count("invalid JSON") == 1
-    for record in health.values():
-        record.failure_alerted = True
-        record.consecutive_failures = 0
-    [alert] = plan_health_alerts(health, names)
-    assert alert.slugs == ["a", "b", "c"] and alert.alerted is False
-    assert "3 companies are working again" in alert.text
-
-
-def test_different_errors_are_listed_per_company():
-    names = {"a": "Alpha", "b": "Beta"}
-    health = {
-        "a": HealthRecord(company_slug="a", consecutive_failures=3, last_error="HTTP 502"),
-        "b": HealthRecord(company_slug="b", consecutive_failures=3, last_error="timeout"),
-    }
-    [alert] = plan_health_alerts(health, names)
-    assert "• Alpha: HTTP 502" in alert.text and "• Beta: timeout" in alert.text
-
-
-async def test_grouped_flags_set_for_every_company_once_delivered():
-    names = {"a": "Alpha", "b": "Beta"}
-    health = {s: HealthRecord(company_slug=s, consecutive_failures=3) for s in names}
-    await deliver_health_alerts(FakeSender(), plan_health_alerts(health, names), health, pause=0)
-    assert all(r.failure_alerted for r in health.values())
-
-
 async def test_channel_is_only_built_when_token_and_channel_are_set():
     async with make_client(delay=0, backoff=0) as client:
         assert Telegram.channel_from_env(client, {"TELEGRAM_BOT_TOKEN": "t"}) is None
         assert Telegram.channel_from_env(client, {"TELEGRAM_CHANNEL_ID": "@c"}) is None
         env = {"TELEGRAM_BOT_TOKEN": "t", "TELEGRAM_CHANNEL_ID": "@c"}
         assert Telegram.channel_from_env(client, env) is not None
+
+
+# --- "health check" from the owner ---
+
+UPDATES_URL = f"{TELEGRAM_API}/bot{TOKEN}/getUpdates"
+
+
+def update(update_id: int, chat: str, text: str) -> dict:
+    return {"update_id": update_id, "message": {"chat": {"id": int(chat)}, "text": text}}
+
+
+async def test_only_the_owners_messages_are_read_and_the_next_offset_is_returned():
+    result = [update(7, CHAT, "health check"), update(8, "555", "hi"), update(9, CHAT, "ok")]
+    with respx.mock:
+        respx.post(UPDATES_URL).respond(200, json={"ok": True, "result": result})
+        async with make_client(delay=0, backoff=0) as client:
+            texts, offset = await Telegram(client, TOKEN, CHAT).owner_messages()
+    assert texts == ["health check", "ok"] and offset == 10
+
+
+async def test_no_messages_or_a_failed_call_gives_nothing_to_confirm():
+    for response in (
+        respx.MockResponse(200, json={"ok": True, "result": []}),
+        respx.MockResponse(409, json={"ok": False}),
+        respx.MockResponse(200, text="not json"),
+    ):
+        with respx.mock:
+            respx.post(UPDATES_URL).mock(return_value=response)
+            async with make_client(delay=0, backoff=0) as client:
+                assert await Telegram(client, TOKEN, CHAT).owner_messages() == ([], None)
+
+
+async def test_confirm_sends_the_offset():
+    with respx.mock:
+        route = respx.post(UPDATES_URL).respond(200, json={"ok": True, "result": []})
+        async with make_client(delay=0, backoff=0) as client:
+            await Telegram(client, TOKEN, CHAT).confirm(10)
+    assert json.loads(route.calls.last.request.content)["offset"] == 10
+
+
+def test_health_request_wording():
+    assert all(
+        is_health_request(t) for t in ("health check", " Health Check ", "/health", "status")
+    )
+    assert not any(is_health_request(t) for t in ("hello", "health checkup", ""))
+
+
+def test_health_check_reply_has_the_three_counts_and_the_failing_names():
+    counts = {"ok": 178, "blocked": 15, "failing": 1, "waiting": 0, "not_tracked": 24}
+    text = format_health_check(counts, {"AMD": "ConnectTimeout: "})
+    assert "178 working" in text and "15 blocked" in text and "1 failing" in text
+    assert "• AMD: ConnectTimeout" in text and "waiting" not in text and "24 not tracked" in text

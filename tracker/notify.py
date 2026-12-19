@@ -17,7 +17,7 @@ from typing import Protocol
 
 import httpx
 
-from tracker.models import HealthRecord, Listing
+from tracker.models import Listing
 from tracker.readme import IST
 
 log = logging.getLogger(__name__)
@@ -26,7 +26,6 @@ TELEGRAM_API = "https://api.telegram.org"
 MAX_REFUSED_IN_A_ROW = 3  # this many refusals in a row mean the problem is not one message
 COMBINE_AT = 5  # this many new listings at once -> a few combined messages instead of many
 MAX_CHARS = 3500  # Telegram allows 4096 characters per message
-FAILURE_ALERT_AFTER = 3  # consecutive failures before the owner is told
 
 
 class Sender(Protocol):
@@ -69,6 +68,38 @@ class Telegram:
             log.warning("CHANNEL_PAUSED is set: new-listing alerts go to the owner only")
             return None
         return cls(client, token, channel) if token and channel else None
+
+    async def owner_messages(self) -> tuple[list[str], int | None]:
+        """Texts the owner sent the bot since they were last confirmed, and the offset to confirm.
+
+        No server runs this project, so the bot is asked for its messages once per run. A failure
+        (or a webhook set elsewhere) returns nothing; the messages are still there next run."""
+        try:
+            response = await self._client.post(
+                f"{TELEGRAM_API}/bot{self._token}/getUpdates",
+                json={"timeout": 0, "allowed_updates": ["message"]},
+            )
+            updates = response.json()["result"] if response.status_code == 200 else []
+        except httpx.HTTPError, ValueError, KeyError:
+            log.warning("could not read Telegram messages")
+            return [], None
+        texts, last = [], None
+        for update in updates:
+            last = update["update_id"]
+            message = update.get("message") or {}
+            if str(message.get("chat", {}).get("id")) == self._chat_id:
+                texts.append(str(message.get("text", "")))
+        return texts, None if last is None else last + 1
+
+    async def confirm(self, offset: int) -> None:
+        """Tell Telegram the messages before `offset` are handled, so they are not read again."""
+        try:
+            await self._client.post(
+                f"{TELEGRAM_API}/bot{self._token}/getUpdates",
+                json={"offset": offset, "limit": 1, "timeout": 0},
+            )
+        except httpx.HTTPError:
+            log.warning("could not confirm Telegram messages")
 
     async def send(self, text: str) -> bool | None:
         body = {
@@ -191,78 +222,23 @@ async def deliver(sender: Sender, alerts: list[Alert], pause: float = 2.0) -> se
     return delivered
 
 
-@dataclass
-class HealthAlert:
-    slugs: list[str]
-    text: str
-    alerted: bool  # value of HealthRecord.failure_alerted once this message is delivered
+def is_health_request(text: str) -> bool:
+    return text.strip().lower().lstrip("/") in {"health check", "healthcheck", "health", "status"}
 
 
-def _common_error(errors: list[str]) -> str:
-    """The error text when every company failed with the same one (one shared outage)."""
-    return errors[0] if len(set(errors)) == 1 else ""
-
-
-def plan_health_alerts(
-    health: Mapping[str, HealthRecord], names: Mapping[str, str]
-) -> list[HealthAlert]:
-    """Tell the owner once when companies start failing, and once when they recover.
-
-    Companies that change state in the same run share one message, so a shared outage
-    (for example a Workday maintenance window) is one alert, not one per company.
-    """
-    failing: list[str] = []
-    recovered: list[str] = []
-    for slug in sorted(names):
-        record = health.get(slug)
-        if record is None:
-            continue
-        if record.consecutive_failures >= FAILURE_ALERT_AFTER and not record.failure_alerted:
-            failing.append(slug)
-        elif record.consecutive_failures == 0 and record.failure_alerted:
-            recovered.append(slug)
-
-    alerts = []
-    if len(failing) == 1:
-        slug = failing[0]
-        record = health[slug]
-        text = (
-            f"⚠️ {names[slug]} has failed {record.consecutive_failures} runs in a row: "
-            f"{record.last_error or 'unknown error'}"
-        )
-        alerts.append(HealthAlert([slug], text, alerted=True))
-    elif failing:
-        errors = [health[slug].last_error or "unknown error" for slug in failing]
-        lines = [f"⚠️ {len(failing)} companies are failing:"]
-        common = _common_error(errors)
-        if common:
-            lines.append(f"Same error for all: {common}")
-            lines.append(", ".join(names[slug] for slug in failing))
-        else:
-            lines.extend(f"• {names[slug]}: {error}" for slug, error in zip(failing, errors))
-        alerts.append(HealthAlert(failing, "\n".join(lines), alerted=True))
-    if len(recovered) == 1:
-        alerts.append(HealthAlert(recovered, f"✅ {names[recovered[0]]} is working again.", False))
-    elif recovered:
-        text = f"✅ {len(recovered)} companies are working again: " + ", ".join(
-            names[slug] for slug in recovered
-        )
-        alerts.append(HealthAlert(recovered, text, alerted=False))
-    return alerts
-
-
-async def deliver_health_alerts(
-    sender: Sender,
-    alerts: list[HealthAlert],
-    health: dict[str, HealthRecord],
-    pause: float = 2.0,
-) -> None:
-    for n, alert in enumerate(alerts):
-        if n and pause:
-            await asyncio.sleep(pause)
-        if await sender.send(alert.text):
-            for slug in alert.slugs:
-                health[slug].failure_alerted = alert.alerted
+def format_health_check(counts: Mapping[str, int], failing: Mapping[str, str]) -> str:
+    """The reply to "health check": how many companies are working, blocked and failing."""
+    lines = [
+        "📊 Health check",
+        f"✅ {counts['ok']} working",
+        f"🛡️ {counts['blocked']} blocked by site protection",
+        f"⚠️ {counts['failing']} failing",
+    ]
+    lines.extend(f"  • {name}: {error[:80]}" for name, error in sorted(failing.items()))
+    if counts["waiting"]:
+        lines.append(f"⏳ {counts['waiting']} waiting for their first run")
+    lines.append(f"⏸ {counts['not_tracked']} not tracked")
+    return "\n".join(lines)
 
 
 def format_crash(error: BaseException) -> str:

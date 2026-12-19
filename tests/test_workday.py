@@ -328,3 +328,25 @@ async def test_retries_network_errors(curl_session, monkeypatch):
     assert len(postings) == 1
     assert route.call_count == 1
     assert len(curl_session) == 1 and curl_session[0].request_count == 2
+
+
+async def test_redirect_to_the_maintenance_page_is_reported_as_workday_maintenance(monkeypatch):
+    class MaintenanceSession:
+        def __init__(self, **kwargs):
+            pass
+
+        async def __aenter__(self):
+            return self
+
+        async def __aexit__(self, *exc_info):
+            pass
+
+        async def request(self, method, url, **kwargs):
+            maintenance = httpx.Request(method, "https://community.workday.com/maintenance-page")
+            return httpx.Response(
+                200, text="<html>Workday is currently unavailable</html>", request=maintenance
+            )
+
+    monkeypatch.setattr(workday, "AsyncSession", MaintenanceSession)
+    with pytest.raises(FetchError, match="Workday maintenance"):
+        await run_fetch()

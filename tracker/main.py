@@ -34,7 +34,6 @@ from tracker.linkcheck import unexpected
 from tracker.models import (
     AtsType,
     Company,
-    HealthRecord,
     Listing,
     RawPosting,
     Status,
@@ -46,17 +45,18 @@ from tracker.notify import (
     Sender,
     Telegram,
     deliver,
-    deliver_health_alerts,
     digest_due,
     format_churn,
     format_crash,
     format_daily_digest,
+    format_health_check,
     format_held,
     format_recovered,
     format_tracking_started,
+    is_health_request,
     plan_alerts,
-    plan_health_alerts,
 )
+from tracker.readme import BLOCKED_RANK, status_groups
 from tracker.schedule import is_due
 from tracker.storage import load_health, load_listings, save_health, save_listings
 from tracker.validate import MAX_TEXT, DataError, check_files, check_listings
@@ -236,7 +236,7 @@ async def run(
     if not dry_run:
         if enricher is not None:
             await _enrich(summary.merge.listings, enabled, inline, client, enricher)
-        await _notify(summary, health, enabled, first_fetch, sender, pause, channel, now)
+        await _notify(summary, enabled, first_fetch, sender, pause, channel, now)
         changed = save_listings(listings_path, summary.merge.listings)
         changed |= save_health(health_path, health)
         summary.wrote = changed
@@ -313,7 +313,6 @@ async def _enrich(
 
 async def _notify(
     summary: RunSummary,
-    health: dict[str, HealthRecord],
     enabled: Sequence[Company],
     first_fetch: set[str],
     sender: Sender | None,
@@ -321,7 +320,7 @@ async def _notify(
     channel: Sender | None = None,
     now: datetime | None = None,
 ) -> None:
-    """Send Telegram alerts and record `notified` / `failure_alerted` before the data is saved.
+    """Send Telegram alerts and record `notified` before the data is saved.
 
     New-listing alerts go to the public channel when there is one, otherwise to the owner. Everything
     about how the tracker itself is doing (health, summaries, churn) goes only to the owner."""
@@ -387,9 +386,6 @@ async def _notify(
             li.notified = True
     summary.alerts_sent = len(delivered)
     summary.alerts_pending = len(waiting) - len(delivered)
-
-    if sender is not None:
-        await deliver_health_alerts(sender, plan_health_alerts(health, names), health, pause)
 
 
 def print_summary(summary: RunSummary, dry_run: bool) -> None:
@@ -461,6 +457,29 @@ def digest_text(summary: RunSummary, companies: Sequence[Company], now: datetime
     return format_daily_digest(enabled, failing, summary.open_count, new_last_day)
 
 
+async def answer_health_check(
+    telegram: Telegram, companies: Sequence[Company], data_dir: Path
+) -> None:
+    """Reply to a "health check" the owner texted the bot. Asked again next run if the reply fails."""
+    texts, offset = await telegram.owner_messages()
+    if offset is None:
+        return
+    if any(is_health_request(text) for text in texts):
+        health = load_health(data_dir / "health.json")
+        groups = status_groups(companies, health)
+        counts = {
+            "ok": len(groups.get(1, [])),
+            "blocked": len(groups.get(BLOCKED_RANK, [])),
+            "failing": len(groups.get(0, [])),
+            "waiting": len(groups.get(2, [])),
+            "not_tracked": len(groups.get(3, [])),
+        }
+        failing = {c.name: health[c.slug].last_error or "" for c in groups.get(0, [])}
+        if not await telegram.send(format_health_check(counts, failing)):
+            return
+    await telegram.confirm(offset)
+
+
 def _this_run_number() -> int | None:
     value = os.environ.get("GITHUB_RUN_NUMBER", "")
     return int(value) if value.isdigit() else None
@@ -502,6 +521,8 @@ async def _run_cli(dry_run: bool, data_dir: Path) -> int:
                 await sender.send(format_recovered())
             if digest_due(now, previous.started if previous else None):
                 await sender.send(digest_text(summary, companies, now))
+            if isinstance(sender, Telegram):
+                await answer_health_check(sender, companies, data_dir)
     print_summary(summary, dry_run)
     return 0
 

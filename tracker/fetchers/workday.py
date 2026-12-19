@@ -107,6 +107,9 @@ async def _request_json(session: AsyncSession, method: str, url: str, **kwargs) 
             _last_request[host_key] = asyncio.get_running_loop().time()
             if is_challenge(response):
                 raise BlockedError(BLOCKED_MESSAGE)
+            # Workday redirects every board to its maintenance page while it is down.
+            if "maintenance" in str(response.url).lower():
+                raise FetchError("Workday maintenance")
             if last_attempt or (response.status_code != 429 and response.status_code < 500):
                 if len(response.content) > MAX_RESPONSE_BYTES:
                     raise FetchError(f"workday: response larger than {MAX_RESPONSE_BYTES} bytes")
