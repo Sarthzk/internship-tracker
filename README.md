@@ -27,7 +27,7 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**74 open internships** across 32 companies · Last updated: 2026-12-20 (IST)
+**66 open internships** across 31 companies · Last updated: 2026-12-20 (IST)
 
 ### Software Engineering (26)
 
@@ -111,18 +111,10 @@ Term, Batch and Duration show "—" unless the posting states them.
 | Hewlett Packard Enterprise<br><sub>Big Tech</sub> | College Intern | Bengaluru, Karnātaka, India | — | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/College-Intern_1211843-2) | 45d |
 | Honeywell<br><sub>Industrial</sub> | Intern Bachelors Chemical Eng<br><sub>🎓 Chemical Engineering program</sub> | Bengaluru, Karnataka, India | — | — | — | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161162) | 52d |
 
-### Other (22)
+### Other (14)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
-| RTX<br><sub>Industrial</sub> | Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01894880) | 2d |
-| RTX<br><sub>Industrial</sub> | Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01894891) | 2d |
-| RTX<br><sub>Industrial</sub> | Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895180) | 2d |
-| RTX<br><sub>Industrial</sub> | Intern - US Offboarding | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01894651) | 2d |
-| RTX<br><sub>Industrial</sub> | SAP ABAP Development Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895426) | 2d |
-| RTX<br><sub>Industrial</sub> | SAP BTP Integration Suite Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895425) | 2d |
-| RTX<br><sub>Industrial</sub> | ServiceNow Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01893690) | 2d |
-| RTX<br><sub>Industrial</sub> | Workday Integration Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895177) | 2d |
 | Analog Devices<br><sub>Semiconductor</sub> | Design Evaluation Intern | India, Bangalore, Nova | — | — | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Design-Evaluation-Intern_R269128) | 5d |
 | Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: Stellar, STPI, Noida | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Interns_JR10035701) | 5d |
 | Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: JLN Marg, STPI, Jaipur | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Interns_JR10039723) | 5d |

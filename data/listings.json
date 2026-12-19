@@ -2849,7 +2849,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-19T22:15:50.597620Z",
     "company": "RTX",
     "company_slug": "rtx",
     "date_posted": "2026-12-18",
@@ -2862,16 +2862,16 @@
     "locations": [
       "bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "phenom",
-    "status": "open",
+    "status": "closed",
     "title": "ServiceNow Intern",
     "url": "https://careers.rtx.com/global/en/job/01893690"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-19T22:15:50.597620Z",
     "company": "RTX",
     "company_slug": "rtx",
     "date_posted": "2026-12-18",
@@ -2884,16 +2884,16 @@
     "locations": [
       "bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "phenom",
-    "status": "open",
+    "status": "closed",
     "title": "Intern - US Offboarding",
     "url": "https://careers.rtx.com/global/en/job/01894651"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-19T22:15:50.597620Z",
     "company": "RTX",
     "company_slug": "rtx",
     "date_posted": "2026-12-18",
@@ -2906,16 +2906,16 @@
     "locations": [
       "bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "phenom",
-    "status": "open",
+    "status": "closed",
     "title": "Intern",
     "url": "https://careers.rtx.com/global/en/job/01894880"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-19T22:15:50.597620Z",
     "company": "RTX",
     "company_slug": "rtx",
     "date_posted": "2026-12-18",
@@ -2928,16 +2928,16 @@
     "locations": [
       "bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "phenom",
-    "status": "open",
+    "status": "closed",
     "title": "Intern",
     "url": "https://careers.rtx.com/global/en/job/01894891"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-19T22:15:50.597620Z",
     "company": "RTX",
     "company_slug": "rtx",
     "date_posted": "2026-12-18",
@@ -2950,16 +2950,16 @@
     "locations": [
       "bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "phenom",
-    "status": "open",
+    "status": "closed",
     "title": "Workday Integration Intern",
     "url": "https://careers.rtx.com/global/en/job/01895177"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-19T22:15:50.597620Z",
     "company": "RTX",
     "company_slug": "rtx",
     "date_posted": "2026-12-18",
@@ -2972,16 +2972,16 @@
     "locations": [
       "bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "phenom",
-    "status": "open",
+    "status": "closed",
     "title": "Intern",
     "url": "https://careers.rtx.com/global/en/job/01895180"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-19T22:15:50.597620Z",
     "company": "RTX",
     "company_slug": "rtx",
     "date_posted": "2026-12-18",
@@ -2994,16 +2994,16 @@
     "locations": [
       "bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "phenom",
-    "status": "open",
+    "status": "closed",
     "title": "SAP BTP Integration Suite Intern",
     "url": "https://careers.rtx.com/global/en/job/01895425"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-19T22:15:50.597620Z",
     "company": "RTX",
     "company_slug": "rtx",
     "date_posted": "2026-12-18",
@@ -3016,10 +3016,10 @@
     "locations": [
       "bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "phenom",
-    "status": "open",
+    "status": "closed",
     "title": "SAP ABAP Development Intern",
     "url": "https://careers.rtx.com/global/en/job/01895426"
   },
