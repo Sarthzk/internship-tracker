@@ -1,7 +1,7 @@
 import { Link } from "react-router";
 import { GITHUB_URL, SITE_NAME, TELEGRAM_URL } from "~/lib/site";
 
-export function Header() {
+export function Header({ user }: { user: { name: string } | null }) {
 	return (
 		<header className="topbar">
 			<div className="container topbar-inner">
@@ -12,9 +12,18 @@ export function Header() {
 					<a className="btn btn-sm" href={GITHUB_URL} rel="noopener noreferrer">
 						GitHub
 					</a>
-					<a className="btn btn-sm btn-primary" href={TELEGRAM_URL} rel="noopener noreferrer">
+					<a className="btn btn-sm" href={TELEGRAM_URL} rel="noopener noreferrer">
 						Telegram alerts
 					</a>
+					{user ? (
+						<Link className="btn btn-sm btn-primary" to="/account">
+							{user.name.split(" ")[0] || "Account"}
+						</Link>
+					) : (
+						<Link className="btn btn-sm btn-primary" to="/login">
+							Sign in
+						</Link>
+					)}
 				</nav>
 			</div>
 		</header>
@@ -39,6 +48,12 @@ export function Footer() {
 						<a href={GITHUB_URL} rel="noopener noreferrer">
 							Source on GitHub
 						</a>
+					</li>
+					<li>
+						<Link to="/privacy">Privacy</Link>
+					</li>
+					<li>
+						<Link to="/terms">Terms</Link>
 					</li>
 				</ul>
 			</div>

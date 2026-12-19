@@ -5,12 +5,19 @@ import {
 	Outlet,
 	Scripts,
 	ScrollRestoration,
+	useRouteLoaderData,
 } from "react-router";
+import { getUser } from "./.server/auth";
 import type { Route } from "./+types/root";
 import { Footer, Header } from "./components/Header";
 import "./app.css";
 
+export async function loader({ request, context }: Route.LoaderArgs) {
+	return { user: await getUser(request, context.cloudflare.env) };
+}
+
 export function Layout({ children }: { children: React.ReactNode }) {
+	const user = useRouteLoaderData<typeof loader>("root")?.user ?? null;
 	return (
 		<html lang="en">
 			<head>
@@ -21,7 +28,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
 				<Links />
 			</head>
 			<body>
-				<Header />
+				<Header user={user} />
 				{children}
 				<Footer />
 				<ScrollRestoration />

@@ -1,0 +1,40 @@
+export function meta() {
+	return [{ title: "Privacy | Internship Tracker" }];
+}
+
+export default function Privacy() {
+	return (
+		<main className="container page narrow">
+			<div className="page-head">
+				<h1>Privacy</h1>
+			</div>
+			<div className="prose">
+				<p>
+					Internship Tracker lists public internship postings from official company careers pages.
+					You can browse without an account.
+				</p>
+				<h2>What we store if you sign in</h2>
+				<p>
+					Your name, the email or Telegram id your sign-in provider gives us, and your profile
+					picture link. If you use features that need it later, such as saved internships, we store
+					those too.
+				</p>
+				<h2>What we do not do</h2>
+				<p>
+					We do not sell data, show ads, or share your details with companies. Sign-in passwords
+					never reach us: Google, GitHub and Telegram handle them.
+				</p>
+				<h2>Your control</h2>
+				<p>
+					On your account page you can download everything we hold about you, or delete your
+					account. Deleting removes your data from our database.
+				</p>
+				<h2>Cookies and analytics</h2>
+				<p>
+					We use one session cookie while you are signed in. Visitor counts, if any, come from
+					cookie-free analytics.
+				</p>
+			</div>
+		</main>
+	);
+}
