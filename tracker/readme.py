@@ -13,6 +13,7 @@ from collections.abc import Iterable, Mapping
 from datetime import UTC, date, datetime, timedelta, timezone
 from pathlib import Path
 
+from tracker.derive import effective_category, is_non_tech
 from tracker.health import is_verifying_drop
 from tracker.linkcheck import unexpected
 from tracker.models import Category, Company, HealthRecord, Listing, Status, Term, load_companies
@@ -162,7 +163,7 @@ def render_listings(
     if not open_listings:
         lines.append("No open internships right now. Check back soon.")
     for category, heading in HEADINGS.items():
-        group = [li for li in open_listings if li.category == category]
+        group = [li for li in open_listings if effective_category(li) == category]
         if not group:
             continue
         group.sort(key=lambda li: (-_posted(li).toordinal(), li.company, li.title, li.id))
@@ -310,7 +311,7 @@ def write_if_changed(path: Path, text: str) -> bool:
 def generate(data_dir: Path, root: Path, now: datetime | None = None) -> bool:
     """Regenerate README.md (generated section only) and README-archive.md. True if changed."""
     now = now or datetime.now(UTC)
-    listings = load_listings(data_dir / "listings.json")
+    listings = [li for li in load_listings(data_dir / "listings.json") if not is_non_tech(li)]
     companies_path = data_dir / "companies.yaml"
     companies = load_companies(companies_path) if companies_path.exists() else None
     tags = {c.slug: c.tag for c in companies or [] if c.tag}

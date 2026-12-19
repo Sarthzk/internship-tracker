@@ -17,7 +17,8 @@ from pathlib import Path
 import httpx
 
 from tracker import enrich as enrichment
-from tracker import fetchers, readme
+from tracker import fetchers, quality, readme, site_export
+from tracker.derive import is_non_tech
 from tracker.descriptions import can_fetch, fetch_description
 from tracker.diff import MergeResult, merge, prune_closed
 from tracker.filters import keep
@@ -288,8 +289,7 @@ async def _enrich(
     candidates = [
         li
         for li in listings
-        if li.status == Status.open
-        and li.enrichment is None
+        if enrichment.needs_enrichment(li)
         and li.company_slug in by_slug
         and (li.id in inline or can_fetch(li))
     ]
@@ -351,6 +351,12 @@ async def _notify(
         report = {names.get(slug, slug): (len(ids), gone) for slug, (ids, gone) in churn.items()}
         if sender is not None and not await sender.send(format_churn(report)):
             log.warning("could not send the 'possible site change' message")
+
+    # A posting whose text shows it is not a tech internship is never announced.
+    for li in listings:
+        if is_non_tech(li) and not li.notified:
+            li.notified = True
+            silent.add(li.id)
 
     pending = [li for li in listings if li.status == Status.open and not li.notified]
 
@@ -454,7 +460,8 @@ def digest_text(summary: RunSummary, companies: Sequence[Company], now: datetime
         1 for li in summary.merge.listings if li.status == Status.open and li.first_seen >= since
     )
     enabled = sum(1 for c in companies if c.enabled)
-    return format_daily_digest(enabled, failing, summary.open_count, new_last_day)
+    data_line = quality.digest_line(quality.measure(summary.merge.listings))
+    return format_daily_digest(enabled, failing, summary.open_count, new_last_day, data_line)
 
 
 async def answer_health_check(
@@ -586,9 +593,21 @@ def main(argv: Sequence[str] | None = None) -> int:
     channel_parser = sub.add_parser(
         "channel-test", help="send one test message to the public channel"
     )
+    quality_parser = sub.add_parser("quality", help="how complete category/batch/term/city are")
+    quality_parser.add_argument("--data-dir", type=Path, default=DATA_DIR)
+    site_parser = sub.add_parser("site", help="regenerate data/site.json for the website")
+    site_parser.add_argument("--data-dir", type=Path, default=DATA_DIR)
     readme_parser = sub.add_parser("readme", help="regenerate README.md and README-archive.md")
     readme_parser.add_argument("--data-dir", type=Path, default=DATA_DIR)
-    for p in (run_parser, check_parser, readme_parser, validate_parser, channel_parser):
+    for p in (
+        run_parser,
+        check_parser,
+        readme_parser,
+        validate_parser,
+        channel_parser,
+        quality_parser,
+        site_parser,
+    ):
         p.add_argument("-v", "--verbose", action="store_true")
     args = parser.parse_args(argv)
 
@@ -609,6 +628,13 @@ def main(argv: Sequence[str] | None = None) -> int:
             print(f"ERROR: {line}")
         print("data OK" if not errors else f"{len(errors)} error(s)")
         return 1 if errors else 0
+    if args.command == "quality":
+        print(quality.report(quality.measure(load_listings(args.data_dir / "listings.json"))))
+        return 0
+    if args.command == "site":
+        changed = site_export.generate(args.data_dir, datetime.now(UTC))
+        print("site.json updated." if changed else "site.json already up to date.")
+        return 0
     if args.command == "readme":
         changed = readme.generate(args.data_dir, args.data_dir.parent)
         print("README updated." if changed else "README already up to date.")

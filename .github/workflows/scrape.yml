@@ -60,6 +60,9 @@ jobs:
       - name: Regenerate README
         run: uv run python -m tracker readme
 
+      - name: Regenerate site data
+        run: uv run python -m tracker site
+
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"

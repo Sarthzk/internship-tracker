@@ -1,0 +1,119 @@
+"""Values worked out from stored data when it is shown (README, site.json), never stored.
+
+Keeping them out of listings.json means changing a rule here never rewrites the data file.
+"""
+
+from __future__ import annotations
+
+import re
+import unicodedata
+from dataclasses import dataclass
+
+from tracker.filters import INDIA, _words
+from tracker.models import Category, Listing, Term
+
+REMOTE = "Remote"
+INDIA_GENERIC = "India (multiple)"
+
+# Canonical city -> every spelling that means it. Matching is whole-word, like the India filter.
+CITIES: dict[str, re.Pattern[str]] = {
+    "Bengaluru": _words("bengaluru", "bangalore"),
+    "Hyderabad": _words("hyderabad", "secunderabad"),
+    "Pune": _words("pune"),
+    "Mumbai": _words("mumbai", "navi mumbai", "thane"),
+    "Gurugram": _words("gurugram", "gurgaon"),
+    "Noida": _words("noida", "greater noida"),
+    "Delhi": _words("delhi", "new delhi", "delhi ncr"),
+    "Chennai": _words("chennai"),
+    "Kolkata": _words("kolkata", "calcutta"),
+    "Ahmedabad": _words("ahmedabad"),
+    "Kochi": _words("kochi", "cochin"),
+    "Thiruvananthapuram": _words("thiruvananthapuram", "trivandrum"),
+    "Jaipur": _words("jaipur"),
+    "Indore": _words("indore"),
+    "Chandigarh": _words("chandigarh", "mohali"),
+    "Coimbatore": _words("coimbatore"),
+    "Mysuru": _words("mysuru", "mysore"),
+}
+
+
+def _plain(text: str) -> str:
+    """Drop accents ("Karnātaka" -> "Karnataka") so spellings compare equal."""
+    decomposed = unicodedata.normalize("NFKD", text)
+    return "".join(ch for ch in decomposed if not unicodedata.combining(ch))
+
+
+def canonical_cities(locations: list[str], is_remote: bool) -> list[str]:
+    """The cities a listing is in, in the order they are posted, plus "Remote" when remote.
+
+    A posting that only says "India" gets "India (multiple)"; one with no recognisable place gets
+    nothing (the quality report lists those strings so the map can grow)."""
+    found: list[str] = []
+    for location in locations:
+        text = _plain(location)
+        for city, pattern in CITIES.items():
+            if pattern.search(text) and city not in found:
+                found.append(city)
+    if not found and any(INDIA.search(_plain(loc)) for loc in locations):
+        found.append(INDIA_GENERIC)
+    if is_remote and REMOTE not in found:
+        found.append(REMOTE)
+    return found
+
+
+@dataclass(frozen=True)
+class TitleHints:
+    term: Term | None = None
+    start_year: int | None = None
+    batches: tuple[int, ...] = ()
+
+
+_YEAR = r"(20[2-3]\d)"
+_BATCH = re.compile(
+    rf"(?:class of|batch(?: of)?|graduating(?: in)?|graduates?(?: of)?)\s*{_YEAR}"
+    rf"|{_YEAR}\s*(?:batch|graduates?|passouts?|pass[- ]outs?)",
+    re.IGNORECASE,
+)
+_ANY_YEAR = re.compile(rf"(?<!\d){_YEAR}(?!\d)")
+_TERMS = (
+    (Term.six_month, re.compile(r"\b(?:6|six)[\s-]*months?\b", re.IGNORECASE)),
+    (Term.summer, re.compile(r"\bsummer\b", re.IGNORECASE)),
+    (Term.winter, re.compile(r"\bwinter\b", re.IGNORECASE)),
+)
+
+
+def title_hints(title: str) -> TitleHints:
+    """What a title itself says. "Class of 2027" is a graduation batch; a bare "2027" (as in
+    "IGTC Interns 2027") is the year the internship runs. "FY27" style codes are ambiguous and
+    ignored."""
+    batches = sorted({int(next(g for g in m.groups() if g)) for m in _BATCH.finditer(title)})
+    in_batch = {y for y in batches}
+    years = sorted({int(m.group(1)) for m in _ANY_YEAR.finditer(title)} - in_batch)
+    term = next((t for t, pattern in _TERMS if pattern.search(title)), None)
+    return TitleHints(term, years[0] if len(years) == 1 else None, tuple(batches))
+
+
+def effective_category(listing: Listing) -> Category:
+    """The title's category; when the title says nothing, the one the posting text supports."""
+    if listing.category == Category.other and listing.enrichment and listing.enrichment.category:
+        return listing.enrichment.category
+    return listing.category
+
+
+def is_non_tech(listing: Listing) -> bool:
+    return bool(listing.enrichment and listing.enrichment.non_tech)
+
+
+def batches(listing: Listing) -> list[int]:
+    stored = listing.enrichment.eligible_batches if listing.enrichment else None
+    return list(stored or title_hints(listing.title).batches)
+
+
+def term(listing: Listing) -> Term:
+    stored = listing.enrichment.term if listing.enrichment else Term.unknown
+    return stored if stored != Term.unknown else title_hints(listing.title).term or Term.unknown
+
+
+def start_year(listing: Listing) -> int | None:
+    stored = listing.enrichment.start_year if listing.enrichment else None
+    return stored or title_hints(listing.title).start_year
