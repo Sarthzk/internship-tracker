@@ -233,6 +233,16 @@ def _status(company: Company, record: HealthRecord | None) -> tuple[int, str]:
     return 1, "✅ OK"
 
 
+def status_groups(
+    companies: Iterable[Company], health: dict[str, HealthRecord]
+) -> dict[float, list[Company]]:
+    """Companies by status rank: 0 failing, BLOCKED_RANK blocked, 1 OK, 2 waiting, 3 not tracked."""
+    groups: dict[float, list[Company]] = {}
+    for company in companies:
+        groups.setdefault(_status(company, health.get(company.slug))[0], []).append(company)
+    return groups
+
+
 def render_status(
     companies: Iterable[Company],
     health: dict[str, HealthRecord],

@@ -236,20 +236,15 @@ async def test_company_failing_on_first_try_is_not_a_first_fetch_yet(tmp_path):
     assert any("Acme (1)" in m for m in sender.sent)
 
 
-async def test_admin_alert_once_after_three_failures_and_once_on_recovery(tmp_path):
+async def test_failing_company_sends_no_telegram_alert(tmp_path):
     old_health(tmp_path)
     sender = FakeSender()
     with respx.mock:
-        gh = respx.get(GH).respond(503)
+        respx.get(GH).respond(503)
         respx.get(LV).respond(200, json=[])
         for i in range(6):
             await go(tmp_path, now=T0 + timedelta(minutes=15 * i), sender=sender, pause=0)
-        down = [m for m in sender.sent if "failed" in m]
-        assert len(down) == 1 and "Acme has failed 3 runs" in down[0]
-        gh.respond(200, json=gh_jobs(("Software Engineer Intern", "Pune")))
-        for i in range(6, 9):
-            await go(tmp_path, now=T0 + timedelta(minutes=15 * i), sender=sender, pause=0)
-    assert len([m for m in sender.sent if "working again" in m]) == 1
+    assert sender.sent == []  # health is asked for with "health check", not pushed
 
 
 async def test_dry_run_never_sends(tmp_path):
@@ -287,7 +282,7 @@ def test_check_command_fails_loudly(tmp_path, capsys):
     assert main(["check", "--companies", "nope", "--data-dir", str(tmp_path)]) == 2
 
 
-async def test_new_listings_go_to_the_channel_and_health_stays_with_the_owner(tmp_path):
+async def test_new_listings_go_to_the_channel_and_failures_are_not_pushed(tmp_path):
     old_health(tmp_path)
     owner, channel = FakeSender(), FakeSender()
     with respx.mock:
@@ -303,8 +298,7 @@ async def test_new_listings_go_to_the_channel_and_health_stays_with_the_owner(tm
             )
     assert len(channel.sent) == 1 and "Software Engineer Intern" in channel.sent[0]
     assert all("Software Engineer Intern" not in text for text in owner.sent)
-    assert any("Beta" in text for text in owner.sent)
-    assert all("Beta" not in text for text in channel.sent)
+    assert all("Beta" not in text for text in owner.sent + channel.sent)
     [li] = load_listings(tmp_path / "listings.json")
     assert li.notified is True
 
@@ -393,3 +387,40 @@ def test_eightfold_companies_wait_for_a_slot_instead_of_running_their_timeout_in
 
     assert main.PLATFORM_CONCURRENCY[AtsType.eightfold] == 1
     assert AtsType.eightfold in main.make_gates()
+
+
+async def test_health_check_message_gets_a_reply_and_is_confirmed(tmp_path):
+    import json
+
+    from tracker.main import answer_health_check
+    from tracker.models import HealthRecord
+    from tracker.notify import TELEGRAM_API, Telegram
+    from tracker.storage import save_health
+
+    save_health(
+        tmp_path / "health.json",
+        {
+            "acme": HealthRecord(company_slug="acme", last_success=T0.date()),
+            "beta": HealthRecord(
+                company_slug="beta", consecutive_failures=4, last_error="HTTP 500"
+            ),
+        },
+    )
+    url = f"{TELEGRAM_API}/botT/getUpdates"
+    asked = {
+        "ok": True,
+        "result": [{"update_id": 5, "message": {"chat": {"id": 1}, "text": "health check"}}],
+    }
+    with respx.mock:
+        updates = respx.post(url).mock(
+            side_effect=[
+                respx.MockResponse(200, json=asked),
+                respx.MockResponse(200, json={"ok": True, "result": []}),
+            ]
+        )
+        send = respx.post(f"{TELEGRAM_API}/botT/sendMessage").respond(200, json={"ok": True})
+        async with make_client(delay=0, backoff=0) as client:
+            await answer_health_check(Telegram(client, "T", "1"), companies(), tmp_path)
+    reply = json.loads(send.calls.last.request.content)["text"]
+    assert "1 working" in reply and "1 failing" in reply and "• Beta: HTTP 500" in reply
+    assert json.loads(updates.calls.last.request.content)["offset"] == 6
