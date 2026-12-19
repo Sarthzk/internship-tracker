@@ -1,0 +1,3 @@
+Contact: https://github.com/Sarthzk/internship-tracker/security/advisories/new
+Preferred-Languages: en
+Policy: https://github.com/Sarthzk/internship-tracker/security/policy
