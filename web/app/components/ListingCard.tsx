@@ -38,11 +38,11 @@ export function ListingCard({ item, showCompany = true }: { item: Item; showComp
 					{item.isNew ? <span className="badge-new">New</span> : null}
 					{closed ? <span className="tag">Closed</span> : null}
 				</div>
-				<h3 className="listing-title">
+				<h2 className="listing-title">
 					<a href={item.url} target="_blank" rel="noopener noreferrer">
 						{item.title}
 					</a>
-				</h3>
+				</h2>
 				<p className="listing-where">{where}</p>
 				<ul className="tags" style={{ listStyle: "none", padding: 0, margin: 0 }}>
 					{tags(item).map((t) => (
