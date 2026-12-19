@@ -27,7 +27,7 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**82 open internships** across 33 companies · Last updated: 2026-12-19 (IST)
+**78 open internships** across 33 companies · Last updated: 2026-12-19 (IST)
 
 ### Software Engineering (23)
 
@@ -78,20 +78,22 @@ Term, Batch and Duration show "—" unless the posting states them.
 |---|---|---|---|---|---|---|---|
 | Quadeye<br><sub>Quant</sub> | 2027 Intern - Quant Researcher | Gurgaon | 2027 | — | — | [Apply](https://quadeye.zohorecruit.in/jobs/Careers/12) | 9d |
 
-### Hardware & Silicon (4)
+### Hardware & Silicon (5)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
 | Analog Devices<br><sub>Semiconductor</sub> | Embedded Intern | India, Bangalore, Nova | — | — | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117) | 1d |
+| Motorola Solutions<br><sub>Big Tech</sub> | Industrial Design Intern<br><sub>🎓 bachelor’s degree from an accredited industrial design prog…</sub> | Bangalore, India | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591) | 5d |
 | Marvell<br><sub>Semiconductor</sub> | Research Intern (PhD), FPGA & Silicon Prototyping<br><sub>🎓 PhD, MS by Research, or MTech by Research program</sub> | Hyderabad | — | — | — | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD----FPGA---Silicon-Prototyping_2604254) | 51d |
 | Qualcomm<br><sub>Semiconductor</sub> | Interim Engineering Intern\_2027\_HW<br><sub>🎓 Masters, Bachelors: Electrical Engineering , VLSI , Embedde…</sub> | Bangalore, India; Hyderabad, Telangāna, India | 2027 | — | — | [Apply](https://careers.qualcomm.com/careers/job/446719784824) | 101d |
 | Google<br><sub>Big Tech</sub> | Silicon Engineering Intern, PhD, Summer 2027 | Bengaluru, Karnataka, India; Hyderabad, Telangana, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/109375266236572358) | 103d |
 
-### Product (5)
+### Product (6)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
 | PhonePe<br><sub>Fintech</sub> | Product Design Intern | Bengaluru, Karnataka, India | — | — | — | [Apply](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812) | 2d |
+| Micron<br><sub>Semiconductor</sub> | Intern , DRAM PE | Sanand - 303A - AT/SSD/MOD, India | — | — | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---DRAM-PE_JR112321) | 3d |
 | Paytm<br><sub>Fintech</sub> | Product Design Intern - Growth & Communication<br><sub>🎓 Design (Communication, Visual, Interaction, UI/UX or Produc…</sub> | Noida, Uttar Pradesh | — | — | — | [Apply](https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7) | 10d |
 | Rubrik<br><sub>Big Tech</sub> | Product Management Intern<br><sub>🎓 MBA/management program</sub> | Bangalore | — | 2027 | 2 mo | [Apply](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) | 45d |
 | Juspay<br><sub>Fintech</sub> | Product Designer Intern | Bangalore | — | — | — | [Apply](https://joinus.juspay.in/?jobId=PDE01) | 51d |
@@ -101,14 +103,13 @@ Term, Batch and Duration show "—" unless the posting states them.
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
-| Honeywell<br><sub>Industrial</sub> | Intern Bachelors Chemical Eng | Bengaluru, Karnataka, India | — | — | — | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161162) | 51d |
+| Honeywell<br><sub>Industrial</sub> | Intern Bachelors Chemical Eng<br><sub>🎓 Chemical Engineering program</sub> | Bengaluru, Karnataka, India | — | — | — | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161162) | 51d |
 
-### Other (38)
+### Other (32)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
 | American Express<br><sub>Fintech</sub> | Apprentice<br><sub>🎓 Graduate/Postgraduate Hybrid</sub> | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017421) | 1d |
-| Paytm<br><sub>Fintech</sub> | Intern - Business Growth(Broking) - Paytm Money<br><sub>🎓 MBA</sub> | Mumbai, Maharashtra; Bangalore, Karnataka | — | — | 2 mo | [Apply](https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba) | 1d |
 | RTX<br><sub>Industrial</sub> | Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01894880) | 1d |
 | RTX<br><sub>Industrial</sub> | Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01894891) | 1d |
 | RTX<br><sub>Industrial</sub> | Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895180) | 1d |
@@ -117,9 +118,6 @@ Term, Batch and Duration show "—" unless the posting states them.
 | RTX<br><sub>Industrial</sub> | SAP BTP Integration Suite Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895425) | 1d |
 | RTX<br><sub>Industrial</sub> | ServiceNow Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01893690) | 1d |
 | RTX<br><sub>Industrial</sub> | Workday Integration Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895177) | 1d |
-| Honeywell<br><sub>Industrial</sub> | Intern (Bachelor's)<br><sub>🎓 Bachelor's</sub> | Bengaluru, Karnataka, India | — | 2028 | 12 mo | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163545) | 2d |
-| PhonePe<br><sub>Fintech</sub> | Visual Design Intern | Bengaluru, Karnataka, India | — | — | — | [Apply](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008818) | 2d |
-| Micron<br><sub>Semiconductor</sub> | Intern , DRAM PE | Sanand - 303A - AT/SSD/MOD, India | — | — | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---DRAM-PE_JR112321) | 3d |
 | Analog Devices<br><sub>Semiconductor</sub> | Design Evaluation Intern | India, Bangalore, Nova | — | — | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Design-Evaluation-Intern_R269128) | 4d |
 | Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: Stellar, STPI, Noida | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Interns_JR10035701) | 4d |
 | Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: JLN Marg, STPI, Jaipur | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Interns_JR10039723) | 4d |
@@ -131,14 +129,12 @@ Term, Batch and Duration show "—" unless the posting states them.
 | Valeo<br><sub>Industrial</sub> | Intern - HSE | Ahmedabad | — | — | — | [Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Ahmedabad/Intern---HSE_REQ2025057657) | 4d |
 | Valeo<br><sub>Industrial</sub> | Intern - System Contributor | Chennai | — | — | — | [Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---System-Contributor_REQ2024048083) | 4d |
 | American Express<br><sub>Fintech</sub> | Apprentice<br><sub>🎓 Bachelor’s degree</sub> | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26016514) | 5d |
-| Motorola Solutions<br><sub>Big Tech</sub> | Industrial Design Intern<br><sub>🎓 bachelor’s degree from an accredited industrial design prog…</sub> | Bangalore, India | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591) | 5d |
 | American Express<br><sub>Fintech</sub> | Apprentice<br><sub>🎓 Bachelor’s degree</sub> | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017162) | 6d |
-| Microsoft<br><sub>Big Tech</sub> | AV Producer INTERN | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114754) | 11d |
 | Cadence<br><sub>Semiconductor</sub> | Intern-CST<br><sub>🎓 BE/B.Tech Or ME/M.Tech / MBA</sub> | BANGALORE | 6 months | — | 6 mo | [Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629) | 12d |
 | Target<br><sub>Consumer</sub> | Apprentice - Retail Ops | L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065; Bangalore,India | — | — | — | [Apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Retail-Ops_R0000483035) | 12d |
 | Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578272) | 16d |
 | GE Vernova<br><sub>Industrial</sub> | Intern | Hyderabad | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Hyderabad/Intern_R5058608-1) | 23d |
-| Honeywell<br><sub>Industrial</sub> | Intern (Bachelor's) | Bengaluru, Karnataka, India | — | — | — | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162282) | 29d |
+| Honeywell<br><sub>Industrial</sub> | Intern (Bachelor's)<br><sub>🎓 Bachelor's degree</sub> | Bengaluru, Karnataka, India | — | — | — | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162282) | 29d |
 | Hewlett Packard Enterprise<br><sub>Big Tech</sub> | Intern | Bengaluru, Karnātaka, India | — | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Intern_1211844) | 31d |
 | GE Vernova<br><sub>Industrial</sub> | DT Intern | Chennai | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/DT-Intern_R5027950-2) | 44d |
 | Hewlett Packard Enterprise<br><sub>Big Tech</sub> | College Intern | Bengaluru, Karnātaka, India | — | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/College-Intern_1211843-2) | 44d |

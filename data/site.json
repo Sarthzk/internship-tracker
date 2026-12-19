@@ -563,26 +563,6 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557043380"
   },
   {
-    "batches": [],
-    "category": "other",
-    "cities": [
-      "India (multiple)"
-    ],
-    "closed_at": null,
-    "company": "Microsoft",
-    "company_slug": "microsoft",
-    "date_posted": "2026-12-08",
-    "duration_months": null,
-    "first_seen": "2026-12-08T04:50:40.592227+00:00",
-    "id": "eightfold:microsoft:1970393557114754",
-    "is_remote": false,
-    "start_year": null,
-    "status": "open",
-    "term": "unknown",
-    "title": "AV Producer INTERN",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114754"
-  },
-  {
     "batches": [
       2028
     ],
@@ -919,27 +899,6 @@
     "term": "unknown",
     "title": "Learning Experience Design Intern",
     "url": "https://jobs.lever.co/paytm/c8886602-f1b7-4c08-b181-f4d36b2d0e80"
-  },
-  {
-    "batches": [],
-    "category": "other",
-    "cities": [
-      "Mumbai",
-      "Bengaluru"
-    ],
-    "closed_at": null,
-    "company": "Paytm",
-    "company_slug": "paytm",
-    "date_posted": "2026-12-18",
-    "duration_months": 2,
-    "first_seen": "2026-12-18T08:31:00.601913+00:00",
-    "id": "lever:paytm:e3c540e6-83f6-442e-a8ad-4943d0e49aba",
-    "is_remote": false,
-    "start_year": null,
-    "status": "open",
-    "term": "unknown",
-    "title": "Intern - Business Growth(Broking) - Paytm Money",
-    "url": "https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba"
   },
   {
     "batches": [],
@@ -1282,28 +1241,6 @@
     "term": "unknown",
     "title": "Intern (Bachelor's)",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163543"
-  },
-  {
-    "batches": [
-      2028
-    ],
-    "category": "other",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": null,
-    "company": "Honeywell",
-    "company_slug": "honeywell",
-    "date_posted": "2026-12-17",
-    "duration_months": 12,
-    "first_seen": "2026-12-16T11:56:29.690744+00:00",
-    "id": "oracle_hcm:honeywell:163545",
-    "is_remote": false,
-    "start_year": null,
-    "status": "open",
-    "term": "unknown",
-    "title": "Intern (Bachelor's)",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163545"
   },
   {
     "batches": [],
@@ -1826,26 +1763,6 @@
     "term": "unknown",
     "title": "Product Design Intern",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812"
-  },
-  {
-    "batches": [],
-    "category": "other",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": null,
-    "company": "PhonePe",
-    "company_slug": "phonepe",
-    "date_posted": "2026-12-17",
-    "duration_months": null,
-    "first_seen": "2026-12-17T06:15:40.985643+00:00",
-    "id": "smartrecruiters:phonepe:1000000000008818",
-    "is_remote": false,
-    "start_year": null,
-    "status": "open",
-    "term": "unknown",
-    "title": "Visual Design Intern",
-    "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008818"
   },
   {
     "batches": [],
@@ -4162,7 +4079,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "product",
     "cities": [
       "India (multiple)"
     ],
@@ -4324,7 +4241,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "hardware",
     "cities": [
       "Bengaluru"
     ],

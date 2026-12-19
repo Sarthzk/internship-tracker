@@ -69,10 +69,11 @@
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-14T05:03:36.369955Z",
+      "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "10627610",
     "first_seen": "2026-12-14T05:01:11.221980Z",
@@ -1047,10 +1048,12 @@
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-08T04:51:50.437053Z",
+      "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
+      "non_tech": true,
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "1970393557114754",
     "first_seen": "2026-12-08T04:50:40.592227Z",
@@ -1107,16 +1110,18 @@
     "company_slug": "paypal",
     "date_posted": "2026-12-15",
     "enrichment": {
+      "category": "data_ml",
       "degree": null,
       "duration_months": null,
       "eligible_batches": [
         2028,
         2029
       ],
-      "enriched_at": "2026-12-15T13:35:31.889123Z",
+      "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "274924005687",
     "first_seen": "2026-12-15T13:31:00.310173Z",
@@ -1539,10 +1544,11 @@
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-17T08:20:15.491224Z",
+      "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "bbbbbfd2-1855-4991-82d5-84ef57607c24",
     "first_seen": "2026-12-17T08:15:48.186081Z",
@@ -1648,13 +1654,15 @@
     "company_slug": "paytm",
     "date_posted": "2026-12-09",
     "enrichment": {
+      "category": "product",
       "degree": "Design (Communication, Visual, Interaction, UI/UX or Product Design)",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-09T06:51:51.481966Z",
+      "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
     "first_seen": "2026-12-09T06:50:41.657854Z",
@@ -1703,10 +1711,12 @@
       "degree": "MBA",
       "duration_months": 2,
       "eligible_batches": null,
-      "enriched_at": "2026-12-18T08:34:33.425292Z",
+      "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
+      "non_tech": true,
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "e3c540e6-83f6-442e-a8ad-4943d0e49aba",
     "first_seen": "2026-12-18T08:31:00.601913Z",
@@ -2181,13 +2191,14 @@
     "company_slug": "honeywell",
     "date_posted": "2026-10-29",
     "enrichment": {
-      "degree": null,
+      "degree": "Chemical Engineering program",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-15T16:35:09.304464Z",
+      "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "161162",
     "first_seen": "2026-12-15T16:31:08.198653Z",
@@ -2211,13 +2222,14 @@
     "company_slug": "honeywell",
     "date_posted": "2026-11-20",
     "enrichment": {
-      "degree": null,
+      "degree": "Bachelor's degree",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-15T16:35:09.304464Z",
+      "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "162282",
     "first_seen": "2026-12-15T16:31:08.198653Z",
@@ -2308,10 +2320,12 @@
       "eligible_batches": [
         2028
       ],
-      "enriched_at": "2026-12-16T11:59:35.277962Z",
+      "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
+      "non_tech": true,
       "stipend": "40 K monthly",
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "163545",
     "first_seen": "2026-12-16T11:56:29.690744Z",
@@ -3024,13 +3038,15 @@
     "company_slug": "phonepe",
     "date_posted": "2026-12-17",
     "enrichment": {
+      "category": "product",
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-17T06:06:39.600184Z",
+      "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "1000000000008812",
     "first_seen": "2026-12-17T06:01:09.410726Z",
@@ -3057,10 +3073,12 @@
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-17T06:20:21.680391Z",
+      "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
+      "non_tech": true,
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "1000000000008818",
     "first_seen": "2026-12-17T06:15:40.985643Z",
@@ -3834,13 +3852,15 @@
     "company_slug": "analog-devices",
     "date_posted": null,
     "enrichment": {
+      "category": "hardware",
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-18T12:18:56.154470Z",
+      "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "R269117",
     "first_seen": "2026-12-18T12:15:46.295139Z",
@@ -3867,10 +3887,11 @@
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-15T11:34:30.373425Z",
+      "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "R269128",
     "first_seen": "2026-12-15T11:31:03.207602Z",
@@ -7669,13 +7690,15 @@
     "company_slug": "ge-vernova",
     "date_posted": null,
     "enrichment": {
+      "category": "swe",
       "degree": "BE/B-Tech in any domain",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-14T07:33:16.818810Z",
+      "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "R5061434-2",
     "first_seen": "2026-12-14T07:31:01.023798Z",
@@ -7882,10 +7905,11 @@
       "degree": null,
       "duration_months": 6,
       "eligible_batches": null,
-      "enriched_at": "2026-12-15T05:34:16.543795Z",
+      "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "six_month"
+      "term": "six_month",
+      "version": 2
     },
     "external_id": "15569",
     "first_seen": "2026-12-15T05:31:02.478882Z",
@@ -9206,13 +9230,15 @@
     "company_slug": "micron",
     "date_posted": null,
     "enrichment": {
+      "category": "product",
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-16T05:20:20.369658Z",
+      "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "JR112321",
     "first_seen": "2026-12-16T04:45:40.752331Z",
@@ -9448,13 +9474,15 @@
     "company_slug": "motorola-solutions",
     "date_posted": null,
     "enrichment": {
+      "category": "hardware",
       "degree": "bachelor’s degree from an accredited industrial design program",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-14T09:33:28.944838Z",
+      "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "R71591",
     "first_seen": "2026-12-14T09:30:59.618699Z",
@@ -12278,13 +12306,15 @@
     "company_slug": "target",
     "date_posted": "2026-12-07",
     "enrichment": {
+      "category": "swe",
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-07T21:03:25.404027Z",
+      "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "R0000483032-1",
     "first_seen": "2026-12-07T21:01:22.889927Z",
