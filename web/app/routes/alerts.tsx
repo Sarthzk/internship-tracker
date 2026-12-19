@@ -1,8 +1,9 @@
 import { Form, Link, useNavigation } from "react-router";
 import { getDb } from "~/.server/db";
-import { ALERT_CITIES, joinWaitlist, waitlistSchema } from "~/.server/waitlist";
+import { joinWaitlist, waitlistSchema } from "~/.server/waitlist";
 import { CATEGORY_LABEL } from "~/lib/filters";
 import { CATEGORIES } from "~/lib/listing";
+import { ALERT_CITIES } from "~/lib/site";
 import type { Route } from "./+types/alerts";
 
 export function meta() {

@@ -1,19 +1,9 @@
 import { count } from "drizzle-orm";
 import { z } from "zod";
 import { CATEGORIES } from "~/lib/listing";
+import { ALERT_CITIES } from "~/lib/site";
 import type { Db } from "./db";
 import { waitlist } from "./schema";
-
-export const ALERT_CITIES = [
-	"Bengaluru",
-	"Hyderabad",
-	"Pune",
-	"Gurugram",
-	"Mumbai",
-	"Chennai",
-	"Noida",
-	"Remote",
-] as const;
 
 export const waitlistSchema = z.object({
 	name: z.string().trim().min(1).max(80),
