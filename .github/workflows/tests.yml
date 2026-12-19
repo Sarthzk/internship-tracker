@@ -5,10 +5,12 @@ on:
     paths-ignore:
       - "data/**"
       - "README*.md"
+      - "web/**"
   pull_request:
     paths-ignore:
       - "data/**"
       - "README*.md"
+      - "web/**"
 
 concurrency:
   group: tests-${{ github.ref }}

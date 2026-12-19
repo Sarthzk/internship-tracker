@@ -1,0 +1,23 @@
+{
+	"$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+	"files": {
+		"includes": [
+			"app/**",
+			"workers/**",
+			"*.ts",
+			"*.json",
+			"!worker-configuration.d.ts",
+			"!package-lock.json",
+			"!tsconfig*.json"
+		]
+	},
+	"formatter": {
+		"indentStyle": "tab",
+		"lineWidth": 100
+	},
+	"css": {
+		"parser": {
+			"tailwindDirectives": true
+		}
+	}
+}

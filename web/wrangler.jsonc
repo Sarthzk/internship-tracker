@@ -1,0 +1,16 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "internship-tracker-web",
+	"main": "./workers/app.ts",
+	"compatibility_date": "2025-10-08",
+	"compatibility_flags": ["nodejs_compat"],
+	"observability": { "enabled": true },
+	"upload_source_maps": true,
+	// Production is the top level. Select another with CLOUDFLARE_ENV=staging when building.
+	"env": {
+		"staging": {
+			"name": "internship-tracker-web-staging",
+			"observability": { "enabled": true }
+		}
+	}
+}
