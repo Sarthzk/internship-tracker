@@ -10,10 +10,10 @@
   },
   {
     "company_slug": "abbott",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 50,
-    "last_error": null,
+    "last_error": "FetchError: HTTP 500 from abbott.wd5.myworkdayjobs.com",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -64,10 +64,10 @@
   },
   {
     "company_slug": "airbus",
-    "consecutive_failures": 0,
-    "failure_alerted": false,
+    "consecutive_failures": 3,
+    "failure_alerted": true,
     "last_count": 132,
-    "last_error": null,
+    "last_error": "FetchError: invalid JSON from ag.wd3.myworkdayjobs.com",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -127,10 +127,10 @@
   },
   {
     "company_slug": "analog-devices",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 13,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -238,7 +238,7 @@
     "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 8,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": "Timeout: Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -262,7 +262,7 @@
   },
   {
     "company_slug": "blackrock",
-    "consecutive_failures": 0,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 20,
     "last_error": null,
@@ -298,37 +298,37 @@
   },
   {
     "company_slug": "broadcom",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 22,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-19",
     "zero_since": null
   },
   {
     "company_slug": "broadridge",
-    "consecutive_failures": 0,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 7,
-    "last_error": null,
+    "last_error": "Timeout: Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "last_success": "2026-12-19",
     "zero_since": null
   },
   {
     "company_slug": "browserstack",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 13,
-    "last_error": null,
+    "last_error": "FetchError: invalid JSON from browserstack.wd3.myworkdayjobs.com",
     "last_success": "2026-12-19",
     "zero_since": null
   },
   {
     "company_slug": "cadence",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 29,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -352,10 +352,10 @@
   },
   {
     "company_slug": "caterpillar",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 36,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -373,16 +373,16 @@
     "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 7,
-    "last_error": "FetchError: invalid JSON from ciena.wd5.myworkdayjobs.com",
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-19",
     "zero_since": null
   },
   {
     "company_slug": "cigna",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 84,
-    "last_error": null,
+    "last_error": "FetchError: HTTP 500 from cigna.wd5.myworkdayjobs.com",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -496,10 +496,10 @@
   },
   {
     "company_slug": "deutsche-bank",
-    "consecutive_failures": 0,
-    "failure_alerted": false,
+    "consecutive_failures": 3,
+    "failure_alerted": true,
     "last_count": 162,
-    "last_error": null,
+    "last_error": "FetchError: invalid JSON from db.wd3.myworkdayjobs.com",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -550,10 +550,10 @@
   },
   {
     "company_slug": "equifax",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 17,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -613,10 +613,10 @@
   },
   {
     "company_slug": "fidelity-investments",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 1,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -685,10 +685,10 @@
   },
   {
     "company_slug": "ge-healthcare",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 65,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -697,7 +697,7 @@
     "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 212,
-    "last_error": "Timeout: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -823,16 +823,16 @@
     "consecutive_failures": 3,
     "failure_alerted": true,
     "last_count": 38,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": "Timeout: Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "last_success": "2026-12-19",
     "zero_since": null
   },
   {
     "company_slug": "hpe",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 150,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -856,10 +856,10 @@
   },
   {
     "company_slug": "intel",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 22,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -868,7 +868,7 @@
     "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 47,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": "Timeout: Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -901,20 +901,20 @@
   },
   {
     "company_slug": "johnson-controls",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 62,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-19",
     "zero_since": null
   },
   {
     "company_slug": "jpmorgan-chase",
-    "consecutive_failures": 237,
-    "failure_alerted": true,
+    "consecutive_failures": 0,
+    "failure_alerted": false,
     "last_count": 129,
-    "last_error": "FetchError: HTTP 302 from jpmc.fa.oraclecloud.com",
-    "last_success": "2026-12-16",
+    "last_error": null,
+    "last_success": "2026-12-19",
     "zero_since": null
   },
   {
@@ -976,7 +976,7 @@
     "consecutive_failures": 3,
     "failure_alerted": true,
     "last_count": 91,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": "FetchError: HTTP 500 from lseg.wd3.myworkdayjobs.com",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -1003,7 +1003,7 @@
     "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 33,
-    "last_error": "Timeout: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+    "last_error": "Timeout: Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -1021,7 +1021,7 @@
     "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 332,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": "FetchError: invalid JSON from micron.wd1.myworkdayjobs.com",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -1174,7 +1174,7 @@
     "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 59,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": "FetchError: invalid JSON from nvidia.wd5.myworkdayjobs.com",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -1234,10 +1234,10 @@
   },
   {
     "company_slug": "palo-alto-networks",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 57,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -1261,10 +1261,10 @@
   },
   {
     "company_slug": "philips",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 32,
-    "last_error": null,
+    "last_error": "FetchError: invalid JSON from philips.wd3.myworkdayjobs.com",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -1378,10 +1378,10 @@
   },
   {
     "company_slug": "rockwell-automation",
-    "consecutive_failures": 0,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 17,
-    "last_error": null,
+    "last_error": "FetchError: invalid JSON from rockwellautomation.wd1.myworkdayjobs.com",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -1468,10 +1468,10 @@
   },
   {
     "company_slug": "shell",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 7,
-    "last_error": null,
+    "last_error": "FetchError: invalid JSON from shell.wd3.myworkdayjobs.com",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -1504,19 +1504,19 @@
   },
   {
     "company_slug": "sp-global",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 58,
-    "last_error": null,
+    "last_error": "Timeout: Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "last_success": "2026-12-19",
     "zero_since": null
   },
   {
     "company_slug": "sprinklr",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 6,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -1534,7 +1534,7 @@
     "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 113,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": "FetchError: invalid JSON from statestreet.wd1.myworkdayjobs.com",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -1552,7 +1552,7 @@
     "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 38,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": "Timeout: Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -1576,10 +1576,10 @@
   },
   {
     "company_slug": "target",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 23,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -1630,10 +1630,10 @@
   },
   {
     "company_slug": "thomson-reuters",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 29,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -1660,16 +1660,16 @@
     "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 5,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": "FetchError: HTTP 500 from transunion.wd5.myworkdayjobs.com",
     "last_success": "2026-12-19",
     "zero_since": null
   },
   {
     "company_slug": "trimble",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 11,
-    "last_error": null,
+    "last_error": "FetchError: HTTP 500 from trimble.wd1.myworkdayjobs.com",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -1711,8 +1711,8 @@
   },
   {
     "company_slug": "unisys",
-    "consecutive_failures": 0,
-    "failure_alerted": false,
+    "consecutive_failures": 3,
+    "failure_alerted": true,
     "last_count": 27,
     "last_error": null,
     "last_success": "2026-12-19",
@@ -1723,7 +1723,7 @@
     "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 37,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": "FetchError: invalid JSON from usbank.wd1.myworkdayjobs.com",
     "last_success": "2026-12-19",
     "zero_since": null
   },
@@ -1801,19 +1801,19 @@
   },
   {
     "company_slug": "wolters-kluwer",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 15,
-    "last_error": null,
+    "last_error": "Timeout: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "last_success": "2026-12-19",
     "zero_since": null
   },
   {
     "company_slug": "workday",
-    "consecutive_failures": 0,
-    "failure_alerted": false,
+    "consecutive_failures": 3,
+    "failure_alerted": true,
     "last_count": 8,
-    "last_error": null,
+    "last_error": "FetchError: invalid JSON from workday.wd5.myworkdayjobs.com",
     "last_success": "2026-12-19",
     "zero_since": null
   },
