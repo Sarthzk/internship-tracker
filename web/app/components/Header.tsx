@@ -16,6 +16,11 @@ export function Header({ user }: { user: { name: string } | null }) {
 						Telegram alerts
 					</a>
 					{user ? (
+						<Link className="btn btn-sm btn-keep" to="/saved">
+							Saved
+						</Link>
+					) : null}
+					{user ? (
 						<Link className="btn btn-sm btn-primary" to="/account">
 							{user.name.split(" ")[0] || "Account"}
 						</Link>

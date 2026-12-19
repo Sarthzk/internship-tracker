@@ -1,0 +1,68 @@
+import { z } from "zod";
+import { getUser } from "~/.server/auth";
+import { getDb } from "~/.server/db";
+import {
+	profileSchema,
+	removeApplication,
+	saveProfile,
+	toggleBookmark,
+	trackListing,
+	updateApplication,
+} from "~/.server/personal";
+import { safeNext } from "~/lib/safe-next";
+import type { Route } from "./+types/api.me";
+
+const intent = z.discriminatedUnion("intent", [
+	z.object({ intent: z.literal("bookmark"), listingId: z.string().min(1).max(300) }),
+	z.object({ intent: z.literal("track"), listingId: z.string().min(1).max(300) }),
+	z.object({
+		intent: z.literal("update"),
+		id: z.string().max(100),
+		status: z.string().optional(),
+		notes: z.string().optional(),
+	}),
+	z.object({ intent: z.literal("remove"), id: z.string().max(100) }),
+]);
+
+/** All personal writes. The user comes from the session, never from the form. */
+export async function action({ request, context }: Route.ActionArgs) {
+	const env = context.cloudflare.env;
+	const user = await getUser(request, env);
+	if (!user) return new Response("Sign in first", { status: 401 });
+	const form = await request.formData();
+	const db = getDb(env.DB);
+
+	if (form.get("intent") === "profile") {
+		const parsed = profileSchema.safeParse({
+			gradYear: form.get("gradYear") || null,
+			college: String(form.get("college") ?? "") || null,
+			degree: String(form.get("degree") ?? "") || null,
+			cities: form
+				.getAll("cities")
+				.flatMap((c) => String(c).split(","))
+				.map((c) => c.trim())
+				.filter(Boolean),
+			categories: form.getAll("categories").map(String),
+		});
+		if (!parsed.success) return new Response("Invalid profile", { status: 400 });
+		await saveProfile(db, user.id, parsed.data);
+		return Response.redirect(
+			new URL(safeNext(String(form.get("next") ?? ""), "/account"), request.url).href,
+			303,
+		);
+	}
+
+	const parsed = intent.safeParse(Object.fromEntries(form));
+	if (!parsed.success) return new Response("Invalid request", { status: 400 });
+	const d = parsed.data;
+	try {
+		if (d.intent === "bookmark") await toggleBookmark(db, user.id, d.listingId);
+		else if (d.intent === "track") await trackListing(db, user.id, d.listingId);
+		else if (d.intent === "update")
+			await updateApplication(db, user.id, d.id, { status: d.status, notes: d.notes });
+		else await removeApplication(db, user.id, d.id);
+	} catch {
+		return new Response("Invalid request", { status: 400 });
+	}
+	return { ok: true };
+}

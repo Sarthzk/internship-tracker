@@ -1,7 +1,9 @@
 import { Search } from "lucide-react";
 import { Form, Link, useNavigation } from "react-router";
+import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { lastIngestAt, readListings } from "~/.server/ingest";
+import { getProfile, listBookmarks } from "~/.server/personal";
 import { FilterBar } from "~/components/FilterBar";
 import type { FacetData } from "~/components/FilterPanel";
 import { FilterSheet } from "~/components/FilterSheet";
@@ -39,7 +41,14 @@ export function headers() {
 
 export async function loader({ request, context }: Route.LoaderArgs) {
 	const db = getDb(context.cloudflare.env.DB);
-	const [all, ingested] = await Promise.all([readListings(db), lastIngestAt(db)]);
+	const user = await getUser(request, context.cloudflare.env);
+	const [all, ingested, marks, prof] = await Promise.all([
+		readListings(db),
+		lastIngestAt(db),
+		user ? listBookmarks(db, user.id) : Promise.resolve(null),
+		user ? getProfile(db, user.id) : Promise.resolve(null),
+	]);
+	const marked = new Set(marks?.map((b) => b.listingId));
 	const now = Date.now();
 	const open = all.filter((l) => l.status === "open");
 	const known = {
@@ -55,6 +64,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		...l,
 		isNew: isNew(l, now),
 		posted: timeAgo(l.date_posted ?? l.first_seen, now),
+		saved: user ? marked.has(l.id) : null,
 	}));
 	return {
 		items,
@@ -64,6 +74,18 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		updated: ingested ? timeAgo(ingested, now) : null,
 		filters,
 		facets,
+		forYou: prof
+			? toSearch({
+					...filters,
+					city: prof.cities.filter((c) => known.cities.includes(c)),
+					category: prof.categories,
+					batch:
+						prof.gradYear && known.batches.includes(String(prof.gradYear))
+							? [String(prof.gradYear)]
+							: [],
+					limit: PAGE,
+				})
+			: null,
 	};
 }
 
@@ -96,7 +118,7 @@ function SearchForm({ filters }: { filters: Filters }) {
 }
 
 export default function Home({ loaderData }: Route.ComponentProps) {
-	const { items, total, openCount, companyCount, updated, filters, facets } = loaderData;
+	const { items, total, openCount, companyCount, updated, filters, facets, forYou } = loaderData;
 	const navigation = useNavigation();
 	const pending = navigation.state === "loading";
 	const more = total > items.length;
@@ -153,6 +175,11 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 							{plural(total, "internship")}
 							{hasFilters(filters) ? " match" : ""}
 						</span>
+						{forYou ? (
+							<Link className="btn btn-sm" to={forYou || "."} preventScrollReset>
+								For you
+							</Link>
+						) : null}
 						<Link className="btn btn-sm" to={sortTo} preventScrollReset>
 							Sort: {filters.sort === "new" ? "Newest" : "Company A to Z"}
 						</Link>
