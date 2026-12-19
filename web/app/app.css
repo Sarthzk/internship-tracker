@@ -1,10 +1,11 @@
-/* Hallmark · shape: app screen · genre: modern-minimal · theme: Dose (deal 1/3, seed mobile-first-internship-listings-app-d460·3846bafe·2026-12-19·r0)
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: Stitch design (user-supplied, replaces dealt Dose; was deal 1/3, seed mobile-first-internship-listings-app-d460·3846bafe·2026-12-19·r0)
  * nav: top bar · signature: the listing row, one line of truth and one link to the official page · states: loading, empty, error, full · dose: white+night
  * axes: light/grotesk-sans/chromatic-green · posture: committed · contrast: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, dropped the plastic and grain surfaces so the list stays fast on mid-range phones */
 @import "tailwindcss" source(".");
 @import "@fontsource-variable/instrument-sans/wght.css";
-@import "@fontsource-variable/schibsted-grotesk/wght.css";
+@import "@fontsource/spline-sans-mono/500.css";
+@import "@fontsource-variable/newsreader/wght.css";
 @import "./tokens.css";
 @import "./base.css";
 @import "./ui.css";

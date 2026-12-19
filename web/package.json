@@ -2,7 +2,9 @@
 	"name": "internship-tracker-web",
 	"dependencies": {
 		"@fontsource-variable/instrument-sans": "^5.3.1",
-		"@fontsource-variable/schibsted-grotesk": "^5.3.1",
+		"@fontsource-variable/newsreader": "^5.3.1",
+		"@fontsource/spline-sans-mono": "^5.3.1",
+		"better-auth": "^1.7.31",
 		"clsx": "^2.1.1",
 		"drizzle-orm": "^0.45.4",
 		"isbot": "5.1.32",

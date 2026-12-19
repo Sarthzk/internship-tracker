@@ -1,0 +1,635 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internship Tracker — Official Tech Internships in India</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#8C4A32',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#733B26',
+        'light-on-primary-container': '#F9EBE6',
+        'light-secondary': '#63615B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F2E7E2',
+        'light-on-secondary-container': '#6B3623',
+        'light-tertiary': '#5E5A52',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#ECEAE4',
+        'light-on-tertiary-container': '#181816',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAFAF8',
+        'light-on-background': '#181816',
+        'light-surface': '#FAFAF8',
+        'light-surface-dim': '#E8E6E0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FAFAF8',
+        'light-surface-container-low': '#F4F3EF',
+        'light-surface-container': '#ECEAE4',
+        'light-surface-container-high': '#E2DFD7',
+        'light-surface-container-highest': '#D8D4CA',
+        'light-on-surface': '#181816',
+        'light-surface-variant': '#ECEAE4',
+        'light-on-surface-variant': '#63615B',
+        'light-outline': '#8A877F',
+        'light-outline-variant': '#E5E3DC',
+        'light-inverse-surface': '#181816',
+        'light-inverse-on-surface': '#FAFAF8',
+        'light-inverse-primary': '#D69F8A',
+        'dark-primary': '#C87D62',
+        'dark-on-primary': '#1C110D',
+        'dark-primary-container': '#8C4A32',
+        'dark-on-primary-container': '#F9EBE6',
+        'dark-secondary': '#A8A59E',
+        'dark-on-secondary': '#141412',
+        'dark-secondary-container': '#2D211C',
+        'dark-on-secondary-container': '#E8CFC6',
+        'dark-tertiary': '#A8A59E',
+        'dark-on-tertiary': '#141412',
+        'dark-tertiary-container': '#252420',
+        'dark-on-tertiary-container': '#F2F0EB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141412',
+        'dark-on-background': '#F2F0EB',
+        'dark-surface': '#141412',
+        'dark-surface-dim': '#0E0E0C',
+        'dark-surface-bright': '#2E2D28',
+        'dark-surface-container-lowest': '#141412',
+        'dark-surface-container-low': '#1C1B18',
+        'dark-surface-container': '#252420',
+        'dark-surface-container-high': '#2E2D28',
+        'dark-surface-container-highest': '#3A3832',
+        'dark-on-surface': '#F2F0EB',
+        'dark-surface-variant': '#2E2D28',
+        'dark-on-surface-variant': '#A8A59E',
+        'dark-outline': '#78756E',
+        'dark-outline-variant': '#2E2D28',
+        'dark-inverse-surface': '#F2F0EB',
+        'dark-inverse-on-surface': '#141412',
+        'dark-inverse-primary': '#C87D62',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Newsreader"', 'sans-serif'],
+        'headline': ['"Newsreader"', 'sans-serif'],
+        'title': ['"Newsreader"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '500' }],
+        'headline-lg': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '500' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500;600;700&amp;display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col max-w-[390px] mx-auto bg-light-surface dark:bg-dark-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Bar -->
+    <header class="sticky top-0 z-20 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-lg">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <a href="ListingsHome.html" class="flex items-center gap-gutter-sm min-w-0">
+          <span class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface whitespace-nowrap" data-design-text-token="title-md">Internship Tracker</span>
+        </a>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle dark mode" class="inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+            <span id="theme-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">dark_mode</span>
+          </button>
+
+          <a href="../personal-alerts/PersonalAlerts.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-xs min-h-8 text-light-primary dark:text-dark-primary hover:underline transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Join Telegram ↗</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col gap-gutter-xl px-page-margin py-section">
+
+      <!-- Live Tracker Status -->
+      <section aria-label="Tracker summary" class="flex flex-col gap-gutter-sm">
+        <h1 class="font-headline text-display-md-mobile text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-md-mobile">
+          Verified tech internships
+        </h1>
+        <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">
+          71 open internships · updated 12 min ago · 200 companies tracked
+        </p>
+      </section>
+
+      <!-- Search + Filter Strip -->
+      <section aria-label="Search and filters" class="flex flex-col gap-gutter-lg">
+        <form id="search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="relative flex items-center w-full">
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-on-surface-variant absolute left-0 pointer-events-none" aria-hidden="true">search</span>
+          <input id="search-input" type="search" aria-label="Search company or role" placeholder="Search company or role..." class="w-full min-h-10 pl-7 pr-gutter-sm py-gutter-sm border-0 border-b border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant font-body text-body-md focus:border-light-primary dark:focus:border-dark-primary focus:ring-0 focus:outline-none rounded-none">
+        </form>
+
+        <!-- Horizontal Scroll Filter Chips -->
+        <div class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar pb-gutter-xs" role="region" aria-label="Quick filters">
+          <button id="open-filters-btn" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-8 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface dark:text-dark-on-surface hover:border-light-outline dark:hover:border-dark-outline whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[15px]" aria-hidden="true">tune</span>
+            <span class="font-label text-label-md" data-design-text-token="label-md">Filters</span>
+            <span id="active-filter-badge" hidden class="inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-mono text-mono-sm tabular-nums">0</span>
+          </button>
+
+          <button type="button" data-quick-filter="category:SWE" aria-pressed="false" class="quick-chip inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs min-h-8 rounded-full bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">SWE</span>
+          </button>
+          <button type="button" data-quick-filter="category:Data/ML" aria-pressed="false" class="quick-chip inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs min-h-8 rounded-full bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Data/ML</span>
+          </button>
+          <button type="button" data-quick-filter="city:Bengaluru" aria-pressed="false" class="quick-chip inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs min-h-8 rounded-full bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Bengaluru</span>
+          </button>
+          <button type="button" data-quick-filter="batch:2027" aria-pressed="false" class="quick-chip inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs min-h-8 rounded-full bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">2027 batch</span>
+          </button>
+          <button type="button" data-quick-filter="term:Summer" aria-pressed="false" class="quick-chip inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs min-h-8 rounded-full bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Summer</span>
+          </button>
+          <button type="button" data-quick-filter="posted:24h" aria-pressed="false" class="quick-chip inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs min-h-8 rounded-full bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Last 24h</span>
+          </button>
+        </div>
+
+        <!-- Result Count + Sort Row -->
+        <div class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant dark:border-dark-outline-variant">
+          <span id="results-count" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">Showing 6 openings</span>
+          <label class="inline-flex items-center gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-md">Sort:</span>
+            <select id="sort-select" aria-label="Sort internships" class="border-0 bg-transparent text-light-on-surface dark:text-dark-on-surface font-label text-label-md py-1 pl-1 pr-6 focus:ring-0 focus:outline-none">
+              <option value="newest">Newest first</option>
+              <option value="company">Company A–Z</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <!-- Listings Feed -->
+      <section aria-label="Internship listings" id="listings-container" class="flex flex-col">
+        <!-- Populated by script -->
+      </section>
+
+      <!-- Empty State -->
+      <section id="empty-state" hidden data-component-id="empty-state-default" data-component-type="empty-state" data-component-variant="default" class="flex flex-col items-center text-center gap-gutter-md py-section">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">No internships match these filters</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+            Try clearing a filter or get notified on Telegram when a matching role opens.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-gutter-lg pt-gutter-xs">
+          <button id="clear-filters-btn" type="button" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm min-h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface dark:text-dark-on-surface hover:border-light-outline transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Clear filters</span>
+          </button>
+          <a href="../personal-alerts/PersonalAlerts.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline" data-design-text-token="label-lg">
+            Get Telegram alerts ↗
+          </a>
+        </div>
+      </section>
+
+      <!-- Calm Personal Alerts Callout -->
+      <section class="py-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="min-w-0">
+          <h2 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Want filtered alerts?</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Get Telegram pings only for your batch and cities.</p>
+        </div>
+        <a href="../personal-alerts/PersonalAlerts.html" class="shrink-0 inline-flex items-center justify-center px-gutter-md py-gutter-sm min-h-8 font-label text-label-md text-light-primary dark:text-dark-primary hover:underline" data-design-text-token="label-md">
+          Set up alerts →
+        </a>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="mt-auto border-t border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-xl flex flex-col gap-gutter-md">
+      <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-sm">
+        We only link to official company career pages. We never ask for your password or payment to apply.
+      </p>
+      <nav aria-label="Footer links" class="flex flex-wrap items-center gap-x-gutter-lg gap-y-gutter-sm">
+        <a href="#" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface hover:underline" data-design-text-token="label-md">About</a>
+        <a href="../personal-alerts/PersonalAlerts.html" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface hover:underline" data-design-text-token="label-md">Telegram channel</a>
+        <a href="#" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface hover:underline" data-design-text-token="label-md">GitHub</a>
+        <a href="#" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface hover:underline" data-design-text-token="label-md">Contact</a>
+      </nav>
+    </footer>
+
+    <!-- Mobile Filters Bottom Sheet -->
+    <div id="filter-sheet-backdrop" hidden class="fixed inset-0 z-40 bg-light-on-surface/30 flex items-end justify-center">
+      <div id="filter-sheet" data-component-id="bottom-sheet-default" data-component-type="bottom-sheet" data-component-variant="default" role="dialog" aria-modal="true" aria-labelledby="sheet-title" class="w-full max-w-[390px] max-h-[751px] flex flex-col rounded-t-xl border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface" data-stitch-vh="max-h-[751px]===max-h-[85vh]">
+        <div class="flex justify-center pt-gutter-sm pb-gutter-xs">
+          <span class="w-9 h-1 rounded-full bg-light-outline-variant dark:bg-dark-outline-variant" aria-hidden="true"></span>
+        </div>
+        <header class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+          <h2 id="sheet-title" class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">All filters</h2>
+          <div class="flex items-center gap-gutter-md">
+            <button id="sheet-reset-btn" type="button" class="font-label text-label-md text-light-primary dark:text-dark-primary hover:underline" data-design-text-token="label-md">Reset all</button>
+            <button id="sheet-close-btn" type="button" aria-label="Close filters" class="inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+            </button>
+          </div>
+        </header>
+
+        <div id="sheet-groups" class="flex-1 overflow-y-auto flex flex-col gap-gutter-lg p-gutter-lg">
+          <!-- Filter groups populated by script -->
+        </div>
+
+        <footer class="p-gutter-lg border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface">
+          <button id="sheet-apply-btn" type="button" class="w-full min-h-10 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg tabular-nums" data-design-text-token="label-lg">
+            Apply (6 results)
+          </button>
+        </footer>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const internships = [
+      {
+        id: 1,
+        company: "Razorpay",
+        initial: "R",
+        role: "Software Engineering Intern – Summer 2027",
+        location: "Bengaluru",
+        category: "SWE",
+        batch: "2027 batch",
+        batchVal: "2027",
+        term: "Summer",
+        duration: null,
+        postedLabel: "3h ago",
+        hoursAgo: 3,
+        isNew: true,
+        officialUrl: "https://razorpay.com/jobs/"
+      },
+      {
+        id: 2,
+        company: "Atlan",
+        initial: "A",
+        role: "Data Science Intern",
+        location: "Hyderabad",
+        category: "Data/ML",
+        batch: null,
+        batchVal: null,
+        term: "6-month",
+        duration: "6 months",
+        postedLabel: "9h ago",
+        hoursAgo: 9,
+        isNew: true,
+        officialUrl: "https://atlan.com/careers/"
+      },
+      {
+        id: 3,
+        company: "Ather Energy",
+        initial: "AE",
+        role: "Hardware Design Intern",
+        location: "Bengaluru",
+        category: "Hardware",
+        batch: null,
+        batchVal: null,
+        term: null,
+        duration: null,
+        postedLabel: "18h ago",
+        hoursAgo: 18,
+        isNew: true,
+        officialUrl: "https://www.atherenergy.com/careers"
+      },
+      {
+        id: 4,
+        company: "Quadeye",
+        initial: "Q",
+        role: "Quant Research Intern",
+        location: "Mumbai",
+        category: "Quant",
+        batch: "2027 batch",
+        batchVal: "2027",
+        term: "Summer",
+        duration: null,
+        postedLabel: "2d ago",
+        hoursAgo: 48,
+        isNew: false,
+        officialUrl: "https://www.quadeye.com/careers/"
+      },
+      {
+        id: 5,
+        company: "Postman",
+        initial: "P",
+        role: "Product Engineering Intern",
+        location: "Bengaluru · Remote",
+        category: "Product",
+        batch: "2028 batch",
+        batchVal: "2028",
+        term: "Winter",
+        duration: "6 months",
+        postedLabel: "4d ago",
+        hoursAgo: 96,
+        isNew: false,
+        officialUrl: "https://www.postman.com/company/careers/"
+      },
+      {
+        id: 6,
+        company: "Texas Instruments India",
+        initial: "TI",
+        role: "Analog & Embedded Intern",
+        location: "Pune",
+        category: "Core Engineering",
+        batch: "2027 batch",
+        batchVal: "2027",
+        term: "6-month",
+        duration: "6 months",
+        postedLabel: "6d ago",
+        hoursAgo: 144,
+        isNew: false,
+        officialUrl: "https://careers.ti.com/"
+      }
+    ];
+
+    const filterConfig = [
+      { key: "category", label: "Category", options: ["SWE", "Data/ML", "Quant", "Hardware", "Product", "Core Engineering"] },
+      { key: "city", label: "City", options: ["Bengaluru", "Hyderabad", "Pune", "Gurugram", "Mumbai", "Chennai", "Noida", "Remote"] },
+      { key: "batch", label: "Batch", options: ["2026", "2027", "2028", "2029"] },
+      { key: "term", label: "Term", options: ["Summer", "Winter", "6-month"] },
+      { key: "posted", label: "Posted", options: ["24h", "7 days", "30 days"] }
+    ];
+
+    const state = {
+      search: "",
+      sort: "newest",
+      filters: { category: new Set(), city: new Set(), batch: new Set(), term: new Set(), posted: null },
+      draftFilters: null
+    };
+
+    function matchesFilters(item, f, q) {
+      if (q) {
+        const hay = `${item.company} ${item.role} ${item.location}`.toLowerCase();
+        if (!hay.includes(q.toLowerCase())) return false;
+      }
+      if (f.category.size && !f.category.has(item.category)) return false;
+      if (f.city.size) {
+        const hasCity = Array.from(f.city).some(c => item.location.includes(c));
+        if (!hasCity) return false;
+      }
+      if (f.batch.size && (!item.batchVal || !f.batch.has(item.batchVal))) return false;
+      if (f.term.size && (!item.term || !f.term.has(item.term))) return false;
+      if (f.posted === "24h" && item.hoursAgo > 24) return false;
+      if (f.posted === "7 days" && item.hoursAgo > 168) return false;
+      if (f.posted === "30 days" && item.hoursAgo > 720) return false;
+      return true;
+    }
+
+    function renderCard(item) {
+      const metaParts = [item.location, item.category, item.batch, item.term, item.duration].filter(Boolean).join(" · ");
+      const newBadge = item.isNew
+        ? `<span class="font-mono text-mono-sm text-light-primary dark:text-dark-primary" data-design-text-token="mono-sm">NEW</span>`
+        : "";
+
+      return `
+        <article
+          data-component-id="${item.isNew ? "card-listing-new" : "card-listing-default"}"
+          data-component-type="card"
+          data-component-variant="action"
+          class="flex flex-col gap-gutter-md py-gutter-xl border-b border-light-outline-variant dark:border-dark-outline-variant"
+        >
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="min-w-0 flex flex-col gap-gutter-xs">
+              <a href="../company-page/CompanyPage.html" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface" data-design-text-token="label-md">${item.company}</a>
+              <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="headline-md">${item.role}</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">${metaParts}</p>
+            </div>
+            <div class="flex items-center gap-gutter-sm shrink-0 pt-gutter-xs">
+              ${newBadge}
+              <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">${item.postedLabel}</span>
+            </div>
+          </header>
+
+          <footer>
+            <a
+              href="${item.officialUrl}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm min-h-10 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-light-primary-container dark:hover:bg-dark-primary-container transition-colors duration-state-change ease-state-change"
+            >
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Apply on official site ↗</span>
+            </a>
+          </footer>
+        </article>
+      `;
+    }
+
+    function countActiveFilters(f) {
+      return f.category.size + f.city.size + f.batch.size + f.term.size + (f.posted ? 1 : 0);
+    }
+
+    function render() {
+      const listEl = document.getElementById("listings-container");
+      const emptyEl = document.getElementById("empty-state");
+      const countEl = document.getElementById("results-count");
+      const badgeEl = document.getElementById("active-filter-badge");
+
+      let filtered = internships.filter(item => matchesFilters(item, state.filters, state.search));
+      if (state.sort === "company") {
+        filtered = [...filtered].sort((a, b) => a.company.localeCompare(b.company));
+      } else {
+        filtered = [...filtered].sort((a, b) => a.hoursAgo - b.hoursAgo);
+      }
+
+      const activeCount = countActiveFilters(state.filters);
+      if (activeCount > 0) {
+        badgeEl.textContent = activeCount;
+        badgeEl.hidden = false;
+      } else {
+        badgeEl.hidden = true;
+      }
+
+      countEl.textContent = `Showing ${filtered.length} ${filtered.length === 1 ? "opening" : "openings"}`;
+
+      if (filtered.length === 0) {
+        listEl.innerHTML = "";
+        listEl.hidden = true;
+        emptyEl.hidden = false;
+      } else {
+        emptyEl.hidden = true;
+        listEl.hidden = false;
+        listEl.innerHTML = filtered.map(renderCard).join("");
+      }
+
+      document.querySelectorAll(".quick-chip").forEach(btn => {
+        const [key, val] = btn.dataset.quickFilter.split(":");
+        const isOn = key === "posted" ? state.filters.posted === val : state.filters[key].has(val);
+        btn.setAttribute("aria-pressed", isOn ? "true" : "false");
+        btn.className = isOn
+          ? "quick-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-8 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change"
+          : "quick-chip inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs min-h-8 rounded-full bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface whitespace-nowrap shrink-0 transition-colors duration-state-change ease-state-change";
+      });
+    }
+
+    function renderSheetGroups() {
+      const container = document.getElementById("sheet-groups");
+      const df = state.draftFilters;
+      container.innerHTML = filterConfig.map(group => {
+        const chips = group.options.map(opt => {
+          const isOn = group.key === "posted" ? df.posted === opt : df[group.key].has(opt);
+          const cls = isOn
+            ? "px-gutter-md py-gutter-xs rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md"
+            : "px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md";
+          return `<button type="button" data-sheet-key="${group.key}" data-sheet-val="${opt}" aria-pressed="${isOn}" class="sheet-chip ${cls}">${opt}</button>`;
+        }).join("");
+        return `
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">${group.label}</span>
+            <div class="flex flex-wrap gap-gutter-sm">${chips}</div>
+          </div>
+        `;
+      }).join("");
+
+      const draftMatches = internships.filter(item => matchesFilters(item, df, state.search)).length;
+      document.getElementById("sheet-apply-btn").textContent = `Apply (${draftMatches} ${draftMatches === 1 ? "result" : "results"})`;
+
+      container.querySelectorAll(".sheet-chip").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const key = btn.dataset.sheetKey;
+          const val = btn.dataset.sheetVal;
+          if (key === "posted") {
+            df.posted = df.posted === val ? null : val;
+          } else {
+            if (df[key].has(val)) df[key].delete(val);
+            else df[key].add(val);
+          }
+          renderSheetGroups();
+        });
+      });
+    }
+
+    document.getElementById("search-input").addEventListener("input", e => {
+      state.search = e.target.value;
+      render();
+    });
+    document.getElementById("search-form").addEventListener("submit", e => e.preventDefault());
+    document.getElementById("sort-select").addEventListener("change", e => {
+      state.sort = e.target.value;
+      render();
+    });
+
+    document.querySelectorAll(".quick-chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const [key, val] = btn.dataset.quickFilter.split(":");
+        if (key === "posted") {
+          state.filters.posted = state.filters.posted === val ? null : val;
+        } else {
+          if (state.filters[key].has(val)) state.filters[key].delete(val);
+          else state.filters[key].add(val);
+        }
+        render();
+      });
+    });
+
+    document.getElementById("clear-filters-btn").addEventListener("click", () => {
+      state.search = "";
+      document.getElementById("search-input").value = "";
+      state.filters = { category: new Set(), city: new Set(), batch: new Set(), term: new Set(), posted: null };
+      render();
+    });
+
+    const backdrop = document.getElementById("filter-sheet-backdrop");
+    document.getElementById("open-filters-btn").addEventListener("click", () => {
+      state.draftFilters = {
+        category: new Set(state.filters.category),
+        city: new Set(state.filters.city),
+        batch: new Set(state.filters.batch),
+        term: new Set(state.filters.term),
+        posted: state.filters.posted
+      };
+      renderSheetGroups();
+      backdrop.hidden = false;
+    });
+    document.getElementById("sheet-close-btn").addEventListener("click", () => { backdrop.hidden = true; });
+    document.getElementById("sheet-reset-btn").addEventListener("click", () => {
+      state.draftFilters = { category: new Set(), city: new Set(), batch: new Set(), term: new Set(), posted: null };
+      renderSheetGroups();
+    });
+    document.getElementById("sheet-apply-btn").addEventListener("click", () => {
+      state.filters = state.draftFilters;
+      backdrop.hidden = true;
+      render();
+    });
+
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+      const isDark = document.documentElement.classList.toggle("dark");
+      document.getElementById("theme-icon").textContent = isDark ? "light_mode" : "dark_mode";
+    });
+
+    render();
+  </script>
+
+
+</body></html>

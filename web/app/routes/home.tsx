@@ -2,7 +2,8 @@ import { Search } from "lucide-react";
 import { Form, Link, useNavigation } from "react-router";
 import { getDb } from "~/.server/db";
 import { lastIngestAt, readListings } from "~/.server/ingest";
-import { type FacetData, FilterPanel } from "~/components/FilterPanel";
+import { FilterBar } from "~/components/FilterBar";
+import type { FacetData } from "~/components/FilterPanel";
 import { FilterSheet } from "~/components/FilterSheet";
 import { type Item, ListingCard } from "~/components/ListingCard";
 import {
@@ -116,12 +117,10 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 				</p>
 			</div>
 			<div className="layout">
-				<aside className="sidebar" aria-label="Filters">
-					<FilterPanel filters={filters} facets={facets} />
-				</aside>
 				<section aria-label="Internships">
 					<div className="toolbar">
 						<SearchForm filters={filters} />
+						<FilterBar filters={filters} facets={facets} />
 						<nav className="chips only-small" aria-label="Role type">
 							{facets.category.map(({ value, count }) => {
 								const on = filters.category.includes(value);

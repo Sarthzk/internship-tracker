@@ -18,9 +18,6 @@ export function ListingCard({ item, showCompany = true }: { item: Item; showComp
 	const closed = item.status === "closed";
 	return (
 		<li className="listing" data-closed={closed}>
-			<div className="avatar" aria-hidden="true">
-				{item.company.slice(0, 1).toUpperCase()}
-			</div>
 			<div className="listing-main">
 				<div className="listing-company">
 					{showCompany ? <Link to={`/c/${item.company_slug}`}>{item.company}</Link> : null}
