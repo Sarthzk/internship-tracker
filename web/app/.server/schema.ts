@@ -1,4 +1,4 @@
-import { index, integer, sqliteTable, text } from "drizzle-orm/sqlite-core";
+import { index, integer, sqliteTable, text, uniqueIndex } from "drizzle-orm/sqlite-core";
 
 /** Read copy of data/site.json. The git repo stays the source of truth. */
 export const listings = sqliteTable(
@@ -120,3 +120,68 @@ export const verification = sqliteTable("verification", {
 	createdAt: integer("created_at", { mode: "timestamp_ms" }),
 	updatedAt: integer("updated_at", { mode: "timestamp_ms" }),
 });
+
+/* Personal data. Every row belongs to one user and goes with them on deletion. The listing is kept as a
+   small snapshot (not a foreign key) so a bookmark or tracked application survives the listing leaving D1. */
+const owner = () =>
+	text("user_id")
+		.notNull()
+		.references(() => user.id, { onDelete: "cascade" });
+
+export const profile = sqliteTable("profile", {
+	userId: text("user_id")
+		.primaryKey()
+		.references(() => user.id, { onDelete: "cascade" }),
+	gradYear: integer("grad_year"),
+	college: text("college"),
+	degree: text("degree"),
+	cities: text("cities").notNull().default("[]"), // JSON array
+	categories: text("categories").notNull().default("[]"), // JSON array
+	updatedAt: timestamp("updated_at"),
+});
+
+export const bookmark = sqliteTable(
+	"bookmark",
+	{
+		userId: owner(),
+		listingId: text("listing_id").notNull(),
+		company: text("company").notNull(),
+		title: text("title").notNull(),
+		url: text("url").notNull(),
+		createdAt: timestamp("created_at"),
+	},
+	(t) => [
+		index("bookmark_user").on(t.userId),
+		uniqueIndex("bookmark_unique").on(t.userId, t.listingId),
+	],
+);
+
+export const APPLICATION_STATUSES = [
+	"saved",
+	"applied",
+	"oa",
+	"interview",
+	"offer",
+	"rejected",
+] as const;
+
+export const application = sqliteTable(
+	"application",
+	{
+		id: text("id").primaryKey(),
+		userId: owner(),
+		listingId: text("listing_id").notNull(),
+		company: text("company").notNull(),
+		title: text("title").notNull(),
+		url: text("url").notNull(),
+		status: text("status").notNull().default("saved"),
+		notes: text("notes").notNull().default(""),
+		appliedAt: integer("applied_at", { mode: "timestamp_ms" }),
+		createdAt: timestamp("created_at"),
+		updatedAt: timestamp("updated_at"),
+	},
+	(t) => [
+		index("application_user").on(t.userId),
+		uniqueIndex("application_unique").on(t.userId, t.listingId),
+	],
+);

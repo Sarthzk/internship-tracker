@@ -1,8 +1,22 @@
-import { Link } from "react-router";
+import { Link, useFetcher } from "react-router";
 import { CATEGORY_LABEL, TERM_LABEL } from "~/lib/filters";
 import type { Listing } from "~/lib/listing";
 
-export type Item = Listing & { isNew: boolean; posted: string };
+export type Item = Listing & { isNew: boolean; posted: string; saved?: boolean | null };
+
+function SaveButton({ id, saved }: { id: string; saved: boolean }) {
+	const f = useFetcher();
+	const on = f.formData ? f.formData.get("intent") === "bookmark" && !saved : saved;
+	return (
+		<f.Form method="post" action="/api/me">
+			<input type="hidden" name="intent" value="bookmark" />
+			<input type="hidden" name="listingId" value={id} />
+			<button type="submit" className="btn btn-sm" aria-pressed={on}>
+				{on ? "Saved" : "Save"}
+			</button>
+		</f.Form>
+	);
+}
 
 function tags(l: Listing): string[] {
 	const out = [CATEGORY_LABEL[l.category] ?? l.category];
@@ -40,6 +54,9 @@ export function ListingCard({ item, showCompany = true }: { item: Item; showComp
 			</div>
 			<div className="listing-side">
 				<span className="posted">{item.posted}</span>
+				{item.saved === null || item.saved === undefined ? null : (
+					<SaveButton id={item.id} saved={item.saved} />
+				)}
 				{closed ? null : (
 					<a
 						className="btn btn-primary btn-sm"

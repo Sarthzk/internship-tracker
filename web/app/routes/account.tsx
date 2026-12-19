@@ -2,8 +2,11 @@ import { eq } from "drizzle-orm";
 import { Form, redirect } from "react-router";
 import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
+import { getProfile } from "~/.server/personal";
 import { account } from "~/.server/schema";
 import { authClient } from "~/lib/auth-client";
+import { CATEGORY_LABEL } from "~/lib/filters";
+import { CATEGORIES } from "~/lib/listing";
 import type { Route } from "./+types/account";
 
 export function meta() {
@@ -17,11 +20,15 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		.select({ providerId: account.providerId })
 		.from(account)
 		.where(eq(account.userId, user.id));
-	return { user, providers: [...new Set(rows.map((r) => r.providerId))] };
+	return {
+		user,
+		providers: [...new Set(rows.map((r) => r.providerId))],
+		profile: await getProfile(getDb(context.cloudflare.env.DB), user.id),
+	};
 }
 
 export default function Account({ loaderData }: Route.ComponentProps) {
-	const { user, providers } = loaderData;
+	const { user, providers, profile } = loaderData;
 	return (
 		<main className="container page narrow">
 			<div className="page-head">
@@ -34,6 +41,66 @@ export default function Account({ loaderData }: Route.ComponentProps) {
 				<p>
 					Signed in with: <strong>{providers.join(", ") || "none"}</strong>
 				</p>
+				<Form method="post" action="/api/me" className="stack">
+					<input type="hidden" name="intent" value="profile" />
+					<h2>Profile</h2>
+					<p className="notice">Used for the "For you" view. Optional.</p>
+					<label>
+						Graduation year
+						<input
+							className="field"
+							name="gradYear"
+							type="number"
+							min={2020}
+							max={2035}
+							defaultValue={profile?.gradYear ?? ""}
+						/>
+					</label>
+					<label>
+						College
+						<input
+							className="field"
+							name="college"
+							maxLength={120}
+							defaultValue={profile?.college ?? ""}
+						/>
+					</label>
+					<label>
+						Degree
+						<input
+							className="field"
+							name="degree"
+							maxLength={80}
+							defaultValue={profile?.degree ?? ""}
+						/>
+					</label>
+					<label>
+						Preferred cities, comma separated
+						<input
+							className="field"
+							name="cities"
+							defaultValue={profile?.cities.join(", ") ?? ""}
+							placeholder="Bengaluru, Pune"
+						/>
+					</label>
+					<fieldset>
+						<legend>Role types</legend>
+						{CATEGORIES.map((c) => (
+							<label key={c} style={{ display: "block" }}>
+								<input
+									type="checkbox"
+									name="categories"
+									value={c}
+									defaultChecked={profile?.categories.includes(c)}
+								/>{" "}
+								{CATEGORY_LABEL[c]}
+							</label>
+						))}
+					</fieldset>
+					<button type="submit" className="btn btn-primary">
+						Save profile
+					</button>
+				</Form>
 				<button
 					type="button"
 					className="btn"
