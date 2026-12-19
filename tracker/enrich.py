@@ -18,7 +18,7 @@ from typing import Protocol
 
 from pydantic import BaseModel, ConfigDict, ValidationError
 
-from tracker.models import Enrichment, Listing, Status, Term
+from tracker.models import ENRICHMENT_VERSION, Category, Enrichment, Listing, Status, Term
 
 log = logging.getLogger(__name__)
 
@@ -44,9 +44,16 @@ Answer with one JSON object and nothing else, with exactly these keys:
   "duration_months": whole number of months the internship lasts, or null
   "stipend": the stipend or pay exactly as written in the posting, or null
   "degree": the degree or course the posting asks for, as written, or null
+  "start_year": the year the internship takes place or starts, if the text states one, or null
+  "category": one of "swe", "data_ml", "quant", "hardware", "product", "core", or null
+  "non_tech": true only if the text clearly shows this is NOT a technology internship
+      (for example clinical, HR, sales, marketing, finance operations), else false
+  "evidence": when you set "category" or "non_tech", a short phrase (at most 12 words) copied
+      exactly from the posting text that supports it, else null
 Rules: use ONLY what the text explicitly states. Do not guess, infer or estimate.
 If the text does not state something, use null (or "unknown" for term).
-A start year, a posting year or a deadline year is NOT a graduation year."""
+A start year, a posting year or a deadline year is NOT a graduation year.
+If the role is unclear, "category" is null and "non_tech" is false."""
 
 
 class Extraction(BaseModel):
@@ -59,6 +66,10 @@ class Extraction(BaseModel):
     duration_months: int | None = None
     stipend: str | None = None
     degree: str | None = None
+    start_year: int | None = None
+    category: Category | None = None
+    non_tech: bool = False
+    evidence: str | None = None
 
 
 class Completer(Protocol):
@@ -152,6 +163,21 @@ def validate(extraction: Extraction, text: str) -> dict[str, object]:
     if extraction.term in term_words and re.search(term_words[extraction.term], low):
         kept["term"] = extraction.term
 
+    year = extraction.start_year
+    if year and 2000 <= year <= 2100 and re.search(rf"\b{year}\b", low):
+        kept["start_year"] = year
+
+    # A role verdict needs a phrase the text really contains (checked here, then dropped: the
+    # phrase is never stored). Without it the listing keeps its title-based category.
+    evidence = (extraction.evidence or "").strip()
+    supported = (
+        8 <= len(evidence) <= 160 and not CONTACT.search(evidence) and _norm(evidence) in low
+    )
+    if supported and extraction.non_tech:
+        kept["non_tech"] = True
+    elif supported and extraction.category not in (None, Category.other):
+        kept["category"] = extraction.category
+
     for name in ("stipend", "degree"):
         value = getattr(extraction, name)
         if isinstance(value, str) and value.strip():
@@ -184,8 +210,31 @@ async def extract(
         except Exception as exc:  # noqa: BLE001 - network, rate limit, auth: never crash the run
             log.warning("enrichment request failed: %s", type(exc).__name__)
             return None
-        return Enrichment(model=model, enriched_at=now, **validate(extraction, text))
+        return Enrichment(
+            model=model, enriched_at=now, version=ENRICHMENT_VERSION, **validate(extraction, text)
+        )
     return None
+
+
+def needs_enrichment(listing: Listing) -> bool:
+    """Open listings with no enrichment yet, or one made before the current extraction."""
+    if listing.status != Status.open:
+        return False
+    return listing.enrichment is None or listing.enrichment.version < ENRICHMENT_VERSION
+
+
+def merge_enrichment(old: Enrichment | None, new: Enrichment) -> Enrichment:
+    """A redo only fills what is new: values already stored (and checked) are kept."""
+    if old is None:
+        return new
+    keep = {
+        name: getattr(old, name)
+        for name in ("eligible_batches", "duration_months", "stipend", "degree")
+        if getattr(old, name) is not None
+    }
+    if old.term != Term.unknown:
+        keep["term"] = old.term
+    return new.model_copy(update=keep)
 
 
 async def enrich_new(
@@ -203,7 +252,7 @@ async def enrich_new(
     on a later run). A listing whose extraction failed stays without enrichment, so it is
     retried too. Returns how many were enriched."""
     now = now or datetime.now(UTC)
-    todo = [li for li in candidates if li.status == Status.open and li.enrichment is None]
+    todo = [li for li in candidates if needs_enrichment(li)]
     done = attempted = 0
     for listing in todo:
         if attempted >= max_per_run:
@@ -216,7 +265,7 @@ async def enrich_new(
         attempted += 1
         enrichment = await extract(completer, model, listing.title, description, now)
         if enrichment is not None:
-            listing.enrichment = enrichment
+            listing.enrichment = merge_enrichment(listing.enrichment, enrichment)
             done += 1
     return done
 

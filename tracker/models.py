@@ -15,6 +15,8 @@ from pydantic import (
     BaseModel,
     ConfigDict,
     Field,
+    SerializerFunctionWrapHandler,
+    model_serializer,
     model_validator,
 )
 
@@ -176,14 +178,38 @@ class RawPosting(_Model):
     department: str | None = Field(default=None, exclude=True, repr=False)
 
 
+ENRICHMENT_VERSION = 2
+"""Bumped when the extraction gains fields; open listings with an older version are redone."""
+
+
 class Enrichment(_Model):
     eligible_batches: list[BatchYear] | None = None
     term: Term = Term.unknown
     duration_months: int | None = Field(default=None, ge=1, le=24)
     stipend: str | None = None
     degree: str | None = None
+    # Version 2: the posting's own words decide these, never the title alone.
+    category: Category | None = None  # only used when the title-based category is `other`
+    non_tech: bool = False  # the text shows it is not a tech internship: hidden everywhere
+    start_year: BatchYear | None = None  # the year it runs/starts; NOT a graduation batch
+    version: int = 1
     model: str
     enriched_at: UtcDatetime
+
+    @model_serializer(mode="wrap")
+    def _omit_defaults_of_version_2(self, handler: SerializerFunctionWrapHandler) -> dict[str, Any]:
+        """Leave the version-2 fields out while they hold their defaults, so enrichments made
+        before them stay byte-for-byte as stored (no one-time rewrite of listings.json)."""
+        data = handler(self)
+        for key, default in (
+            ("category", None),
+            ("non_tech", False),
+            ("start_year", None),
+            ("version", 1),
+        ):
+            if data.get(key) == default:
+                data.pop(key, None)
+        return data
 
 
 class Listing(_Model):

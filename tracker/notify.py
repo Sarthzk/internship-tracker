@@ -297,6 +297,7 @@ def format_daily_digest(
     failing: Mapping[str, str],
     open_count: int,
     new_last_day: int,
+    data_line: str = "",
 ) -> str:
     """The 9 AM status message: reassurance that the tracker is alive, and what is wrong."""
     lines = [
@@ -306,4 +307,6 @@ def format_daily_digest(
     for name, error in sorted(failing.items()):
         lines.append(f"  ⚠️ {name}: {error[:80]}")
     lines.append(f"{open_count} open India internships, {new_last_day} new in the last 24 hours")
+    if data_line:
+        lines.append(data_line)
     return "\n".join(lines)
