@@ -521,3 +521,57 @@ dialog.sheet::backdrop {
 	border-radius: var(--radius-card);
 	background: var(--color-accent-soft);
 }
+
+.form label,
+.picks legend {
+	display: grid;
+	gap: var(--space-2xs);
+	font-size: var(--text-sm);
+	font-weight: 500;
+	width: 100%;
+}
+.picks {
+	border: 0;
+	padding: 0;
+	margin: 0;
+	display: grid;
+	gap: var(--space-xs);
+}
+.pick-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-xs);
+}
+.form .pick {
+	display: inline-flex;
+	width: auto;
+	position: relative;
+}
+.pick input {
+	position: absolute;
+	opacity: 0;
+	inset: 0;
+	cursor: pointer;
+}
+.pick span {
+	display: inline-flex;
+	align-items: center;
+	min-height: 36px;
+	padding: 0 var(--space-md);
+	border: var(--rule-hair) solid var(--color-rule);
+	border-radius: var(--radius-pill);
+	color: var(--color-muted);
+	font-weight: 400;
+	transition:
+		background-color var(--dur-micro) var(--ease-out),
+		color var(--dur-micro) var(--ease-out);
+}
+.pick input:checked + span {
+	background: var(--color-accent);
+	border-color: var(--color-accent);
+	color: var(--color-accent-ink);
+}
+.pick input:focus-visible + span {
+	outline: 2px solid var(--color-focus);
+	outline-offset: 2px;
+}

@@ -212,9 +212,9 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 										Clear filters
 									</Link>
 								) : null}
-								<a className="btn btn-primary" href={TELEGRAM_URL} rel="noopener noreferrer">
-									Get Telegram alerts
-								</a>
+								<Link className="btn btn-primary" to="/alerts">
+									Get personal alerts
+								</Link>
 							</div>
 						</div>
 					) : (

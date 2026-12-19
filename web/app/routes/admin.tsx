@@ -46,6 +46,7 @@ export default function Admin({ loaderData: d }: Route.ComponentProps) {
 					<span>{d.open} open listings</span>
 					<span>{d.companies} companies reporting</span>
 					<span>{d.users} users</span>
+					<span>{d.waiting} on the alerts waitlist</span>
 				</p>
 			</div>
 			<section aria-label="Tracker health">

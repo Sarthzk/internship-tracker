@@ -185,3 +185,15 @@ export const application = sqliteTable(
 		uniqueIndex("application_unique").on(t.userId, t.listingId),
 	],
 );
+
+/** Early-access list for personal Telegram alerts. Public form, no account needed. */
+export const waitlist = sqliteTable("waitlist", {
+	id: integer("id").primaryKey({ autoIncrement: true }),
+	name: text("name").notNull(),
+	college: text("college").notNull(),
+	gradYear: integer("grad_year").notNull(),
+	categories: text("categories").notNull(), // JSON array
+	cities: text("cities").notNull(), // JSON array
+	telegram: text("telegram").notNull().unique(), // lowercase, without @
+	createdAt: text("created_at").notNull(),
+});
