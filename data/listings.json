@@ -9777,10 +9777,11 @@
       "degree": "BTech / MTech",
       "duration_months": 10,
       "eligible_batches": null,
-      "enriched_at": "2026-11-05T05:21:34.021295Z",
+      "enriched_at": "2026-12-19T19:03:51.547824Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "583018",
     "first_seen": "2026-11-05T05:20:41.851617Z",
