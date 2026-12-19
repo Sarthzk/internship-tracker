@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { setAlerts } from "~/.server/alerts";
 import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import {
@@ -31,6 +32,11 @@ export async function action({ request, context }: Route.ActionArgs) {
 	if (!user) return new Response("Sign in first", { status: 401 });
 	const form = await request.formData();
 	const db = getDb(env.DB);
+
+	if (form.get("intent") === "alerts") {
+		const ok = await setAlerts(db, user.id, form.get("on") === "1");
+		return ok ? { ok: true } : new Response("Save your profile first", { status: 409 });
+	}
 
 	if (form.get("intent") === "profile") {
 		const parsed = profileSchema.safeParse({

@@ -1,6 +1,7 @@
+import { sendAlerts, telegramSender } from "~/.server/alerts";
 import { getDb } from "~/.server/db";
 import { notifyHub } from "~/.server/hub";
-import { applyIngest, IngestRefused } from "~/.server/ingest";
+import { applyIngest, IngestRefused, readListings } from "~/.server/ingest";
 import { verifySignature } from "~/.server/signature";
 import { ingestSchema } from "~/lib/listing";
 import type { Route } from "./+types/api.ingest";
@@ -37,6 +38,22 @@ export async function action({ request, context }: Route.ActionArgs) {
 	try {
 		const result = await applyIngest(getDb(env.DB), parsed.data);
 		notifyHub(env, context.cloudflare.ctx, result.newIds.length);
+		if (result.newIds.length && env.TELEGRAM_LOGIN_BOT_TOKEN) {
+			const ids = new Set(result.newIds);
+			const db = getDb(env.DB);
+			const token = env.TELEGRAM_LOGIN_BOT_TOKEN;
+			context.cloudflare.ctx?.waitUntil(
+				readListings(db)
+					.then((all) =>
+						sendAlerts(
+							db,
+							all.filter((l) => ids.has(l.id) && l.status === "open"),
+							telegramSender(token),
+						),
+					)
+					.catch(() => {}),
+			);
+		}
 		return Response.json({ ok: true, ...result, newIds: undefined, new: result.newIds.length });
 	} catch (error) {
 		if (error instanceof IngestRefused)

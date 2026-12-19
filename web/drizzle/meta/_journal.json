@@ -36,6 +36,13 @@
       "when": 1797703381898,
       "tag": "0004_waitlist",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1797704964810,
+      "tag": "0005_alerts",
+      "breakpoints": true
     }
   ]
 }

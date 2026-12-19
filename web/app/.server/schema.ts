@@ -137,6 +137,7 @@ export const profile = sqliteTable("profile", {
 	degree: text("degree"),
 	cities: text("cities").notNull().default("[]"), // JSON array
 	categories: text("categories").notNull().default("[]"), // JSON array
+	alertsOn: integer("alerts_on", { mode: "boolean" }).notNull().default(false),
 	updatedAt: timestamp("updated_at"),
 });
 
@@ -197,3 +198,19 @@ export const waitlist = sqliteTable("waitlist", {
 	telegram: text("telegram").notNull().unique(), // lowercase, without @
 	createdAt: text("created_at").notNull(),
 });
+
+/** One row per alert actually delivered. The unique pair is what makes an alert go out once per user. */
+export const notification = sqliteTable(
+	"notification",
+	{
+		userId: text("user_id")
+			.notNull()
+			.references(() => user.id, { onDelete: "cascade" }),
+		listingId: text("listing_id").notNull(),
+		sentAt: text("sent_at").notNull(),
+	},
+	(t) => [
+		uniqueIndex("notification_unique").on(t.userId, t.listingId),
+		index("notification_sent").on(t.userId, t.sentAt),
+	],
+);
