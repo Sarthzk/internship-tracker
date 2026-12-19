@@ -1,4 +1,12 @@
 /** Secrets are set with `wrangler secret put` and are not in wrangler.jsonc, so type them here. */
 interface Env {
 	INGEST_SECRET: string;
+	BETTER_AUTH_SECRET: string;
+	GOOGLE_CLIENT_ID?: string;
+	GOOGLE_CLIENT_SECRET?: string;
+	GITHUB_CLIENT_ID?: string;
+	GITHUB_CLIENT_SECRET?: string;
+	/** Token of the login bot (not the owner-alerts bot) and its public @username. */
+	TELEGRAM_LOGIN_BOT_TOKEN?: string;
+	TELEGRAM_LOGIN_BOT_USERNAME?: string;
 }

@@ -31,7 +31,7 @@
 	white-space: nowrap;
 }
 @media (max-width: 30rem) {
-	.nav .btn:not(.btn-primary) {
+	.nav .btn:not(.btn-primary):not(.btn-keep) {
 		display: none;
 	}
 }
@@ -479,4 +479,30 @@ dialog.sheet::backdrop {
 	.only-wide {
 		display: none;
 	}
+}
+
+.narrow {
+	max-width: 44rem;
+}
+.stack {
+	display: grid;
+	gap: var(--space-md);
+	justify-items: start;
+}
+.prose {
+	display: grid;
+	gap: var(--space-sm);
+	max-width: 65ch;
+}
+.prose h2 {
+	font-size: var(--text-xl);
+	margin-top: var(--space-md);
+}
+.notice {
+	color: var(--color-muted);
+	font-size: var(--text-sm);
+}
+.danger {
+	border-color: var(--color-error);
+	color: var(--color-error);
 }
