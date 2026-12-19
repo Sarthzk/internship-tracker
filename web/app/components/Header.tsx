@@ -55,6 +55,9 @@ export function Footer() {
 						</a>
 					</li>
 					<li>
+						<Link to="/stats">Stats</Link>
+					</li>
+					<li>
 						<Link to="/privacy">Privacy</Link>
 					</li>
 					<li>
