@@ -5,12 +5,20 @@
 	"compatibility_date": "2025-10-08",
 	"compatibility_flags": ["nodejs_compat"],
 	"observability": { "enabled": true },
+	// No database_id: Wrangler creates the database on first deploy. Apply migrations with
+	// `wrangler d1 migrations apply DB --remote` (see docs/runbook.md).
+	"d1_databases": [
+		{ "binding": "DB", "database_name": "internship-tracker", "migrations_dir": "drizzle" }
+	],
 	"upload_source_maps": true,
 	// Production is the top level. Select another with CLOUDFLARE_ENV=staging when building.
 	"env": {
 		"staging": {
 			"name": "internship-tracker-web-staging",
-			"observability": { "enabled": true }
+			"observability": { "enabled": true },
+			"d1_databases": [
+				{ "binding": "DB", "database_name": "internship-tracker-staging", "migrations_dir": "drizzle" }
+			]
 		}
 	}
 }

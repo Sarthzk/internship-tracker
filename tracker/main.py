@@ -17,7 +17,7 @@ from pathlib import Path
 import httpx
 
 from tracker import enrich as enrichment
-from tracker import fetchers, quality, readme, site_export
+from tracker import fetchers, publish, quality, readme, site_export
 from tracker.derive import is_non_tech
 from tracker.descriptions import can_fetch, fetch_description
 from tracker.diff import MergeResult, merge, prune_closed
@@ -595,6 +595,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     )
     quality_parser = sub.add_parser("quality", help="how complete category/batch/term/city are")
     quality_parser.add_argument("--data-dir", type=Path, default=DATA_DIR)
+    publish_parser = sub.add_parser("publish", help="send site.json + health to the website")
+    publish_parser.add_argument("--data-dir", type=Path, default=DATA_DIR)
     site_parser = sub.add_parser("site", help="regenerate data/site.json for the website")
     site_parser.add_argument("--data-dir", type=Path, default=DATA_DIR)
     readme_parser = sub.add_parser("readme", help="regenerate README.md and README-archive.md")
@@ -607,6 +609,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         channel_parser,
         quality_parser,
         site_parser,
+        publish_parser,
     ):
         p.add_argument("-v", "--verbose", action="store_true")
     args = parser.parse_args(argv)
@@ -628,6 +631,8 @@ def main(argv: Sequence[str] | None = None) -> int:
             print(f"ERROR: {line}")
         print("data OK" if not errors else f"{len(errors)} error(s)")
         return 1 if errors else 0
+    if args.command == "publish":
+        return asyncio.run(publish.run_cli(args.data_dir))
     if args.command == "quality":
         print(quality.report(quality.measure(load_listings(args.data_dir / "listings.json"))))
         return 0

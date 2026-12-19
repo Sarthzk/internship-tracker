@@ -1,4 +1,11 @@
+import { fileURLToPath } from "node:url";
 import { defineConfig } from "vitest/config";
 
-// Plain unit tests: no Worker runtime, no network. Add the Workers pool when D1 tests arrive (W3).
-export default defineConfig({ test: { include: ["app/**/*.test.ts", "workers/**/*.test.ts"] } });
+// Plain Node tests. D1 is a real local database through Miniflare; nothing touches the network.
+export default defineConfig({
+	resolve: { alias: { "~": fileURLToPath(new URL("./app", import.meta.url)) } },
+	test: {
+		include: ["app/**/*.test.ts", "workers/**/*.test.ts", "test/**/*.test.ts"],
+		testTimeout: 20_000,
+	},
+});
