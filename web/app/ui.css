@@ -506,3 +506,18 @@ dialog.sheet::backdrop {
 	border-color: var(--color-error);
 	color: var(--color-error);
 }
+
+.notice-bar {
+	position: sticky;
+	top: 64px;
+	z-index: var(--z-raised);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-sm);
+	margin-bottom: var(--space-md);
+	padding: var(--space-xs) var(--space-md);
+	border: var(--rule-hair) solid var(--color-accent);
+	border-radius: var(--radius-card);
+	background: var(--color-accent-soft);
+}

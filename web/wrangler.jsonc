@@ -10,12 +10,16 @@
 	"d1_databases": [
 		{ "binding": "DB", "database_name": "internship-tracker", "migrations_dir": "drizzle" }
 	],
+	"durable_objects": { "bindings": [{ "name": "LISTINGS_HUB", "class_name": "ListingsHub" }] },
+	"migrations": [{ "tag": "v1", "new_sqlite_classes": ["ListingsHub"] }],
 	"upload_source_maps": true,
 	// Production is the top level. Select another with CLOUDFLARE_ENV=staging when building.
 	"env": {
 		"staging": {
 			"name": "internship-tracker-web-staging",
 			"observability": { "enabled": true },
+			"durable_objects": { "bindings": [{ "name": "LISTINGS_HUB", "class_name": "ListingsHub" }] },
+			"migrations": [{ "tag": "v1", "new_sqlite_classes": ["ListingsHub"] }],
 			"d1_databases": [
 				{ "binding": "DB", "database_name": "internship-tracker-staging", "migrations_dir": "drizzle" }
 			]

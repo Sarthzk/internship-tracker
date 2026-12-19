@@ -1,5 +1,7 @@
 import { createRequestHandler } from "react-router";
 
+export { ListingsHub } from "./hub";
+
 declare module "react-router" {
 	export interface AppLoadContext {
 		cloudflare: {
@@ -16,6 +18,9 @@ const requestHandler = createRequestHandler(
 
 export default {
 	fetch(request, env, ctx) {
+		if (new URL(request.url).pathname === "/api/live") {
+			return env.LISTINGS_HUB.get(env.LISTINGS_HUB.idFromName("global")).fetch(request);
+		}
 		return requestHandler(request, {
 			cloudflare: { env, ctx },
 		});
