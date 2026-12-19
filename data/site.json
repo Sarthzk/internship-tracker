@@ -2150,7 +2150,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "hardware",
     "cities": [
       "Bengaluru"
     ],
@@ -2852,7 +2852,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "hardware",
     "cities": [
       "Chennai"
     ],
@@ -3014,7 +3014,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "swe",
     "cities": [
       "Hyderabad"
     ],
@@ -3257,7 +3257,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "core",
     "cities": [
       "Bengaluru"
     ],
@@ -3277,7 +3277,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "swe",
     "cities": [
       "Bengaluru"
     ],

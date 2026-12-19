@@ -3727,10 +3727,11 @@
       "degree": "BE(Mechanical or Aeronautical)",
       "duration_months": 6,
       "eligible_batches": null,
-      "enriched_at": "2026-12-07T14:41:51.335668Z",
+      "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "six_month"
+      "term": "six_month",
+      "version": 2
     },
     "external_id": "JR10462015",
     "first_seen": "2026-12-07T14:40:42.581240Z",
@@ -3754,13 +3755,15 @@
     "company_slug": "airbus",
     "date_posted": null,
     "enrichment": {
+      "category": "core",
       "degree": "BE(Mechanical or Aeronautical)",
       "duration_months": 6,
       "eligible_batches": null,
-      "enriched_at": "2026-12-07T14:41:51.335668Z",
+      "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "six_month"
+      "term": "six_month",
+      "version": 2
     },
     "external_id": "JR10462020",
     "first_seen": "2026-12-07T14:40:42.581240Z",
@@ -4083,13 +4086,15 @@
     "company_slug": "cadence",
     "date_posted": null,
     "enrichment": {
+      "category": "hardware",
       "degree": "BE/B.Tech Or ME/M.Tech / MBA",
       "duration_months": 6,
       "eligible_batches": null,
-      "enriched_at": "2026-12-07T07:42:42.782279Z",
+      "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "six_month"
+      "term": "six_month",
+      "version": 2
     },
     "external_id": "R56629",
     "first_seen": "2026-12-07T07:40:45.651980Z",
@@ -7410,13 +7415,15 @@
     "company_slug": "ge-vernova",
     "date_posted": null,
     "enrichment": {
+      "category": "hardware",
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-04T20:52:15.614030Z",
+      "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "R5027950-2",
     "first_seen": "2026-11-04T20:51:05.533083Z",
@@ -7652,13 +7659,15 @@
     "company_slug": "ge-vernova",
     "date_posted": null,
     "enrichment": {
+      "category": "swe",
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-26T05:54:04.126118Z",
+      "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "R5058608-1",
     "first_seen": "2026-11-26T05:50:45.946202Z",
@@ -7958,10 +7967,11 @@
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-12T06:02:00.221533Z",
+      "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "summer"
+      "term": "summer",
+      "version": 2
     },
     "external_id": "3169164-1",
     "first_seen": "2026-11-12T06:01:08.649406Z",
@@ -7988,13 +7998,15 @@
     "company_slug": "hpe",
     "date_posted": null,
     "enrichment": {
+      "category": "data_ml",
       "degree": "PhD",
       "duration_months": 6,
       "eligible_batches": null,
-      "enriched_at": "2026-11-12T06:12:04.622568Z",
+      "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "six_month"
+      "term": "six_month",
+      "version": 2
     },
     "external_id": "1191423",
     "first_seen": "2026-11-12T06:10:43.589728Z",
@@ -8018,13 +8030,15 @@
     "company_slug": "hpe",
     "date_posted": null,
     "enrichment": {
+      "category": "core",
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-04T20:52:15.614030Z",
+      "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "1211843-2",
     "first_seen": "2026-11-04T20:51:05.533083Z",
@@ -8048,13 +8062,15 @@
     "company_slug": "hpe",
     "date_posted": null,
     "enrichment": {
+      "category": "swe",
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-18T04:54:00.878043Z",
+      "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "1211844",
     "first_seen": "2026-11-18T04:50:45.448080Z",
@@ -9043,13 +9059,14 @@
     "company_slug": "marvell",
     "date_posted": null,
     "enrichment": {
-      "degree": null,
+      "degree": "PhD",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-10-31T17:21:26.425732Z",
+      "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "2604253",
     "first_seen": "2026-10-29T09:10:42.406658Z",
@@ -9073,13 +9090,15 @@
     "company_slug": "marvell",
     "date_posted": null,
     "enrichment": {
+      "category": "hardware",
       "degree": "PhD, MS by Research, or MTech by Research program",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-10-31T17:21:26.425732Z",
+      "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "2604254",
     "first_seen": "2026-10-29T09:10:42.406658Z",
@@ -9103,13 +9122,15 @@
     "company_slug": "marvell",
     "date_posted": null,
     "enrichment": {
+      "category": "core",
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-10-31T17:21:26.425732Z",
+      "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "2604255",
     "first_seen": "2026-10-29T09:10:42.406658Z",
@@ -9133,13 +9154,15 @@
     "company_slug": "marvell",
     "date_posted": null,
     "enrichment": {
+      "category": "hardware",
       "degree": "PhD, MS by Research, or MTech by Research program",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-10-31T17:21:26.425732Z",
+      "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "2604256",
     "first_seen": "2026-10-29T09:10:42.406658Z",
@@ -9163,13 +9186,15 @@
     "company_slug": "marvell",
     "date_posted": null,
     "enrichment": {
+      "category": "core",
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-10-31T17:21:26.425732Z",
+      "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "2604257",
     "first_seen": "2026-10-29T09:10:42.406658Z",
@@ -11766,10 +11791,11 @@
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-03T18:32:25.216655Z",
+      "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "R578272",
     "first_seen": "2026-12-03T17:50:43.475070Z",
