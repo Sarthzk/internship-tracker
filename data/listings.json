@@ -8366,7 +8366,7 @@
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9993,7 +9993,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-20T20:15:49.632452Z",
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -10015,10 +10015,10 @@
     "locations": [
       "Pune"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern - HIC - Pune (Only for Selected Students - Others PLZ DO NOT APPLY)",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Intern---HIC---Pune_583018"
   },
