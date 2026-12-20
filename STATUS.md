@@ -2,15 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**200 companies tracked** · 195 OK · 1 failing · 4 blocked by site protection · 24 not tracked · Last updated: 2026-12-20 (IST)
+**200 companies tracked** · 198 OK · 1 failing · 1 blocked by site protection · 24 not tracked · Last updated: 2026-12-20 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 240 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
+| AMD | custom | ⚠️ failing for 241 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
-| Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 2 |
-| LSEG | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-20 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-20 | 1 |
@@ -26,6 +23,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cisco | workday | ✅ OK | 2026-12-20 | 0 |
 | Cohesity | workday | ✅ OK | 2026-12-20 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-20 | 0 |
+| Deutsche Bank | workday | ✅ OK | 2026-12-20 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-20 | 0 |
 | Google | custom | ✅ OK | 2026-12-20 | 4 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-20 | 0 |
@@ -57,6 +55,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Adyen | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-20 | 0 |
+| Airbus | workday | ✅ OK | 2026-12-20 | 2 |
 | Ameriprise Financial | workday | ✅ OK | 2026-12-20 | 0 |
 | Amplitude | ashby | ✅ OK | 2026-12-20 | 0 |
 | Anaplan | greenhouse | ✅ OK | 2026-12-20 | 0 |
@@ -131,6 +130,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lam Research | eightfold | ✅ OK | 2026-12-20 | 0 |
 | LaunchDarkly | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Lowe's | phenom | ✅ OK | 2026-12-20 | 0 |
+| LSEG | workday | ✅ OK | 2026-12-20 | 0 |
 | Medtronic | workday | ✅ OK | 2026-12-20 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-20 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-20 | 0 |
