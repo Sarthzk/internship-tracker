@@ -8,20 +8,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 |---|---|---|---|---|
 | AMD | custom | ⚠️ failing for 234 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
-| Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
-| Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
-| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
-| Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
-| Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
-| Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
-| Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
-| GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
-| Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 1 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
+| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
-| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 2 |
-| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
-| Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-20 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-20 | 1 |
@@ -116,6 +105,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Glance | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Groww | greenhouse | ✅ OK | 2026-12-20 | 0 |
+| Guidewire | workday | ✅ OK | 2026-12-20 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-20 | 0 |
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-20 | 3 |
@@ -135,7 +125,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | LaunchDarkly | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Lowe's | phenom | ✅ OK | 2026-12-20 | 0 |
 | LSEG | workday | ✅ OK | 2026-12-20 | 0 |
-| Medtronic | workday | ✅ OK | 2026-12-20 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-20 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-20 | 0 |
 | Mixpanel | greenhouse | ✅ OK | 2026-12-20 | 0 |
