@@ -1825,26 +1825,6 @@
   },
   {
     "batches": [],
-    "category": "swe",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-11-20T12:40:48.025847+00:00",
-    "company": "Airbus",
-    "company_slug": "airbus",
-    "date_posted": null,
-    "duration_months": 6,
-    "first_seen": "2026-11-04T21:01:18.095155+00:00",
-    "id": "workday:airbus:JR10449573",
-    "is_remote": false,
-    "start_year": null,
-    "status": "closed",
-    "term": "six_month",
-    "title": "Artificial_Intelligence_For_Systems_Engineering_Intern",
-    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Artificial-Intelligence-For-Systems-Engineering-Intern_JR10449573"
-  },
-  {
-    "batches": [],
     "category": "other",
     "cities": [
       "Bengaluru"
