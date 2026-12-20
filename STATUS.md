@@ -2,29 +2,25 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**200 companies tracked** · 189 OK · 1 failing · 10 blocked by site protection · 24 not tracked · Last updated: 2026-12-21 (IST)
+**200 companies tracked** · 198 OK · 1 failing · 1 blocked by site protection · 24 not tracked · Last updated: 2026-12-21 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 306 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 2 |
-| Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
-| BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
-| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 1 |
-| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
-| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 1 |
+| AMD | custom | ⚠️ failing for 307 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
-| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
-| Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
-| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-20 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-20 | 1 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-20 | 0 |
+| Analog Devices | workday | ✅ OK | 2026-12-20 | 2 |
 | Apple | custom | ✅ OK | 2026-12-20 | 0 |
+| Applied Materials | workday | ✅ OK | 2026-12-20 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-20 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-20 | 0 |
+| BlackRock | workday | ✅ OK | 2026-12-20 | 0 |
+| Cadence | workday | ✅ OK | 2026-12-20 | 1 |
 | Capital One | workday | ✅ OK | 2026-12-20 | 0 |
+| Cisco | workday | ✅ OK | 2026-12-20 | 0 |
 | Cohesity | workday | ✅ OK | 2026-12-20 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-20 | 0 |
@@ -35,6 +31,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-20 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-20 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-20 | 0 |
+| Micron | workday | ✅ OK | 2026-12-20 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-20 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-20 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-20 | 1 |
@@ -52,7 +49,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Twilio | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-20 | 0 |
 | Visa | workday | ✅ OK | 2026-12-20 | 0 |
+| Wells Fargo | workday | ✅ OK | 2026-12-20 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-20 | 0 |
+| Abbott | workday | ✅ OK | 2026-12-20 | 0 |
 | Adyen | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-20 | 0 |
@@ -100,7 +99,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Fastly | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Fidelity Investments | workday | ✅ OK | 2026-12-20 | 0 |
 | Figma | greenhouse | ✅ OK | 2026-12-20 | 0 |
-| Fiserv | phenom | ✅ OK | 2026-12-20 | 1 |
+| Fiserv | phenom | 🔍 verifying a drop in postings | 2026-12-20 | 1 |
 | Fivetran | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Freecharge | smartrecruiters | ✅ OK | 2026-12-20 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-20 | 0 |
@@ -145,6 +144,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | New Relic | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Newton School | smartrecruiters | ✅ OK | 2026-12-20 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2026-12-20 | 0 |
+| Northern Trust | workday | ✅ OK | 2026-12-20 | 0 |
 | Notion | ashby | ✅ OK | 2026-12-20 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Okta | greenhouse | ✅ OK | 2026-12-20 | 0 |
