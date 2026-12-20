@@ -2,13 +2,13 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**200 companies tracked** · 197 OK · 1 failing · 2 blocked by site protection · 24 not tracked · Last updated: 2026-12-20 (IST)
+**200 companies tracked** · 197 OK · 2 failing · 1 blocked by site protection · 24 not tracked · Last updated: 2026-12-20 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 237 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 238 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| onsemi | oracle_hcm | ⚠️ failing for 1 run: FetchError: HTTP 503 from hctz.fa.us2.oraclecloud.com | 2026-12-20 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
-| Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-20 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-20 | 1 |
@@ -49,6 +49,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-20 | 0 |
+| Visa | workday | ✅ OK | 2026-12-20 | 0 |
 | Wells Fargo | workday | ✅ OK | 2026-12-20 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-20 | 0 |
 | Abbott | workday | ✅ OK | 2026-12-20 | 0 |
@@ -148,7 +149,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Notion | ashby | ✅ OK | 2026-12-20 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2026-12-20 | 0 |
 | Okta | greenhouse | ✅ OK | 2026-12-20 | 0 |
-| onsemi | oracle_hcm | ✅ OK | 2026-12-20 | 0 |
 | OpenAI | ashby | ✅ OK | 2026-12-20 | 0 |
 | Palo Alto Networks | workday | ✅ OK | 2026-12-20 | 0 |
 | Paytm | lever | ✅ OK | 2026-12-20 | 1 |
