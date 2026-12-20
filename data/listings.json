@@ -2985,7 +2985,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-20T22:01:27.543584Z",
     "company": "Fiserv",
     "company_slug": "fiserv",
     "date_posted": "2026-12-20",
@@ -2998,10 +2998,10 @@
     "locations": [
       "Pune, Mahārāshtra, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "phenom",
-    "status": "open",
+    "status": "closed",
     "title": "Technology Analyst Trainee (Apprentice)",
     "url": "https://careers.fiserv.com/us/en/job/R-10406929"
   },

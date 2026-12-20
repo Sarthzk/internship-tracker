@@ -1389,7 +1389,7 @@
     "cities": [
       "Pune"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-20T22:01:27.543584+00:00",
     "company": "Fiserv",
     "company_slug": "fiserv",
     "date_posted": "2026-12-20",
@@ -1398,7 +1398,7 @@
     "id": "phenom:fiserv:R-10406929",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Technology Analyst Trainee (Apprentice)",
     "url": "https://careers.fiserv.com/us/en/job/R-10406929"
