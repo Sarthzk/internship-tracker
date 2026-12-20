@@ -2554,6 +2554,38 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "Honeywell",
+    "company_slug": "honeywell",
+    "date_posted": "2026-12-20",
+    "enrichment": {
+      "degree": "Bachelor's degree program in Business, Economics, Finance, or a related field",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-20T11:05:28.170056Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "164225",
+    "first_seen": "2026-12-20T11:01:13.816484Z",
+    "id": "oracle_hcm:honeywell:164225",
+    "is_remote": false,
+    "last_seen": "2026-12-20",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Intern (Bachelor's) Strat Plan",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164225"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-12-18T12:01:11.720283Z",
     "company": "Honeywell",
     "company_slug": "honeywell",
@@ -2581,6 +2613,38 @@
     "status": "closed",
     "title": "Intern (Bachelor's) Strat Plan",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164226"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Honeywell",
+    "company_slug": "honeywell",
+    "date_posted": "2026-12-20",
+    "enrichment": {
+      "degree": "Bachelor's degree program in Business, Economics, Finance, or a related field",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-20T11:05:28.170056Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "164227",
+    "first_seen": "2026-12-20T11:01:13.816484Z",
+    "id": "oracle_hcm:honeywell:164227",
+    "is_remote": false,
+    "last_seen": "2026-12-20",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Intern (Bachelor's) Strat Plan",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164227"
   },
   {
     "category": "other",
@@ -2613,6 +2677,38 @@
     "status": "closed",
     "title": "Intern (Bachelor's)",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164279"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Honeywell",
+    "company_slug": "honeywell",
+    "date_posted": "2026-12-20",
+    "enrichment": {
+      "degree": "Master's degree in Business Administration, Marketing, or a related field",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-20T11:05:28.170056Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "164291",
+    "first_seen": "2026-12-20T11:01:13.816484Z",
+    "id": "oracle_hcm:honeywell:164291",
+    "is_remote": false,
+    "last_seen": "2026-12-20",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Intern (Master's)-Business Dev",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164291"
   },
   {
     "category": "other",
