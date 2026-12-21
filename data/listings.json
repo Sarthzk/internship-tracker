@@ -9844,6 +9844,37 @@
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591"
   },
   {
+    "category": "data_ml",
+    "closed_at": null,
+    "company": "Motorola Solutions",
+    "company_slug": "motorola-solutions",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "Bachelor's or Master's degree in design, HCI, or a related field",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-21T10:20:16.215625Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "R71679",
+    "first_seen": "2026-12-21T10:16:05.767226Z",
+    "id": "workday:motorola-solutions:R71679",
+    "is_remote": false,
+    "last_seen": "2026-12-21",
+    "locations": [
+      "Bangalore, India (ZIN114)"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "AI Native Experience Design Intern",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679"
+  },
+  {
     "category": "swe",
     "closed_at": "2026-12-08T08:01:18.570235Z",
     "company": "Northern Trust",
@@ -10328,7 +10359,7 @@
     "locations": [
       "Chennai (ex Madras)"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
