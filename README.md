@@ -27,7 +27,7 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**68 open internships** across 31 companies · Last updated: 2026-12-21 (IST)
+**68 open internships** across 30 companies · Last updated: 2026-12-21 (IST)
 
 ### Software Engineering (27)
 
@@ -83,12 +83,11 @@ Term, Batch and Duration show "—" unless the posting states them.
 |---|---|---|---|---|---|---|---|
 | Quadeye<br><sub>Quant</sub> | 2027 Intern - Quant Researcher | Gurgaon | 2027 | — | — | [Apply](https://quadeye.zohorecruit.in/jobs/Careers/12) | 11d |
 
-### Hardware & Silicon (8)
+### Hardware & Silicon (7)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
 | GE Vernova<br><sub>Industrial</sub> | Research Intern - Electrical Systems<br><sub>🎓 Masters/PhD in Electrical Engineering</sub> | Bengaluru | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Intern---Electrical-Systems_R5053913-1) | 0d |
-| Analog Devices<br><sub>Semiconductor</sub> | Embedded Intern | India, Bangalore, Nova | — | — | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117) | 3d |
 | Motorola Solutions<br><sub>Big Tech</sub> | Industrial Design Intern<br><sub>🎓 bachelor’s degree from an accredited industrial design prog…</sub> | Bangalore, India | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591) | 7d |
 | Cadence<br><sub>Semiconductor</sub> | Intern-CST<br><sub>🎓 BE/B.Tech Or ME/M.Tech / MBA</sub> | BANGALORE | 6 months | — | 6 mo | [Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629) | 14d |
 | GE Vernova<br><sub>Industrial</sub> | DT Intern | Chennai | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/DT-Intern_R5027950-2) | 46d |
@@ -113,10 +112,11 @@ Term, Batch and Duration show "—" unless the posting states them.
 | Hewlett Packard Enterprise<br><sub>Big Tech</sub> | College Intern | Bengaluru, Karnātaka, India | — | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/College-Intern_1211843-2) | 46d |
 | Honeywell<br><sub>Industrial</sub> | Intern Bachelors Chemical Eng<br><sub>🎓 Chemical Engineering program</sub> | Bengaluru, Karnataka, India | — | — | — | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161162) | 53d |
 
-### Other (14)
+### Other (15)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
+| Philips<br><sub>Industrial</sub> | Apprentice - Product Configuration Management | Chennai (ex Madras) | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Apprentice---Product-Configuration-Management_593810) | 0d |
 | RTX<br><sub>Industrial</sub> | Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895442) | 0d |
 | RTX<br><sub>Industrial</sub> | Workday Integration Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895177) | 0d |
 | Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: Stellar, STPI, Noida | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Interns_JR10035701) | 6d |
