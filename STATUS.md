@@ -2,25 +2,26 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**200 companies tracked** · 193 OK · 1 failing · 6 blocked by site protection · 24 not tracked · Last updated: 2026-12-21 (IST)
+**200 companies tracked** · 195 OK · 1 failing · 4 blocked by site protection · 24 not tracked · Last updated: 2026-12-21 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 321 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 2 |
-| Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
-| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 1 |
-| Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
+| AMD | custom | ⚠️ failing for 322 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
-| Equifax | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
+| Palo Alto Networks | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
+| Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 1 |
+| Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-21 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-21 | 1 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-21 | 0 |
+| Analog Devices | workday | ✅ OK | 2026-12-21 | 2 |
 | Apple | custom | ✅ OK | 2026-12-21 | 0 |
+| Applied Materials | workday | ✅ OK | 2026-12-21 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-21 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-21 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-21 | 0 |
+| Cadence | workday | ✅ OK | 2026-12-21 | 1 |
 | Capital One | workday | ✅ OK | 2026-12-21 | 0 |
 | Cisco | workday | ✅ OK | 2026-12-21 | 0 |
 | Cohesity | workday | ✅ OK | 2026-12-21 | 0 |
@@ -32,6 +33,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Intel | workday | ✅ OK | 2026-12-21 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-21 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-21 | 5 |
+| Mastercard | workday | ✅ OK | 2026-12-21 | 0 |
 | Micron | workday | ✅ OK | 2026-12-21 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-21 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-21 | 0 |
@@ -91,6 +93,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Duolingo | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Eaton | eightfold | ✅ OK | 2026-12-21 | 3 |
 | Elastic | greenhouse | ✅ OK | 2026-12-21 | 0 |
+| Equifax | workday | ✅ OK | 2026-12-21 | 0 |
 | Ericsson | eightfold | ✅ OK | 2026-12-21 | 0 |
 | EXL | oracle_hcm | ✅ OK | 2026-12-21 | 0 |
 | Extreme Networks | lever | ✅ OK | 2026-12-21 | 0 |
@@ -150,7 +153,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Okta | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | onsemi | oracle_hcm | ✅ OK | 2026-12-21 | 0 |
 | OpenAI | ashby | ✅ OK | 2026-12-21 | 0 |
-| Palo Alto Networks | workday | ✅ OK | 2026-12-21 | 0 |
 | Paytm | lever | ✅ OK | 2026-12-21 | 1 |
 | Philips | workday | ✅ OK | 2026-12-21 | 0 |
 | PhonePe | smartrecruiters | ✅ OK | 2026-12-21 | 1 |
@@ -175,7 +177,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Sprinklr | workday | ✅ OK | 2026-12-21 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | State Street | workday | ✅ OK | 2026-12-21 | 0 |
-| Stryker | workday | ✅ OK | 2026-12-21 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-21 | 0 |
 | Target | workday | ✅ OK | 2026-12-21 | 2 |
@@ -189,7 +190,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Trimble | workday | ✅ OK | 2026-12-21 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-21 | 0 |
-| Unisys | workday | ✅ OK | 2026-12-21 | 0 |
 | US Bank | workday | ✅ OK | 2026-12-21 | 0 |
 | Veeva Systems | lever | ✅ OK | 2026-12-21 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-21 | 0 |
