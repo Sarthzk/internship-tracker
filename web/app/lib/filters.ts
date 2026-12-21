@@ -8,7 +8,6 @@ export type Filters = {
 	q: string;
 	category: string[];
 	city: string[];
-	batch: string[]; // "2027" ... or "unset" (batch not stated)
 	term: string[];
 	posted: Posted | null;
 	sort: Sort;
@@ -17,7 +16,7 @@ export type Filters = {
 
 export const PAGE = 30;
 export const MAX_LIMIT = 300;
-export const FACETS = ["category", "city", "batch", "term"] as const;
+export const FACETS = ["category", "city", "term"] as const;
 export type Facet = (typeof FACETS)[number];
 
 export const CATEGORY_LABEL: Record<string, string> = {
@@ -50,17 +49,13 @@ const POSTED_MS: Record<Posted, number> = {
 const pick = (values: string[], allowed: readonly string[]) =>
 	[...new Set(values)].filter((v) => allowed.includes(v));
 
-export function parseFilters(
-	params: URLSearchParams,
-	known: { cities: string[]; batches: string[] },
-): Filters {
+export function parseFilters(params: URLSearchParams, known: { cities: string[] }): Filters {
 	const posted = params.get("posted");
 	const limit = Number.parseInt(params.get("limit") ?? "", 10);
 	return {
 		q: (params.get("q") ?? "").trim().slice(0, 80),
 		category: pick(params.getAll("category"), CATEGORIES),
 		city: pick(params.getAll("city"), known.cities),
-		batch: pick(params.getAll("batch"), [...known.batches, "unset"]),
 		term: pick(params.getAll("term"), TERMS),
 		posted: posted === "24h" || posted === "7d" || posted === "30d" ? posted : null,
 		sort: params.get("sort") === "company" ? "company" : "new",
@@ -92,12 +87,9 @@ export function toggle(f: Filters, facet: Facet, value: string): Filters {
 export const hasFilters = (f: Filters) =>
 	Boolean(f.q || f.posted || FACETS.some((facet) => f[facet].length));
 
-const batchKeys = (l: Listing) => (l.batches.length ? l.batches.map(String) : ["unset"]);
-
 function facetValues(l: Listing, facet: Facet): string[] {
 	if (facet === "category") return [l.category];
 	if (facet === "city") return l.cities;
-	if (facet === "batch") return batchKeys(l);
 	return [l.term];
 }
 
@@ -138,11 +130,6 @@ export function facetCounts(all: Listing[], f: Filters, facet: Facet, now: numbe
 	}
 	for (const v of f[facet]) if (!counts.has(v)) counts.set(v, 0);
 	const rows = [...counts].map(([value, count]) => ({ value, count }));
-	if (facet === "batch") {
-		return rows.sort((a, b) =>
-			a.value === "unset" ? 1 : b.value === "unset" ? -1 : a.value.localeCompare(b.value),
-		);
-	}
 	if (facet === "category")
 		return rows.sort(
 			(a, b) => CATEGORIES.indexOf(a.value as never) - CATEGORIES.indexOf(b.value as never),

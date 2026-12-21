@@ -15,14 +15,12 @@ import type { FacetData } from "./FilterPanel";
 const ROWS: { facet: Facet; title: string; max?: number }[] = [
 	{ facet: "category", title: "Category" },
 	{ facet: "city", title: "City", max: 8 },
-	{ facet: "batch", title: "Batch" },
 	{ facet: "term", title: "Term" },
 ];
 
 function label(facet: Facet, value: string) {
 	if (facet === "category") return CATEGORY_LABEL[value] ?? value;
 	if (facet === "term") return TERM_LABEL[value] ?? value;
-	if (facet === "batch") return value === "unset" ? "Not stated" : value;
 	return value;
 }
 

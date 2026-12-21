@@ -59,8 +59,9 @@ describe("home loader", () => {
 		const d = (await call(home, "https://x.test/?city=Pune&category=swe&city=Nowhere")) as Awaited<ReturnType<typeof home>>;
 		expect(d.filters.city).toEqual(["Pune"]);
 		expect(d.total).toBe(0);
-		const only = (await call(home, "https://x.test/?batch=2027")) as Awaited<ReturnType<typeof home>>;
-		expect(only.items.map((i) => i.title)).toEqual(["Intern 1"]);
+		const all = (await call(home, "https://x.test/")) as Awaited<ReturnType<typeof home>>;
+		const old = (await call(home, "https://x.test/?batch=2027")) as Awaited<ReturnType<typeof home>>;
+		expect(old.total).toBe(all.total); // the removed batch filter is ignored
 	});
 });
 
