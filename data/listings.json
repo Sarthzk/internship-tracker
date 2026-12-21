@@ -10298,6 +10298,28 @@
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Engineering-Intern---Software-Engineering_594338"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Philips",
+    "company_slug": "philips",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "594768",
+    "first_seen": "2026-12-21T06:01:17.567812Z",
+    "id": "workday:philips:594768",
+    "is_remote": false,
+    "last_seen": "2026-12-21",
+    "locations": [
+      "Chennai (ex Madras)"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern - Software Developer",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern---Software-Developer_594768"
+  },
+  {
     "category": "data_ml",
     "closed_at": "2026-11-17T12:20:42.977678Z",
     "company": "Philips",

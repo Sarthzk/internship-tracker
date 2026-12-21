@@ -4325,6 +4325,26 @@
     "cities": [
       "Chennai"
     ],
+    "closed_at": null,
+    "company": "Philips",
+    "company_slug": "philips",
+    "date_posted": null,
+    "duration_months": null,
+    "first_seen": "2026-12-21T06:01:17.567812+00:00",
+    "id": "workday:philips:594768",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Intern - Software Developer",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern---Software-Developer_594768"
+  },
+  {
+    "batches": [],
+    "category": "swe",
+    "cities": [
+      "Chennai"
+    ],
     "closed_at": "2026-12-01T16:40:45.462916+00:00",
     "company": "Philips",
     "company_slug": "philips",
