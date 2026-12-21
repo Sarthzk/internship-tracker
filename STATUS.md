@@ -2,38 +2,46 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**200 companies tracked** · 191 OK · 1 failing · 8 blocked by site protection · 24 not tracked · Last updated: 2026-12-21 (IST)
+**200 companies tracked** · 182 OK · 1 failing · 17 blocked by site protection · 24 not tracked · Last updated: 2026-12-21 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 378 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
-| Cohesity | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
-| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
+| AMD | custom | ⚠️ failing for 379 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 1 |
+| Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
+| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 1 |
+| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 5 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
-| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
-| Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
-| Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
+| Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
+| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
+| GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 4 |
+| Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 1 |
+| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
+| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
+| Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 2 |
+| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
+| PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
+| Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 1 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
+| Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-21 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-21 | 1 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-21 | 0 |
-| Analog Devices | workday | ✅ OK | 2026-12-21 | 1 |
 | Apple | custom | ✅ OK | 2026-12-21 | 0 |
-| Applied Materials | workday | ✅ OK | 2026-12-21 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-21 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-21 | 0 |
-| Cadence | workday | ✅ OK | 2026-12-21 | 1 |
+| BlackRock | workday | ✅ OK | 2026-12-21 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-21 | 0 |
 | Cisco | workday | ✅ OK | 2026-12-21 | 0 |
+| Cohesity | workday | ✅ OK | 2026-12-21 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-21 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-21 | 0 |
 | Google | custom | ✅ OK | 2026-12-21 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-21 | 0 |
+| Intel | workday | ✅ OK | 2026-12-21 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-21 | 0 |
-| Marvell | workday | ✅ OK | 2026-12-21 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-21 | 0 |
 | Micron | workday | ✅ OK | 2026-12-21 | 3 |
 | Microsoft | eightfold | ✅ OK | 2026-12-21 | 2 |
@@ -53,8 +61,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Twilio | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-21 | 0 |
 | Visa | workday | ✅ OK | 2026-12-21 | 0 |
+| Wells Fargo | workday | ✅ OK | 2026-12-21 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-21 | 0 |
-| Abbott | workday | ✅ OK | 2026-12-21 | 0 |
 | Adyen | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Agoda | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-21 | 0 |
@@ -67,7 +75,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-21 | 0 |
-| Baxter | workday | ✅ OK | 2026-12-21 | 0 |
 | Binance | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | BitGo | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-21 | 0 |
@@ -78,6 +85,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cars24 | smartrecruiters | ✅ OK | 2026-12-21 | 0 |
 | Caterpillar | workday | ✅ OK | 2026-12-21 | 0 |
 | Cerebras | ashby | ✅ OK | 2026-12-21 | 0 |
+| Ciena | workday | ✅ OK | 2026-12-21 | 0 |
 | Cigna | workday | ✅ OK | 2026-12-21 | 1 |
 | Citi | eightfold | ✅ OK | 2026-12-21 | 0 |
 | Cockroach Labs | greenhouse | ✅ OK | 2026-12-21 | 0 |
@@ -107,12 +115,10 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-21 | 0 |
 | Gainsight | ashby | ✅ OK | 2026-12-21 | 0 |
 | GE HealthCare | workday | ✅ OK | 2026-12-21 | 0 |
-| GE Vernova | workday | ✅ OK | 2026-12-21 | 4 |
 | GitLab | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Glance | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Groww | greenhouse | ✅ OK | 2026-12-21 | 0 |
-| Guidewire | workday | ✅ OK | 2026-12-21 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-21 | 0 |
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-21 | 3 |
@@ -125,7 +131,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-21 | 0 |
 | JFrog | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | John Deere | eightfold | ✅ OK | 2026-12-21 | 0 |
-| Johnson Controls | workday | ✅ OK | 2026-12-21 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-21 | 6 |
 | Kong | ashby | ✅ OK | 2026-12-21 | 0 |
@@ -133,12 +138,10 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | LaunchDarkly | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Lowe's | phenom | ✅ OK | 2026-12-21 | 0 |
 | LSEG | workday | ✅ OK | 2026-12-21 | 0 |
-| Medtronic | workday | ✅ OK | 2026-12-21 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-21 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-21 | 0 |
 | Mixpanel | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2026-12-21 | 0 |
-| Motorola Solutions | workday | ✅ OK | 2026-12-21 | 2 |
 | Nasdaq | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Navan | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Netomi | lever | ✅ OK | 2026-12-21 | 0 |
@@ -146,7 +149,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | New Relic | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Newton School | smartrecruiters | ✅ OK | 2026-12-21 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2026-12-21 | 0 |
-| Northern Trust | workday | ✅ OK | 2026-12-21 | 0 |
 | Notion | ashby | ✅ OK | 2026-12-21 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Okta | greenhouse | ✅ OK | 2026-12-21 | 0 |
@@ -159,11 +161,11 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Plane | ashby | ✅ OK | 2026-12-21 | 0 |
 | Pocket FM | lever | ✅ OK | 2026-12-21 | 0 |
 | Postman | workday | ✅ OK | 2026-12-21 | 0 |
-| PTC | workday | ✅ OK | 2026-12-21 | 0 |
 | PubMatic | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Roblox | greenhouse | ✅ OK | 2026-12-21 | 0 |
+| Rockwell Automation | workday | ✅ OK | 2026-12-21 | 0 |
 | RTX | phenom | ✅ OK | 2026-12-21 | 2 |
 | S&P Global | workday | ✅ OK | 2026-12-21 | 0 |
 | Sabre | workday | ✅ OK | 2026-12-21 | 0 |
@@ -176,7 +178,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Sprinklr | workday | ✅ OK | 2026-12-21 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | State Street | workday | ✅ OK | 2026-12-21 | 0 |
-| Stryker | workday | ✅ OK | 2026-12-21 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-21 | 0 |
 | Target | workday | ✅ OK | 2026-12-21 | 2 |
@@ -197,7 +198,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Western Digital | smartrecruiters | ✅ OK | 2026-12-21 | 0 |
 | Wise | smartrecruiters | ✅ OK | 2026-12-21 | 0 |
 | Wolters Kluwer | workday | ✅ OK | 2026-12-21 | 0 |
-| Workday | workday | ✅ OK | 2026-12-21 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Zapier | ashby | ✅ OK | 2026-12-21 | 0 |
 | Zebra Technologies | workday | ✅ OK | 2026-12-21 | 0 |
