@@ -6,12 +6,12 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 404 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
+| AMD | custom | ⚠️ failing for 405 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Cohesity | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
+| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 5 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
-| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
-| Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
+| HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
+| US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-21 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-21 | 1 |
@@ -32,7 +32,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Intel | workday | ✅ OK | 2026-12-21 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-21 | 0 |
-| Marvell | workday | ✅ OK | 2026-12-21 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-21 | 0 |
 | Micron | workday | ✅ OK | 2026-12-21 | 2 |
 | Microsoft | eightfold | ✅ OK | 2026-12-21 | 2 |
@@ -119,13 +118,13 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-21 | 3 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-21 | 2 |
-| HP | workday | ✅ OK | 2026-12-21 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Invesco | workday | ✅ OK | 2026-12-21 | 0 |
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-21 | 0 |
 | JFrog | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | John Deere | eightfold | ✅ OK | 2026-12-21 | 0 |
+| Johnson Controls | workday | ✅ OK | 2026-12-21 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-21 | 6 |
 | Kong | ashby | ✅ OK | 2026-12-21 | 0 |
@@ -192,7 +191,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Turing | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-21 | 0 |
 | Unisys | workday | ✅ OK | 2026-12-21 | 0 |
-| US Bank | workday | ✅ OK | 2026-12-21 | 0 |
 | Veeva Systems | lever | ✅ OK | 2026-12-21 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-21 | 0 |
