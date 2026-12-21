@@ -5085,7 +5085,7 @@
     "locations": [
       "Hyderabad, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -10368,7 +10368,17 @@
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "category": "product",
+      "degree": "Bachelor’s / Master degree",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-21T18:34:18.071706Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
     "external_id": "593810",
     "first_seen": "2026-12-21T18:01:20.705505Z",
     "id": "workday:philips:593810",
@@ -10377,7 +10387,7 @@
     "locations": [
       "Chennai (ex Madras)"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
