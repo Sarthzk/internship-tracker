@@ -4,11 +4,11 @@
 export const SECURITY_HEADERS: Record<string, string> = {
 	"Content-Security-Policy": [
 		"default-src 'self'",
-		"script-src 'self' 'unsafe-inline' https://telegram.org",
+		"script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com",
 		"style-src 'self' 'unsafe-inline'",
 		"img-src 'self' data: https:",
 		"font-src 'self'",
-		"connect-src 'self' wss: ws://localhost:* ws://127.0.0.1:*",
+		"connect-src 'self' https://cloudflareinsights.com wss: ws://localhost:* ws://127.0.0.1:*",
 		"frame-src https://oauth.telegram.org",
 		"frame-ancestors 'none'",
 		"base-uri 'self'",
