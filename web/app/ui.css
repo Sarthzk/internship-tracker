@@ -622,3 +622,44 @@ dialog.sheet::backdrop {
 	font-variant-numeric: tabular-nums;
 	text-align: right;
 }
+
+/* Theme toggle: one icon per theme, the circle-reveal runs through the View Transitions API. */
+.theme-toggle {
+	display: inline-grid;
+	place-items: center;
+	padding-inline: 10px;
+}
+.theme-toggle svg {
+	grid-area: 1 / 1;
+	transition:
+		transform 240ms ease,
+		opacity 240ms ease;
+}
+:root[data-theme="light"] .icon-moon,
+:root[data-theme="dark"] .icon-sun {
+	opacity: 0;
+	transform: rotate(-60deg) scale(0.5);
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+	animation: none;
+	mix-blend-mode: normal;
+}
+::view-transition-new(root) {
+	animation: theme-reveal 520ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+@keyframes theme-reveal {
+	from {
+		clip-path: circle(0 at var(--tx, 50%) var(--ty, 0));
+	}
+	to {
+		clip-path: circle(150vmax at var(--tx, 50%) var(--ty, 0));
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	::view-transition-group(*),
+	::view-transition-old(*),
+	::view-transition-new(*) {
+		animation: none !important;
+	}
+}
