@@ -2,14 +2,16 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**200 companies tracked** · 196 OK · 1 failing · 3 blocked by site protection · 24 not tracked · Last updated: 2026-12-22 (IST)
+**200 companies tracked** · 194 OK · 1 failing · 5 blocked by site protection · 24 not tracked · Last updated: 2026-12-22 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
 | AMD | custom | ⚠️ failing for 404 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
 | Cohesity | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
-| Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
+| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
+| Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-21 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-21 | 1 |
@@ -49,6 +51,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-21 | 0 |
+| Visa | workday | ✅ OK | 2026-12-21 | 0 |
 | Wells Fargo | workday | ✅ OK | 2026-12-21 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-21 | 0 |
 | Abbott | workday | ✅ OK | 2026-12-21 | 0 |
@@ -123,7 +126,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-21 | 0 |
 | JFrog | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | John Deere | eightfold | ✅ OK | 2026-12-21 | 0 |
-| Johnson Controls | workday | ✅ OK | 2026-12-21 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-21 | 6 |
 | Kong | ashby | ✅ OK | 2026-12-21 | 0 |
