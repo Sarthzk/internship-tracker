@@ -5037,33 +5037,36 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-11-20T19:10:46.443353Z",
+    "closed_at": null,
     "company": "Cigna",
     "company_slug": "cigna",
     "date_posted": null,
     "enrichment": {
+      "category": "swe",
       "degree": "B.E./B.Tech",
       "duration_months": null,
       "eligible_batches": [
         2027
       ],
-      "enriched_at": "2026-11-19T12:14:03.124140Z",
+      "enriched_at": "2026-12-21T07:05:53.419597Z",
       "model": "openai/gpt-oss-20b",
+      "start_year": 2027,
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "26013370",
     "first_seen": "2026-11-19T12:10:45.690739Z",
     "id": "workday:cigna:26013370",
     "is_remote": false,
-    "last_seen": "2026-11-20",
+    "last_seen": "2026-12-21",
     "locations": [
       "Hyderabad, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "HIH - Co-Op/Intern (Non-US Only)",
     "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013370"
   },
@@ -6093,33 +6096,36 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-18T19:45:45.527805Z",
+    "closed_at": null,
     "company": "Cigna",
     "company_slug": "cigna",
     "date_posted": null,
     "enrichment": {
+      "category": "swe",
       "degree": "B.E./B.Tech",
       "duration_months": null,
       "eligible_batches": [
         2027
       ],
-      "enriched_at": "2026-12-17T13:20:19.872225Z",
+      "enriched_at": "2026-12-21T07:05:53.419597Z",
       "model": "openai/gpt-oss-20b",
+      "start_year": 2027,
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "26013793",
     "first_seen": "2026-12-17T13:01:16.226302Z",
     "id": "workday:cigna:26013793",
     "is_remote": false,
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-21",
     "locations": [
       "Hyderabad, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "HIH - Co-Op/Intern (Non-US Only)",
     "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013793"
   },
@@ -8246,7 +8252,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-21T07:01:30.184548Z",
     "company": "HP",
     "company_slug": "hp",
     "date_posted": "2026-12-17",
@@ -8271,10 +8277,10 @@
       "Pune, Maharashtra, India",
       "Gurugram, Haryana, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "College Intern - Technical",
     "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1"
   },
@@ -10299,7 +10305,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-21T07:01:30.184548Z",
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -10322,10 +10328,10 @@
     "locations": [
       "Chennai (ex Madras)"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern - Software Developer",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern---Software-Developer_594768"
   },
