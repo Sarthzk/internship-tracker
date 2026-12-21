@@ -13,6 +13,11 @@
 	"durable_objects": { "bindings": [{ "name": "LISTINGS_HUB", "class_name": "ListingsHub" }] },
 	"migrations": [{ "tag": "v1", "new_sqlite_classes": ["ListingsHub"] }],
 	"upload_source_maps": true,
+	// Production custom domains (the staging env does not inherit routes).
+	"routes": [
+		{ "pattern": "zeroyoe.app", "custom_domain": true },
+		{ "pattern": "www.zeroyoe.app", "custom_domain": true }
+	],
 	// Production is the top level. Select another with CLOUDFLARE_ENV=staging when building.
 	"env": {
 		"staging": {
