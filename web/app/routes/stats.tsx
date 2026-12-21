@@ -7,7 +7,7 @@ import type { Route } from "./+types/stats";
 
 export function meta() {
 	return [
-		{ title: "Internship market stats | Internship Tracker" },
+		{ title: "Internship market stats | ZeroYOE" },
 		{
 			name: "description",
 			content: "How many tech internships are open in India, by role, city and week.",

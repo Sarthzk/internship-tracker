@@ -8,7 +8,7 @@ import type { Route } from "./+types/alerts";
 
 export function meta() {
 	return [
-		{ title: "Personal internship alerts | Internship Tracker" },
+		{ title: "Personal internship alerts | ZeroYOE" },
 		{
 			name: "description",
 			content:
