@@ -7757,6 +7757,37 @@
     "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Intern---Aero-Thermal-Science_R5053778-1"
   },
   {
+    "category": "hardware",
+    "closed_at": null,
+    "company": "GE Vernova",
+    "company_slug": "ge-vernova",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "Masters/PhD in Electrical Engineering",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-21T03:50:00.737451Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "R5053913-1",
+    "first_seen": "2026-12-21T03:45:45.417032Z",
+    "id": "workday:ge-vernova:R5053913-1",
+    "is_remote": false,
+    "last_seen": "2026-12-21",
+    "locations": [
+      "Bengaluru"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Research Intern - Electrical Systems",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Intern---Electrical-Systems_R5053913-1"
+  },
+  {
     "category": "other",
     "closed_at": "2026-12-01T19:10:45.364559Z",
     "company": "GE Vernova",
