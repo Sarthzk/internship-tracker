@@ -2,7 +2,7 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**378 closed** · Last updated: 2026-12-21 (IST)
+**377 closed** · Last updated: 2026-12-21 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
@@ -61,7 +61,6 @@ Listings that are no longer on the company's career page. [Back to the open inte
 | Hewlett Packard Enterprise<br><sub>Big Tech</sub> | External Intern | Bengaluru, Karnātaka, India | — | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215608-1) | 2026-11-19 | 2026-12-17 |
 | Honeywell<br><sub>Industrial</sub> | Intern (Bachelor's) Strat Plan<br><sub>🎓 Bachelor's degree program in Business, Economics, Finance,…</sub> | Bengaluru, Karnataka, India | — | — | — | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163887) | 2026-12-11 | 2026-12-16 |
 | Cisco<br><sub>Big Tech</sub> | ASIC Engineer - Spring Internship hiring. | Bangalore, India; Pune, India | — | 2027 | — | [Apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/ASIC-Engineer---Spring-Internship-hiring_2032859-1) | 2026-12-15 | 2026-12-16 |
-| Micron<br><sub>Semiconductor</sub> | Intern | Hyderabad - Phoenix Aquila, India; Bengaluru, India | — | — | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Intern_JR108596) | 2026-12-16 | 2026-12-16 |
 | Salesforce<br><sub>Big Tech</sub> | Summer 2027 Intern- Technical Support<br><sub>🎓 Computer Science, Data Science, or AI</sub> | India - Bangalore | Summer 2027 | — | — | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) | 2026-12-12 | 2026-12-16 |
 | Motorola Solutions<br><sub>Big Tech</sub> | AI Automation - Intern | Bangalore, India | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/AI-Automation---Intern_R71000) | 2026-12-15 | 2026-12-16 |
 | Airbus<br><sub>Industrial</sub> | Internship\_ FSTD | New Delhi | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/New-Delhi/Internship--FSTD_JR10448021) | 2026-11-05 | 2026-12-16 |
