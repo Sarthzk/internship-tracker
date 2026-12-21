@@ -1664,6 +1664,38 @@
     "url": "https://jobs.lever.co/paytm/0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-12-21",
+    "enrichment": {
+      "degree": "Graduation or Post Graduation",
+      "duration_months": 6,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-21T05:19:56.926736Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "six_month",
+      "version": 2
+    },
+    "external_id": "b5603813-c0a1-443a-8905-580b81b74afc",
+    "first_seen": "2026-12-21T05:15:44.951478Z",
+    "id": "lever:paytm:b5603813-c0a1-443a-8905-580b81b74afc",
+    "is_remote": false,
+    "last_seen": "2026-12-21",
+    "locations": [
+      "Noida, Uttar Pradesh"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "lever",
+    "status": "open",
+    "title": "Intern - Admin team",
+    "url": "https://jobs.lever.co/paytm/b5603813-c0a1-443a-8905-580b81b74afc"
+  },
+  {
     "category": "product",
     "closed_at": null,
     "company": "Paytm",
@@ -8374,7 +8406,7 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-20T20:31:00.620295Z",
+    "closed_at": null,
     "company": "Hewlett Packard Enterprise",
     "company_slug": "hpe",
     "date_posted": null,
@@ -8393,14 +8425,14 @@
     "first_seen": "2026-11-05T10:31:00.799496Z",
     "id": "workday:hpe:1215487-1",
     "is_remote": false,
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "External Intern",
     "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215487-1"
   },
@@ -9278,10 +9310,10 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-13T18:10:41.512769Z",
+    "closed_at": null,
     "company": "LSEG",
     "company_slug": "lseg",
-    "date_posted": "2026-12-09",
+    "date_posted": "2026-12-21",
     "enrichment": {
       "degree": "Accounting, Finance, or a related field",
       "duration_months": null,
@@ -9295,15 +9327,15 @@
     "first_seen": "2026-11-19T07:31:01.063123Z",
     "id": "workday:lseg:R0125102",
     "is_remote": false,
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-21",
     "locations": [
       "Colombo, Sri Lanka",
       "IND-Bangalore-A, RMZ Infinity"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Intern, Accounts Receivables",
     "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/Colombo-Sri-Lanka/Intern--Accounts-Receivables_R0125102"
   },

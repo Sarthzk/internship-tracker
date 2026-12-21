@@ -3737,16 +3737,16 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": "2026-12-13T18:10:41.512769+00:00",
+    "closed_at": null,
     "company": "LSEG",
     "company_slug": "lseg",
-    "date_posted": "2026-12-09",
+    "date_posted": "2026-12-21",
     "duration_months": null,
     "first_seen": "2026-11-19T07:31:01.063123+00:00",
     "id": "workday:lseg:R0125102",
     "is_remote": false,
     "start_year": null,
-    "status": "closed",
+    "status": "open",
     "term": "unknown",
     "title": "Intern, Accounts Receivables",
     "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/Colombo-Sri-Lanka/Intern--Accounts-Receivables_R0125102"
