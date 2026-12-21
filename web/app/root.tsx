@@ -12,6 +12,9 @@ import type { Route } from "./+types/root";
 import { Footer, Header } from "./components/Header";
 import "./app.css";
 
+// Runs before first paint so there is no flash of the wrong theme.
+const THEME_SCRIPT = `try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}`;
+
 export async function loader({ request, context }: Route.LoaderArgs) {
 	return { user: await getUser(request, context.cloudflare.env) };
 }
@@ -19,11 +22,12 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 export function Layout({ children }: { children: React.ReactNode }) {
 	const user = useRouteLoaderData<typeof loader>("root")?.user ?? null;
 	return (
-		<html lang="en">
+		<html lang="en" suppressHydrationWarning>
 			<head>
 				<meta charSet="utf-8" />
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
 				<meta name="color-scheme" content="light dark" />
+				<script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
 				<Meta />
 				<Links />
 			</head>

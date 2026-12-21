@@ -1,5 +1,6 @@
 import { Link } from "react-router";
 import { GITHUB_URL, SITE_NAME, TELEGRAM_URL } from "~/lib/site";
+import { ThemeToggle } from "./ThemeToggle";
 
 export function Header({ user }: { user: { name: string } | null }) {
 	return (
@@ -9,6 +10,7 @@ export function Header({ user }: { user: { name: string } | null }) {
 					{SITE_NAME}
 				</Link>
 				<nav className="nav" aria-label="Main">
+					<ThemeToggle />
 					<a className="btn btn-sm" href={GITHUB_URL} rel="noopener noreferrer">
 						GitHub
 					</a>
