@@ -9318,10 +9318,12 @@
       "degree": "Accounting, Finance, or a related field",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-19T07:34:13.374177Z",
+      "enriched_at": "2026-12-21T05:49:37.698109Z",
       "model": "openai/gpt-oss-20b",
+      "non_tech": true,
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "R0125102",
     "first_seen": "2026-11-19T07:31:01.063123Z",
