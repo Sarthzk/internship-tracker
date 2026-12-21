@@ -4165,7 +4165,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-21T15:15:47.180070+00:00",
     "company": "Nvidia",
     "company_slug": "nvidia",
     "date_posted": null,
@@ -4174,7 +4174,7 @@
     "id": "workday:nvidia:JR2017787-1",
     "is_remote": false,
     "start_year": 2027,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Networking Software Intern - Spring 2027",
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Networking-Software-Intern---Spring-2027_JR2017787-1"

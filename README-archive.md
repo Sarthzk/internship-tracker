@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**376 closed** · Last updated: 2026-12-21 (IST)
+**377 closed** · Last updated: 2026-12-21 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Nvidia<br><sub>Semiconductor</sub> | Networking Software Intern - Spring 2027 | India, Bengaluru | Spring 2027 | — | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Networking-Software-Intern---Spring-2027_JR2017787-1) | 2026-12-21 | 2026-12-21 |
 | Cigna<br><sub>Consumer</sub> | HIH - Co-Op/Intern (Non-US Only)<br><sub>🎓 B.E./B.Tech</sub> | Hyderabad, India | — | 2027 | — | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013793) | 2026-12-17 | 2026-12-21 |
 | Philips<br><sub>Industrial</sub> | Intern - Software Developer | Chennai (ex Madras) | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern---Software-Developer_594768) | 2026-12-21 | 2026-12-21 |
 | Paytm<br><sub>Fintech</sub> | Product Design Intern - Growth & Communication<br><sub>🎓 Design (Communication, Visual, Interaction, UI/UX or Produc…</sub> | Noida, Uttar Pradesh | — | — | — | [Apply](https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7) | 2026-12-09 | 2026-12-21 |
