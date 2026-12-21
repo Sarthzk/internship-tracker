@@ -2458,7 +2458,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-21T11:15:48.953449Z",
     "company": "Honeywell",
     "company_slug": "honeywell",
     "date_posted": "2026-12-20",
@@ -2481,10 +2481,10 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Intern (Master's)-Business Dev",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164220"
   },
@@ -6122,7 +6122,7 @@
     "locations": [
       "Hyderabad, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
