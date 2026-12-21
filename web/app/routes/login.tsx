@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { redirect } from "react-router";
 import { getUser, providers } from "~/.server/auth";
 import { authClient } from "~/lib/auth-client";
@@ -16,33 +16,52 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 	return { next, on: providers(env), bot: env.TELEGRAM_LOGIN_BOT_USERNAME ?? "" };
 }
 
+/** Telegram's own widget script needs eval (our CSP forbids it), so embed its login frame directly and
+ *  read the result it posts back. Only messages from oauth.telegram.org's frame are accepted. */
 function TelegramButton({ bot, next }: { bot: string; next: string }) {
-	const host = useRef<HTMLDivElement>(null);
+	const frame = useRef<HTMLIFrameElement>(null);
+	// The frame needs our origin, which only the browser knows: render it after mount.
+	const [origin, setOrigin] = useState("");
+	useEffect(() => setOrigin(window.location.origin), []);
 	useEffect(() => {
-		const w = window as unknown as { onTelegramAuth?: (u: Record<string, unknown>) => void };
-		w.onTelegramAuth = async (u) => {
-			const res = await fetch("/api/auth/sign-in/telegram", {
-				method: "POST",
-				headers: { "content-type": "application/json" },
-				body: JSON.stringify(u),
-			});
-			if (res.ok) window.location.assign(next);
+		const onMessage = async (e: MessageEvent) => {
+			if (e.origin !== "https://oauth.telegram.org" || e.source !== frame.current?.contentWindow)
+				return;
+			let msg: { event?: string; result?: unknown };
+			try {
+				msg = typeof e.data === "string" ? JSON.parse(e.data) : e.data;
+			} catch {
+				return;
+			}
+			if (msg.event === "resize" && frame.current) {
+				const r = msg.result as { width?: number; height?: number };
+				if (r.width) frame.current.style.width = `${r.width}px`;
+				if (r.height) frame.current.style.height = `${r.height}px`;
+			}
+			if (msg.event === "auth_result" && msg.result) {
+				const res = await fetch("/api/auth/sign-in/telegram", {
+					method: "POST",
+					headers: { "content-type": "application/json" },
+					body: JSON.stringify(msg.result),
+				});
+				if (res.ok) window.location.assign(next);
+			}
 		};
-		const s = document.createElement("script");
-		s.src = "https://telegram.org/js/telegram-widget.js?22";
-		s.async = true;
-		s.setAttribute("data-telegram-login", bot);
-		s.setAttribute("data-size", "large");
-		s.setAttribute("data-radius", "8");
-		s.setAttribute("data-onauth", "onTelegramAuth(user)");
-		s.setAttribute("data-request-access", "write");
-		host.current?.appendChild(s);
-		return () => {
-			s.remove();
-			w.onTelegramAuth = undefined;
-		};
-	}, [bot, next]);
-	return <div ref={host} />;
+		window.addEventListener("message", onMessage);
+		return () => window.removeEventListener("message", onMessage);
+	}, [next]);
+	if (!origin) return null;
+	const src = `https://oauth.telegram.org/embed/${encodeURIComponent(bot)}?origin=${encodeURIComponent(origin)}&size=large&request_access=write&radius=8`;
+	return (
+		<iframe
+			ref={frame}
+			title="Log in with Telegram"
+			src={src}
+			width="260"
+			height="48"
+			style={{ border: 0, overflow: "hidden" }}
+		/>
+	);
 }
 
 export default function Login({ loaderData }: Route.ComponentProps) {
