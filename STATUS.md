@@ -2,18 +2,17 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**200 companies tracked** · 197 OK · 1 failing · 2 blocked by site protection · 24 not tracked · Last updated: 2026-12-21 (IST)
+**200 companies tracked** · 198 OK · 1 failing · 1 blocked by site protection · 24 not tracked · Last updated: 2026-12-21 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 325 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 326 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
-| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-21 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-21 | 1 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-21 | 0 |
-| Analog Devices | workday | ✅ OK | 2026-12-21 | 2 |
+| Analog Devices | workday | ✅ OK | 2026-12-21 | 1 |
 | Apple | custom | ✅ OK | 2026-12-21 | 0 |
 | Applied Materials | workday | ✅ OK | 2026-12-21 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-21 | 0 |
@@ -65,6 +64,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-21 | 0 |
+| Baxter | workday | ✅ OK | 2026-12-21 | 0 |
 | Binance | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | BitGo | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-21 | 0 |

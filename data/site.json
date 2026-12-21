@@ -1969,7 +1969,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-21T01:16:06.104901+00:00",
     "company": "Analog Devices",
     "company_slug": "analog-devices",
     "date_posted": null,
@@ -1978,7 +1978,7 @@
     "id": "workday:analog-devices:R269128",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Design Evaluation Intern",
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Design-Evaluation-Intern_R269128"
