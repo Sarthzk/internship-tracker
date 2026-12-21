@@ -3920,7 +3920,7 @@
       "Hyderabad",
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-21T16:15:51.892498+00:00",
     "company": "Micron",
     "company_slug": "micron",
     "date_posted": "2026-12-21",
@@ -3929,7 +3929,7 @@
     "id": "workday:micron:JR108596",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Intern",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Intern_JR108596"
