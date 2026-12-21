@@ -2,7 +2,7 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**377 closed** · Last updated: 2026-12-21 (IST)
+**376 closed** · Last updated: 2026-12-21 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
@@ -19,7 +19,6 @@ Listings that are no longer on the company's career page. [Back to the open inte
 | RTX<br><sub>Industrial</sub> | Intern - US Offboarding | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01894651) | 2026-12-18 | 2026-12-20 |
 | RTX<br><sub>Industrial</sub> | Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01894880) | 2026-12-18 | 2026-12-20 |
 | RTX<br><sub>Industrial</sub> | Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01894891) | 2026-12-18 | 2026-12-20 |
-| RTX<br><sub>Industrial</sub> | Workday Integration Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895177) | 2026-12-18 | 2026-12-20 |
 | RTX<br><sub>Industrial</sub> | Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895180) | 2026-12-18 | 2026-12-20 |
 | RTX<br><sub>Industrial</sub> | SAP BTP Integration Suite Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895425) | 2026-12-18 | 2026-12-20 |
 | RTX<br><sub>Industrial</sub> | SAP ABAP Development Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895426) | 2026-12-18 | 2026-12-20 |

@@ -1688,7 +1688,7 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "lever",
     "status": "open",
@@ -3193,23 +3193,23 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-19T22:15:50.597620Z",
+    "closed_at": null,
     "company": "RTX",
     "company_slug": "rtx",
-    "date_posted": "2026-12-18",
+    "date_posted": "2026-12-21",
     "enrichment": null,
     "external_id": "01895177",
     "first_seen": "2026-12-18T08:31:00.601913Z",
     "id": "phenom:rtx:01895177",
     "is_remote": false,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-21",
     "locations": [
       "bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "phenom",
-    "status": "closed",
+    "status": "open",
     "title": "Workday Integration Intern",
     "url": "https://careers.rtx.com/global/en/job/01895177"
   },
@@ -3278,6 +3278,28 @@
     "status": "closed",
     "title": "SAP ABAP Development Intern",
     "url": "https://careers.rtx.com/global/en/job/01895426"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "RTX",
+    "company_slug": "rtx",
+    "date_posted": "2026-12-21",
+    "enrichment": null,
+    "external_id": "01895442",
+    "first_seen": "2026-12-21T12:31:03.025686Z",
+    "id": "phenom:rtx:01895442",
+    "is_remote": false,
+    "last_seen": "2026-12-21",
+    "locations": [
+      "bengaluru, Karnātaka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "Intern",
+    "url": "https://careers.rtx.com/global/en/job/01895442"
   },
   {
     "category": "other",
@@ -9578,10 +9600,11 @@
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-11T07:21:38.512387Z",
+      "enriched_at": "2026-12-21T12:35:30.619931Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "JR108596",
     "first_seen": "2026-11-11T07:20:44.575675Z",

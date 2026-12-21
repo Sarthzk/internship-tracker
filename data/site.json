@@ -1549,16 +1549,16 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": "2026-12-19T22:15:50.597620+00:00",
+    "closed_at": null,
     "company": "RTX",
     "company_slug": "rtx",
-    "date_posted": "2026-12-18",
+    "date_posted": "2026-12-21",
     "duration_months": null,
     "first_seen": "2026-12-18T08:31:00.601913+00:00",
     "id": "phenom:rtx:01895177",
     "is_remote": false,
     "start_year": null,
-    "status": "closed",
+    "status": "open",
     "term": "unknown",
     "title": "Workday Integration Intern",
     "url": "https://careers.rtx.com/global/en/job/01895177"
@@ -1622,6 +1622,26 @@
     "term": "unknown",
     "title": "SAP ABAP Development Intern",
     "url": "https://careers.rtx.com/global/en/job/01895426"
+  },
+  {
+    "batches": [],
+    "category": "other",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "RTX",
+    "company_slug": "rtx",
+    "date_posted": "2026-12-21",
+    "duration_months": null,
+    "first_seen": "2026-12-21T12:31:03.025686+00:00",
+    "id": "phenom:rtx:01895442",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Intern",
+    "url": "https://careers.rtx.com/global/en/job/01895442"
   },
   {
     "batches": [],
