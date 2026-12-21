@@ -2,13 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**200 companies tracked** · 197 OK · 1 failing · 2 blocked by site protection · 24 not tracked · Last updated: 2026-12-21 (IST)
+**200 companies tracked** · 198 OK · 1 failing · 1 blocked by site protection · 24 not tracked · Last updated: 2026-12-21 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 373 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 374 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
-| Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 1 |
 | Adobe | phenom | ✅ OK | 2026-12-21 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-21 | 1 |
@@ -176,6 +175,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Sprinklr | workday | ✅ OK | 2026-12-21 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | State Street | workday | ✅ OK | 2026-12-21 | 0 |
+| Stryker | workday | ✅ OK | 2026-12-21 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-21 | 0 |
 | Target | workday | ✅ OK | 2026-12-21 | 2 |
