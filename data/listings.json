@@ -1720,7 +1720,7 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "lever",
     "status": "open",
@@ -2522,7 +2522,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-21T09:01:13.947629Z",
     "company": "Honeywell",
     "company_slug": "honeywell",
     "date_posted": "2026-12-20",
@@ -2545,16 +2545,16 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Intern (Master's)-Business Dev",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164222"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-21T09:01:13.947629Z",
     "company": "Honeywell",
     "company_slug": "honeywell",
     "date_posted": "2026-12-20",
@@ -2577,10 +2577,10 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Intern (Bachelor's) Strat Plan",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164224"
   },
@@ -2712,7 +2712,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-21T09:01:13.947629Z",
     "company": "Honeywell",
     "company_slug": "honeywell",
     "date_posted": "2026-12-20",
@@ -2735,10 +2735,10 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Intern (Master's)-Business Dev",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164291"
   },
@@ -10360,7 +10360,7 @@
     "locations": [
       "Chennai (ex Madras)"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
