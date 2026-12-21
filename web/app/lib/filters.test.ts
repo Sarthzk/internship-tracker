@@ -30,7 +30,7 @@ const make = (n: number, over: Partial<Listing> = {}): Listing => ({
 	closed_at: null,
 	...over,
 });
-const known = { cities: ["Bengaluru", "Pune"], batches: ["2027", "2028"] };
+const known = { cities: ["Bengaluru", "Pune"] };
 const parse = (qs: string) => parseFilters(new URLSearchParams(qs), known);
 
 const data = [
@@ -52,12 +52,11 @@ const data = [
 describe("parseFilters / toSearch", () => {
 	it("round-trips and drops unknown values", () => {
 		const f = parse(
-			"category=swe&category=nope&city=Pune&batch=2027&batch=1999&posted=7d&sort=company&q= hi ",
+			"category=swe&category=nope&city=Pune&batch=2027&posted=7d&sort=company&q= hi ",
 		);
 		expect(f).toMatchObject({
 			category: ["swe"],
 			city: ["Pune"],
-			batch: ["2027"],
 			posted: "7d",
 			sort: "company",
 			q: "hi",
@@ -88,8 +87,9 @@ describe("applyFilters", () => {
 		expect(applyFilters(data, parse("posted=7d"), NOW).map((l) => l.id)).toEqual(["x:1"]);
 		expect(applyFilters(data, parse("q=co2 intern"), NOW).map((l) => l.id)).toEqual(["x:2"]);
 	});
-	it("treats a missing batch as 'unset' instead of hiding the listing", () => {
-		expect(applyFilters(data, parse("batch=unset"), NOW).map((l) => l.id)).toEqual(["x:1"]);
+	it("ignores an old ?batch= link instead of filtering by it", () => {
+		expect(parse("batch=2027")).not.toHaveProperty("batch");
+		expect(applyFilters(data, parse("batch=2027"), NOW)).toHaveLength(3);
 	});
 	it("sorts newest first, or by company", () => {
 		expect(applyFilters(data, parse(""), NOW).map((l) => l.id)).toEqual(["x:1", "x:2", "x:3"]);
@@ -113,9 +113,7 @@ describe("facetCounts", () => {
 		);
 		expect(cats).toEqual({ swe: 2, data_ml: 1 });
 	});
-	it("lists 'unset' batch last and keeps a selected zero-count value visible", () => {
-		const batches = facetCounts(data, parse(""), "batch", NOW).map((c) => c.value);
-		expect(batches).toEqual(["2027", "2028", "unset"]);
+	it("keeps a selected zero-count value visible", () => {
 		expect(facetCounts([], parse("city=Pune"), "city", NOW)).toEqual([{ value: "Pune", count: 0 }]);
 	});
 });

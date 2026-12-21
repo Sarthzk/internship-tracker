@@ -17,18 +17,16 @@ export type FacetData = Record<Facet, FacetCount[]>;
 const TITLES: Record<Facet, string> = {
 	category: "Role type",
 	city: "City",
-	batch: "Graduation batch",
 	term: "Term",
 };
 
 function label(facet: Facet, value: string): string {
 	if (facet === "category") return CATEGORY_LABEL[value] ?? value;
 	if (facet === "term") return TERM_LABEL[value] ?? value;
-	if (facet === "batch") return value === "unset" ? "Not stated" : value;
 	return value;
 }
 
-const ORDER: Facet[] = ["category", "city", "batch", "term"];
+const ORDER: Facet[] = ["category", "city", "term"];
 
 export function FilterPanel({ filters, facets }: { filters: Filters; facets: FacetData }) {
 	return (

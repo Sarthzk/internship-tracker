@@ -31,7 +31,7 @@ export function meta(_: Route.MetaArgs) {
 		{
 			name: "description",
 			content:
-				"Tech internships in India from official company career pages, checked every 15 minutes. Filter by role, city and batch.",
+				"Tech internships in India from official company career pages, checked every 15 minutes. Filter by role, city and term.",
 		},
 	];
 }
@@ -54,7 +54,6 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 	const open = all.filter((l) => l.status === "open");
 	const known = {
 		cities: [...new Set(open.flatMap((l) => l.cities))],
-		batches: [...new Set(open.flatMap((l) => l.batches.map(String)))],
 	};
 	const filters = parseFilters(new URL(request.url).searchParams, known);
 	const matched = applyFilters(open, filters, now);
@@ -80,10 +79,6 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 					...filters,
 					city: prof.cities.filter((c) => known.cities.includes(c)),
 					category: prof.categories,
-					batch:
-						prof.gradYear && known.batches.includes(String(prof.gradYear))
-							? [String(prof.gradYear)]
-							: [],
 					limit: PAGE,
 				})
 			: null,
