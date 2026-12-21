@@ -6,7 +6,7 @@ import { safeNext } from "~/lib/safe-next";
 import type { Route } from "./+types/login";
 
 export function meta() {
-	return [{ title: "Sign in | Internship Tracker" }];
+	return [{ title: "Sign in | ZeroYOE" }];
 }
 
 export async function loader({ request, context }: Route.LoaderArgs) {

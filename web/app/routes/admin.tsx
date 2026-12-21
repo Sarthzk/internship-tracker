@@ -4,7 +4,7 @@ import { getDb } from "~/.server/db";
 import type { Route } from "./+types/admin";
 
 export function meta() {
-	return [{ title: "Admin | Internship Tracker" }, { name: "robots", content: "noindex" }];
+	return [{ title: "Admin | ZeroYOE" }, { name: "robots", content: "noindex" }];
 }
 
 export async function loader({ request, context }: Route.LoaderArgs) {

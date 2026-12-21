@@ -6,7 +6,7 @@ import { APPLICATION_STATUSES } from "~/.server/schema";
 import type { Route } from "./+types/saved";
 
 export function meta() {
-	return [{ title: "My internships | Internship Tracker" }, { name: "robots", content: "noindex" }];
+	return [{ title: "My internships | ZeroYOE" }, { name: "robots", content: "noindex" }];
 }
 
 const LABEL: Record<string, string> = {

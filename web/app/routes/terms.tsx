@@ -1,5 +1,5 @@
 export function meta() {
-	return [{ title: "Terms | Internship Tracker" }];
+	return [{ title: "Terms | ZeroYOE" }];
 }
 
 export default function Terms() {
@@ -10,8 +10,8 @@ export default function Terms() {
 			</div>
 			<div className="prose">
 				<p>
-					Internship Tracker is a free listing service. Every listing links to the company's
-					official page, and you apply there, not here.
+					ZeroYOE is a free listing service. Every listing links to the company's official page, and
+					you apply there, not here.
 				</p>
 				<p>
 					Listings are collected automatically and may be late, wrong or already closed. Check the

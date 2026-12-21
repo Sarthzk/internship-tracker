@@ -1,5 +1,5 @@
 export function meta() {
-	return [{ title: "Privacy | Internship Tracker" }];
+	return [{ title: "Privacy | ZeroYOE" }];
 }
 
 export default function Privacy() {
@@ -10,8 +10,8 @@ export default function Privacy() {
 			</div>
 			<div className="prose">
 				<p>
-					Internship Tracker lists public internship postings from official company careers pages.
-					You can browse without an account.
+					ZeroYOE lists public internship postings from official company careers pages. You can
+					browse without an account.
 				</p>
 				<h2>What we store if you sign in</h2>
 				<p>

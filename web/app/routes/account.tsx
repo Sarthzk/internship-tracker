@@ -11,7 +11,7 @@ import { CATEGORIES } from "~/lib/listing";
 import type { Route } from "./+types/account";
 
 export function meta() {
-	return [{ title: "Your account | Internship Tracker" }, { name: "robots", content: "noindex" }];
+	return [{ title: "Your account | ZeroYOE" }, { name: "robots", content: "noindex" }];
 }
 
 export async function loader({ request, context }: Route.LoaderArgs) {
@@ -131,7 +131,7 @@ export default function Account({ loaderData }: Route.ComponentProps) {
 				>
 					Sign out
 				</button>
-				<a className="btn" href="/account/export" download="my-internship-tracker-data.json">
+				<a className="btn" href="/account/export" download="my-zeroyoe-data.json">
 					Download my data
 				</a>
 				<Form
