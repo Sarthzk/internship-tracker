@@ -2481,7 +2481,7 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "oracle_hcm",
     "status": "open",
@@ -9537,6 +9537,38 @@
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Auotmation-Intern-Engineer_JR107398"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Micron",
+    "company_slug": "micron",
+    "date_posted": null,
+    "enrichment": {
+      "category": "hardware",
+      "degree": "B.E./ B. Tech",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-21T10:50:05.300238Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "JR107412",
+    "first_seen": "2026-12-21T10:45:49.355039Z",
+    "id": "workday:micron:JR107412",
+    "is_remote": false,
+    "last_seen": "2026-12-21",
+    "locations": [
+      "Sanand - 303A - AT/SSD/MOD, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Automation Intern/Engineer",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412"
+  },
+  {
     "category": "other",
     "closed_at": "2026-12-16T13:01:23.352496Z",
     "company": "Micron",
@@ -10336,7 +10368,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-21T10:45:49.355039Z",
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -10359,10 +10391,10 @@
     "locations": [
       "Chennai (ex Madras)"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern - Software Developer",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern---Software-Developer_594768"
   },

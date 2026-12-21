@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**376 closed** · Last updated: 2026-12-21 (IST)
+**377 closed** · Last updated: 2026-12-21 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Philips<br><sub>Industrial</sub> | Intern - Software Developer | Chennai (ex Madras) | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern---Software-Developer_594768) | 2026-12-21 | 2026-12-21 |
 | Paytm<br><sub>Fintech</sub> | Product Design Intern - Growth & Communication<br><sub>🎓 Design (Communication, Visual, Interaction, UI/UX or Produc…</sub> | Noida, Uttar Pradesh | — | — | — | [Apply](https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7) | 2026-12-09 | 2026-12-21 |
 | Philips<br><sub>Industrial</sub> | Intern - Software developer | Chennai (ex Madras) | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern----Software-developer_594774) | 2026-12-21 | 2026-12-21 |
 | Google<br><sub>Big Tech</sub> | Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English) | Bengaluru, Karnataka, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/139460656104383174) | 2026-12-10 | 2026-12-21 |
