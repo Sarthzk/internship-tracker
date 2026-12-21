@@ -6,9 +6,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 360 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 361 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
-| Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 1 |
 | Adobe | phenom | ✅ OK | 2026-12-21 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-21 | 1 |
@@ -28,7 +28,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Goldman Sachs | custom | ✅ OK | 2026-12-21 | 0 |
 | Google | custom | ✅ OK | 2026-12-21 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-21 | 0 |
-| Intel | workday | ✅ OK | 2026-12-21 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-21 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-21 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-21 | 0 |
@@ -152,8 +151,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | onsemi | oracle_hcm | ✅ OK | 2026-12-21 | 0 |
 | OpenAI | ashby | ✅ OK | 2026-12-21 | 0 |
 | Palo Alto Networks | workday | ✅ OK | 2026-12-21 | 0 |
-| Paytm | lever | ✅ OK | 2026-12-21 | 1 |
-| Philips | workday | ✅ OK | 2026-12-21 | 2 |
+| Paytm | lever | ✅ OK | 2026-12-21 | 0 |
+| Philips | workday | ✅ OK | 2026-12-21 | 1 |
 | PhonePe | smartrecruiters | ✅ OK | 2026-12-21 | 1 |
 | Plane | ashby | ✅ OK | 2026-12-21 | 0 |
 | Pocket FM | lever | ✅ OK | 2026-12-21 | 0 |
@@ -176,6 +175,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Sprinklr | workday | ✅ OK | 2026-12-21 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | State Street | workday | ✅ OK | 2026-12-21 | 0 |
+| Stryker | workday | ✅ OK | 2026-12-21 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-21 | 0 |
 | Target | workday | ✅ OK | 2026-12-21 | 2 |
