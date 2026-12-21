@@ -128,7 +128,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-21T07:31:01.206764+00:00",
     "company": "Google",
     "company_slug": "google",
     "date_posted": "2026-12-10",
@@ -137,7 +137,7 @@
     "id": "custom:google:139460656104383174",
     "is_remote": false,
     "start_year": 2027,
-    "status": "open",
+    "status": "closed",
     "term": "summer",
     "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)",
     "url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174"
