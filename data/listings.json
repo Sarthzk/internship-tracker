@@ -9963,6 +9963,39 @@
     "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Pune-India/Apprentice_R165057"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Nvidia",
+    "company_slug": "nvidia",
+    "date_posted": null,
+    "enrichment": {
+      "category": "swe",
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-21T13:50:06.938140Z",
+      "model": "openai/gpt-oss-20b",
+      "start_year": 2027,
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "JR2017787-1",
+    "first_seen": "2026-12-21T13:45:48.600565Z",
+    "id": "workday:nvidia:JR2017787-1",
+    "is_remote": false,
+    "last_seen": "2026-12-21",
+    "locations": [
+      "India, Bengaluru"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Networking Software Intern - Spring 2027",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Networking-Software-Intern---Spring-2027_JR2017787-1"
+  },
+  {
     "category": "data_ml",
     "closed_at": null,
     "company": "Nvidia",
