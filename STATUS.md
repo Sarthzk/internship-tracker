@@ -2,19 +2,20 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**200 companies tracked** · 198 OK · 1 failing · 1 blocked by site protection · 24 not tracked · Last updated: 2026-12-21 (IST)
+**200 companies tracked** · 196 OK · 1 failing · 3 blocked by site protection · 24 not tracked · Last updated: 2026-12-21 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 326 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 327 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
+| Caterpillar | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-21 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-21 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-21 | 1 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-21 | 0 |
 | Analog Devices | workday | ✅ OK | 2026-12-21 | 1 |
 | Apple | custom | ✅ OK | 2026-12-21 | 0 |
-| Applied Materials | workday | ✅ OK | 2026-12-21 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-21 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-21 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-21 | 0 |
@@ -73,7 +74,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Broadridge | workday | ✅ OK | 2026-12-21 | 0 |
 | BrowserStack | workday | ✅ OK | 2026-12-21 | 0 |
 | Cars24 | smartrecruiters | ✅ OK | 2026-12-21 | 0 |
-| Caterpillar | workday | ✅ OK | 2026-12-21 | 0 |
 | Cerebras | ashby | ✅ OK | 2026-12-21 | 0 |
 | Ciena | workday | ✅ OK | 2026-12-21 | 0 |
 | Cigna | workday | ✅ OK | 2026-12-21 | 0 |
