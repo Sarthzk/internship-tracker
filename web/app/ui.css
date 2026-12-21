@@ -623,7 +623,7 @@ dialog.sheet::backdrop {
 	text-align: right;
 }
 
-/* Theme toggle: one icon per theme, the circle-reveal runs through the View Transitions API. */
+/* Theme toggle: the icon shows the theme you will switch to, the circle-reveal runs through the View Transitions API. */
 .theme-toggle {
 	display: inline-grid;
 	place-items: center;
@@ -635,8 +635,8 @@ dialog.sheet::backdrop {
 		transform 240ms ease,
 		opacity 240ms ease;
 }
-:root[data-theme="light"] .icon-moon,
-:root[data-theme="dark"] .icon-sun {
+:root[data-theme="light"] .icon-sun,
+:root[data-theme="dark"] .icon-moon {
 	opacity: 0;
 	transform: rotate(-60deg) scale(0.5);
 }

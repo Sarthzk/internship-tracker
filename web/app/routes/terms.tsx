@@ -10,8 +10,8 @@ export default function Terms() {
 			</div>
 			<div className="prose">
 				<p>
-					ZeroYOE is a free listing service. Every listing links to the company's
-					official page, and you apply there, not here.
+					ZeroYOE is a free listing service. Every listing links to the company's official page, and
+					you apply there, not here.
 				</p>
 				<p>
 					Listings are collected automatically and may be late, wrong or already closed. Check the
