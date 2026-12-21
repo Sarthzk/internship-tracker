@@ -4181,6 +4181,38 @@
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117"
   },
   {
+    "category": "hardware",
+    "closed_at": null,
+    "company": "Analog Devices",
+    "company_slug": "analog-devices",
+    "date_posted": null,
+    "enrichment": {
+      "category": "hardware",
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-21T19:34:14.435465Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "R269123",
+    "first_seen": "2026-12-21T19:29:51.494899Z",
+    "id": "workday:analog-devices:R269123",
+    "is_remote": false,
+    "last_seen": "2026-12-21",
+    "locations": [
+      "India, Bangalore, Nova"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Embedded Intern",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269123"
+  },
+  {
     "category": "other",
     "closed_at": "2026-12-21T01:16:06.104901Z",
     "company": "Analog Devices",

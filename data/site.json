@@ -1985,6 +1985,26 @@
   },
   {
     "batches": [],
+    "category": "hardware",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Analog Devices",
+    "company_slug": "analog-devices",
+    "date_posted": null,
+    "duration_months": null,
+    "first_seen": "2026-12-21T19:29:51.494899+00:00",
+    "id": "workday:analog-devices:R269123",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Embedded Intern",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269123"
+  },
+  {
+    "batches": [],
     "category": "other",
     "cities": [
       "Bengaluru"
@@ -6169,46 +6189,6 @@
   },
   {
     "batches": [],
-    "category": "other",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-11-21T19:20:46.907461+00:00",
-    "company": "Zebra Technologies",
-    "company_slug": "zebra-technologies",
-    "date_posted": null,
-    "duration_months": null,
-    "first_seen": "2026-11-19T06:20:44.778212+00:00",
-    "id": "workday:zebra-technologies:JR103383",
-    "is_remote": false,
-    "start_year": null,
-    "status": "closed",
-    "term": "unknown",
-    "title": "Intern-1",
-    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/Intern-1_JR103383"
-  },
-  {
-    "batches": [],
-    "category": "other",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-11-21T19:20:46.907461+00:00",
-    "company": "Zebra Technologies",
-    "company_slug": "zebra-technologies",
-    "date_posted": null,
-    "duration_months": null,
-    "first_seen": "2026-11-19T06:01:21.607020+00:00",
-    "id": "workday:zebra-technologies:JR103384",
-    "is_remote": false,
-    "start_year": null,
-    "status": "closed",
-    "term": "unknown",
-    "title": "Intern support II-1",
-    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/Intern-support-II-1_JR103384"
-  },
-  {
-    "batches": [],
     "category": "swe",
     "cities": [
       "Bengaluru"
@@ -6226,46 +6206,6 @@
     "term": "six_month",
     "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103480"
-  },
-  {
-    "batches": [],
-    "category": "other",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-11-21T19:20:46.907461+00:00",
-    "company": "Zebra Technologies",
-    "company_slug": "zebra-technologies",
-    "date_posted": null,
-    "duration_months": null,
-    "first_seen": "2026-11-19T06:01:21.607020+00:00",
-    "id": "workday:zebra-technologies:JR103681",
-    "is_remote": false,
-    "start_year": null,
-    "status": "closed",
-    "term": "unknown",
-    "title": "Intern support II-1",
-    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/Intern-support-II-1_JR103681"
-  },
-  {
-    "batches": [],
-    "category": "other",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-11-21T19:20:46.907461+00:00",
-    "company": "Zebra Technologies",
-    "company_slug": "zebra-technologies",
-    "date_posted": null,
-    "duration_months": null,
-    "first_seen": "2026-11-19T06:20:44.778212+00:00",
-    "id": "workday:zebra-technologies:JR103699",
-    "is_remote": false,
-    "start_year": null,
-    "status": "closed",
-    "term": "unknown",
-    "title": "Intern II",
-    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/Intern-II_JR103699"
   },
   {
     "batches": [],
