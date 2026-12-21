@@ -1549,7 +1549,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-21T21:31:00.938984+00:00",
     "company": "RTX",
     "company_slug": "rtx",
     "date_posted": "2026-12-21",
@@ -1558,7 +1558,7 @@
     "id": "phenom:rtx:01895177",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Workday Integration Intern",
     "url": "https://careers.rtx.com/global/en/job/01895177"
