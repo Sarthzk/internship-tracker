@@ -1904,7 +1904,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-21T19:15:53.141454Z",
     "company": "American Express",
     "company_slug": "american-express",
     "date_posted": "2026-12-14",
@@ -1927,10 +1927,10 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016514"
   },
@@ -8031,7 +8031,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-21T19:15:53.141454Z",
     "company": "GE Vernova",
     "company_slug": "ge-vernova",
     "date_posted": null,
@@ -8054,10 +8054,10 @@
     "locations": [
       "Chennai"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Software Intern",
     "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/Intern_R5061434-2"
   },
@@ -10364,7 +10364,7 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-21T18:35:10.109636Z",
+    "closed_at": null,
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -10387,10 +10387,10 @@
     "locations": [
       "Chennai (ex Madras)"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Apprentice - Product Configuration Management",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Apprentice---Product-Configuration-Management_593810"
   },

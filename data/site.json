@@ -2995,7 +2995,7 @@
     "cities": [
       "Chennai"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-21T19:15:53.141454+00:00",
     "company": "GE Vernova",
     "company_slug": "ge-vernova",
     "date_posted": null,
@@ -3004,7 +3004,7 @@
     "id": "workday:ge-vernova:R5061434-2",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Software Intern",
     "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/Intern_R5061434-2"
@@ -4387,7 +4387,7 @@
     "cities": [
       "Chennai"
     ],
-    "closed_at": "2026-12-21T18:35:10.109636+00:00",
+    "closed_at": null,
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -4396,7 +4396,7 @@
     "id": "workday:philips:593810",
     "is_remote": false,
     "start_year": null,
-    "status": "closed",
+    "status": "open",
     "term": "unknown",
     "title": "Apprentice - Product Configuration Management",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Apprentice---Product-Configuration-Management_593810"
