@@ -8,6 +8,10 @@ start date, but only when the title says internship: the search also matches job
 so most hits are other roles that the filters drop anyway, and a detail request for each (one
 per second, per board) made large boards slower than the per-company time limit.
 
+A company can have more than one board (e.g. a separate one for students): `extra_sites` in its
+`ats_config` lists the others. If one board fails the whole fetch fails, so that board's listings
+are never counted as missing. Only add boards that the site's robots.txt allows.
+
 The page limit is a safety net: if a board offers no location facet and has more matches than
 we are willing to page through, the fetch fails loudly instead of silently missing postings.
 """
@@ -211,71 +215,78 @@ def _detail_locations(info: dict) -> list[str]:
     return locations
 
 
-async def fetch(company: Company, client: object) -> list[RawPosting]:
-    cfg = company.ats_config
-    host, tenant, site = cfg["host"], cfg["tenant"], cfg["site"]
+async def _fetch_site(session: AsyncSession, company: Company, site: str) -> list[RawPosting]:
+    host, tenant = company.ats_config["host"], company.ats_config["tenant"]
     base = f"https://{host}/wday/cxs/{tenant}/{site}"
 
+    page = await _search(session, base, {}, 0)
+    total = page.get("total")
+    if not isinstance(total, int):
+        raise FetchError("workday: search response has no total")
+    facets = find_india_facets(page.get("facets"))
+    if facets:
+        page = await _search(session, base, facets, 0)
+        total = page.get("total")
+        if not isinstance(total, int):
+            raise FetchError("workday: filtered search response has no total")
+    elif _location_facets(page.get("facets")):
+        # The board lists locations but India is not among them: no India matches at all.
+        return []
+    elif total > MAX_PAGES * PAGE_SIZE:
+        raise FetchError(f"workday: {total} matches and no location facet to narrow them")
+
+    # Only the first page reports `total`, so keep it and page by offset.
+    jobs: list[dict] = list(page["jobPostings"])
+    offset = PAGE_SIZE
+    while len(jobs) < total and offset < MAX_PAGES * PAGE_SIZE:
+        more = (await _search(session, base, facets, offset))["jobPostings"]
+        if not more:
+            break
+        jobs += more
+        offset += PAGE_SIZE
+
+    postings = []
+    skipped = 0
+    for job in jobs:
+        if not isinstance(job, dict) or not job.get("externalPath") or not job.get("title"):
+            skipped += 1  # nothing to link to, so it cannot be published
+            continue
+        path = job["externalPath"]
+        locations = [job["locationsText"]] if job.get("locationsText") else []
+        date_posted = None
+        if (
+            len(locations) == 1
+            and _MULTI_LOCATION.fullmatch(locations[0].strip())
+            and is_internship(job["title"])
+        ):
+            info = await _detail(session, base, path)
+            locations = _detail_locations(info) or locations
+            date_posted = parse_iso_date(info.get("startDate"))
+        postings.append(
+            RawPosting(
+                company_slug=company.slug,
+                source="workday",
+                external_id=_external_id(path),
+                title=job["title"].strip(),
+                locations=locations,
+                is_remote=mentions_remote(*locations),
+                url=f"https://{host}/{site}{path}",
+                date_posted=date_posted,
+            )
+        )
+    if jobs and not postings:
+        raise FetchError(f"workday: none of {skipped} postings has a title and path")
+    return postings
+
+
+async def fetch(company: Company, client: object) -> list[RawPosting]:
+    cfg = company.ats_config
+    postings: list[RawPosting] = []
     async with AsyncSession(
         impersonate="chrome", timeout=TIMEOUT_SECONDS, trust_env=True
     ) as session:
-        page = await _search(session, base, {}, 0)
-        total = page.get("total")
-        if not isinstance(total, int):
-            raise FetchError("workday: search response has no total")
-        facets = find_india_facets(page.get("facets"))
-        if facets:
-            page = await _search(session, base, facets, 0)
-            total = page.get("total")
-            if not isinstance(total, int):
-                raise FetchError("workday: filtered search response has no total")
-        elif _location_facets(page.get("facets")):
-            # The board lists locations but India is not among them: no India matches at all.
-            return []
-        elif total > MAX_PAGES * PAGE_SIZE:
-            raise FetchError(f"workday: {total} matches and no location facet to narrow them")
-
-        # Only the first page reports `total`, so keep it and page by offset.
-        jobs: list[dict] = list(page["jobPostings"])
-        offset = PAGE_SIZE
-        while len(jobs) < total and offset < MAX_PAGES * PAGE_SIZE:
-            more = (await _search(session, base, facets, offset))["jobPostings"]
-            if not more:
-                break
-            jobs += more
-            offset += PAGE_SIZE
-
-        postings = []
-        skipped = 0
-        for job in jobs:
-            if not isinstance(job, dict) or not job.get("externalPath") or not job.get("title"):
-                skipped += 1  # nothing to link to, so it cannot be published
-                continue
-            path = job["externalPath"]
-            locations = [job["locationsText"]] if job.get("locationsText") else []
-            date_posted = None
-            if (
-                len(locations) == 1
-                and _MULTI_LOCATION.fullmatch(locations[0].strip())
-                and is_internship(job["title"])
-            ):
-                info = await _detail(session, base, path)
-                locations = _detail_locations(info) or locations
-                date_posted = parse_iso_date(info.get("startDate"))
-            postings.append(
-                RawPosting(
-                    company_slug=company.slug,
-                    source="workday",
-                    external_id=_external_id(path),
-                    title=job["title"].strip(),
-                    locations=locations,
-                    is_remote=mentions_remote(*locations),
-                    url=f"https://{host}/{site}{path}",
-                    date_posted=date_posted,
-                )
-            )
-        if jobs and not postings:
-            raise FetchError(f"workday: none of {skipped} postings has a title and path")
+        for site in [cfg["site"], *cfg.get("extra_sites", [])]:
+            postings += await _fetch_site(session, company, site)
     return postings
 
 

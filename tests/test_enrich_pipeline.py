@@ -3,6 +3,7 @@
 import json
 from datetime import UTC, datetime, timedelta
 
+import pytest
 import respx
 
 from tests.test_enrich import FakeCompleter, reply
@@ -108,8 +109,9 @@ def company(ats: str, **config) -> Company:
     return Company(name="X", slug="x", tier=1, ats=ats, ats_config=config, enabled=True)
 
 
-async def test_workday_description_comes_from_the_matching_api_path():
-    cfg = {"host": "x.wd1.myworkdayjobs.com", "tenant": "x", "site": "Careers"}
+@pytest.mark.parametrize("sites", [{"site": "Careers"}, {"site": "A", "extra_sites": ["Careers"]}])
+async def test_workday_description_comes_from_the_matching_api_path(sites):
+    cfg = {"host": "x.wd1.myworkdayjobs.com", "tenant": "x", **sites}
     li = listing_for("workday", "R1", "https://x.wd1.myworkdayjobs.com/Careers/job/Pune/Intern_R1")
     api = "https://x.wd1.myworkdayjobs.com/wday/cxs/x/Careers/job/Pune/Intern_R1"
     with respx.mock:

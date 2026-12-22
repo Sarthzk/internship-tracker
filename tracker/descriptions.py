@@ -45,12 +45,14 @@ async def _greenhouse(listing: Listing, company: Company, client: httpx.AsyncCli
 
 async def _workday(listing: Listing, company: Company, client: httpx.AsyncClient) -> str | None:
     cfg = company.ats_config
-    # The posting URL ends in `/job/<location>/<slug>`; the same path on the JSON API is the detail.
+    # The posting URL ends in `/<site>/job/<location>/<slug>`; the same path on the JSON API is the
+    # detail. The site comes from the URL because a company can have several.
     path = urlparse(listing.url).path
     marker = path.find("/job/")
     if marker < 0:
         return None
-    url = f"https://{cfg['host']}/wday/cxs/{cfg['tenant']}/{cfg['site']}{path[marker:]}"
+    site = path[:marker].rsplit("/", 1)[-1]
+    url = f"https://{cfg['host']}/wday/cxs/{cfg['tenant']}/{site}{path[marker:]}"
     payload = await get_json(client, url, headers={"Accept": "application/json"})
     info = payload.get("jobPostingInfo") if isinstance(payload, dict) else None
     return to_text(info.get("jobDescription")) if isinstance(info, dict) else None

@@ -350,3 +350,27 @@ async def test_redirect_to_the_maintenance_page_is_reported_as_workday_maintenan
     monkeypatch.setattr(workday, "AsyncSession", MaintenanceSession)
     with pytest.raises(FetchError, match="Workday maintenance"):
         await run_fetch()
+
+
+def two_board_company() -> Company:
+    c = company()
+    return c.model_copy(update={"ats_config": {**c.ats_config, "extra_sites": ["Students"]}})
+
+
+async def test_extra_sites_are_fetched_and_link_to_their_own_board():
+    students = f"https://{HOST}/wday/cxs/{TENANT}/Students/jobs"
+    with respx.mock:
+        respx.post(SEARCH).respond(200, json=page([job(1), job(2)]))
+        respx.post(students).respond(200, json=page([job(3)]))
+        postings = await workday.fetch(two_board_company(), None)
+    assert [p.external_id for p in postings] == ["JR1", "JR2", "JR3"]
+    assert f"/{SITE}/job/" in postings[1].url and "/Students/job/" in postings[2].url
+
+
+async def test_one_failing_site_fails_the_whole_fetch():
+    """Otherwise that board's listings would look missing and be closed by mistake."""
+    with respx.mock:
+        respx.post(SEARCH).respond(200, json=page([job(1)]))
+        respx.post(f"https://{HOST}/wday/cxs/{TENANT}/Students/jobs").respond(403)
+        with pytest.raises(FetchError, match="403"):
+            await workday.fetch(two_board_company(), None)
