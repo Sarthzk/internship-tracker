@@ -12,6 +12,22 @@
 	],
 	"durable_objects": { "bindings": [{ "name": "LISTINGS_HUB", "class_name": "ListingsHub" }] },
 	"migrations": [{ "tag": "v1", "new_sqlite_classes": ["ListingsHub"] }],
+	// Personal alerts (app/.server/alerts.ts). Create both queues before the first deploy (RUNBOOK.md).
+	// One message at a time keeps an invocation inside the Workers Free limits and Telegram's rate limit.
+	"queues": {
+		"producers": [{ "binding": "ALERTS", "queue": "internship-alerts" }],
+		"consumers": [
+			{
+				"queue": "internship-alerts",
+				"max_batch_size": 1,
+				"max_batch_timeout": 0,
+				"max_concurrency": 1,
+				"max_retries": 8,
+				"retry_delay": 60, // after a crash; normal retries set their own delay
+				"dead_letter_queue": "internship-alerts-dlq"
+			}
+		]
+	},
 	"upload_source_maps": true,
 	"version_metadata": { "binding": "VERSION" },
 	// Approximate, per Cloudflare location. READS counts page renders (cached pages are not counted, so a
@@ -42,6 +58,22 @@
 			],
 			"durable_objects": { "bindings": [{ "name": "LISTINGS_HUB", "class_name": "ListingsHub" }] },
 			"migrations": [{ "tag": "v1", "new_sqlite_classes": ["ListingsHub"] }],
+			// Personal alerts (app/.server/alerts.ts). Create both queues before the first deploy (RUNBOOK.md).
+			// One message at a time keeps an invocation inside the Workers Free limits and Telegram's rate limit.
+			"queues": {
+				"producers": [{ "binding": "ALERTS", "queue": "internship-alerts-staging" }],
+				"consumers": [
+					{
+						"queue": "internship-alerts-staging",
+						"max_batch_size": 1,
+						"max_batch_timeout": 0,
+						"max_concurrency": 1,
+						"max_retries": 8,
+						"retry_delay": 60, // after a crash; normal retries set their own delay
+						"dead_letter_queue": "internship-alerts-dlq-staging"
+					}
+				]
+			},
 			"d1_databases": [
 				{ "binding": "DB", "database_name": "internship-tracker-staging", "migrations_dir": "drizzle" }
 			]
