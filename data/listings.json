@@ -9746,31 +9746,33 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-18T13:45:49.349365Z",
+    "closed_at": null,
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
     "enrichment": {
-      "degree": null,
+      "category": "swe",
+      "degree": "Computer Science, Information Technology, or a related field",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-18T05:05:17.685107Z",
+      "enriched_at": "2026-12-22T14:19:49.051850Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "WD30286889-1",
     "first_seen": "2026-12-18T04:46:00.181599Z",
     "id": "workday:johnson-controls:WD30286889-1",
     "is_remote": false,
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-22",
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286889-1"
   },
@@ -11383,7 +11385,7 @@
     "locations": [
       "India - Bangalore"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
