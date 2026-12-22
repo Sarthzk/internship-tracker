@@ -1,4 +1,6 @@
 import { createRequestHandler } from "react-router";
+import { type AlertJob, consumeAlerts, telegramSender } from "../app/.server/alerts";
+import { getDb } from "../app/.server/db";
 import { HUB_SHARDS, hubName } from "../app/lib/hub-shards";
 import { clientKey, guard, overLimit, tooMany } from "./guard";
 import { isShared, sharedPage } from "./page-cache";
@@ -83,4 +85,13 @@ export default {
 			);
 		}
 	},
-} satisfies ExportedHandler<Env>;
+	async queue(batch, env) {
+		const token = env.TELEGRAM_LOGIN_BOT_TOKEN;
+		if (!token) throw new Error("TELEGRAM_LOGIN_BOT_TOKEN is not set"); // retried, then dead-lettered
+		await consumeAlerts(batch.messages, {
+			db: getDb(env.DB),
+			queue: env.ALERTS,
+			send: telegramSender(token),
+		});
+	},
+} satisfies ExportedHandler<Env, AlertJob>;

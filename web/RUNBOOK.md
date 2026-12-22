@@ -1,7 +1,7 @@
 # Runbook
 
 ## First deploy (owner)
-1. `npx wrangler login`, then in Cloudflare create nothing by hand: the first deploy creates the D1 database.
+1. `npx wrangler login`, then create the alert queues (see Personal alerts). Nothing else by hand: the first deploy creates the D1 database.
 2. Workers Builds: root `web`, build `npm run build`, deploy `npx wrangler d1 migrations apply DB --remote && npx wrangler deploy`.
 3. Secrets (`npx wrangler secret put NAME`): `INGEST_SECRET`, `BETTER_AUTH_SECRET`, and when ready `GOOGLE_CLIENT_ID/SECRET`, `GITHUB_CLIENT_ID/SECRET`, `TELEGRAM_LOGIN_BOT_TOKEN`, `TELEGRAM_LOGIN_BOT_USERNAME`.
 4. GitHub repo secrets: `SITE_INGEST_URL` (`https://<worker>/api/ingest`) and `INGEST_SECRET` (same value).
@@ -21,7 +21,19 @@ Listings are rebuilt on the next tracker run anyway; user data (profiles, saved,
 ## Rotate a secret
 `npx wrangler secret put INGEST_SECRET` and update the GitHub secret with the same value. Rotating `BETTER_AUTH_SECRET` signs everyone out.
 
+## Personal alerts (Cloudflare Queues)
+Create both queues once, **before** deploying a version that uses them:
+`npx wrangler queues create internship-alerts` and `npx wrangler queues create internship-alerts-dlq`
+(staging: the same names ending in `-staging`).
+
+- Ingest queues the new listing ids; the consumer (`app/.server/alerts.ts`) matches 100 subscribers per message and sends at most 15 alerts per message, one message at a time.
+- Telegram 429 waits as long as Telegram asks. Server and network errors wait 30 s, doubling up to 1 h. After 8 retries (about 2 h) the message goes to `internship-alerts-dlq`.
+- Watch: Worker logs with `event` = `alerts_retry`, `alerts_enqueue_failed` or `alert_rejected`, and the DLQ's backlog in the dashboard. Workers Free deletes queued and dead messages after 24 h.
+- After fixing the cause, a dead message can be sent to `internship-alerts` again as it is (JSON). Alerts already delivered are skipped.
+- Workers Free allows 10,000 queue operations a day, about 3 per message. D1's 100,000 written rows a day run out first: an alert writes 3, so plan for well under 30,000 alerts a day.
+
 ## Kill switches
+- Stop personal alerts: `npx wrangler queues pause-delivery internship-alerts` (`resume-delivery` to go on; on Workers Free, messages older than 24 h are gone).
 - Stop live updates: remove the `/api/live` branch in `workers/app.ts` (pages fall back to refetch on focus).
 - Stop ingest writes: delete the Worker secret `INGEST_SECRET` (every ingest then answers 401).
 - Hide a bad listing: `/admin`.

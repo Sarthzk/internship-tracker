@@ -1,10 +1,27 @@
-import { and, eq, gte, inArray } from "drizzle-orm";
+import { and, asc, eq, gt, gte, type SQL, sql } from "drizzle-orm";
 import type { Listing } from "~/lib/listing";
 import type { Db } from "./db";
-import { account, notification, profile } from "./schema";
+import { chunk, fromRow } from "./ingest";
+import { account, listings, notification, profile } from "./schema";
 
+/* Alerts run on Cloudflare Queues. Ingest queues one "match" message per 100 new listings. Each match
+ * message handles one page of subscribers, queues "send" messages for them, then queues the next page.
+ * Sizes keep one invocation inside Workers Free: 50 external calls and 50 D1 queries. The consumer must
+ * take one message per invocation (max_batch_size 1). */
 export const DAILY_LIMIT = 20;
-export const MAX_PER_RUN = 200; // total messages one ingest may send (Worker subrequest budget)
+export const SUBSCRIBERS_PER_PAGE = 100;
+export const PER_MESSAGE = 15; // at most 3 D1 queries per alert, plus 1
+const LISTINGS_PER_MATCH = 100;
+const SEND_BATCH = 25; // sendBatch takes 256 KB
+const MAX_DELAY_S = 24 * 3600; // Queues limit
+
+export type Alert = { userId: string; chatId: string; listingId: string };
+export type AlertJob =
+	{ kind: "match"; ids: string[]; after: string } | { kind: "send"; alerts: Alert[] };
+type AlertQueue = {
+	send(body: AlertJob): Promise<unknown>;
+	sendBatch(messages: { body: AlertJob }[]): Promise<unknown>;
+};
 
 export type Subscriber = {
 	userId: string;
@@ -27,7 +44,7 @@ export function matches(l: Listing, s: Subscriber): boolean {
 	return true;
 }
 
-export async function subscribers(db: Db): Promise<Subscriber[]> {
+async function subscribers(db: Db, after: string): Promise<Subscriber[]> {
 	const rows = await db
 		.select({
 			userId: profile.userId,
@@ -38,12 +55,27 @@ export async function subscribers(db: Db): Promise<Subscriber[]> {
 		})
 		.from(profile)
 		.innerJoin(account, and(eq(account.userId, profile.userId), eq(account.providerId, "telegram")))
-		.where(eq(profile.alertsOn, true));
+		.where(and(eq(profile.alertsOn, true), gt(profile.userId, after)))
+		.orderBy(asc(profile.userId))
+		.limit(SUBSCRIBERS_PER_PAGE);
 	return rows.map((r) => ({
 		...r,
 		cities: JSON.parse(r.cities),
 		categories: JSON.parse(r.categories),
 	}));
+}
+
+/** `column in (values)` with one bound parameter: D1 allows only 100 per query. */
+const among = (column: SQL | typeof listings.id | typeof notification.userId, values: string[]) =>
+	sql`${column} in (select value from json_each(${JSON.stringify(values)}))`;
+
+/** Read from the table, not the cached public copy, which can be a minute old and miss new listings. */
+async function openListings(db: Db, ids: string[]): Promise<Listing[]> {
+	const rows = await db
+		.select()
+		.from(listings)
+		.where(and(among(listings.id, ids), eq(listings.status, "open"), eq(listings.hidden, false)));
+	return rows.map(fromRow);
 }
 
 const esc = (t: string) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -53,7 +85,9 @@ export function formatAlert(l: Listing): string {
 	return `<b>${esc(l.title)}</b>\n${esc(l.company)} · ${esc(where)}\n${l.url}`;
 }
 
-export type Send = (chatId: string, html: string) => Promise<"ok" | "blocked" | "failed">;
+/** "failed" is worth retrying, "rejected" is not. */
+export type SendResult = "ok" | "blocked" | "rejected" | "failed" | { retryAfter: number };
+export type Send = (chatId: string, html: string) => Promise<SendResult>;
 
 /** Telegram Bot API sender. The token is in the URL path, so nothing here may log the URL or the error. */
 export function telegramSender(token: string): Send {
@@ -68,75 +102,145 @@ export function telegramSender(token: string): Send {
 					parse_mode: "HTML",
 					disable_web_page_preview: true,
 				}),
+				signal: AbortSignal.timeout(10_000),
 			});
+			if (res.status === 429) {
+				const body = (await res.json()) as { parameters?: { retry_after?: number } };
+				const seconds = Number(body.parameters?.retry_after);
+				return seconds > 0 ? { retryAfter: seconds } : "failed";
+			}
+			await res.body?.cancel();
 			if (res.ok) return "ok";
-			return res.status === 403 ? "blocked" : "failed";
+			if (res.status === 403) return "blocked";
+			return res.status === 400 ? "rejected" : "failed";
 		} catch {
 			return "failed";
 		}
 	};
 }
 
-/** Send each new listing once to every matching subscriber, within the daily limit.
- *  A row is recorded only after Telegram accepted the message. A failed send is not retried (the listing
- *  is no longer "new" at the next ingest): alerts are best effort, the website is the record. */
-export async function sendAlerts(
-	db: Db,
-	fresh: Listing[],
-	send: Send,
-	now = new Date(),
-): Promise<{ sent: number; skipped: number; disabled: number }> {
-	const out = { sent: 0, skipped: 0, disabled: 0 };
-	if (!fresh.length) return out;
-	const since = new Date(now.getTime() - 24 * 3600 * 1000).toISOString();
-	for (const sub of await subscribers(db)) {
-		const mine = fresh.filter((l) => matches(l, sub));
-		if (!mine.length) continue;
-		const already = await db
-			.select({ listingId: notification.listingId, sentAt: notification.sentAt })
-			.from(notification)
-			.where(
-				and(
-					eq(notification.userId, sub.userId),
-					inArray(
-						notification.listingId,
-						mine.map((l) => l.id),
-					),
-				),
-			);
-		const done = new Set(already.map((r) => r.listingId));
-		const today = (
-			await db
-				.select({ id: notification.listingId })
-				.from(notification)
-				.where(and(eq(notification.userId, sub.userId), gte(notification.sentAt, since)))
-		).length;
-		let budget = DAILY_LIMIT - today;
-		for (const l of mine) {
-			if (done.has(l.id)) continue;
-			if (budget <= 0 || out.sent >= MAX_PER_RUN) {
-				out.skipped++;
-				continue;
-			}
-			const result = await send(sub.chatId, formatAlert(l));
-			if (result === "ok") {
-				await db
-					.insert(notification)
-					.values({ userId: sub.userId, listingId: l.id, sentAt: now.toISOString() })
-					.onConflictDoNothing();
-				budget--;
-				out.sent++;
-			} else if (result === "blocked") {
-				// The user stopped the bot: turn their alerts off instead of failing every time.
-				await db.update(profile).set({ alertsOn: false }).where(eq(profile.userId, sub.userId));
-				out.disabled++;
-				break;
-			} else {
-				out.skipped++;
-			}
-		}
+/** Queue the matching of new listings against every subscriber. */
+export async function enqueueAlerts(queue: AlertQueue, newIds: string[]): Promise<void> {
+	for (const ids of chunk(newIds, LISTINGS_PER_MATCH)) {
+		await queue.send({ kind: "match", ids, after: "" });
 	}
-	return out;
+}
+
+async function matchPage(db: Db, queue: AlertQueue, ids: string[], after: string) {
+	const fresh = await openListings(db, ids);
+	const subs = fresh.length ? await subscribers(db, after) : [];
+	const last = subs.at(-1);
+	if (!last) return;
+	const already = await db
+		.select({ userId: notification.userId, listingId: notification.listingId })
+		.from(notification)
+		.where(
+			and(
+				among(
+					notification.userId,
+					subs.map((s) => s.userId),
+				),
+				among(sql`${notification.listingId}`, ids),
+			),
+		);
+	const done = new Set(already.map((r) => `${r.userId} ${r.listingId}`));
+	const alerts = subs.flatMap((s) =>
+		fresh
+			.filter((l) => matches(l, s) && !done.has(`${s.userId} ${l.id}`))
+			.slice(0, DAILY_LIMIT)
+			.map((l): Alert => ({ userId: s.userId, chatId: s.chatId, listingId: l.id })),
+	);
+	const messages = chunk(alerts, PER_MESSAGE).map((a) => ({
+		body: { kind: "send" as const, alerts: a },
+	}));
+	for (const part of chunk(messages, SEND_BATCH)) await queue.sendBatch(part);
+	// Last, so a retry of this page does not start the following pages twice.
+	if (subs.length === SUBSCRIBERS_PER_PAGE) {
+		await queue.send({ kind: "match", ids, after: last.userId });
+	}
+}
+
+/** Take the unique (user, listing) row before sending. One statement checks everything, so a duplicate
+ *  delivery, a user over the daily limit and a user who turned alerts off all get nothing. */
+async function claim(db: Db, a: Alert, now: Date): Promise<boolean> {
+	const since = new Date(now.getTime() - 24 * 3600 * 1000).toISOString();
+	const today = db
+		.select({ n: sql`count(*)` })
+		.from(notification)
+		.where(and(eq(notification.userId, a.userId), gte(notification.sentAt, since)));
+	const rows = await db.all(sql`
+		insert into notification (user_id, listing_id, sent_at)
+		select ${a.userId}, ${a.listingId}, ${now.toISOString()}
+		where exists (select 1 from profile where user_id = ${a.userId} and alerts_on = 1)
+			and (${today}) < ${DAILY_LIMIT}
+		on conflict do nothing
+		returning listing_id`);
+	return rows.length > 0;
+}
+
+const release = (db: Db, a: Alert) =>
+	db
+		.delete(notification)
+		.where(and(eq(notification.userId, a.userId), eq(notification.listingId, a.listingId)));
+
+/** Returns null when finished, or what to wait before trying the rest again. */
+async function sendPage(db: Db, alerts: Alert[], send: Send): Promise<SendResult | null> {
+	const open = await openListings(
+		db,
+		alerts.map((a) => a.listingId),
+	);
+	const byId = new Map(open.map((l) => [l.id, l]));
+	let again: SendResult | null = null;
+	for (const a of alerts) {
+		const listing = byId.get(a.listingId);
+		if (!listing || !(await claim(db, a, new Date()))) continue;
+		// If the Worker dies between claim and release, this one alert is lost. The other order would
+		// repeat it on every retry while D1 refuses writes.
+		const result = await send(a.chatId, formatAlert(listing));
+		if (result === "ok") continue;
+		await release(db, a);
+		// The user stopped the bot: turn their alerts off instead of failing every time.
+		if (result === "blocked") await setAlerts(db, a.userId, false);
+		else if (result === "rejected") console.error(JSON.stringify({ event: "alert_rejected" }));
+		else again = result;
+		if (typeof result === "object") break; // 429: more calls now only make the wait longer
+	}
+	return again;
+}
+
+/** Queue consumer. Finished messages are acknowledged; the rest come back later, and after `max_retries`
+ *  go to the dead-letter queue. */
+export async function consumeAlerts(
+	messages: readonly Pick<Message<AlertJob>, "body" | "attempts" | "ack" | "retry">[],
+	{ db, queue, send }: { db: Db; queue: AlertQueue; send: Send },
+): Promise<void> {
+	for (const m of messages) {
+		let again: SendResult | null = null;
+		let error: string | undefined;
+		try {
+			if (m.body.kind === "match") await matchPage(db, queue, m.body.ids, m.body.after);
+			else again = await sendPage(db, m.body.alerts, send);
+		} catch (e) {
+			again = "failed";
+			error = String((e as Error).cause ?? e); // Drizzle's own message holds the user ids
+		}
+		if (again === null) {
+			m.ack();
+			continue;
+		}
+		const wait = typeof again === "object" ? again.retryAfter : 30 * 2 ** (m.attempts - 1);
+		const delaySeconds = Math.min(wait, typeof again === "object" ? MAX_DELAY_S : 3600);
+		console.error(
+			JSON.stringify({
+				event: "alerts_retry",
+				kind: m.body.kind,
+				attempts: m.attempts,
+				delaySeconds,
+				error,
+			}),
+		);
+		m.retry({ delaySeconds });
+	}
 }
 
 export async function setAlerts(db: Db, userId: string, on: boolean): Promise<boolean> {
