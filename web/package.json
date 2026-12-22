@@ -29,7 +29,7 @@
 		"vite": "^7.0.0",
 		"vite-tsconfig-paths": "5.1.4",
 		"vitest": "^5.1.2",
-		"wrangler": "4.136.1"
+		"wrangler": "4.172.1"
 	},
 	"private": true,
 	"scripts": {
@@ -48,5 +48,10 @@
 		"db:migrate:local": "wrangler d1 migrations apply DB --local",
 		"db:seed:local": "node scripts/seed-local.mjs"
 	},
-	"type": "module"
+	"type": "module",
+	"overrides": {
+		"@esbuild-kit/core-utils": {
+			"esbuild": "^0.25.0"
+		}
+	}
 }
