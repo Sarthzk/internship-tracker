@@ -7,6 +7,7 @@ from curl_cffi.requests.errors import CurlError
 
 from tracker.fetchers import FetchError, get_fetcher, phenom
 from tracker.fetchers.phenom import fetch
+from tracker.http import USER_AGENT
 from tracker.models import Company
 
 COMPANY = Company(
@@ -25,11 +26,11 @@ def curl_session(monkeypatch):
     sessions = []
 
     class HttpxSession:
-        def __init__(self, *, impersonate, timeout, trust_env):
-            assert impersonate == "chrome"
+        def __init__(self, *, timeout, trust_env, headers):
+            assert headers == {"User-Agent": USER_AGENT}  # no browser imitation
             assert timeout == phenom.TIMEOUT_SECONDS
             assert trust_env is True
-            self.client = httpx.AsyncClient(timeout=timeout, trust_env=trust_env)
+            self.client = httpx.AsyncClient(timeout=timeout, trust_env=trust_env, headers=headers)
             self.request_count = 0
             sessions.append(self)
 

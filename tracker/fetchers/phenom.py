@@ -28,6 +28,7 @@ from tracker.http import (
     MAX_RESPONSE_BYTES,
     PACED_SUFFIXES,
     RATE_LIMIT_FACTOR,
+    USER_AGENT,
     is_challenge,
     pace_group,
     throttle_key,
@@ -172,7 +173,7 @@ async def fetch(company: Company, client: object) -> list[RawPosting]:
     jobs: list[object] = []
     total = 0
     async with AsyncSession(
-        impersonate="chrome", timeout=TIMEOUT_SECONDS, trust_env=True
+        timeout=TIMEOUT_SECONDS, trust_env=True, headers={"User-Agent": USER_AGENT}
     ) as session:
         for page in range(MAX_PAGES):
             payload = await _post_json(
