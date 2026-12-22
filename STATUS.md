@@ -2,12 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**202 companies tracked** · 199 OK · 1 failing · 2 blocked by site protection · 27 not tracked · Last updated: 2026-12-22 (IST)
+**202 companies tracked** · 200 OK · 1 failing · 1 blocked by site protection · 27 not tracked · Last updated: 2026-12-22 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 468 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-22 | 1 |
+| AMD | custom | ⚠️ failing for 469 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-22 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-22 | 0 |
@@ -19,6 +18,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Atlassian | custom | ✅ OK | 2026-12-22 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-22 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-22 | 0 |
+| Cadence | workday | ✅ OK | 2026-12-22 | 1 |
 | Capital One | workday | ✅ OK | 2026-12-22 | 0 |
 | Cisco | workday | ✅ OK | 2026-12-22 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-22 | 0 |
