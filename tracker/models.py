@@ -39,6 +39,10 @@ Source = Literal[
     "eightfold",
     "oracle_hcm",
     "phenom",
+    "keka",
+    "zoho_recruit",
+    "freshteam",
+    "workable",
     "custom",
     "community",
 ]
@@ -46,7 +50,7 @@ Source = Literal[
 SLUG_PATTERN = r"^[a-z0-9]+(-[a-z0-9]+)*$"
 
 # ats_config keys a company needs once its ATS is known. `custom` and `unknown` have no schema,
-# and `phenom` has no fetcher yet, so its config is free-form.
+# and `phenom` only needs a host, checked by its fetcher.
 REQUIRED_ATS_CONFIG: dict[str, tuple[str, ...]] = {
     "greenhouse": ("board_token",),
     "lever": ("site",),
@@ -55,6 +59,10 @@ REQUIRED_ATS_CONFIG: dict[str, tuple[str, ...]] = {
     "workday": ("host", "tenant", "site"),
     "eightfold": ("host", "domain"),
     "oracle_hcm": ("host", "site"),
+    "keka": ("host",),
+    "zoho_recruit": ("host",),
+    "freshteam": ("host",),
+    "workable": ("account",),
 }
 
 
@@ -67,6 +75,10 @@ class AtsType(StrEnum):
     eightfold = "eightfold"
     oracle_hcm = "oracle_hcm"
     phenom = "phenom"
+    keka = "keka"
+    zoho_recruit = "zoho_recruit"
+    freshteam = "freshteam"
+    workable = "workable"
     custom = "custom"
     unknown = "unknown"
 

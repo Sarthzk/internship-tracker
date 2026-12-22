@@ -19,7 +19,7 @@ import httpx
 from tracker import enrich as enrichment
 from tracker import fetchers, publish, quality, readme, site_export
 from tracker.derive import is_non_tech
-from tracker.descriptions import can_fetch, fetch_description
+from tracker.descriptions import can_fetch, fetch_description, to_text
 from tracker.diff import MergeResult, merge, prune_closed
 from tracker.filters import keep
 from tracker.guards import find_id_churn
@@ -82,6 +82,10 @@ PLATFORM_CONCURRENCY = {
     AtsType.lever: 3,
     AtsType.ashby: 3,
     AtsType.smartrecruiters: 3,
+    AtsType.keka: 3,
+    AtsType.zoho_recruit: 3,
+    AtsType.freshteam: 3,
+    AtsType.workable: 3,
 }
 
 
@@ -221,7 +225,7 @@ async def run(
             fetched[slug] = build_listings(outcome.company, outcome.postings, now, malformed)
             for posting in outcome.postings:
                 if posting.description:
-                    inline[Listing.make_id(posting.source, slug, posting.external_id)] = (
+                    inline[Listing.make_id(posting.source, slug, posting.external_id)] = to_text(
                         posting.description
                     )
             summary.ok.append(slug)

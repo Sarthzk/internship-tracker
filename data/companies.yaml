@@ -2103,3 +2103,241 @@ companies:
     careers_url: https://www.emerson.com/en/corporate/careers
     enabled: true
     notes: 'Added 2026-12-22; Oracle HCM, 2 India internships, no robots.txt on the board host.'
+  - name: Enveu
+    slug: enveu
+    tier: 2
+    tag: SaaS
+    ats: keka
+    ats_config: {host: enveu.keka.com}
+    careers_url: https://enveu.keka.com/careers
+    enabled: true
+    notes: 'Added 2026-12-22; Keka portal, company checked from its postings.'
+  - name: Think41
+    slug: think41
+    tier: 2
+    tag: AI
+    ats: keka
+    ats_config: {host: think41.keka.com}
+    careers_url: https://think41.keka.com/careers
+    enabled: true
+    notes: 'Added 2026-12-22; Keka portal, company checked from its postings.'
+  - name: Minfy
+    slug: minfy
+    tier: 2
+    tag: SaaS
+    ats: keka
+    ats_config: {host: minfy.keka.com}
+    careers_url: https://minfy.keka.com/careers
+    enabled: true
+    notes: 'Added 2026-12-22; Keka portal, company checked from its postings.'
+  - name: Impact Analytics
+    slug: impact-analytics
+    tier: 2
+    tag: AI
+    ats: keka
+    ats_config: {host: impactanalytics.keka.com}
+    careers_url: https://impactanalytics.keka.com/careers
+    enabled: true
+    notes: 'Added 2026-12-22; Keka portal, company checked from its postings.'
+  - name: EDMO
+    slug: edmo
+    tier: 2
+    tag: AI
+    ats: keka
+    ats_config: {host: edmo.keka.com}
+    careers_url: https://edmo.keka.com/careers
+    enabled: true
+    notes: 'Added 2026-12-22; Keka portal, company checked from its postings.'
+  - name: Signzy
+    slug: signzy
+    tier: 2
+    tag: Fintech
+    ats: keka
+    ats_config: {host: signzy.keka.com}
+    careers_url: https://signzy.keka.com/careers
+    enabled: true
+    notes: 'Added 2026-12-22; Keka portal, company checked from its postings.'
+  - name: LambdaTest
+    slug: lambdatest
+    tier: 2
+    tag: SaaS
+    ats: keka
+    ats_config: {host: lambdatest.keka.com}
+    careers_url: https://lambdatest.keka.com/careers
+    enabled: true
+    notes: 'Added 2026-12-22; Keka portal, company checked from its postings.'
+  - name: Eka Care
+    slug: eka-care
+    tier: 2
+    tag: Consumer
+    ats: keka
+    ats_config: {host: ekacare.keka.com}
+    exclude_titles: ['medical']
+    careers_url: https://ekacare.keka.com/careers
+    enabled: true
+    notes: 'Added 2026-12-22; Keka portal, company checked from its postings.'
+  - name: Unbox Robotics
+    slug: unbox-robotics
+    tier: 2
+    tag: Industrial
+    ats: keka
+    ats_config: {host: unboxrobotics.keka.com}
+    careers_url: https://unboxrobotics.keka.com/careers
+    enabled: true
+    notes: 'Added 2026-12-22; Keka portal, company checked from its postings.'
+  - name: BiteSpeed
+    slug: bitespeed
+    tier: 2
+    tag: SaaS
+    ats: keka
+    ats_config: {host: bitespeed.keka.com}
+    careers_url: https://bitespeed.keka.com/careers
+    enabled: true
+    notes: 'Added 2026-12-22; Keka portal, company checked from its postings.'
+  - name: Truemeds
+    slug: truemeds
+    tier: 2
+    tag: Consumer
+    ats: keka
+    ats_config: {host: truemeds.keka.com}
+    careers_url: https://truemeds.keka.com/careers
+    enabled: true
+    notes: 'Added 2026-12-22; Keka portal, company checked from its postings.'
+  - name: Loop Health
+    slug: loop-health
+    tier: 2
+    tag: Startup
+    ats: keka
+    ats_config: {host: loop.keka.com}
+    exclude_titles: ['wellness']
+    careers_url: https://loop.keka.com/careers
+    enabled: true
+    notes: 'Added 2026-12-22; Keka portal, company checked from its postings.'
+  - name: GeeksforGeeks
+    slug: geeksforgeeks
+    tier: 2
+    tag: Consumer
+    ats: zoho_recruit
+    ats_config: {host: geeksforgeeks.zohorecruit.in}
+    exclude_titles: ['acquisition']
+    careers_url: https://geeksforgeeks.zohorecruit.in/jobs/Careers
+    enabled: true
+    notes: 'Added 2026-12-22; Zoho Recruit page, company checked from the website named on it.'
+  - name: Agnikul Cosmos
+    slug: agnikul
+    tier: 2
+    tag: Industrial
+    ats: zoho_recruit
+    ats_config: {host: agnikul.zohorecruit.in}
+    careers_url: https://agnikul.zohorecruit.in/jobs/Careers
+    enabled: true
+    notes: 'Added 2026-12-22; Zoho Recruit page, company checked from the website named on it.'
+  - name: Skyroot Aerospace
+    slug: skyroot
+    tier: 2
+    tag: Industrial
+    ats: zoho_recruit
+    ats_config: {host: skyroot.zohorecruit.in}
+    careers_url: https://skyroot.zohorecruit.in/jobs/Careers
+    enabled: true
+    notes: 'Added 2026-12-22; Zoho Recruit page, company checked from the website named on it.'
+  - name: Clinikally
+    slug: clinikally
+    tier: 2
+    tag: Consumer
+    ats: zoho_recruit
+    ats_config: {host: clinikally.zohorecruit.in}
+    exclude_titles: ['catalogue']
+    careers_url: https://clinikally.zohorecruit.in/jobs/Careers
+    enabled: true
+    notes: 'Added 2026-12-22; Zoho Recruit page, company checked from the website named on it.'
+  - name: Vedantu
+    slug: vedantu
+    tier: 2
+    tag: Consumer
+    ats: zoho_recruit
+    ats_config: {host: vedantu.zohorecruit.in}
+    careers_url: https://vedantu.zohorecruit.in/jobs/Careers
+    enabled: true
+    notes: 'Added 2026-12-22; Zoho Recruit page, company checked from the website named on it.'
+  - name: Jungleworks
+    slug: jungleworks
+    tier: 2
+    tag: SaaS
+    ats: zoho_recruit
+    ats_config: {host: jungleworks.zohorecruit.in}
+    careers_url: https://jungleworks.zohorecruit.in/jobs/Careers
+    enabled: true
+    notes: 'Added 2026-12-22; Zoho Recruit page, company checked from the website named on it.'
+  - name: Zupee
+    slug: zupee
+    tier: 2
+    tag: Consumer
+    ats: zoho_recruit
+    ats_config: {host: zupee.zohorecruit.in}
+    careers_url: https://zupee.zohorecruit.in/jobs/Careers
+    enabled: true
+    notes: 'Added 2026-12-22; Zoho Recruit page, company checked from the website named on it.'
+  - name: Zolve
+    slug: zolve
+    tier: 2
+    tag: Fintech
+    ats: freshteam
+    ats_config: {host: zolve.freshteam.com}
+    careers_url: https://zolve.freshteam.com/jobs
+    enabled: true
+    notes: 'Added 2026-12-22; Freshteam portal; may be little used now.'
+  - name: Zetwerk
+    slug: zetwerk
+    tier: 2
+    tag: Industrial
+    ats: freshteam
+    ats_config: {host: zetwerk.freshteam.com}
+    careers_url: https://zetwerk.freshteam.com/jobs
+    enabled: true
+    notes: 'Added 2026-12-22; Freshteam portal; may be little used now.'
+  - name: BharatPe
+    slug: bharatpe
+    tier: 2
+    tag: Fintech
+    ats: freshteam
+    ats_config: {host: bharatpe.freshteam.com}
+    careers_url: https://bharatpe.freshteam.com/jobs
+    enabled: true
+    notes: 'Added 2026-12-22; Freshteam portal; may be little used now.'
+  - name: upGrad
+    slug: upgrad
+    tier: 2
+    tag: Consumer
+    ats: freshteam
+    ats_config: {host: upgrad.freshteam.com}
+    careers_url: https://upgrad.freshteam.com/jobs
+    enabled: true
+    notes: 'Added 2026-12-22; Freshteam portal; may be little used now.'
+  - name: Richpanel
+    slug: richpanel
+    tier: 2
+    tag: SaaS
+    ats: workable
+    ats_config: {account: richpanel-1}
+    careers_url: https://apply.workable.com/richpanel-1/
+    enabled: true
+    notes: 'Added 2026-12-22; Workable board found by web search.'
+  - name: Lokal
+    slug: lokal
+    tier: 2
+    tag: Consumer
+    ats: workable
+    ats_config: {account: lokal-app}
+    careers_url: https://apply.workable.com/lokal-app/
+    enabled: true
+    notes: 'Added 2026-12-22; Workable board found by web search.'
+  - name: Proximity Works
+    slug: proximity-works
+    tier: 2
+    tag: Startup
+    ats: workable
+    ats_config: {account: prox-works}
+    careers_url: https://apply.workable.com/prox-works/
+    enabled: true
+    notes: 'Added 2026-12-22; Workable board found by web search.'

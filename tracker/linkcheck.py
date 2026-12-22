@@ -18,6 +18,7 @@ BOARD_HOSTS: dict[str, tuple[str, ...]] = {
     "lever": ("jobs.lever.co",),
     "ashby": ("jobs.ashbyhq.com",),
     "smartrecruiters": ("jobs.smartrecruiters.com",),
+    "workable": ("apply.workable.com",),
 }
 
 
