@@ -91,7 +91,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 456,
+    "consecutive_failures": 457,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -1360,7 +1360,7 @@
   },
   {
     "company_slug": "rippling",
-    "consecutive_failures": 426,
+    "consecutive_failures": 427,
     "failure_alerted": true,
     "last_count": 9,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
