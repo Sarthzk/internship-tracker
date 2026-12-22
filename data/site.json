@@ -650,6 +650,126 @@
     "url": "https://job-boards.greenhouse.io/agoda/jobs/6323041"
   },
   {
+    "batches": [],
+    "category": "swe",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "CloudSEK",
+    "company_slug": "cloudsek",
+    "date_posted": "2026-07-14",
+    "duration_months": null,
+    "first_seen": "2026-12-22T10:31:04.514338+00:00",
+    "id": "greenhouse:cloudsek:6115382004",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Security Consultant Intern",
+    "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6115382004"
+  },
+  {
+    "batches": [],
+    "category": "swe",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "CloudSEK",
+    "company_slug": "cloudsek",
+    "date_posted": "2026-12-21",
+    "duration_months": null,
+    "first_seen": "2026-12-22T10:31:04.514338+00:00",
+    "id": "greenhouse:cloudsek:6251277004",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Security Researcher - Intern",
+    "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6251277004"
+  },
+  {
+    "batches": [],
+    "category": "product",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "CloudSEK",
+    "company_slug": "cloudsek",
+    "date_posted": "2026-11-27",
+    "duration_months": 6,
+    "first_seen": "2026-12-22T10:31:04.514338+00:00",
+    "id": "greenhouse:cloudsek:6272361004",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "six_month",
+    "title": "Product Specialist - Intern",
+    "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6272361004"
+  },
+  {
+    "batches": [],
+    "category": "core",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "CloudSEK",
+    "company_slug": "cloudsek",
+    "date_posted": "2026-11-27",
+    "duration_months": null,
+    "first_seen": "2026-12-22T10:31:04.514338+00:00",
+    "id": "greenhouse:cloudsek:6272366004",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Customer Threat Advisor - Intern (Offensive)",
+    "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6272366004"
+  },
+  {
+    "batches": [],
+    "category": "data_ml",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Enterpret",
+    "company_slug": "enterpret",
+    "date_posted": "2026-05-04",
+    "duration_months": null,
+    "first_seen": "2026-12-22T10:31:04.514338+00:00",
+    "id": "greenhouse:enterpret:7723230003",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Machine Learning Intern",
+    "url": "https://job-boards.greenhouse.io/enterpret/jobs/7723230003"
+  },
+  {
+    "batches": [],
+    "category": "swe",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Enterpret",
+    "company_slug": "enterpret",
+    "date_posted": "2026-08-10",
+    "duration_months": null,
+    "first_seen": "2026-12-22T10:31:04.514338+00:00",
+    "id": "greenhouse:enterpret:7847134003",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "[Backend, Onsite] Software Engineering Intern",
+    "url": "https://job-boards.greenhouse.io/enterpret/jobs/7847134003"
+  },
+  {
     "batches": [
       2027
     ],
@@ -765,6 +885,26 @@
     "cities": [
       "Bengaluru"
     ],
+    "closed_at": null,
+    "company": "SambaNova",
+    "company_slug": "sambanova",
+    "date_posted": "2026-12-04",
+    "duration_months": 3,
+    "first_seen": "2026-12-22T10:31:04.514338+00:00",
+    "id": "greenhouse:sambanova:6271382004",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "summer",
+    "title": "Cloud Platform Engineer Intern (India)",
+    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004"
+  },
+  {
+    "batches": [],
+    "category": "swe",
+    "cities": [
+      "Bengaluru"
+    ],
     "closed_at": "2026-11-25T16:40:46.970721+00:00",
     "company": "Stripe",
     "company_slug": "stripe",
@@ -785,7 +925,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-22T10:31:04.514338+00:00",
     "company": "FamPay",
     "company_slug": "fampay",
     "date_posted": "2026-09-23",
@@ -794,7 +934,7 @@
     "id": "lever:fampay:bbbbbfd2-1855-4991-82d5-84ef57607c24",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Security Engineer Intern",
     "url": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24"
@@ -1058,6 +1198,26 @@
     "term": "unknown",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017698"
+  },
+  {
+    "batches": [],
+    "category": "other",
+    "cities": [
+      "Pune"
+    ],
+    "closed_at": null,
+    "company": "Emerson",
+    "company_slug": "emerson",
+    "date_posted": "2026-12-22",
+    "duration_months": null,
+    "first_seen": "2026-12-22T10:31:04.514338+00:00",
+    "id": "oracle_hcm:emerson:26015998",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Apprentice",
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015998"
   },
   {
     "batches": [],
@@ -1642,6 +1802,106 @@
     "term": "unknown",
     "title": "Intern",
     "url": "https://careers.rtx.com/global/en/job/01895442"
+  },
+  {
+    "batches": [],
+    "category": "swe",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Thales",
+    "company_slug": "thales",
+    "date_posted": "2026-11-10",
+    "duration_months": null,
+    "first_seen": "2026-12-22T10:31:04.514338+00:00",
+    "id": "phenom:thales:R0347867",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Software Intern",
+    "url": "https://careers.thalesgroup.com/global/en/job/R0347867"
+  },
+  {
+    "batches": [],
+    "category": "hardware",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Thales",
+    "company_slug": "thales",
+    "date_posted": "2026-11-10",
+    "duration_months": null,
+    "first_seen": "2026-12-22T10:31:04.514338+00:00",
+    "id": "phenom:thales:R0347897",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Hardware Intern",
+    "url": "https://careers.thalesgroup.com/global/en/job/R0347897"
+  },
+  {
+    "batches": [],
+    "category": "hardware",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Thales",
+    "company_slug": "thales",
+    "date_posted": "2026-11-10",
+    "duration_months": null,
+    "first_seen": "2026-12-22T10:31:04.514338+00:00",
+    "id": "phenom:thales:R0347902",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Embedded Software Intern",
+    "url": "https://careers.thalesgroup.com/global/en/job/R0347902"
+  },
+  {
+    "batches": [],
+    "category": "core",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Thales",
+    "company_slug": "thales",
+    "date_posted": "2026-11-10",
+    "duration_months": null,
+    "first_seen": "2026-12-22T10:31:04.514338+00:00",
+    "id": "phenom:thales:R0347954",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Mechanical Intern",
+    "url": "https://careers.thalesgroup.com/global/en/job/R0347954"
+  },
+  {
+    "batches": [],
+    "category": "other",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Thales",
+    "company_slug": "thales",
+    "date_posted": "2026-11-10",
+    "duration_months": null,
+    "first_seen": "2026-12-22T10:31:04.514338+00:00",
+    "id": "phenom:thales:R0347993",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "TechPub Intern",
+    "url": "https://careers.thalesgroup.com/global/en/job/R0347993"
   },
   {
     "batches": [],

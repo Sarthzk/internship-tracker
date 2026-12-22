@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**381 closed** · Last updated: 2026-12-22 (IST)
+**382 closed** · Last updated: 2026-12-22 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| FamPay<br><sub>Fintech</sub> | Security Engineer Intern | Bengaluru | — | — | — | [Apply](https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24) | 2026-09-23 | 2026-12-22 |
 | Philips<br><sub>Industrial</sub> | Apprentice - Product Configuration Management<br><sub>🎓 Bachelor’s / Master degree</sub> | Chennai (ex Madras) | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Apprentice---Product-Configuration-Management_593810) | 2026-12-21 | 2026-12-22 |
 | Philips<br><sub>Industrial</sub> | Apprentice Software Intern | Bangalore | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896) | 2026-12-21 | 2026-12-22 |
 | RTX<br><sub>Industrial</sub> | Workday Integration Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895177) | 2026-12-21 | 2026-12-22 |

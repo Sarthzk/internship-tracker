@@ -438,7 +438,7 @@
     "locations": [
       "Gurgaon"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "custom",
     "status": "open",
@@ -482,7 +482,7 @@
     "locations": [
       "Gurgaon"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "custom",
     "status": "open",
@@ -1241,6 +1241,197 @@
     "url": "https://job-boards.greenhouse.io/agoda/jobs/6323041"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "CloudSEK",
+    "company_slug": "cloudsek",
+    "date_posted": "2026-07-14",
+    "enrichment": {
+      "degree": "Computer Science, Information Security, or related field",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-22T10:35:21.076605Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "6115382004",
+    "first_seen": "2026-12-22T10:31:04.514338Z",
+    "id": "greenhouse:cloudsek:6115382004",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "greenhouse",
+    "status": "open",
+    "title": "Security Consultant Intern",
+    "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6115382004"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "CloudSEK",
+    "company_slug": "cloudsek",
+    "date_posted": "2026-12-21",
+    "enrichment": {
+      "category": "core",
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-22T10:35:21.076605Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "6251277004",
+    "first_seen": "2026-12-22T10:31:04.514338Z",
+    "id": "greenhouse:cloudsek:6251277004",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "greenhouse",
+    "status": "open",
+    "title": "Security Researcher - Intern",
+    "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6251277004"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "CloudSEK",
+    "company_slug": "cloudsek",
+    "date_posted": "2026-11-27",
+    "enrichment": {
+      "category": "product",
+      "degree": "Bachelors degree in Technology (B.Tech) or any other graduation",
+      "duration_months": 6,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-22T10:35:21.076605Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "six_month",
+      "version": 2
+    },
+    "external_id": "6272361004",
+    "first_seen": "2026-12-22T10:31:04.514338Z",
+    "id": "greenhouse:cloudsek:6272361004",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "greenhouse",
+    "status": "open",
+    "title": "Product Specialist - Intern",
+    "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6272361004"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "CloudSEK",
+    "company_slug": "cloudsek",
+    "date_posted": "2026-11-27",
+    "enrichment": {
+      "category": "core",
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-22T10:35:21.076605Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "6272366004",
+    "first_seen": "2026-12-22T10:31:04.514338Z",
+    "id": "greenhouse:cloudsek:6272366004",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "greenhouse",
+    "status": "open",
+    "title": "Customer Threat Advisor - Intern (Offensive)",
+    "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6272366004"
+  },
+  {
+    "category": "data_ml",
+    "closed_at": null,
+    "company": "Enterpret",
+    "company_slug": "enterpret",
+    "date_posted": "2026-05-04",
+    "enrichment": {
+      "category": "data_ml",
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-22T10:35:21.076605Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": "Competitive internship stipend.",
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "7723230003",
+    "first_seen": "2026-12-22T10:31:04.514338Z",
+    "id": "greenhouse:enterpret:7723230003",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Bengaluru"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "greenhouse",
+    "status": "open",
+    "title": "Machine Learning Intern",
+    "url": "https://job-boards.greenhouse.io/enterpret/jobs/7723230003"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Enterpret",
+    "company_slug": "enterpret",
+    "date_posted": "2026-08-10",
+    "enrichment": {
+      "category": "swe",
+      "degree": "Computer Science or Engineering",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-22T10:35:21.076605Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": "Competitive internship stipend",
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "7847134003",
+    "first_seen": "2026-12-22T10:31:04.514338Z",
+    "id": "greenhouse:enterpret:7847134003",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Bengaluru, Onsite"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "greenhouse",
+    "status": "open",
+    "title": "[Backend, Onsite] Software Engineering Intern",
+    "url": "https://job-boards.greenhouse.io/enterpret/jobs/7847134003"
+  },
+  {
     "category": "product",
     "closed_at": "2026-11-17T06:40:44.731236Z",
     "company": "Glance",
@@ -1467,6 +1658,38 @@
   },
   {
     "category": "swe",
+    "closed_at": null,
+    "company": "SambaNova",
+    "company_slug": "sambanova",
+    "date_posted": "2026-12-04",
+    "enrichment": {
+      "category": "swe",
+      "degree": "B.S. or M.S. in Computer Science, Computer Engineering, or a related field",
+      "duration_months": 3,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-22T10:35:21.076605Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "summer",
+      "version": 2
+    },
+    "external_id": "6271382004",
+    "first_seen": "2026-12-22T10:31:04.514338Z",
+    "id": "greenhouse:sambanova:6271382004",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "greenhouse",
+    "status": "open",
+    "title": "Cloud Platform Engineer Intern (India)",
+    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004"
+  },
+  {
+    "category": "swe",
     "closed_at": "2026-11-11T13:11:12.029856Z",
     "company": "Sigmoid",
     "company_slug": "sigmoid",
@@ -1552,7 +1775,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-22T10:31:04.514338Z",
     "company": "FamPay",
     "company_slug": "fampay",
     "date_posted": "2026-09-23",
@@ -1574,10 +1797,10 @@
     "locations": [
       "Bengaluru"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "lever",
-    "status": "open",
+    "status": "closed",
     "title": "Security Engineer Intern",
     "url": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24"
   },
@@ -2237,6 +2460,69 @@
     "status": "closed",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017698"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Emerson",
+    "company_slug": "emerson",
+    "date_posted": "2026-12-08",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-22T10:35:21.076605Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "26014729",
+    "first_seen": "2026-12-22T10:31:04.514338Z",
+    "id": "oracle_hcm:emerson:26014729",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "PUNE, MAHARASHTRA, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Intern or Co op",
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014729"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Emerson",
+    "company_slug": "emerson",
+    "date_posted": "2026-12-22",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-22T10:35:21.076605Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "26015998",
+    "first_seen": "2026-12-22T10:31:04.514338Z",
+    "id": "oracle_hcm:emerson:26015998",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "PUNE, MAHARASHTRA, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Apprentice",
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015998"
   },
   {
     "category": "core",
@@ -3300,6 +3586,116 @@
     "status": "open",
     "title": "Intern",
     "url": "https://careers.rtx.com/global/en/job/01895442"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Thales",
+    "company_slug": "thales",
+    "date_posted": "2026-11-10",
+    "enrichment": null,
+    "external_id": "R0347867",
+    "first_seen": "2026-12-22T10:31:04.514338Z",
+    "id": "phenom:thales:R0347867",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Bangalore, 560027"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "Software Intern",
+    "url": "https://careers.thalesgroup.com/global/en/job/R0347867"
+  },
+  {
+    "category": "hardware",
+    "closed_at": null,
+    "company": "Thales",
+    "company_slug": "thales",
+    "date_posted": "2026-11-10",
+    "enrichment": null,
+    "external_id": "R0347897",
+    "first_seen": "2026-12-22T10:31:04.514338Z",
+    "id": "phenom:thales:R0347897",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Bangalore, 560027"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "Hardware Intern",
+    "url": "https://careers.thalesgroup.com/global/en/job/R0347897"
+  },
+  {
+    "category": "hardware",
+    "closed_at": null,
+    "company": "Thales",
+    "company_slug": "thales",
+    "date_posted": "2026-11-10",
+    "enrichment": null,
+    "external_id": "R0347902",
+    "first_seen": "2026-12-22T10:31:04.514338Z",
+    "id": "phenom:thales:R0347902",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Bangalore, 560027"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "Embedded Software Intern",
+    "url": "https://careers.thalesgroup.com/global/en/job/R0347902"
+  },
+  {
+    "category": "core",
+    "closed_at": null,
+    "company": "Thales",
+    "company_slug": "thales",
+    "date_posted": "2026-11-10",
+    "enrichment": null,
+    "external_id": "R0347954",
+    "first_seen": "2026-12-22T10:31:04.514338Z",
+    "id": "phenom:thales:R0347954",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Bangalore, 560027"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "Mechanical Intern",
+    "url": "https://careers.thalesgroup.com/global/en/job/R0347954"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Thales",
+    "company_slug": "thales",
+    "date_posted": "2026-11-10",
+    "enrichment": null,
+    "external_id": "R0347993",
+    "first_seen": "2026-12-22T10:31:04.514338Z",
+    "id": "phenom:thales:R0347993",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Bangalore, 560027"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "TechPub Intern",
+    "url": "https://careers.thalesgroup.com/global/en/job/R0347993"
   },
   {
     "category": "other",
@@ -9679,7 +10075,7 @@
     "locations": [
       "Sanand - 303A - AT/SSD/MOD, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
