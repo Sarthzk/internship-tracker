@@ -85,8 +85,10 @@ jobs:
           done
           exit 1
 
-      # Sends the new data to the website. Skips itself when the secrets are not set.
+      # Sends the new data to the website. Skips itself when the secrets are not set. The data is
+      # already committed by now, so a website outage must not fail the run (and alert the owner).
       - name: Publish to the website
+        continue-on-error: true
         env:
           SITE_INGEST_URL: ${{ secrets.SITE_INGEST_URL }}
           INGEST_SECRET: ${{ secrets.INGEST_SECRET }}
