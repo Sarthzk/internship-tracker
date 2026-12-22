@@ -1,5 +1,6 @@
 import { eq, inArray } from "drizzle-orm";
-import type { Health, IngestPayload, Listing } from "~/lib/listing";
+import { z } from "zod";
+import { type Health, type IngestPayload, type Listing, listingSchema } from "~/lib/listing";
 import type { Db } from "./db";
 import { ingestLog, listings, meta, trackerHealth } from "./schema";
 
@@ -131,6 +132,7 @@ export async function applyIngest(
 			newIds: JSON.stringify(newIds),
 		});
 	}
+	forgetListings(db);
 	return { total: payload.listings.length, newIds, changed: writes.length, removed: gone.length };
 }
 
@@ -170,8 +172,17 @@ async function applyHealth(db: Db, health: Health[], now: string) {
 	}
 }
 
-/** Public listings: everything not hidden by an admin, newest first. */
-export async function readListings(db: Db): Promise<Listing[]> {
+/** Every page reads the whole (small) table, so a crawler could burn D1's daily read allowance.
+ *  Keep one copy per isolate for a minute; writers call `forgetListings` so they never see stale data. */
+const LISTINGS_TTL_MS = 60_000;
+const cached = new WeakMap<object, { at: number; rows: Promise<Listing[]> }>();
+// The tracker publishes this file every 15 minutes; it is public data, same shape we ingest.
+const PUBLIC_COPY =
+	"https://raw.githubusercontent.com/Sarthzk/internship-tracker/main/data/site.json";
+
+export const forgetListings = (db: Db) => void cached.delete(db.$client);
+
+async function listingsFromDb(db: Db): Promise<Listing[]> {
 	const rows = await db.select().from(listings);
 	return rows
 		.filter((r) => !r.hidden)
@@ -179,8 +190,29 @@ export async function readListings(db: Db): Promise<Listing[]> {
 		.map(fromRow);
 }
 
+/** Public listings: everything not hidden by an admin, newest first. If D1 is unavailable (e.g. its
+ *  daily limit is used up) the public copy keeps the site up, without admin-hidden listings. */
+export function readListings(db: Db): Promise<Listing[]> {
+	const hit = cached.get(db.$client);
+	if (hit && Date.now() - hit.at < LISTINGS_TTL_MS) return hit.rows;
+	const rows = listingsFromDb(db).catch(async (error) => {
+		console.error("listings read failed, using public copy:", error?.name);
+		const res = await fetch(PUBLIC_COPY, { cf: { cacheTtl: 300 } });
+		if (!res.ok) throw error;
+		const all = z.array(listingSchema).parse(await res.json());
+		return all.sort((a, b) => b.first_seen.localeCompare(a.first_seen) || a.id.localeCompare(b.id));
+	});
+	cached.set(db.$client, { at: Date.now(), rows });
+	rows.catch(() => cached.delete(db.$client));
+	return rows;
+}
+
 /** When the tracker last delivered data (even a quiet run), for "updated 12 min ago". */
 export async function lastIngestAt(db: Db): Promise<string | null> {
-	const [row] = await db.select().from(meta).where(eq(meta.key, "last_ingest"));
-	return row?.value ?? null;
+	try {
+		const [row] = await db.select().from(meta).where(eq(meta.key, "last_ingest"));
+		return row?.value ?? null;
+	} catch {
+		return null; // D1 unavailable: the page still renders, just without "updated ... ago"
+	}
 }
