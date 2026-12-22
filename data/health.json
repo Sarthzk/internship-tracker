@@ -5,7 +5,7 @@
     "failure_alerted": false,
     "last_count": 0,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -14,7 +14,7 @@
     "failure_alerted": false,
     "last_count": 50,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -32,7 +32,7 @@
     "failure_alerted": false,
     "last_count": 4,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -41,7 +41,7 @@
     "failure_alerted": false,
     "last_count": 234,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -50,7 +50,7 @@
     "failure_alerted": false,
     "last_count": 308,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -59,7 +59,7 @@
     "failure_alerted": false,
     "last_count": 190,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -68,7 +68,7 @@
     "failure_alerted": true,
     "last_count": 132,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -77,7 +77,7 @@
     "failure_alerted": false,
     "last_count": 13,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -86,12 +86,12 @@
     "failure_alerted": false,
     "last_count": 1,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 422,
+    "consecutive_failures": 423,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -104,16 +104,16 @@
     "failure_alerted": false,
     "last_count": 42,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "ameriprise-financial",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 20,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
-    "last_success": "2026-12-21",
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -122,7 +122,7 @@
     "failure_alerted": false,
     "last_count": 53,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -131,7 +131,7 @@
     "failure_alerted": false,
     "last_count": 13,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -140,7 +140,7 @@
     "failure_alerted": false,
     "last_count": 120,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -149,7 +149,7 @@
     "failure_alerted": false,
     "last_count": 680,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -158,7 +158,7 @@
     "failure_alerted": false,
     "last_count": 22,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -167,7 +167,7 @@
     "failure_alerted": false,
     "last_count": 101,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -176,7 +176,7 @@
     "failure_alerted": false,
     "last_count": 71,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -185,7 +185,7 @@
     "failure_alerted": false,
     "last_count": 50,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -194,7 +194,7 @@
     "failure_alerted": false,
     "last_count": 53,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -203,7 +203,7 @@
     "failure_alerted": false,
     "last_count": 7,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -212,7 +212,7 @@
     "failure_alerted": false,
     "last_count": 0,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -230,7 +230,7 @@
     "failure_alerted": false,
     "last_count": 34,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -239,7 +239,7 @@
     "failure_alerted": false,
     "last_count": 8,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -248,7 +248,7 @@
     "failure_alerted": false,
     "last_count": 239,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -257,7 +257,7 @@
     "failure_alerted": false,
     "last_count": 50,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -266,7 +266,7 @@
     "failure_alerted": false,
     "last_count": 20,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -284,7 +284,7 @@
     "failure_alerted": false,
     "last_count": 181,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -293,16 +293,16 @@
     "failure_alerted": false,
     "last_count": 1,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "broadcom",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 22,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
-    "last_success": "2026-12-21",
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -311,7 +311,7 @@
     "failure_alerted": false,
     "last_count": 7,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -320,16 +320,16 @@
     "failure_alerted": true,
     "last_count": 13,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "cadence",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 29,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
-    "last_success": "2026-12-21",
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -338,7 +338,7 @@
     "failure_alerted": false,
     "last_count": 8,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -347,16 +347,16 @@
     "failure_alerted": false,
     "last_count": 0,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "caterpillar",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 36,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
-    "last_success": "2026-12-21",
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -365,7 +365,7 @@
     "failure_alerted": false,
     "last_count": 114,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -374,16 +374,16 @@
     "failure_alerted": false,
     "last_count": 7,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "cigna",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 84,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
-    "last_success": "2026-12-21",
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -392,7 +392,7 @@
     "failure_alerted": false,
     "last_count": 125,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -401,7 +401,7 @@
     "failure_alerted": false,
     "last_count": 4,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -410,7 +410,7 @@
     "failure_alerted": false,
     "last_count": 8,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -419,7 +419,7 @@
     "failure_alerted": false,
     "last_count": 8,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -428,7 +428,7 @@
     "failure_alerted": false,
     "last_count": 219,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -437,7 +437,7 @@
     "failure_alerted": false,
     "last_count": 59,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -446,7 +446,7 @@
     "failure_alerted": false,
     "last_count": 11,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -455,7 +455,7 @@
     "failure_alerted": false,
     "last_count": 0,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -464,7 +464,7 @@
     "failure_alerted": false,
     "last_count": 13,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -473,7 +473,7 @@
     "failure_alerted": false,
     "last_count": 81,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -482,7 +482,7 @@
     "failure_alerted": false,
     "last_count": 902,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -491,7 +491,7 @@
     "failure_alerted": false,
     "last_count": 396,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -500,7 +500,7 @@
     "failure_alerted": true,
     "last_count": 125,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -509,7 +509,7 @@
     "failure_alerted": false,
     "last_count": 15,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -518,7 +518,7 @@
     "failure_alerted": false,
     "last_count": 59,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -527,7 +527,7 @@
     "failure_alerted": false,
     "last_count": 6,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -536,7 +536,7 @@
     "failure_alerted": false,
     "last_count": 321,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -554,7 +554,7 @@
     "failure_alerted": false,
     "last_count": 17,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -563,7 +563,7 @@
     "failure_alerted": false,
     "last_count": 6,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -572,7 +572,7 @@
     "failure_alerted": false,
     "last_count": 544,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -581,7 +581,7 @@
     "failure_alerted": false,
     "last_count": 69,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -590,7 +590,7 @@
     "failure_alerted": false,
     "last_count": 15,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -599,7 +599,7 @@
     "failure_alerted": false,
     "last_count": 9,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -608,7 +608,7 @@
     "failure_alerted": false,
     "last_count": 53,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -617,7 +617,7 @@
     "failure_alerted": false,
     "last_count": 1,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -626,7 +626,7 @@
     "failure_alerted": false,
     "last_count": 141,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -644,7 +644,7 @@
     "failure_alerted": false,
     "last_count": 0,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -653,7 +653,7 @@
     "failure_alerted": false,
     "last_count": 197,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -662,7 +662,7 @@
     "failure_alerted": false,
     "last_count": 0,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -671,7 +671,7 @@
     "failure_alerted": false,
     "last_count": 7,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -680,7 +680,7 @@
     "failure_alerted": false,
     "last_count": 27,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -689,16 +689,16 @@
     "failure_alerted": false,
     "last_count": 65,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "ge-vernova",
-    "consecutive_failures": 3,
+    "consecutive_failures": 0,
     "failure_alerted": true,
     "last_count": 212,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
-    "last_success": "2026-12-21",
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -716,7 +716,7 @@
     "failure_alerted": false,
     "last_count": 232,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -725,7 +725,7 @@
     "failure_alerted": false,
     "last_count": 21,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -734,7 +734,7 @@
     "failure_alerted": false,
     "last_count": 5,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -743,7 +743,7 @@
     "failure_alerted": false,
     "last_count": 4,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -752,7 +752,7 @@
     "failure_alerted": false,
     "last_count": 126,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -761,7 +761,7 @@
     "failure_alerted": false,
     "last_count": 23,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -770,16 +770,16 @@
     "failure_alerted": false,
     "last_count": 10,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "guidewire",
-    "consecutive_failures": 4,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 33,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
-    "last_success": "2026-12-21",
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -788,7 +788,7 @@
     "failure_alerted": false,
     "last_count": 28,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -797,7 +797,7 @@
     "failure_alerted": false,
     "last_count": 41,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -806,7 +806,7 @@
     "failure_alerted": false,
     "last_count": 69,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -815,16 +815,16 @@
     "failure_alerted": false,
     "last_count": 103,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "hp",
-    "consecutive_failures": 2,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 38,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
-    "last_success": "2026-12-21",
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -833,7 +833,7 @@
     "failure_alerted": false,
     "last_count": 150,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -842,7 +842,7 @@
     "failure_alerted": false,
     "last_count": 168,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -851,16 +851,16 @@
     "failure_alerted": false,
     "last_count": 63,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "intel",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 22,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
-    "last_success": "2026-12-21",
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -869,7 +869,7 @@
     "failure_alerted": false,
     "last_count": 47,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -878,7 +878,7 @@
     "failure_alerted": false,
     "last_count": 2,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -887,7 +887,7 @@
     "failure_alerted": false,
     "last_count": 85,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -896,16 +896,16 @@
     "failure_alerted": false,
     "last_count": 0,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "johnson-controls",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 62,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
-    "last_success": "2026-12-21",
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -914,7 +914,7 @@
     "failure_alerted": false,
     "last_count": 129,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -923,7 +923,7 @@
     "failure_alerted": false,
     "last_count": 60,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -932,7 +932,7 @@
     "failure_alerted": false,
     "last_count": 55,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -941,7 +941,7 @@
     "failure_alerted": false,
     "last_count": 122,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -950,7 +950,7 @@
     "failure_alerted": false,
     "last_count": 2,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -959,7 +959,7 @@
     "failure_alerted": false,
     "last_count": 31,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -968,7 +968,7 @@
     "failure_alerted": false,
     "last_count": 0,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -977,7 +977,7 @@
     "failure_alerted": false,
     "last_count": 91,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -986,16 +986,16 @@
     "failure_alerted": false,
     "last_count": 14,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "mastercard",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 31,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
-    "last_success": "2026-12-21",
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1004,7 +1004,7 @@
     "failure_alerted": false,
     "last_count": 26,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1013,16 +1013,16 @@
     "failure_alerted": false,
     "last_count": 62,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "micron",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 332,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
-    "last_success": "2026-12-21",
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1031,7 +1031,7 @@
     "failure_alerted": false,
     "last_count": 6,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1040,7 +1040,7 @@
     "failure_alerted": false,
     "last_count": 19,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1049,7 +1049,7 @@
     "failure_alerted": false,
     "last_count": 43,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1058,7 +1058,7 @@
     "failure_alerted": false,
     "last_count": 441,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1067,16 +1067,16 @@
     "failure_alerted": false,
     "last_count": 2,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "motorola-solutions",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": true,
     "last_count": 13,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
-    "last_success": "2026-12-21",
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1085,7 +1085,7 @@
     "failure_alerted": false,
     "last_count": 133,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1094,7 +1094,7 @@
     "failure_alerted": false,
     "last_count": 222,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1112,7 +1112,7 @@
     "failure_alerted": false,
     "last_count": 19,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1121,7 +1121,7 @@
     "failure_alerted": false,
     "last_count": 137,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1130,7 +1130,7 @@
     "failure_alerted": false,
     "last_count": 39,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1139,7 +1139,7 @@
     "failure_alerted": false,
     "last_count": 0,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1148,16 +1148,16 @@
     "failure_alerted": false,
     "last_count": 90,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "northern-trust",
-    "consecutive_failures": 2,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 39,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
-    "last_success": "2026-12-21",
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1166,7 +1166,7 @@
     "failure_alerted": false,
     "last_count": 172,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1175,7 +1175,7 @@
     "failure_alerted": false,
     "last_count": 71,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1193,7 +1193,7 @@
     "failure_alerted": false,
     "last_count": 7,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1202,7 +1202,7 @@
     "failure_alerted": false,
     "last_count": 383,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1211,7 +1211,7 @@
     "failure_alerted": false,
     "last_count": 320,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1220,7 +1220,7 @@
     "failure_alerted": false,
     "last_count": 812,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1229,7 +1229,7 @@
     "failure_alerted": false,
     "last_count": 112,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1238,7 +1238,7 @@
     "failure_alerted": false,
     "last_count": 57,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1247,7 +1247,7 @@
     "failure_alerted": false,
     "last_count": 1,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1256,7 +1256,7 @@
     "failure_alerted": false,
     "last_count": 200,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1265,7 +1265,7 @@
     "failure_alerted": true,
     "last_count": 25,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1274,7 +1274,7 @@
     "failure_alerted": false,
     "last_count": 62,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1283,7 +1283,7 @@
     "failure_alerted": false,
     "last_count": 34,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1292,7 +1292,7 @@
     "failure_alerted": false,
     "last_count": 10,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1301,16 +1301,16 @@
     "failure_alerted": false,
     "last_count": 6,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "ptc",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 9,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
-    "last_success": "2026-12-21",
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1319,7 +1319,7 @@
     "failure_alerted": false,
     "last_count": 79,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1328,7 +1328,7 @@
     "failure_alerted": false,
     "last_count": 435,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1337,7 +1337,7 @@
     "failure_alerted": false,
     "last_count": 18,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1346,7 +1346,7 @@
     "failure_alerted": false,
     "last_count": 3,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1355,12 +1355,12 @@
     "failure_alerted": false,
     "last_count": 23,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "rippling",
-    "consecutive_failures": 392,
+    "consecutive_failures": 393,
     "failure_alerted": true,
     "last_count": 9,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1373,7 +1373,7 @@
     "failure_alerted": false,
     "last_count": 268,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1382,7 +1382,7 @@
     "failure_alerted": false,
     "last_count": 17,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1391,7 +1391,7 @@
     "failure_alerted": false,
     "last_count": 2,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1400,7 +1400,7 @@
     "failure_alerted": false,
     "last_count": 220,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1409,7 +1409,7 @@
     "failure_alerted": false,
     "last_count": 13,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1418,7 +1418,7 @@
     "failure_alerted": false,
     "last_count": 33,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1427,7 +1427,7 @@
     "failure_alerted": false,
     "last_count": 330,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1445,7 +1445,7 @@
     "failure_alerted": false,
     "last_count": 44,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1454,7 +1454,7 @@
     "failure_alerted": false,
     "last_count": 171,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1463,7 +1463,7 @@
     "failure_alerted": false,
     "last_count": 0,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1472,7 +1472,7 @@
     "failure_alerted": true,
     "last_count": 7,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1481,7 +1481,7 @@
     "failure_alerted": false,
     "last_count": 45,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1490,7 +1490,7 @@
     "failure_alerted": false,
     "last_count": 13,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1499,7 +1499,7 @@
     "failure_alerted": false,
     "last_count": 363,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1508,16 +1508,16 @@
     "failure_alerted": false,
     "last_count": 58,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "sprinklr",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 6,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
-    "last_success": "2026-12-21",
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1526,7 +1526,7 @@
     "failure_alerted": false,
     "last_count": 90,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1535,7 +1535,7 @@
     "failure_alerted": false,
     "last_count": 113,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1544,7 +1544,7 @@
     "failure_alerted": false,
     "last_count": 723,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1553,7 +1553,7 @@
     "failure_alerted": false,
     "last_count": 38,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1562,7 +1562,7 @@
     "failure_alerted": false,
     "last_count": 29,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1571,16 +1571,16 @@
     "failure_alerted": false,
     "last_count": 53,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "target",
-    "consecutive_failures": 2,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 23,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
-    "last_success": "2026-12-21",
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1589,7 +1589,7 @@
     "failure_alerted": false,
     "last_count": 55,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1598,7 +1598,7 @@
     "failure_alerted": false,
     "last_count": 88,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1607,7 +1607,7 @@
     "failure_alerted": false,
     "last_count": 138,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1616,7 +1616,7 @@
     "failure_alerted": false,
     "last_count": 51,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1625,7 +1625,7 @@
     "failure_alerted": false,
     "last_count": 0,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1634,7 +1634,7 @@
     "failure_alerted": false,
     "last_count": 29,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1643,7 +1643,7 @@
     "failure_alerted": false,
     "last_count": 275,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1652,7 +1652,7 @@
     "failure_alerted": false,
     "last_count": 100,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1661,7 +1661,7 @@
     "failure_alerted": true,
     "last_count": 5,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1670,7 +1670,7 @@
     "failure_alerted": false,
     "last_count": 11,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1679,7 +1679,7 @@
     "failure_alerted": false,
     "last_count": 31,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1688,7 +1688,7 @@
     "failure_alerted": false,
     "last_count": 104,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1697,7 +1697,7 @@
     "failure_alerted": false,
     "last_count": 371,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1706,7 +1706,7 @@
     "failure_alerted": false,
     "last_count": 0,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1715,7 +1715,7 @@
     "failure_alerted": false,
     "last_count": 27,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1724,7 +1724,7 @@
     "failure_alerted": false,
     "last_count": 37,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1742,7 +1742,7 @@
     "failure_alerted": false,
     "last_count": 874,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1751,16 +1751,16 @@
     "failure_alerted": false,
     "last_count": 92,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
     "company_slug": "visa",
-    "consecutive_failures": 2,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 37,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
-    "last_success": "2026-12-21",
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1769,7 +1769,7 @@
     "failure_alerted": false,
     "last_count": 368,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1778,7 +1778,7 @@
     "failure_alerted": false,
     "last_count": 77,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1787,7 +1787,7 @@
     "failure_alerted": false,
     "last_count": 1,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1796,7 +1796,7 @@
     "failure_alerted": false,
     "last_count": 14,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1805,7 +1805,7 @@
     "failure_alerted": true,
     "last_count": 15,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1814,7 +1814,7 @@
     "failure_alerted": false,
     "last_count": 8,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1823,7 +1823,7 @@
     "failure_alerted": false,
     "last_count": 95,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1832,7 +1832,7 @@
     "failure_alerted": false,
     "last_count": 5,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1841,7 +1841,7 @@
     "failure_alerted": false,
     "last_count": 14,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1850,7 +1850,7 @@
     "failure_alerted": false,
     "last_count": 51,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1859,7 +1859,7 @@
     "failure_alerted": false,
     "last_count": 37,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1868,7 +1868,7 @@
     "failure_alerted": false,
     "last_count": 87,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1877,7 +1877,7 @@
     "failure_alerted": false,
     "last_count": 354,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1886,7 +1886,7 @@
     "failure_alerted": false,
     "last_count": 44,
     "last_error": null,
-    "last_success": "2026-12-21",
+    "last_success": "2026-12-22",
     "zero_since": null
   }
 ]
