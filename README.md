@@ -27,7 +27,7 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**84 open internships** across 39 companies · Last updated: 2026-12-23 (IST)
+**83 open internships** across 38 companies · Last updated: 2026-12-23 (IST)
 
 ### Software Engineering (32)
 
@@ -126,14 +126,13 @@ Term, Batch and Duration show "—" unless the posting states them.
 | Hewlett Packard Enterprise<br><sub>Big Tech</sub> | College Intern | Bengaluru, Karnātaka, India | — | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/College-Intern_1211843-2) | 48d |
 | Honeywell<br><sub>Industrial</sub> | Intern Bachelors Chemical Eng<br><sub>🎓 Chemical Engineering program</sub> | Bengaluru, Karnataka, India | — | — | — | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161162) | 55d |
 
-### Other (17)
+### Other (16)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
 | Emerson<br><sub>Industrial</sub> | Apprentice | PUNE, MAHARASHTRA, India | — | — | — | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015998) | 1d |
 | GeeksforGeeks<br><sub>Consumer</sub> | DSA Problem Setter Intern | Noida, India | — | — | — | [Apply](https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010108029) | 1d |
 | Lokal<br><sub>Consumer</sub> | Human Resource Business Patner-Intern | Bengaluru, India | — | — | — | [Apply](https://apply.workable.com/lokal-app/j/5BCB305DD1/) | 2d |
-| RTX<br><sub>Industrial</sub> | Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895442) | 2d |
 | Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: Stellar, STPI, Noida | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Interns_JR10035701) | 8d |
 | Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: JLN Marg, STPI, Jaipur | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Interns_JR10039723) | 8d |
 | Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: Imagine Tech Park, Plot no 6,Kolkata | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Imagine-Tech-Park-Plot-no-6Kolkata/Interns_JR10039804) | 8d |
