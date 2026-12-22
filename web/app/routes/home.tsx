@@ -2,7 +2,7 @@ import { Search } from "lucide-react";
 import { Form, Link, useNavigation } from "react-router";
 import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
-import { lastIngestAt, readListings } from "~/.server/ingest";
+import { readPublished } from "~/.server/ingest";
 import { getProfile, listBookmarks } from "~/.server/personal";
 import { FilterBar } from "~/components/FilterBar";
 import type { FacetData } from "~/components/FilterPanel";
@@ -36,16 +36,11 @@ export function meta(_: Route.MetaArgs) {
 	];
 }
 
-export function headers() {
-	return { "Cache-Control": "public, max-age=0, s-maxage=30, stale-while-revalidate=120" };
-}
-
 export async function loader({ request, context }: Route.LoaderArgs) {
 	const db = getDb(context.cloudflare.env.DB);
 	const user = await getUser(request, context.cloudflare.env);
-	const [all, ingested, marks, prof] = await Promise.all([
-		readListings(db),
-		lastIngestAt(db),
+	const [{ listings: all, at: ingested }, marks, prof] = await Promise.all([
+		readPublished(db),
 		user ? listBookmarks(db, user.id) : Promise.resolve(null),
 		user ? getProfile(db, user.id) : Promise.resolve(null),
 	]);

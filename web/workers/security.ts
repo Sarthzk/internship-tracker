@@ -8,7 +8,7 @@ export const SECURITY_HEADERS: Record<string, string> = {
 		"style-src 'self' 'unsafe-inline'",
 		"img-src 'self' data: https:",
 		"font-src 'self'",
-		"connect-src 'self' https://cloudflareinsights.com wss: ws://localhost:* ws://127.0.0.1:*",
+		"connect-src 'self' https://cloudflareinsights.com wss://zeroyoe.app ws://localhost:* ws://127.0.0.1:*",
 		"frame-src https://oauth.telegram.org",
 		"frame-ancestors 'none'",
 		"base-uri 'self'",

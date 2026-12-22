@@ -2,9 +2,14 @@ import { useEffect, useState } from "react";
 import { useRevalidator } from "react-router";
 
 const FALLBACK_MS = 5 * 60 * 1000;
+const CONNECT_AFTER_MS = 5000; // visitors who leave at once never open a socket
+// Shared pages can be up to 2 min old and server memory 1 min, so wait until "Show" really shows it.
+// The random part keeps thousands of tabs from refetching in the same second.
+const SHOW_AFTER_MS = 3 * 60 * 1000;
+const SPREAD_MS = 60 * 1000;
 
 /** Live "N new" count from the hub socket, with a quiet fallback: refetch when the tab regains focus
- *  and every 5 minutes. Reconnects with backoff and jitter. Returns the pending count and a refresh. */
+ *  and every 5 minutes while visible (at most once a minute). Reconnects with backoff and jitter. Returns the pending count and a refresh. */
 export function useLive() {
 	const [pending, setPending] = useState(0);
 	const { revalidate } = useRevalidator();
@@ -14,6 +19,8 @@ export function useLive() {
 		let stopped = false;
 		let attempt = 0;
 		let timer: ReturnType<typeof setTimeout> | undefined;
+		let last = Date.now();
+		const announce = new Set<ReturnType<typeof setTimeout>>();
 		const connect = () => {
 			const proto = location.protocol === "https:" ? "wss" : "ws";
 			ws = new WebSocket(`${proto}://${location.host}/api/live`);
@@ -23,24 +30,37 @@ export function useLive() {
 			ws.onmessage = (e) => {
 				try {
 					const m = JSON.parse(String(e.data));
-					if (m.type === "new" && Number.isInteger(m.count)) setPending((n) => n + m.count);
+					if (m.type !== "new" || !Number.isInteger(m.count)) return;
+					const t = setTimeout(
+						() => {
+							announce.delete(t);
+							setPending((n) => n + m.count);
+						},
+						SHOW_AFTER_MS + Math.random() * SPREAD_MS,
+					);
+					announce.add(t);
 				} catch {
 					// ignore malformed frames
 				}
 			};
 			ws.onclose = () => {
 				if (stopped) return;
-				const delay = Math.min(30_000, 1000 * 2 ** attempt++) * (0.5 + Math.random());
+				const delay = Math.min(FALLBACK_MS, 1000 * 2 ** attempt++) * (0.5 + Math.random());
 				timer = setTimeout(connect, delay);
 			};
 		};
-		connect();
-		const poll = setInterval(() => revalidate(), FALLBACK_MS);
-		const onVisible = () => document.visibilityState === "visible" && revalidate();
+		timer = setTimeout(connect, CONNECT_AFTER_MS);
+		const onVisible = () => {
+			if (document.visibilityState !== "visible" || Date.now() - last < 60_000) return;
+			last = Date.now();
+			revalidate();
+		};
+		const poll = setInterval(onVisible, FALLBACK_MS);
 		document.addEventListener("visibilitychange", onVisible);
 		return () => {
 			stopped = true;
 			clearTimeout(timer);
+			for (const t of announce) clearTimeout(t);
 			clearInterval(poll);
 			document.removeEventListener("visibilitychange", onVisible);
 			ws?.close();

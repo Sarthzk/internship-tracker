@@ -2,7 +2,7 @@ import { count, desc, eq, like, or, sql } from "drizzle-orm";
 import { data } from "react-router";
 import { getUser } from "./auth";
 import type { Db } from "./db";
-import { forgetListings } from "./ingest";
+import { refreshSnapshot } from "./ingest";
 import { ingestLog, listings, trackerHealth, user } from "./schema";
 import { waitlistCount } from "./waitlist";
 
@@ -65,5 +65,5 @@ export async function searchListings(db: Db, q: string) {
 
 export async function setHidden(db: Db, id: string, hidden: boolean) {
 	await db.update(listings).set({ hidden }).where(eq(listings.id, id));
-	forgetListings(db);
+	await refreshSnapshot(db);
 }

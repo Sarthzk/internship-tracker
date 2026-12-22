@@ -1,4 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
+import { setHidden } from "~/.server/admin";
 import { getDb } from "~/.server/db";
 import { applyIngest, forgetListings, readListings } from "~/.server/ingest";
 import type { Listing } from "~/lib/listing";
@@ -24,6 +25,17 @@ describe("readListings", () => {
 		expect(spy).toHaveBeenCalledTimes(1);
 		await applyIngest(db, { listings: [L(1), L(2)], health: [] });
 		expect(await readListings(db)).toHaveLength(2);
+		await ctx.dispose?.();
+	});
+
+	it("never publishes a listing an admin hid, also after the next ingest", async () => {
+		const ctx = await makeD1();
+		const db = getDb(ctx.d1);
+		await applyIngest(db, { listings: [L(1), L(2)], health: [] });
+		await setHidden(db, L(1).id, true);
+		expect((await readListings(db)).map((l) => l.id)).toEqual([L(2).id]);
+		await applyIngest(db, { listings: [L(1), L(2)], health: [] });
+		expect((await readListings(db)).map((l) => l.id)).toEqual([L(2).id]);
 		await ctx.dispose?.();
 	});
 

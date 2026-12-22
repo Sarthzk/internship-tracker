@@ -1,4 +1,7 @@
 import { createRequestHandler } from "react-router";
+import { HUB_SHARDS, hubName } from "../app/lib/hub-shards";
+import { clientKey, guard, overLimit, tooMany } from "./guard";
+import { isShared, sharedPage } from "./page-cache";
 
 export { ListingsHub } from "./hub";
 
@@ -26,17 +29,58 @@ const requestHandler = createRequestHandler(
 	import.meta.env.MODE,
 );
 
+async function handle(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
+	const url = new URL(request.url);
+	const stopped = await guard(request, env);
+	if (stopped) return stopped;
+	const limited = () => overLimit(env.READS, clientKey(request));
+
+	if (url.pathname === "/api/live") {
+		if (request.headers.get("Upgrade") !== "websocket")
+			return new Response("expected websocket", { status: 426 });
+		if (request.headers.get("Origin") !== url.origin) return new Response(null, { status: 403 });
+		if (await limited()) return tooMany();
+		const shard = hubName(Math.floor(Math.random() * HUB_SHARDS));
+		return env.LISTINGS_HUB.get(env.LISTINGS_HUB.idFromName(shard)).fetch(request);
+	}
+
+	const render = (r: Request) => requestHandler(r, { cloudflare: { env, ctx } });
+	if (isShared(request)) {
+		const page = await sharedPage(request, {
+			store: await caches.open("pages"),
+			version: env.VERSION?.id || "dev",
+			waitUntil: (p) => ctx.waitUntil(p),
+			render,
+			limited,
+		});
+		return page ?? tooMany();
+	}
+	if (await limited()) return tooMany();
+	const res = await render(request);
+	const out = new Response(res.body, res);
+	out.headers.set("Cache-Control", "private, no-cache"); // may show who is signed in
+	return out;
+}
+
 export default {
-	fetch(request, env, ctx) {
+	async fetch(request, env, ctx) {
 		const url = new URL(request.url);
-		if (REDIRECT_HOSTS.has(url.hostname) && !url.pathname.startsWith("/api/")) {
+		const insecure = url.hostname === CANONICAL && url.protocol === "http:";
+		if (insecure || (REDIRECT_HOSTS.has(url.hostname) && !url.pathname.startsWith("/api/"))) {
 			return Response.redirect(`https://${CANONICAL}${url.pathname}${url.search}`, 301);
 		}
-		if (url.pathname === "/api/live") {
-			return env.LISTINGS_HUB.get(env.LISTINGS_HUB.idFromName("global")).fetch(request);
+		try {
+			return withSecurityHeaders(await handle(request, env, ctx));
+		} catch (error) {
+			console.error(
+				JSON.stringify({ event: "request_failed", path: url.pathname, error: String(error) }),
+			);
+			return withSecurityHeaders(
+				new Response("ZeroYOE is having a problem. Please try again in a minute.", {
+					status: 503,
+					headers: { "Retry-After": "60", "Cache-Control": "no-store" },
+				}),
+			);
 		}
-		return requestHandler(request, {
-			cloudflare: { env, ctx },
-		}).then(withSecurityHeaders);
 	},
 } satisfies ExportedHandler<Env>;
