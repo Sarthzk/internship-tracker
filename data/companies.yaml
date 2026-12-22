@@ -2085,3 +2085,21 @@ companies:
     careers_url: https://job-boards.greenhouse.io/sambanovasystems
     enabled: true
     notes: 'Added 2026-12-22; public Greenhouse board, 8 India postings, 1 internship; postings open on sambanova.ai. robots.txt allows it.'
+  - name: Thales
+    slug: thales
+    tier: 2
+    tag: Industrial
+    ats: phenom
+    ats_config: {host: careers.thalesgroup.com, locale: global/en}
+    careers_url: https://careers.thalesgroup.com/global/en
+    enabled: true
+    notes: 'Added 2026-12-22; Phenom, 5 India internships, robots.txt allows the search and job pages.'
+  - name: Emerson
+    slug: emerson
+    tier: 2
+    tag: Industrial
+    ats: oracle_hcm
+    ats_config: {host: hdjq.fa.us2.oraclecloud.com, site: CX_1}
+    careers_url: https://www.emerson.com/en/corporate/careers
+    enabled: true
+    notes: 'Added 2026-12-22; Oracle HCM, 2 India internships, no robots.txt on the board host.'
