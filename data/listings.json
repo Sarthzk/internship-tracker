@@ -438,7 +438,7 @@
     "locations": [
       "Gurgaon"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "custom",
     "status": "open",
@@ -482,7 +482,7 @@
     "locations": [
       "Gurgaon"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "custom",
     "status": "open",
@@ -491,7 +491,7 @@
   },
   {
     "category": "quant",
-    "closed_at": "2026-11-26T06:31:06.824376Z",
+    "closed_at": null,
     "company": "Quadeye",
     "company_slug": "quadeye",
     "date_posted": "2026-06-29",
@@ -500,20 +500,20 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:quadeye:199893000002318371",
     "is_remote": false,
-    "last_seen": "2026-11-26",
+    "last_seen": "2026-12-22",
     "locations": [
       "Gurgaon, Haryana, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "custom",
-    "status": "closed",
+    "status": "open",
     "title": "Intern - Quant Researcher",
     "url": "https://quadeye.zohorecruit.in/jobs/Careers/199893000002318371"
   },
   {
     "category": "swe",
-    "closed_at": "2026-11-26T06:31:06.824376Z",
+    "closed_at": null,
     "company": "Quadeye",
     "company_slug": "quadeye",
     "date_posted": "2026-06-29",
@@ -522,14 +522,14 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:quadeye:199893000002318430",
     "is_remote": false,
-    "last_seen": "2026-11-26",
+    "last_seen": "2026-12-22",
     "locations": [
       "Gurgaon, Haryana, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "custom",
-    "status": "closed",
+    "status": "open",
     "title": "Intern - Systems Engineer",
     "url": "https://quadeye.zohorecruit.in/jobs/Careers/199893000002318430"
   },
@@ -1574,7 +1574,7 @@
     "locations": [
       "Bengaluru"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "lever",
     "status": "open",
@@ -9679,7 +9679,7 @@
     "locations": [
       "Sanand - 303A - AT/SSD/MOD, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",

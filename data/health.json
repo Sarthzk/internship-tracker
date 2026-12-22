@@ -91,7 +91,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 464,
+    "consecutive_failures": 465,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -235,10 +235,10 @@
   },
   {
     "company_slug": "baxter",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 8,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-22",
     "zero_since": null
   },
@@ -550,12 +550,12 @@
   },
   {
     "company_slug": "equifax",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 17,
-    "last_error": null,
+    "last_error": "returned 0 postings (previously 17)",
     "last_success": "2026-12-22",
-    "zero_since": null
+    "zero_since": "2026-12-22T10:15:48.116850Z"
   },
   {
     "company_slug": "ericsson",
@@ -1335,7 +1335,7 @@
     "company_slug": "quadeye",
     "consecutive_failures": 0,
     "failure_alerted": false,
-    "last_count": 18,
+    "last_count": 25,
     "last_error": null,
     "last_success": "2026-12-22",
     "zero_since": null
@@ -1360,7 +1360,7 @@
   },
   {
     "company_slug": "rippling",
-    "consecutive_failures": 434,
+    "consecutive_failures": 435,
     "failure_alerted": true,
     "last_count": 9,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1549,10 +1549,10 @@
   },
   {
     "company_slug": "stryker",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 38,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-22",
     "zero_since": null
   },
