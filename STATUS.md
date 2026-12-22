@@ -6,7 +6,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 455 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 456 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-22 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-22 | 0 |
@@ -152,7 +152,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | OpenAI | ashby | ✅ OK | 2026-12-22 | 0 |
 | Palo Alto Networks | workday | ✅ OK | 2026-12-22 | 0 |
 | Paytm | lever | ✅ OK | 2026-12-22 | 0 |
-| Philips | workday | ✅ OK | 2026-12-22 | 4 |
+| Philips | workday | ✅ OK | 2026-12-22 | 2 |
 | PhonePe | smartrecruiters | ✅ OK | 2026-12-22 | 1 |
 | Plane | ashby | ✅ OK | 2026-12-22 | 0 |
 | Pocket FM | lever | ✅ OK | 2026-12-22 | 0 |
