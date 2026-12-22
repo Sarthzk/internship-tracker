@@ -10310,7 +10310,17 @@
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "category": "data_ml",
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-22T07:35:28.376024Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
     "external_id": "590725",
     "first_seen": "2026-12-22T07:15:48.317595Z",
     "id": "workday:philips:590725",
@@ -10319,7 +10329,7 @@
     "locations": [
       "Chennai (ex Madras)"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -10371,7 +10381,7 @@
     "locations": [
       "Chennai (ex Madras)"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -10437,6 +10447,38 @@
     "status": "closed",
     "title": "AI Engineer Intern",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/AI-Engineer-Intern_592420"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Philips",
+    "company_slug": "philips",
+    "date_posted": null,
+    "enrichment": {
+      "category": "data_ml",
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-22T07:35:28.376024Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "593704",
+    "first_seen": "2026-12-22T07:31:03.441036Z",
+    "id": "workday:philips:593704",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Chennai (ex Madras)"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Apprentice Power BI and SQL Associate",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Apprentice-Power-BI-and-SQL-Associate_593704"
   },
   {
     "category": "other",
