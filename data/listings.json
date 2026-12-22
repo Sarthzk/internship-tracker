@@ -8806,7 +8806,17 @@
     "company": "HP",
     "company_slug": "hp",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-22T11:50:20.107187Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
     "external_id": "UNI4390-1",
     "first_seen": "2026-12-22T11:31:03.897407Z",
     "id": "workday:hp:UNI4390-1",

@@ -3497,26 +3497,6 @@
   },
   {
     "batches": [],
-    "category": "other",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": null,
-    "company": "HP",
-    "company_slug": "hp",
-    "date_posted": null,
-    "duration_months": null,
-    "first_seen": "2026-12-22T11:31:03.897407+00:00",
-    "id": "workday:hp:UNI4390-1",
-    "is_remote": false,
-    "start_year": null,
-    "status": "open",
-    "term": "unknown",
-    "title": "Application Service Delivery Management Intern",
-    "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karntaka-India/Application-Service-Delivery-Management-Intern_UNI4390-1"
-  },
-  {
-    "batches": [],
     "category": "data_ml",
     "cities": [
       "Bengaluru"
