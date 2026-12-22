@@ -3193,23 +3193,23 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-11-12T09:30:58.820878Z",
+    "closed_at": null,
     "company": "Adobe",
     "company_slug": "adobe",
-    "date_posted": "2026-11-12",
+    "date_posted": "2026-12-22",
     "enrichment": null,
     "external_id": "R173562",
     "first_seen": "2026-11-11T13:11:12.029856Z",
     "id": "phenom:adobe:R173562",
     "is_remote": false,
-    "last_seen": "2026-11-12",
+    "last_seen": "2026-12-22",
     "locations": [
       "Bangalore, Karnātaka, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "phenom",
-    "status": "closed",
+    "status": "open",
     "title": "Adobe Intern FY27",
     "url": "https://careers.adobe.com/us/en/job/R173562"
   },
@@ -10448,7 +10448,7 @@
     "locations": [
       "Bangalore, India (ZIN114)"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
