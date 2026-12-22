@@ -9,4 +9,6 @@ interface Env {
 	/** Token of the login bot (not the owner-alerts bot) and its public @username. */
 	TELEGRAM_LOGIN_BOT_TOKEN?: string;
 	TELEGRAM_LOGIN_BOT_USERNAME?: string;
+	/** Secret half of the waitlist form's Turnstile widget. */
+	TURNSTILE_SECRET?: string;
 }

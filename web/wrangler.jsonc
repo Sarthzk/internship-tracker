@@ -36,6 +36,9 @@
 		{ "name": "READS", "namespace_id": "1001", "simple": { "limit": 600, "period": 60 } },
 		{ "name": "WRITES", "namespace_id": "1002", "simple": { "limit": 30, "period": 60 } }
 	],
+	// Public half of the waitlist form's Turnstile widget; the other half is the secret TURNSTILE_SECRET.
+	// Unset (staging) turns the check off.
+	"vars": { "TURNSTILE_SITEKEY": "0x4AAAAAAG8B2qLDN_Ju838_" },
 	// Production custom domains (the staging env does not inherit routes).
 	"routes": [
 		{ "pattern": "zeroyoe.app", "custom_domain": true },
