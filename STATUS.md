@@ -2,17 +2,20 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**202 companies tracked** · 200 OK · 1 failing · 1 blocked by site protection · 27 not tracked · Last updated: 2026-12-22 (IST)
+**202 companies tracked** · 196 OK · 2 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-22 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 489 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 490 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Oracle | oracle_hcm | ⚠️ failing for 1 run: FetchError: HTTP 503 from www.oracle.com | 2026-12-22 | 0 |
+| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-22 | 1 |
+| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-22 | 1 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
+| Equifax | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-22 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-22 | 2 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-22 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-22 | 1 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-22 | 0 |
-| Analog Devices | workday | ✅ OK | 2026-12-22 | 1 |
 | Apple | custom | ✅ OK | 2026-12-22 | 0 |
 | Applied Materials | workday | ✅ OK | 2026-12-22 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-22 | 0 |
@@ -33,8 +36,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Micron | workday | ✅ OK | 2026-12-22 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-22 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-22 | 0 |
-| Nvidia | workday | ✅ OK | 2026-12-22 | 1 |
-| Oracle | oracle_hcm | ✅ OK | 2026-12-22 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-22 | 3 |
 | Quadeye | custom | ✅ OK | 2026-12-22 | 2 |
 | Qualcomm | eightfold | ✅ OK | 2026-12-22 | 2 |
@@ -91,7 +92,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Elastic | greenhouse | ✅ OK | 2026-12-22 | 0 |
 | Emerson | oracle_hcm | ✅ OK | 2026-12-22 | 1 |
 | Enterpret | greenhouse | ✅ OK | 2026-12-22 | 2 |
-| Equifax | workday | ✅ OK | 2026-12-22 | 0 |
 | Ericsson | eightfold | ✅ OK | 2026-12-22 | 0 |
 | EXL | oracle_hcm | ✅ OK | 2026-12-22 | 0 |
 | Extreme Networks | lever | ✅ OK | 2026-12-22 | 0 |
