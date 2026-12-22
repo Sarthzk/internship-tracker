@@ -3314,7 +3314,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-22T19:31:08.500909Z",
     "company": "Adobe",
     "company_slug": "adobe",
     "date_posted": "2026-12-22",
@@ -3327,10 +3327,10 @@
     "locations": [
       "Bangalore, Karnātaka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "phenom",
-    "status": "open",
+    "status": "closed",
     "title": "Adobe Intern FY27",
     "url": "https://careers.adobe.com/us/en/job/R173562"
   },

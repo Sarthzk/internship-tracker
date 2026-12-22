@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 502,
+    "consecutive_failures": 503,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -316,7 +316,7 @@
   },
   {
     "company_slug": "boston-scientific",
-    "consecutive_failures": 4,
+    "consecutive_failures": 5,
     "failure_alerted": false,
     "last_count": 1,
     "last_error": "returned 0 postings (previously 1)",
@@ -415,10 +415,10 @@
   },
   {
     "company_slug": "cisco",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 125,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2026-12-22",
     "zero_since": null
   },
@@ -1531,7 +1531,7 @@
   },
   {
     "company_slug": "rippling",
-    "consecutive_failures": 472,
+    "consecutive_failures": 473,
     "failure_alerted": true,
     "last_count": 9,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -2028,7 +2028,7 @@
     "company_slug": "wells-fargo",
     "consecutive_failures": 0,
     "failure_alerted": false,
-    "last_count": 77,
+    "last_count": 60,
     "last_error": null,
     "last_success": "2026-12-22",
     "zero_since": null

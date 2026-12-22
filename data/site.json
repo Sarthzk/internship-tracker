@@ -1496,7 +1496,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-22T19:31:08.500909+00:00",
     "company": "Adobe",
     "company_slug": "adobe",
     "date_posted": "2026-12-22",
@@ -1505,7 +1505,7 @@
     "id": "phenom:adobe:R173562",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Adobe Intern FY27",
     "url": "https://careers.adobe.com/us/en/job/R173562"
@@ -6634,26 +6634,6 @@
     "term": "unknown",
     "title": "2027 CIB Commercial Real Estate Internship Program – Early Careers​",
     "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/XMLNAME-2026-CIB-Commercial-Real-Estate-Internship-Program---Early-Careers-_R-571924"
-  },
-  {
-    "batches": [],
-    "category": "swe",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-11-22T19:20:44.294817+00:00",
-    "company": "Zebra Technologies",
-    "company_slug": "zebra-technologies",
-    "date_posted": null,
-    "duration_months": 6,
-    "first_seen": "2026-11-20T07:40:44.171972+00:00",
-    "id": "workday:zebra-technologies:JR103237",
-    "is_remote": false,
-    "start_year": 2027,
-    "status": "closed",
-    "term": "six_month",
-    "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
-    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103237"
   },
   {
     "batches": [],
