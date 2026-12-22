@@ -676,26 +676,6 @@
     "batches": [],
     "category": "swe",
     "cities": [
-      "Gurugram"
-    ],
-    "closed_at": "2026-11-22T16:10:47.180968+00:00",
-    "company": "Agoda",
-    "company_slug": "agoda",
-    "date_posted": "2024-10-11",
-    "duration_months": 6,
-    "first_seen": "2026-11-20T06:31:02.034557+00:00",
-    "id": "greenhouse:agoda:6323041",
-    "is_remote": false,
-    "start_year": 2027,
-    "status": "closed",
-    "term": "six_month",
-    "title": "Software Engineer Internship 2027 (6 months) - India-based, Gurgaon office",
-    "url": "https://job-boards.greenhouse.io/agoda/jobs/6323041"
-  },
-  {
-    "batches": [],
-    "category": "swe",
-    "cities": [
       "Bengaluru"
     ],
     "closed_at": null,
