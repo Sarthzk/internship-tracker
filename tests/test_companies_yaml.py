@@ -93,7 +93,7 @@ def test_every_enabled_company_has_a_tag():
 def test_no_run_queues_too_many_companies_on_one_platform():
     """Companies of a platform without a gate (tracker.main.PLATFORM_CONCURRENCY) share one request
     slot per host, so too many of them would push the last ones past the per-company timeout.
-    Gated platforms cannot time out that way, but Workday dominates the run time: 58 companies
+    Gated platforms cannot time out that way, but Workday dominates the run time: 58 boards
     take about 290 s of the 600 s job limit, so 80 (about 400 s) is the alarm line."""
     from collections import Counter
 
@@ -104,7 +104,9 @@ def test_no_run_queues_too_many_companies_on_one_platform():
         if ats in PLATFORM_CONCURRENCY:
             continue
         assert n <= 60, (ats, n)
-    workday = sum(1 for c in enabled if c.ats == "workday")
+    workday = sum(
+        1 + len(c.ats_config.get("extra_sites", [])) for c in enabled if c.ats == "workday"
+    )
     assert workday <= 80, workday
 
 
@@ -123,7 +125,22 @@ def test_phase_10_entries_from_the_platform_report():
     assert by_slug["citi"].ats == "eightfold"
     assert by_slug["nokia"].ats == "oracle_hcm"
     assert by_slug["bosch"].ats_config == {"company_id": "BoschGroup"}
-    assert by_slug["cohesity"].enabled and by_slug["cohesity"].ats == "workday"
+
+
+def test_boards_that_robots_txt_disallows_are_not_read():
+    """Checked by hand on 2026-12-22; see the notes in companies.yaml."""
+    blocked = {
+        "CaterpillarCareers",
+        "Cohesity_Careers",
+        "panwexternalcareers",
+        "Visa_Talent_Portal",
+    }
+    enabled = [c for c in load_companies(COMPANIES_YAML) if c.enabled and c.ats == "workday"]
+    read = {
+        s for c in enabled for s in [c.ats_config["site"], *c.ats_config.get("extra_sites", [])]
+    }
+    assert not read & blocked
+    assert next(c for c in enabled if c.slug == "equifax").ats_config["site"] != "External"
 
 
 def test_core_engineering_roles_are_not_excluded_at_industrial_companies():

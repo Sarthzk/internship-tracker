@@ -88,7 +88,7 @@ companies:
     tier: 1
     tag: Big Tech
     ats: workday
-    ats_config: {host: salesforce.wd12.myworkdayjobs.com, tenant: salesforce, site: External_Career_Site}
+    ats_config: {host: salesforce.wd12.myworkdayjobs.com, tenant: salesforce, site: External_Career_Site, extra_sites: [Futureforce_Internships]}
     careers_url: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site
     enabled: true
     notes: 'Workday; found 2026-10-28; cloud-checked 2026-10-28.'
@@ -203,8 +203,8 @@ companies:
     ats: workday
     ats_config: {host: cohesity.wd5.myworkdayjobs.com, tenant: cohesity, site: Cohesity_Careers}
     careers_url: https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers
-    enabled: true
-    notes: Workday board found and verified 2026-11-05 (Phase 10).
+    enabled: false
+    notes: 'Workday board found and verified 2026-11-05 (Phase 10). Switched off 2026-12-22: robots.txt disallows this board and names no other public one.'
   - name: Databricks
     slug: databricks
     tier: 1
@@ -276,7 +276,7 @@ companies:
     tier: 1
     tag: Fintech
     ats: workday
-    ats_config: {host: mastercard.wd1.myworkdayjobs.com, tenant: mastercard, site: CorporateCareers}
+    ats_config: {host: mastercard.wd1.myworkdayjobs.com, tenant: mastercard, site: CorporateCareers, extra_sites: [Campus]}
     careers_url: https://careers.mastercard.com
     enabled: true
     notes: 'Verified live by fingerprint_platforms.py on 2026-10-27. Workday fetcher built and cloud-checked 2026-10-27. Careers site also shows Phenom; Workday is the data source.'
@@ -368,7 +368,7 @@ companies:
     link_hosts: [quadeye.zohorecruit.in]
     careers_url: https://www.quadeye.com/jobs
     enabled: true
-    notes: 'Custom fetcher: /api/zoho-recruit/job-openings JSON; posting pages on quadeye.zohorecruit.in. Found 2026-10-28; cloud-checked 2026-10-28.'
+    notes: 'Custom fetcher: jobs embedded in the Zoho careers page (2026-12-22). robots.txt disallows the /api/ feed on www.quadeye.com used before.'
   - name: Barclays
     slug: barclays
     tier: 1
@@ -494,7 +494,7 @@ companies:
     tier: 2
     tag: SaaS
     ats: workday
-    ats_config: {host: sprinklr.wd1.myworkdayjobs.com, tenant: sprinklr, site: careers}
+    ats_config: {host: sprinklr.wd1.myworkdayjobs.com, tenant: sprinklr, site: careers, extra_sites: [intern_newgrad]}
     careers_url: https://sprinklr.com/careers
     enabled: true
     notes: 'Verified live by fingerprint_platforms.py on 2026-10-27. Workday fetcher built and cloud-checked 2026-10-27.'
@@ -978,7 +978,7 @@ companies:
     tier: 1
     tag: Semiconductor
     ats: workday
-    ats_config: {host: cadence.wd1.myworkdayjobs.com, tenant: cadence, site: External_Careers}
+    ats_config: {host: cadence.wd1.myworkdayjobs.com, tenant: cadence, site: External_Careers, extra_sites: [Univ_Careers, University_Talent, University_Talent_Intern]}
     careers_url: https://cadence.wd1.myworkdayjobs.com/External_Careers
     enabled: true
     notes: 'Workday board found 2026-10-29 by probing; has India postings. Cloud-checked 2026-10-29.'
@@ -1215,14 +1215,14 @@ companies:
     ats: workday
     ats_config: {host: paloaltonetworks.wd5.myworkdayjobs.com, tenant: paloaltonetworks, site: panwexternalcareers}
     careers_url: https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers
-    enabled: true
-    notes: Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search.
+    enabled: false
+    notes: 'Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search. Switched off 2026-12-22: robots.txt disallows this board and names no other public one.'
   - name: Workday
     slug: workday
     tier: 2
     tag: SaaS
     ats: workday
-    ats_config: {host: workday.wd5.myworkdayjobs.com, tenant: workday, site: Workday}
+    ats_config: {host: workday.wd5.myworkdayjobs.com, tenant: workday, site: Workday, extra_sites: [Workday_Early_Career]}
     careers_url: https://workday.wd5.myworkdayjobs.com/Workday
     enabled: true
     notes: Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search.
@@ -1250,7 +1250,7 @@ companies:
     tier: 2
     tag: Bank
     ats: workday
-    ats_config: {host: ntrs.wd1.myworkdayjobs.com, tenant: ntrs, site: northerntrust}
+    ats_config: {host: ntrs.wd1.myworkdayjobs.com, tenant: ntrs, site: northerntrust, extra_sites: [ntcampus]}
     careers_url: https://ntrs.wd1.myworkdayjobs.com/northerntrust
     enabled: true
     notes: Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search.
@@ -1268,7 +1268,7 @@ companies:
     tier: 2
     tag: Finance
     ats: workday
-    ats_config: {host: lseg.wd3.myworkdayjobs.com, tenant: lseg, site: Careers}
+    ats_config: {host: lseg.wd3.myworkdayjobs.com, tenant: lseg, site: Careers, extra_sites: [Graduate_Careers]}
     careers_url: https://lseg.wd3.myworkdayjobs.com/Careers
     enabled: true
     notes: Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search.
@@ -1286,10 +1286,10 @@ companies:
     tier: 2
     tag: Finance
     ats: workday
-    ats_config: {host: equifax.wd5.myworkdayjobs.com, tenant: equifax, site: External}
-    careers_url: https://equifax.wd5.myworkdayjobs.com/External
+    ats_config: {host: equifax.wd5.myworkdayjobs.com, tenant: equifax, site: Campus}
+    careers_url: https://equifax.wd5.myworkdayjobs.com/Campus
     enabled: true
-    notes: Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search.
+    notes: 'Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search. 2026-12-22: moved to Campus, robots.txt disallows External.'
   - name: Citi
     slug: citi
     tier: 2
@@ -1381,8 +1381,8 @@ companies:
     ats_config: {host: cat.wd5.myworkdayjobs.com, tenant: cat, site: CaterpillarCareers}
     careers_url: https://cat.wd5.myworkdayjobs.com/CaterpillarCareers
     exclude_titles: ['supply chain']
-    enabled: true
-    notes: Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search.
+    enabled: false
+    notes: 'Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search. Switched off 2026-12-22: robots.txt disallows this board and names no other public one.'
   - name: Shell
     slug: shell
     tier: 2
@@ -1427,7 +1427,7 @@ companies:
     tier: 2
     tag: Industrial
     ats: workday
-    ats_config: {host: rockwellautomation.wd1.myworkdayjobs.com, tenant: rockwellautomation, site: External_Rockwell_Automation}
+    ats_config: {host: rockwellautomation.wd1.myworkdayjobs.com, tenant: rockwellautomation, site: External_Rockwell_Automation, extra_sites: [External-Rockwell-Automation-Early-Careers]}
     careers_url: https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation
     enabled: true
     notes: Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search.
@@ -1581,7 +1581,7 @@ companies:
     tier: 2
     tag: Finance
     ats: workday
-    ats_config: {host: invesco.wd1.myworkdayjobs.com, tenant: invesco, site: IVZ}
+    ats_config: {host: invesco.wd1.myworkdayjobs.com, tenant: invesco, site: IVZ, extra_sites: [IVZearlycareers]}
     careers_url: https://invesco.wd1.myworkdayjobs.com/IVZ
     enabled: true
     notes: Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search.
