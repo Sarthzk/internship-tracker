@@ -8,8 +8,8 @@ const CONNECT_AFTER_MS = 5000; // visitors who leave at once never open a socket
 const SHOW_AFTER_MS = 3 * 60 * 1000;
 const SPREAD_MS = 60 * 1000;
 
-/** Live "N new" count from the hub socket, with a quiet fallback: refetch when the tab regains focus
- *  and every 5 minutes while visible (at most once a minute). Reconnects with backoff and jitter. Returns the pending count and a refresh. */
+/** Live "N new" count from the hub socket. Refetches when the tab regains focus and, only while the socket
+ *  is down, every 5 minutes (each refetch uses up the free daily requests). Reconnects with backoff and jitter. Returns the pending count and a refresh. */
 export function useLive() {
 	const [pending, setPending] = useState(0);
 	const { revalidate } = useRevalidator();
@@ -51,11 +51,13 @@ export function useLive() {
 		};
 		timer = setTimeout(connect, CONNECT_AFTER_MS);
 		const onVisible = () => {
-			if (document.visibilityState !== "visible" || Date.now() - last < 60_000) return;
+			if (document.visibilityState !== "visible" || Date.now() - last < FALLBACK_MS) return;
 			last = Date.now();
 			revalidate();
 		};
-		const poll = setInterval(onVisible, FALLBACK_MS);
+		const poll = setInterval(() => {
+			if (ws?.readyState !== WebSocket.OPEN) onVisible();
+		}, FALLBACK_MS);
 		document.addEventListener("visibilitychange", onVisible);
 		return () => {
 			stopped = true;

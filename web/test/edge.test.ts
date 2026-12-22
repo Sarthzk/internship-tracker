@@ -1,6 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 import { clientKey, guard, overLimit } from "../workers/guard";
 import { isShared, normalize, sharedPage } from "../workers/page-cache";
+import { render, rendererName } from "../workers/render";
 
 const SITE = "https://zeroyoe.app";
 const req = (path: string, init?: RequestInit) => new Request(SITE + path, init);
@@ -74,6 +75,7 @@ describe("page cache", () => {
 		for (const p of ["/account", "/saved", "/admin", "/login", "/api/auth/get-session"])
 			expect(isShared(req(p))).toBe(false);
 		expect(isShared(req("/", { method: "POST" }))).toBe(false);
+		expect(isShared(req("/", { method: "HEAD" }))).toBe(true);
 	});
 
 	it("gives equal pages one address and keeps real filters", () => {
@@ -85,12 +87,47 @@ describe("page cache", () => {
 	});
 });
 
+describe("renderer", () => {
+	it("does not keep a page made by another version", async () => {
+		let by = "v0";
+		const { get, spy } = setup(async () => new Response(by, { headers: { "x-rendered-by": by } }));
+		const first = await get("/", 0);
+		expect(await first?.text()).toBe("v0");
+		by = "v1";
+		expect(await (await get("/", 1))?.text()).toBe("v1");
+		expect(await (await get("/", 2))?.text()).toBe("v1");
+		expect(spy).toHaveBeenCalledTimes(2);
+	});
+
+	it("keeps one visitor on one renderer", () => {
+		const from = (ip: string) =>
+			rendererName(req("/saved", { headers: { "cf-connecting-ip": ip } }), false);
+		expect(from("1.2.3.4")).toBe(from("1.2.3.4"));
+		const all = Array.from({ length: 50 }, (_, i) => from(`10.0.0.${i}`));
+		expect(new Set(all).size).toBe(4);
+		expect(rendererName(req("/"), true)).toBe("public");
+	});
+
+	it("retries a restarted renderer once for reads only, never when overloaded", async () => {
+		const run = async (failure: object, method = "GET") => {
+			const fetch = vi.fn(async (r: Request) => new Response(r.redirect));
+			fetch.mockRejectedValueOnce(Object.assign(new Error("x"), failure));
+			const ns = { idFromName: (n: string) => n, get: () => ({ fetch }) };
+			const res = await render(ns as never, "public", req("/", { method })).catch(() => null);
+			return [await res?.text(), fetch.mock.calls.length];
+		};
+		expect(await run({ retryable: true })).toEqual(["manual", 2]);
+		expect(await run({ retryable: true }, "POST")).toEqual([undefined, 1]);
+		expect(await run({ retryable: true, overloaded: true })).toEqual([undefined, 1]);
+	});
+});
+
 describe("guard", () => {
 	const post = (path: string, headers: Record<string, string>, body = "a=1") =>
 		guard(req(path, { method: "POST", body, headers }), {});
 
 	it("stops scanners but not real or well-known paths", async () => {
-		for (const p of ["/.git/config", "/.env", "/wp-login.php", "/a/.aws/credentials", "/backup.sql"])
+		for (const p of ["/.git/config", "/.env", "/wp-login.php", "/a/.aws/credentials", "/backup.sql", "/new/wp-includes/a.js", "/x/config.yaml"])
 			expect((await guard(req(p), {}))?.status).toBe(404);
 		for (const p of ["/", "/c/google", "/stats.data", "/.well-known/security.txt"])
 			expect(await guard(req(p), {})).toBeNull();

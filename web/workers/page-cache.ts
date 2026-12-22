@@ -1,7 +1,7 @@
 /** Shared cache for pages that look the same to every signed-out visitor. It is what keeps a crawler or
  *  a traffic spike away from rendering and from D1. Stored per Cloudflare location, per deployed version
  *  (old HTML points at old script files). */
-const FRESH_MS = 30_000;
+const FRESH_MS = 60_000;
 const STALE_MS = 120_000; // served while a new copy is made; useLive waits this out before showing "N new"
 const KEEP_SECONDS = 86_400; // only used if rendering fails
 const PAGES =
@@ -37,7 +37,7 @@ export function normalize(url: URL): URL {
 
 export function isShared(request: Request): boolean {
 	return (
-		request.method === "GET" &&
+		(request.method === "GET" || request.method === "HEAD") &&
 		PAGES.test(new URL(request.url).pathname) &&
 		!request.headers.get("cookie")?.includes("better-auth")
 	);
@@ -62,6 +62,9 @@ export async function sharedPage(request: Request, deps: Deps): Promise<Response
 	const refresh = async (): Promise<Response> => {
 		// No visitor headers: nothing personal can end up in a shared copy.
 		const res = await render(new Request(url));
+		// Just after a deploy the renderer may still be the old version; its HTML needs script files that are gone.
+		const by = res.headers.get("x-rendered-by");
+		if (by && by !== deps.version) return res;
 		if (res.status !== 200 || res.headers.has("set-cookie")) return res;
 		const body = await res.arrayBuffer();
 		const headers = new Headers(res.headers);

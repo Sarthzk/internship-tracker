@@ -11,7 +11,13 @@ Sign in once, then:
 `npx wrangler d1 execute DB --remote --command "update user set role='admin' where email='<your email>'"`
 (Telegram-only users have a placeholder email; use `where id='...'`.) `/admin` shows 404 to everyone else.
 
+## Staying on the free plan
+A Worker gets 10 ms of CPU per request, a Durable Object 30 seconds. So `workers/app.ts` only checks limits and serves saved pages, and `Renderer` (a Durable Object) runs the app itself. Keep heavy code out of `workers/app.ts`.
+Daily free limits, reset at 05:30 IST: 100,000 Worker requests, 100,000 Durable Object requests, 5 million D1 rows read.
+
 ## Roll back a bad deploy
+Cloudflare cannot roll back past the version that added `Renderer` (migration `v2`). To undo that one, revert the code but keep the class and its migration, and deploy again.
+
 `npx wrangler rollback` (or the Deployments tab on the Worker). The database is not rolled back: migrations only add.
 
 ## Restore data
