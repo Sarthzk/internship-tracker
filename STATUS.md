@@ -2,19 +2,21 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**202 companies tracked** · 200 OK · 1 failing · 1 blocked by site protection · 27 not tracked · Last updated: 2026-12-22 (IST)
+**202 companies tracked** · 197 OK · 1 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-22 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 482 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 483 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-22 | 0 |
+| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-22 | 5 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
+| Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-22 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-22 | 2 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-22 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-22 | 1 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-22 | 0 |
 | Analog Devices | workday | ✅ OK | 2026-12-22 | 1 |
 | Apple | custom | ✅ OK | 2026-12-22 | 0 |
-| Applied Materials | workday | ✅ OK | 2026-12-22 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-22 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-22 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-22 | 0 |
@@ -28,7 +30,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-22 | 0 |
 | Intel | workday | ✅ OK | 2026-12-22 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-22 | 0 |
-| Marvell | workday | ✅ OK | 2026-12-22 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-22 | 0 |
 | Micron | workday | ✅ OK | 2026-12-22 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-22 | 2 |
@@ -39,7 +40,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Quadeye | custom | ✅ OK | 2026-12-22 | 2 |
 | Qualcomm | eightfold | ✅ OK | 2026-12-22 | 2 |
 | Rubrik | greenhouse | ✅ OK | 2026-12-22 | 2 |
-| Salesforce | workday | ✅ OK | 2026-12-22 | 0 |
+| Salesforce | workday | ✅ OK | 2026-12-22 | 1 |
 | ServiceNow | smartrecruiters | ✅ OK | 2026-12-22 | 0 |
 | Snowflake | ashby | ✅ OK | 2026-12-22 | 0 |
 | Stripe | greenhouse | ✅ OK | 2026-12-22 | 0 |
@@ -199,7 +200,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Western Digital | smartrecruiters | ✅ OK | 2026-12-22 | 0 |
 | Wise | smartrecruiters | ✅ OK | 2026-12-22 | 0 |
 | Wolters Kluwer | workday | ✅ OK | 2026-12-22 | 0 |
-| Workday | workday | ✅ OK | 2026-12-22 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-22 | 0 |
 | Zapier | ashby | ✅ OK | 2026-12-22 | 0 |
 | Zebra Technologies | workday | ✅ OK | 2026-12-22 | 0 |
