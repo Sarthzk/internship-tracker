@@ -10426,7 +10426,7 @@
   },
   {
     "category": "data_ml",
-    "closed_at": null,
+    "closed_at": "2026-12-22T13:31:08.308362Z",
     "company": "Motorola Solutions",
     "company_slug": "motorola-solutions",
     "date_posted": null,
@@ -10448,10 +10448,10 @@
     "locations": [
       "Bangalore, India (ZIN114)"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "AI Native Experience Design Intern",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679"
   },
@@ -11357,31 +11357,34 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-12-16T09:45:48.113967Z",
+    "closed_at": null,
     "company": "Salesforce",
     "company_slug": "salesforce",
     "date_posted": null,
     "enrichment": {
+      "category": "core",
       "degree": "Computer Science, Data Science, or AI",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-12-12T03:51:35.139423Z",
+      "enriched_at": "2026-12-22T13:35:09.534943Z",
       "model": "openai/gpt-oss-20b",
+      "start_year": 2027,
       "stipend": null,
-      "term": "summer"
+      "term": "summer",
+      "version": 2
     },
     "external_id": "JR369932",
     "first_seen": "2026-12-12T03:50:38.079473Z",
     "id": "workday:salesforce:JR369932",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-22",
     "locations": [
       "India - Bangalore"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Summer 2027 Intern- Technical Support",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932"
   },
