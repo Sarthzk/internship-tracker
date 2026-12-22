@@ -1,21 +1,47 @@
-"""Quadeye: a small JSON feed of every opening (about 25, from Zoho Recruit) served by its own
-website. No server-side filtering, so India and "intern" are picked out by the filters later."""
+"""Quadeye: its Zoho Recruit careers page embeds every opening (about 25) as JSON in a hidden
+`<input id="jobs">`. No server-side filtering, so India and "intern" are picked out by the filters
+later. Do not go back to the JSON feed on www.quadeye.com: its robots.txt disallows /api/, and the
+ids it returns do not open a posting. If the layout changes the fetch fails instead of returning
+an empty list."""
 
 from __future__ import annotations
+
+import json
+from html.parser import HTMLParser
 
 import httpx
 
 from tracker.fetchers.base import (
     FetchError,
-    get_json,
     mentions_remote,
     parse_iso_date,
     register_custom,
 )
 from tracker.models import Company, RawPosting
 
-API = "https://www.quadeye.com/api/zoho-recruit/job-openings"
-POSTING_URL = "https://quadeye.zohorecruit.in/jobs/Careers"
+CAREERS = "https://quadeye.zohorecruit.in/jobs/Careers"
+
+
+class _JobsInput(HTMLParser):
+    value: str | None = None
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag == "input" and dict(attrs).get("id") == "jobs":
+            self.value = dict(attrs).get("value")
+
+
+def extract_jobs(html: str) -> list[object]:
+    parser = _JobsInput()
+    parser.feed(html)
+    if parser.value is None:
+        raise FetchError("quadeye: careers page has no embedded jobs")
+    try:
+        jobs = json.loads(parser.value)
+    except ValueError as exc:
+        raise FetchError("quadeye: embedded jobs are not valid JSON") from exc
+    if not isinstance(jobs, list):
+        raise FetchError("quadeye: embedded jobs are not a list")
+    return jobs
 
 
 def _place(job: dict) -> str:
@@ -39,7 +65,7 @@ def normalize(company: Company, jobs: list[object]) -> list[RawPosting]:
                 title=str(job["Posting_Title"]).strip(),
                 locations=[place] if place else [],
                 is_remote=mentions_remote(place),
-                url=f"{POSTING_URL}/{job['id']}",
+                url=f"{CAREERS}/{job['id']}",
                 date_posted=parse_iso_date(job.get("Date_Opened")),
             )
         )
@@ -48,7 +74,7 @@ def normalize(company: Company, jobs: list[object]) -> list[RawPosting]:
 
 @register_custom("quadeye")
 async def fetch(company: Company, client: httpx.AsyncClient) -> list[RawPosting]:
-    payload = await get_json(client, API)
-    if not isinstance(payload, dict) or not isinstance(payload.get("data"), list):
-        raise FetchError("quadeye: response has no data list")
-    return normalize(company, payload["data"])
+    response = await client.get(CAREERS)
+    if response.status_code != 200:
+        raise FetchError(f"HTTP {response.status_code} from {response.url.host}")
+    return normalize(company, extract_jobs(response.text))
