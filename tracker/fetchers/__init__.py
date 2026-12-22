@@ -6,12 +6,16 @@ Importing this package registers every built fetcher in `tracker.fetchers.base`.
 from tracker.fetchers import (  # noqa: F401  (registers fetchers)
     ashby,
     eightfold,
+    freshteam,
     greenhouse,
+    keka,
     lever,
     oracle_hcm,
     phenom,
     smartrecruiters,
+    workable,
     workday,
+    zoho_recruit,
 )
 from tracker.fetchers.base import FetchError, get_fetcher
 from tracker.fetchers.custom import (  # noqa: F401  (registers fetchers)

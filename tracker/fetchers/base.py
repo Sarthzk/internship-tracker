@@ -69,6 +69,16 @@ async def request_json(client: httpx.AsyncClient, method: str, url: str, **kwarg
         raise FetchError(f"invalid JSON from {response.url.host}") from exc
 
 
+async def get_text(client: httpx.AsyncClient, url: str) -> str:
+    """The body of an HTML page."""
+    response = await client.get(url)
+    if is_challenge(response):
+        raise BlockedError(BLOCKED_MESSAGE)
+    if response.status_code != 200:
+        raise FetchError(f"HTTP {response.status_code} from {response.url.host}")
+    return response.text
+
+
 async def get_json(client: httpx.AsyncClient, url: str, **kwargs) -> object:
     return await request_json(client, "GET", url, **kwargs)
 
