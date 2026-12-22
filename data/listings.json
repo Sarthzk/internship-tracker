@@ -10372,7 +10372,17 @@
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-22T09:49:47.869506Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
     "external_id": "591082",
     "first_seen": "2026-12-22T07:01:40.724595Z",
     "id": "workday:philips:591082",
