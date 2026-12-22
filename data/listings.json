@@ -425,7 +425,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-22T10:45:48.111509Z",
     "company": "Quadeye",
     "company_slug": "quadeye",
     "date_posted": null,
@@ -438,10 +438,10 @@
     "locations": [
       "Gurgaon"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "custom",
-    "status": "open",
+    "status": "closed",
     "title": "2027 Intern - Software Developer (Product)",
     "url": "https://quadeye.zohorecruit.in/jobs/Careers/10"
   },
@@ -469,7 +469,7 @@
   },
   {
     "category": "quant",
-    "closed_at": null,
+    "closed_at": "2026-12-22T10:45:48.111509Z",
     "company": "Quadeye",
     "company_slug": "quadeye",
     "date_posted": null,
@@ -482,10 +482,10 @@
     "locations": [
       "Gurgaon"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "custom",
-    "status": "open",
+    "status": "closed",
     "title": "2027 Intern - Quant Researcher",
     "url": "https://quadeye.zohorecruit.in/jobs/Careers/12"
   },
@@ -10052,7 +10052,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-22T10:45:48.111509Z",
     "company": "Micron",
     "company_slug": "micron",
     "date_posted": null,
@@ -10075,10 +10075,10 @@
     "locations": [
       "Sanand - 303A - AT/SSD/MOD, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern , DRAM PE",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---DRAM-PE_JR112321"
   },
