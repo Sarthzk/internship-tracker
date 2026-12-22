@@ -1146,6 +1146,72 @@
     "url": "https://paypal.eightfold.ai/careers/job/274924005687"
   },
   {
+    "category": "data_ml",
+    "closed_at": null,
+    "company": "PayPal",
+    "company_slug": "paypal",
+    "date_posted": "2026-12-22",
+    "enrichment": {
+      "degree": null,
+      "duration_months": 3,
+      "eligible_batches": [
+        2028
+      ],
+      "enriched_at": "2026-12-22T11:35:31.478220Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "274924182109",
+    "first_seen": "2026-12-22T11:31:03.897407Z",
+    "id": "eightfold:paypal:274924182109",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Bangalore, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "eightfold",
+    "status": "open",
+    "title": "Cybersecurity Intern – Product & AI Security",
+    "url": "https://paypal.eightfold.ai/careers/job/274924182109"
+  },
+  {
+    "category": "data_ml",
+    "closed_at": null,
+    "company": "PayPal",
+    "company_slug": "paypal",
+    "date_posted": "2026-12-22",
+    "enrichment": {
+      "category": "data_ml",
+      "degree": null,
+      "duration_months": 3,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-22T11:35:31.478220Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "274924213809",
+    "first_seen": "2026-12-22T11:31:03.897407Z",
+    "id": "eightfold:paypal:274924213809",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Bangalore, Karnataka, India",
+      "Chennai, Tamil Nadu, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "eightfold",
+    "status": "open",
+    "title": "Machine Learning, AI Intern",
+    "url": "https://paypal.eightfold.ai/careers/job/274924213809"
+  },
+  {
     "category": "hardware",
     "closed_at": null,
     "company": "Qualcomm",
@@ -8733,6 +8799,28 @@
     "status": "closed",
     "title": "College Intern - Technical",
     "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "HP",
+    "company_slug": "hp",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "UNI4390-1",
+    "first_seen": "2026-12-22T11:31:03.897407Z",
+    "id": "workday:hp:UNI4390-1",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Bengaluru, Karnātaka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Application Service Delivery Management Intern",
+    "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karntaka-India/Application-Service-Delivery-Management-Intern_UNI4390-1"
   },
   {
     "category": "data_ml",
