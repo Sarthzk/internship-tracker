@@ -2581,7 +2581,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "oracle_hcm",
     "status": "open",
@@ -8651,7 +8651,7 @@
     "locations": [
       "Hyderabad"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9148,7 +9148,7 @@
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9932,7 +9932,7 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -10876,7 +10876,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-22T19:01:16.795162Z",
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -10898,10 +10898,10 @@
     "locations": [
       "Pune"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern - HIC - Pune (Only for Selected Students - Others PLZ DO NOT APPLY)",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Intern---HIC---Pune_583018"
   },
@@ -10967,7 +10967,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-22T19:01:16.795162Z",
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -10990,10 +10990,10 @@
     "locations": [
       "Chennai (ex Madras)"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Data Engeering - Interns",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Data-Engeering---Interns_590725"
   },
@@ -11029,7 +11029,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-22T19:01:16.795162Z",
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -11052,10 +11052,10 @@
     "locations": [
       "Chennai (ex Madras)"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern Opex",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern-Opex_591082"
   },
@@ -11121,7 +11121,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-22T19:01:16.795162Z",
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -11144,10 +11144,10 @@
     "locations": [
       "Chennai (ex Madras)"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice Power BI and SQL Associate",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Apprentice-Power-BI-and-SQL-Associate_593704"
   },
@@ -11524,7 +11524,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-22T19:01:16.795162Z",
     "company": "Salesforce",
     "company_slug": "salesforce",
     "date_posted": null,
@@ -11548,10 +11548,10 @@
     "locations": [
       "India - Bangalore"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Summer 2027 Intern- Technical Support",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932"
   },

@@ -4714,7 +4714,7 @@
     "cities": [
       "Pune"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-22T19:01:16.795162+00:00",
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -4723,7 +4723,7 @@
     "id": "workday:philips:583018",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Intern - HIC - Pune (Only for Selected Students - Others PLZ DO NOT APPLY)",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Intern---HIC---Pune_583018"
@@ -4774,7 +4774,7 @@
     "cities": [
       "Chennai"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-22T19:01:16.795162+00:00",
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -4783,7 +4783,7 @@
     "id": "workday:philips:590725",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Data Engeering - Interns",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Data-Engeering---Interns_590725"
@@ -4834,7 +4834,7 @@
     "cities": [
       "Chennai"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-22T19:01:16.795162+00:00",
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -4843,7 +4843,7 @@
     "id": "workday:philips:593704",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Apprentice Power BI and SQL Associate",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Apprentice-Power-BI-and-SQL-Associate_593704"
@@ -5077,7 +5077,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-22T19:01:16.795162+00:00",
     "company": "Salesforce",
     "company_slug": "salesforce",
     "date_posted": null,
@@ -5086,7 +5086,7 @@
     "id": "workday:salesforce:JR369932",
     "is_remote": false,
     "start_year": 2027,
-    "status": "open",
+    "status": "closed",
     "term": "summer",
     "title": "Summer 2027 Intern- Technical Support",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932"
