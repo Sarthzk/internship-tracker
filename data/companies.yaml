@@ -2057,3 +2057,31 @@ companies:
     careers_url: https://jobs.ashbyhq.com/gainsight
     enabled: true
     notes: 'Added 2026-12-17 (swap for Workday group 1); public ashby board, 4 India postings, found by live API probe.'
+  - name: CloudSEK
+    slug: cloudsek
+    tier: 2
+    tag: SaaS
+    ats: greenhouse
+    ats_config: {board_token: cloudsek}
+    careers_url: https://job-boards.greenhouse.io/cloudsek
+    enabled: true
+    notes: 'Added 2026-12-22; public Greenhouse board, 14 India postings, 4 internships, robots.txt allows it.'
+  - name: Enterpret
+    slug: enterpret
+    tier: 2
+    tag: AI
+    ats: greenhouse
+    ats_config: {board_token: enterpret}
+    careers_url: https://job-boards.greenhouse.io/enterpret
+    enabled: true
+    notes: 'Added 2026-12-22; public Greenhouse board, 8 India postings, 2 internships, robots.txt allows it.'
+  - name: SambaNova
+    slug: sambanova
+    tier: 2
+    tag: Semiconductor
+    ats: greenhouse
+    ats_config: {board_token: sambanovasystems}
+    link_hosts: [sambanova.ai]
+    careers_url: https://job-boards.greenhouse.io/sambanovasystems
+    enabled: true
+    notes: 'Added 2026-12-22; public Greenhouse board, 8 India postings, 1 internship; postings open on sambanova.ai. robots.txt allows it.'
