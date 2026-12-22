@@ -1146,7 +1146,7 @@
     "url": "https://paypal.eightfold.ai/careers/job/274924005687"
   },
   {
-    "category": "data_ml",
+    "category": "swe",
     "closed_at": null,
     "company": "PayPal",
     "company_slug": "paypal",
@@ -1175,7 +1175,7 @@
     "notified": true,
     "source": "eightfold",
     "status": "open",
-    "title": "Cybersecurity Intern – Product & AI Security",
+    "title": "Cyber Security Engineer – Intern",
     "url": "https://paypal.eightfold.ai/careers/job/274924182109"
   },
   {
@@ -10448,7 +10448,7 @@
     "locations": [
       "Bangalore, India (ZIN114)"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
