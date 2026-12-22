@@ -34,6 +34,11 @@ export default function Privacy() {
 					We use one session cookie while you are signed in. Visitor counts, if any, come from
 					cookie-free analytics.
 				</p>
+				<h2>Spam protection</h2>
+				<p>
+					The early-access form uses Cloudflare Turnstile to keep bots out. Cloudflare checks
+					technical details of your browser and your IP address for this.
+				</p>
 			</div>
 		</main>
 	);

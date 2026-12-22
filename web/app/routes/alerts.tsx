@@ -1,6 +1,9 @@
+import { useEffect, useState } from "react";
 import { Form, Link, useNavigation } from "react-router";
 import { getDb } from "~/.server/db";
+import { isHuman } from "~/.server/turnstile";
 import { joinWaitlist, waitlistSchema } from "~/.server/waitlist";
+import { Turnstile } from "~/components/Turnstile";
 import { CATEGORY_LABEL } from "~/lib/filters";
 import { CATEGORIES } from "~/lib/listing";
 import { ALERT_CITIES } from "~/lib/site";
@@ -17,6 +20,10 @@ export function meta() {
 	];
 }
 
+export function loader({ context }: Route.LoaderArgs) {
+	return { sitekey: context.cloudflare.env.TURNSTILE_SITEKEY };
+}
+
 export async function action({ request, context }: Route.ActionArgs) {
 	const form = await request.formData();
 	if (form.get("website")) return { done: true as const, errors: null }; // honeypot: bots fill it, people never see it
@@ -31,7 +38,14 @@ export async function action({ request, context }: Route.ActionArgs) {
 	if (!parsed.success) {
 		return { done: false as const, errors: parsed.error.issues.map((i) => i.message).slice(0, 3) };
 	}
-	await joinWaitlist(getDb(context.cloudflare.env.DB), parsed.data);
+	const { env } = context.cloudflare;
+	const token = form.get("cf-turnstile-response");
+	const ip = request.headers.get("cf-connecting-ip");
+	if (env.TURNSTILE_SITEKEY && !(await isHuman(env.TURNSTILE_SECRET, token, ip))) {
+		const again = "We could not confirm you are human. Wait for the check to finish and try again";
+		return { done: false as const, errors: [again] };
+	}
+	await joinWaitlist(getDb(env.DB), parsed.data);
 	return { done: true as const, errors: null };
 }
 
@@ -61,8 +75,12 @@ function Picks({
 	);
 }
 
-export default function Alerts({ actionData }: Route.ComponentProps) {
+export default function Alerts({ actionData, loaderData }: Route.ComponentProps) {
 	const busy = useNavigation().state === "submitting";
+	const [attempt, setAttempt] = useState(0);
+	useEffect(() => {
+		if (actionData?.errors) setAttempt((n) => n + 1); // the last token is used up
+	}, [actionData]);
 	return (
 		<main className="container page narrow">
 			<p>
@@ -144,6 +162,7 @@ export default function Alerts({ actionData }: Route.ComponentProps) {
 							{actionData.errors.join(". ")}
 						</p>
 					) : null}
+					{loaderData.sitekey ? <Turnstile key={attempt} sitekey={loaderData.sitekey} /> : null}
 					<div className="stack">
 						<button type="submit" className="btn btn-primary" disabled={busy}>
 							Join the waitlist
