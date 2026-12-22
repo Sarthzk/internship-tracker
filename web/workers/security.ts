@@ -27,5 +27,6 @@ export function withSecurityHeaders(response: Response): Response {
 	if (response.status === 101) return response;
 	const out = new Response(response.body, response);
 	for (const [k, v] of Object.entries(SECURITY_HEADERS)) out.headers.set(k, v);
+	out.headers.delete("x-rendered-by"); // internal, see page-cache.ts
 	return out;
 }

@@ -2,7 +2,8 @@
 const MAX_FORM_BYTES = 64 * 1024;
 const MAX_INGEST_BYTES = 6 * 1024 * 1024;
 // Scanners probing for WordPress, dotfiles and backups. We have no such paths.
-const PROBE = /(^|\/)\.(?!well-known\/)|\.(php|aspx?|jsp|cgi|env|sql|bak)$|^\/wp-/i;
+const PROBE =
+	/(^|\/)\.(?!well-known\/)|\.(php|aspx?|jsp|cgi|env|sql|bak|ya?ml|ini|log|zip|gz)$|\/wp-/i;
 
 const plain = (status: number, text: string, headers?: HeadersInit) =>
 	new Response(text, { status, headers: { "Cache-Control": "no-store", ...headers } });

@@ -1,11 +1,12 @@
-import { createRequestHandler } from "react-router";
 import { type AlertJob, consumeAlerts, telegramSender } from "../app/.server/alerts";
 import { getDb } from "../app/.server/db";
 import { HUB_SHARDS, hubName } from "../app/lib/hub-shards";
 import { clientKey, guard, overLimit, tooMany } from "./guard";
 import { isShared, sharedPage } from "./page-cache";
+import { render, rendererName } from "./render";
 
 export { ListingsHub } from "./hub";
+export { Renderer } from "./renderer";
 
 import { withSecurityHeaders } from "./security";
 
@@ -13,7 +14,7 @@ declare module "react-router" {
 	export interface AppLoadContext {
 		cloudflare: {
 			env: Env;
-			ctx: ExecutionContext;
+			ctx: Pick<ExecutionContext, "waitUntil">;
 		};
 	}
 }
@@ -26,11 +27,7 @@ const REDIRECT_HOSTS = new Set([
 	"internship-tracker-web.mohitesarthak74.workers.dev",
 ]);
 
-const requestHandler = createRequestHandler(
-	() => import("virtual:react-router/server-build"),
-	import.meta.env.MODE,
-);
-
+/** Keep this Worker thin: the free plan allows it 10 ms of CPU per request. Heavy work goes to Renderer. */
 async function handle(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
 	const url = new URL(request.url);
 	const stopped = await guard(request, env);
@@ -46,19 +43,21 @@ async function handle(request: Request, env: Env, ctx: ExecutionContext): Promis
 		return env.LISTINGS_HUB.get(env.LISTINGS_HUB.idFromName(shard)).fetch(request);
 	}
 
-	const render = (r: Request) => requestHandler(r, { cloudflare: { env, ctx } });
-	if (isShared(request)) {
+	const shared = isShared(request);
+	const name = rendererName(request, shared);
+	if (shared) {
 		const page = await sharedPage(request, {
 			store: await caches.open("pages"),
 			version: env.VERSION?.id || "dev",
 			waitUntil: (p) => ctx.waitUntil(p),
-			render,
+			render: (r) => render(env.RENDERER, name, r),
 			limited,
 		});
-		return page ?? tooMany();
+		if (!page) return tooMany();
+		return request.method === "HEAD" ? new Response(null, page) : page;
 	}
 	if (await limited()) return tooMany();
-	const res = await render(request);
+	const res = await render(env.RENDERER, name, request);
 	const out = new Response(res.body, res);
 	out.headers.set("Cache-Control", "private, no-cache"); // may show who is signed in
 	return out;
