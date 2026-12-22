@@ -136,18 +136,23 @@ const owner = () =>
 		.notNull()
 		.references(() => user.id, { onDelete: "cascade" });
 
-export const profile = sqliteTable("profile", {
-	userId: text("user_id")
-		.primaryKey()
-		.references(() => user.id, { onDelete: "cascade" }),
-	gradYear: integer("grad_year"),
-	college: text("college"),
-	degree: text("degree"),
-	cities: text("cities").notNull().default("[]"), // JSON array
-	categories: text("categories").notNull().default("[]"), // JSON array
-	alertsOn: integer("alerts_on", { mode: "boolean" }).notNull().default(false),
-	updatedAt: timestamp("updated_at"),
-});
+export const profile = sqliteTable(
+	"profile",
+	{
+		userId: text("user_id")
+			.primaryKey()
+			.references(() => user.id, { onDelete: "cascade" }),
+		gradYear: integer("grad_year"),
+		college: text("college"),
+		degree: text("degree"),
+		cities: text("cities").notNull().default("[]"), // JSON array
+		categories: text("categories").notNull().default("[]"), // JSON array
+		alertsOn: integer("alerts_on", { mode: "boolean" }).notNull().default(false),
+		updatedAt: timestamp("updated_at"),
+	},
+	// Alert matching pages through subscribers in user_id order.
+	(t) => [index("profile_alerts").on(t.alertsOn, t.userId)],
+);
 
 export const bookmark = sqliteTable(
 	"bookmark",
@@ -207,7 +212,8 @@ export const waitlist = sqliteTable("waitlist", {
 	createdAt: text("created_at").notNull(),
 });
 
-/** One row per alert actually delivered. The unique pair is what makes an alert go out once per user. */
+/** One row per alert delivered, or being sent right now. The unique pair is what makes an alert go out
+ *  once per user. */
 export const notification = sqliteTable(
 	"notification",
 	{
