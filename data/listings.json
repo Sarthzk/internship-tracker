@@ -10335,6 +10335,28 @@
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern_590822"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Philips",
+    "company_slug": "philips",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "591082",
+    "first_seen": "2026-12-22T07:01:40.724595Z",
+    "id": "workday:philips:591082",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Chennai (ex Madras)"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern Opex",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern-Opex_591082"
+  },
+  {
     "category": "data_ml",
     "closed_at": "2026-12-03T10:01:21.189706Z",
     "company": "Philips",
