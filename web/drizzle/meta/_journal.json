@@ -43,6 +43,13 @@
       "when": 1797704964810,
       "tag": "0005_alerts",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1797930357456,
+      "tag": "0006_lookup_indexes",
+      "breakpoints": true
     }
   ]
 }

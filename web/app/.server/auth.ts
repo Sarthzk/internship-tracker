@@ -58,7 +58,11 @@ export function getAuth(env: Env, baseURL: string) {
 			cookieCache: { enabled: true, maxAge: 5 * 60 },
 		},
 		rateLimit: { enabled: true, window: 60, max: 30 },
-		advanced: { useSecureCookies: baseURL.startsWith("https://") },
+		advanced: {
+			useSecureCookies: baseURL.startsWith("https://"),
+			// Set by Cloudflare. The default (x-forwarded-for) can be forged to dodge the rate limit.
+			ipAddress: { ipAddressHeaders: ["cf-connecting-ip"] },
+		},
 	});
 }
 

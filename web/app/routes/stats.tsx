@@ -15,10 +15,6 @@ export function meta() {
 	];
 }
 
-export function headers() {
-	return { "Cache-Control": "public, max-age=0, s-maxage=300, stale-while-revalidate=900" };
-}
-
 export async function loader({ context }: Route.LoaderArgs) {
 	return buildStats(await readListings(getDb(context.cloudflare.env.DB)), Date.now());
 }

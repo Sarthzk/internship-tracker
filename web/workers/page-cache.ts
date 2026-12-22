@@ -1,0 +1,88 @@
+/** Shared cache for pages that look the same to every signed-out visitor. It is what keeps a crawler or
+ *  a traffic spike away from rendering and from D1. Stored per Cloudflare location, per deployed version
+ *  (old HTML points at old script files). */
+const FRESH_MS = 30_000;
+const STALE_MS = 120_000; // served while a new copy is made; useLive waits this out before showing "N new"
+const KEEP_SECONDS = 86_400; // only used if rendering fails
+const PAGES =
+	/^\/(|_root\.data|(stats|privacy|terms|c\/[a-z0-9-]{1,80})(\.data)?|api\/listings|sitemap\.xml|robots\.txt)$/;
+const HOME_PARAMS = ["q", "category", "city", "term", "posted", "sort", "limit"];
+
+type Store = Pick<Cache, "match" | "put">;
+type Deps = {
+	store: Store;
+	version: string;
+	waitUntil: (p: Promise<unknown>) => void;
+	render: (request: Request) => Promise<Response>;
+	/** True when this visitor has used up their renders. Asked only when a render is needed. */
+	limited: () => Promise<boolean>;
+	now?: number;
+};
+
+/** The address without anything that cannot change the page (utm_*, random cache-busters), in one order. */
+export function normalize(url: URL): URL {
+	const out = new URL(url.pathname, url.origin);
+	const home = url.pathname === "/" || url.pathname === "/_root.data";
+	const allowed = [
+		...(home ? HOME_PARAMS : []),
+		...(url.pathname.endsWith(".data") ? ["_routes"] : []),
+	];
+	for (const name of allowed) {
+		for (const value of [...new Set(url.searchParams.getAll(name))].sort().slice(0, 20)) {
+			if (value) out.searchParams.append(name, value.slice(0, 80));
+		}
+	}
+	return out;
+}
+
+export function isShared(request: Request): boolean {
+	return (
+		request.method === "GET" &&
+		PAGES.test(new URL(request.url).pathname) &&
+		!request.headers.get("cookie")?.includes("better-auth")
+	);
+}
+
+function toVisitor(stored: Response, state: string): Response {
+	const out = new Response(stored.body, stored);
+	out.headers.set("Cache-Control", "public, max-age=0, must-revalidate");
+	out.headers.delete("x-stored-at");
+	out.headers.set("x-cache", state);
+	return out;
+}
+
+/** Null means "over the limit and nothing stored". Throws only if rendering failed with nothing stored. */
+export async function sharedPage(request: Request, deps: Deps): Promise<Response | null> {
+	const { store, render, now = Date.now() } = deps;
+	const url = normalize(new URL(request.url));
+	const key = new Request(`${url}${url.search ? "&" : "?"}__v=${deps.version}`);
+	const stored = await store.match(key).catch(() => undefined);
+	const age = stored ? now - Number(stored.headers.get("x-stored-at")) : Number.POSITIVE_INFINITY;
+
+	const refresh = async (): Promise<Response> => {
+		// No visitor headers: nothing personal can end up in a shared copy.
+		const res = await render(new Request(url));
+		if (res.status !== 200 || res.headers.has("set-cookie")) return res;
+		const body = await res.arrayBuffer();
+		const headers = new Headers(res.headers);
+		headers.set("Cache-Control", `public, max-age=${KEEP_SECONDS}`);
+		headers.set("x-stored-at", String(now));
+		deps.waitUntil(store.put(key, new Response(body, { headers })).catch(() => {}));
+		return new Response(body, { headers });
+	};
+
+	if (stored && age < FRESH_MS) return toVisitor(stored, "hit");
+	if (stored && age < STALE_MS) {
+		deps.waitUntil(refresh().catch(() => {}));
+		return toVisitor(stored, "stale");
+	}
+	if (await deps.limited()) return stored ? toVisitor(stored, "stale") : null;
+	try {
+		const res = await refresh();
+		if (stored && res.status >= 500) return toVisitor(stored, "stale-error");
+		return res.status === 200 ? toVisitor(res, "miss") : res;
+	} catch (error) {
+		if (stored) return toVisitor(stored, "stale-error");
+		throw error;
+	}
+}

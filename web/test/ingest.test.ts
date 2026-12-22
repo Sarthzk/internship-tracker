@@ -1,3 +1,4 @@
+import { HUB_SHARDS } from "~/lib/hub-shards";
 import { readFileSync } from "node:fs";
 import { afterAll, beforeEach, describe, expect, it } from "vitest";
 import { getDb } from "~/.server/db";
@@ -141,11 +142,11 @@ describe("hub notification", async () => {
 		const hub = { idFromName: () => "id", get: () => ({ broadcast: async (n: number) => calls.push(n) }) };
 		notifyHub({ LISTINGS_HUB: hub as never }, { waitUntil: (p) => jobs.push(p) }, 3);
 		await Promise.all(jobs);
-		expect(calls).toEqual([3]);
+		expect(calls).toEqual(Array(HUB_SHARDS).fill(3)); // every shard, once
 		notifyHub({}, undefined, 3);
 		notifyHub({ LISTINGS_HUB: { idFromName: () => "x", get: () => ({ broadcast: async () => { throw new Error("down"); } }) } as never }, { waitUntil: (p) => jobs.push(p) }, 1);
 		await expect(Promise.all(jobs)).resolves.toBeDefined();
 		notifyHub({ LISTINGS_HUB: hub as never }, undefined, 0);
-		expect(calls).toEqual([3]);
+		expect(calls).toHaveLength(HUB_SHARDS);
 	});
 });

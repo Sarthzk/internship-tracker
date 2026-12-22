@@ -16,6 +16,7 @@ export default [
 	route("sitemap.xml", "routes/sitemap.ts"),
 	route("robots.txt", "routes/robots.ts"),
 	route("healthz", "routes/healthz.ts"),
+	route("readyz", "routes/readyz.ts"),
 	route("api/auth/*", "routes/api.auth.ts"),
 	route("api/ingest", "routes/api.ingest.ts"),
 	route("api/listings", "routes/api.listings.ts"),

@@ -109,17 +109,25 @@ export const account = sqliteTable(
 		createdAt: timestamp("created_at"),
 		updatedAt: timestamp("updated_at"),
 	},
-	(t) => [index("account_user").on(t.userId)],
+	(t) => [
+		index("account_user").on(t.userId),
+		// Every sign-in looks the account up by this pair; unique also stops a double sign-up race.
+		uniqueIndex("account_provider").on(t.providerId, t.accountId),
+	],
 );
 
-export const verification = sqliteTable("verification", {
-	id: text("id").primaryKey(),
-	identifier: text("identifier").notNull(),
-	value: text("value").notNull(),
-	expiresAt: timestamp("expires_at"),
-	createdAt: integer("created_at", { mode: "timestamp_ms" }),
-	updatedAt: integer("updated_at", { mode: "timestamp_ms" }),
-});
+export const verification = sqliteTable(
+	"verification",
+	{
+		id: text("id").primaryKey(),
+		identifier: text("identifier").notNull(),
+		value: text("value").notNull(),
+		expiresAt: timestamp("expires_at"),
+		createdAt: integer("created_at", { mode: "timestamp_ms" }),
+		updatedAt: integer("updated_at", { mode: "timestamp_ms" }),
+	},
+	(t) => [index("verification_identifier").on(t.identifier)],
+);
 
 /* Personal data. Every row belongs to one user and goes with them on deletion. The listing is kept as a
    small snapshot (not a foreign key) so a bookmark or tracked application survives the listing leaving D1. */

@@ -132,7 +132,11 @@ export async function applyIngest(
 			newIds: JSON.stringify(newIds),
 		});
 	}
-	forgetListings(db);
+	const hidden = new Set(existing.filter((r) => r.hidden).map((r) => r.id));
+	await saveSnapshot(
+		db,
+		payload.listings.filter((l) => !hidden.has(l.id)),
+	);
 	return { total: payload.listings.length, newIds, changed: writes.length, removed: gone.length };
 }
 
@@ -172,47 +176,90 @@ async function applyHealth(db: Db, health: Health[], now: string) {
 	}
 }
 
-/** Every page reads the whole (small) table, so a crawler could burn D1's daily read allowance.
- *  Keep one copy per isolate for a minute; writers call `forgetListings` so they never see stale data. */
-const LISTINGS_TTL_MS = 60_000;
-const cached = new WeakMap<object, { at: number; rows: Promise<Listing[]> }>();
-// The tracker publishes this file every 15 minutes; it is public data, same shape we ingest.
+/* What the public pages show, kept ready-made in one `meta` row: a page costs two row reads instead of
+ * the whole table. Each isolate also keeps it in memory for a minute. */
+const SNAPSHOT = "snapshot"; // shortcut: one D1 value holds up to 2 MB (~4,000 listings), then move it to R2
+const TTL_MS = 60_000;
+const DB_TIMEOUT_MS = 3000;
+// The tracker commits this file every 15 minutes; it is public data, same shape we ingest.
 const PUBLIC_COPY =
 	"https://raw.githubusercontent.com/Sarthzk/internship-tracker/main/data/site.json";
 
+export type Published = { listings: Listing[]; at: string | null; source: "d1" | "public-copy" };
+
+// Only finished values are kept: a Worker must not await another request's pending I/O.
+const cached = new WeakMap<object, { until: number; value: Published }>();
 export const forgetListings = (db: Db) => void cached.delete(db.$client);
 
-async function listingsFromDb(db: Db): Promise<Listing[]> {
-	const rows = await db.select().from(listings);
-	return rows
-		.filter((r) => !r.hidden)
-		.sort((a, b) => b.firstSeen.localeCompare(a.firstSeen) || a.id.localeCompare(b.id))
-		.map(fromRow);
+const newestFirst = (all: Listing[]) =>
+	all.sort((a, b) => b.first_seen.localeCompare(a.first_seen) || a.id.localeCompare(b.id));
+
+async function saveSnapshot(db: Db, visible: Listing[]) {
+	const value = JSON.stringify(newestFirst(visible));
+	await db
+		.insert(meta)
+		.values({ key: SNAPSHOT, value })
+		.onConflictDoUpdate({ target: meta.key, set: { value } });
+	forgetListings(db);
 }
 
-/** Public listings: everything not hidden by an admin, newest first. If D1 is unavailable (e.g. its
- *  daily limit is used up) the public copy keeps the site up, without admin-hidden listings. */
-export function readListings(db: Db): Promise<Listing[]> {
-	const hit = cached.get(db.$client);
-	if (hit && Date.now() - hit.at < LISTINGS_TTL_MS) return hit.rows;
-	const rows = listingsFromDb(db).catch(async (error) => {
-		console.error("listings read failed, using public copy:", error?.name);
-		const res = await fetch(PUBLIC_COPY, { cf: { cacheTtl: 300 } });
-		if (!res.ok) throw error;
-		const all = z.array(listingSchema).parse(await res.json());
-		return all.sort((a, b) => b.first_seen.localeCompare(a.first_seen) || a.id.localeCompare(b.id));
+/** Rebuild the public copy from the table, e.g. after an admin hides a listing. */
+export async function refreshSnapshot(db: Db) {
+	const rows = await db.select().from(listings).where(eq(listings.hidden, false));
+	await saveSnapshot(db, rows.map(fromRow));
+}
+
+async function fromDb(db: Db): Promise<Published> {
+	const rows = await db
+		.select()
+		.from(meta)
+		.where(inArray(meta.key, [SNAPSHOT, "last_ingest"]));
+	const get = (key: string) => rows.find((r) => r.key === key)?.value ?? null;
+	const snapshot = get(SNAPSHOT);
+	const at = get("last_ingest");
+	if (snapshot) return { listings: JSON.parse(snapshot), at, source: "d1" };
+	// Before the first ingest that writes a snapshot.
+	const all = await db.select().from(listings).where(eq(listings.hidden, false));
+	return { listings: newestFirst(all.map(fromRow)), at, source: "d1" };
+}
+
+async function fromPublicCopy(): Promise<Published> {
+	const res = await fetch(PUBLIC_COPY, {
+		cf: { cacheTtl: 300 },
+		signal: AbortSignal.timeout(DB_TIMEOUT_MS),
 	});
-	cached.set(db.$client, { at: Date.now(), rows });
-	rows.catch(() => cached.delete(db.$client));
-	return rows;
+	if (!res.ok) throw new Error(`public copy: HTTP ${res.status}`);
+	const all = z.array(listingSchema).parse(await res.json());
+	return { listings: newestFirst(all), at: null, source: "public-copy" };
 }
 
-/** When the tracker last delivered data (even a quiet run), for "updated 12 min ago". */
-export async function lastIngestAt(db: Db): Promise<string | null> {
-	try {
-		const [row] = await db.select().from(meta).where(eq(meta.key, "last_ingest"));
-		return row?.value ?? null;
-	} catch {
-		return null; // D1 unavailable: the page still renders, just without "updated ... ago"
-	}
+function withTimeout<T>(work: Promise<T>): Promise<T> {
+	let timer: ReturnType<typeof setTimeout>;
+	const timeout = new Promise<never>((_, reject) => {
+		timer = setTimeout(() => reject(new Error("D1 timed out")), DB_TIMEOUT_MS);
+	});
+	return Promise.race([work, timeout]).finally(() => clearTimeout(timer));
 }
+
+/** Listings for the public pages. Falls back from D1 to the public copy in git (which cannot know what
+ *  an admin hid), then to the last copy this isolate had, so a database outage does not take the site down. */
+export async function readPublished(db: Db): Promise<Published> {
+	const hit = cached.get(db.$client);
+	if (hit && Date.now() < hit.until) return hit.value;
+	let value: Published;
+	try {
+		value = await withTimeout(fromDb(db));
+	} catch (error) {
+		console.error(JSON.stringify({ event: "listings_db_failed", error: String(error) }));
+		try {
+			value = await fromPublicCopy();
+		} catch (copyError) {
+			if (!hit) throw copyError;
+			value = hit.value;
+		}
+	}
+	cached.set(db.$client, { until: Date.now() + TTL_MS, value });
+	return value;
+}
+
+export const readListings = async (db: Db) => (await readPublished(db)).listings;

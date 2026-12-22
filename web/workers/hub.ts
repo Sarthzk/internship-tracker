@@ -1,6 +1,6 @@
 import { DurableObject } from "cloudflare:workers";
 
-/** One global room. Open tabs connect here and get a short message when ingest finds new internships.
+/** Open tabs connect here and get a short message when ingest finds new internships.
  *  Uses the WebSocket Hibernation API: the object sleeps (and costs nothing) between messages. */
 export class ListingsHub extends DurableObject {
 	async fetch(request: Request): Promise<Response> {
@@ -26,12 +26,12 @@ export class ListingsHub extends DurableObject {
 		return sent;
 	}
 
-	// Clients never send anything we act on; answer pings so idle connections stay healthy.
-	webSocketMessage(ws: WebSocket, message: string | ArrayBuffer) {
-		if (message === "ping") ws.send("pong");
+	// Our page never sends anything, so whoever does is not our page.
+	webSocketMessage(ws: WebSocket) {
+		ws.close(1008, "read only");
 	}
 
 	webSocketClose(ws: WebSocket, code: number) {
-		ws.close(code === 1005 ? 1000 : code);
+		ws.close(code === 1005 || code === 1006 ? 1000 : code);
 	}
 }

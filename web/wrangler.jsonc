@@ -13,6 +13,13 @@
 	"durable_objects": { "bindings": [{ "name": "LISTINGS_HUB", "class_name": "ListingsHub" }] },
 	"migrations": [{ "tag": "v1", "new_sqlite_classes": ["ListingsHub"] }],
 	"upload_source_maps": true,
+	"version_metadata": { "binding": "VERSION" },
+	// Approximate, per Cloudflare location. READS counts page renders (cached pages are not counted, so a
+	// campus behind one IP is fine); WRITES counts sign-ins and form posts.
+	"ratelimits": [
+		{ "name": "READS", "namespace_id": "1001", "simple": { "limit": 600, "period": 60 } },
+		{ "name": "WRITES", "namespace_id": "1002", "simple": { "limit": 30, "period": 60 } }
+	],
 	// Production custom domains (the staging env does not inherit routes).
 	"routes": [
 		{ "pattern": "zeroyoe.app", "custom_domain": true },
@@ -23,6 +30,13 @@
 		"staging": {
 			"name": "internship-tracker-web-staging",
 			"observability": { "enabled": true },
+			"version_metadata": { "binding": "VERSION" },
+			// Approximate, per Cloudflare location. READS counts page renders (cached pages are not counted, so a
+			// campus behind one IP is fine); WRITES counts sign-ins and form posts.
+			"ratelimits": [
+				{ "name": "READS", "namespace_id": "2001", "simple": { "limit": 600, "period": 60 } },
+				{ "name": "WRITES", "namespace_id": "2002", "simple": { "limit": 30, "period": 60 } }
+			],
 			"durable_objects": { "bindings": [{ "name": "LISTINGS_HUB", "class_name": "ListingsHub" }] },
 			"migrations": [{ "tag": "v1", "new_sqlite_classes": ["ListingsHub"] }],
 			"d1_databases": [
