@@ -943,6 +943,70 @@
     "url": "https://stripe.com/jobs/search?gh_jid=8031833"
   },
   {
+    "batches": [
+      2025,
+      2026
+    ],
+    "category": "swe",
+    "cities": [
+      "Noida"
+    ],
+    "closed_at": null,
+    "company": "Enveu",
+    "company_slug": "enveu",
+    "date_posted": "2026-11-12",
+    "duration_months": 6,
+    "first_seen": "2026-12-22T16:45:46.919168+00:00",
+    "id": "keka:enveu:169958",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "six_month",
+    "title": "Full-Stack Developer Intern",
+    "url": "https://enveu.keka.com/careers/jobdetails/169958"
+  },
+  {
+    "batches": [],
+    "category": "swe",
+    "cities": [
+      "Noida"
+    ],
+    "closed_at": null,
+    "company": "Enveu",
+    "company_slug": "enveu",
+    "date_posted": "2026-11-18",
+    "duration_months": null,
+    "first_seen": "2026-12-22T16:45:46.919168+00:00",
+    "id": "keka:enveu:170726",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Devops Intern",
+    "url": "https://enveu.keka.com/careers/jobdetails/170726"
+  },
+  {
+    "batches": [],
+    "category": "data_ml",
+    "cities": [
+      "Gurugram",
+      "Hyderabad"
+    ],
+    "closed_at": null,
+    "company": "Minfy",
+    "company_slug": "minfy",
+    "date_posted": "2026-08-24",
+    "duration_months": 3,
+    "first_seen": "2026-12-22T16:45:46.919168+00:00",
+    "id": "keka:minfy:157984",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Associate Intern",
+    "url": "https://minfy.keka.com/careers/jobdetails/157984"
+  },
+  {
     "batches": [],
     "category": "swe",
     "cities": [
@@ -1985,6 +2049,46 @@
     "term": "unknown",
     "title": "Product Design Intern",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812"
+  },
+  {
+    "batches": [],
+    "category": "other",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Lokal",
+    "company_slug": "lokal",
+    "date_posted": "2026-12-21",
+    "duration_months": null,
+    "first_seen": "2026-12-22T16:45:46.919168+00:00",
+    "id": "workable:lokal:5BCB305DD1",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Human Resource Business Patner-Intern",
+    "url": "https://apply.workable.com/lokal-app/j/5BCB305DD1/"
+  },
+  {
+    "batches": [],
+    "category": "swe",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Richpanel",
+    "company_slug": "richpanel",
+    "date_posted": "2026-12-01",
+    "duration_months": null,
+    "first_seen": "2026-12-22T16:45:46.919168+00:00",
+    "id": "workable:richpanel:A77CD637AC",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Full Stack Developer Intern",
+    "url": "https://apply.workable.com/richpanel-1/j/A77CD637AC/"
   },
   {
     "batches": [],
@@ -4445,7 +4549,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": "2026-12-22T13:31:08.308362+00:00",
+    "closed_at": null,
     "company": "Motorola Solutions",
     "company_slug": "motorola-solutions",
     "date_posted": null,
@@ -4454,7 +4558,7 @@
     "id": "workday:motorola-solutions:R71679",
     "is_remote": false,
     "start_year": null,
-    "status": "closed",
+    "status": "open",
     "term": "unknown",
     "title": "AI Native Experience Design Intern",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679"
@@ -6690,5 +6794,45 @@
     "term": "six_month",
     "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104331"
+  },
+  {
+    "batches": [],
+    "category": "other",
+    "cities": [
+      "Noida"
+    ],
+    "closed_at": null,
+    "company": "GeeksforGeeks",
+    "company_slug": "geeksforgeeks",
+    "date_posted": null,
+    "duration_months": null,
+    "first_seen": "2026-12-22T16:45:46.919168+00:00",
+    "id": "zoho_recruit:geeksforgeeks:61093000010108029",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "DSA Problem Setter Intern",
+    "url": "https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010108029"
+  },
+  {
+    "batches": [],
+    "category": "swe",
+    "cities": [
+      "Noida"
+    ],
+    "closed_at": null,
+    "company": "GeeksforGeeks",
+    "company_slug": "geeksforgeeks",
+    "date_posted": null,
+    "duration_months": null,
+    "first_seen": "2026-12-22T16:45:46.919168+00:00",
+    "id": "zoho_recruit:geeksforgeeks:61093000010108144",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Technical Content Engineer Intern (System Design)",
+    "url": "https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010108144"
   }
 ]

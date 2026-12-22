@@ -45,6 +45,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "agnikul",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 10,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
     "company_slug": "agoda",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -91,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 490,
+    "consecutive_failures": 491,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -127,10 +136,10 @@
   },
   {
     "company_slug": "analog-devices",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 13,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2026-12-22",
     "zero_since": null
   },
@@ -243,10 +252,28 @@
     "zero_since": null
   },
   {
+    "company_slug": "bharatpe",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 3,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
     "company_slug": "binance",
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 239,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
+    "company_slug": "bitespeed",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 4,
     "last_error": null,
     "last_success": "2026-12-22",
     "zero_since": null
@@ -405,6 +432,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "clinikally",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 3,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
     "company_slug": "cloudsek",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -540,6 +576,24 @@
     "zero_since": null
   },
   {
+    "company_slug": "edmo",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 5,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
+    "company_slug": "eka-care",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 27,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
     "company_slug": "elastic",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -567,6 +621,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "enveu",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 3,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
     "company_slug": "epicor",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -577,10 +640,10 @@
   },
   {
     "company_slug": "equifax",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 0,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2026-12-22",
     "zero_since": null
   },
@@ -724,6 +787,15 @@
     "consecutive_failures": 0,
     "failure_alerted": true,
     "last_count": 169,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
+    "company_slug": "geeksforgeeks",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 6,
     "last_error": null,
     "last_success": "2026-12-22",
     "zero_since": null
@@ -873,6 +945,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "impact-analytics",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 16,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
     "company_slug": "inmobi",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -954,6 +1035,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "jungleworks",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 5,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
     "company_slug": "juspay",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -981,10 +1071,37 @@
     "zero_since": null
   },
   {
+    "company_slug": "lambdatest",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 18,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
     "company_slug": "launchdarkly",
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 31,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
+    "company_slug": "lokal",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 67,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
+    "company_slug": "loop-health",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 30,
     "last_error": null,
     "last_success": "2026-12-22",
     "zero_since": null
@@ -1066,6 +1183,15 @@
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 19,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
+    "company_slug": "minfy",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 68,
     "last_error": null,
     "last_success": "2026-12-22",
     "zero_since": null
@@ -1198,10 +1324,10 @@
   },
   {
     "company_slug": "nvidia",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 71,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2026-12-22",
     "zero_since": null
   },
@@ -1252,10 +1378,10 @@
   },
   {
     "company_slug": "oracle",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 112,
-    "last_error": "FetchError: HTTP 503 from www.oracle.com",
+    "last_error": "FetchError: HTTP 502 from eeho.fa.us2.oraclecloud.com",
     "last_success": "2026-12-22",
     "zero_since": null
   },
@@ -1332,6 +1458,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "proximity-works",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 44,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
     "company_slug": "ptc",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -1386,8 +1521,17 @@
     "zero_since": null
   },
   {
+    "company_slug": "richpanel",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 13,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
     "company_slug": "rippling",
-    "consecutive_failures": 460,
+    "consecutive_failures": 461,
     "failure_alerted": true,
     "last_count": 9,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1525,6 +1669,24 @@
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 13,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
+    "company_slug": "signzy",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 18,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
+    "company_slug": "skyroot",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 49,
     "last_error": null,
     "last_success": "2026-12-22",
     "zero_since": null
@@ -1674,6 +1836,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "think41",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 7,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
     "company_slug": "thomson-reuters",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -1719,6 +1890,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "truemeds",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 2,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
     "company_slug": "turing",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -1755,10 +1935,28 @@
     "zero_since": null
   },
   {
+    "company_slug": "unbox-robotics",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 17,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
     "company_slug": "unisys",
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 27,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
+    "company_slug": "upgrad",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 3,
     "last_error": null,
     "last_success": "2026-12-22",
     "zero_since": null
@@ -1779,6 +1977,15 @@
     "last_count": 197,
     "last_error": null,
     "last_success": "2026-12-17",
+    "zero_since": null
+  },
+  {
+    "company_slug": "vedantu",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 3,
+    "last_error": null,
+    "last_success": "2026-12-22",
     "zero_since": null
   },
   {
@@ -1917,6 +2124,24 @@
     "zero_since": null
   },
   {
+    "company_slug": "zetwerk",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 5,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
+    "company_slug": "zolve",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 19,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
     "company_slug": "zscaler",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -1930,6 +2155,15 @@
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 44,
+    "last_error": null,
+    "last_success": "2026-12-22",
+    "zero_since": null
+  },
+  {
+    "company_slug": "zupee",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 1,
     "last_error": null,
     "last_success": "2026-12-22",
     "zero_since": null

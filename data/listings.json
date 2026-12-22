@@ -495,7 +495,17 @@
     "company": "Quadeye",
     "company_slug": "quadeye",
     "date_posted": "2026-06-29",
-    "enrichment": null,
+    "enrichment": {
+      "category": "quant",
+      "degree": "engineering degree in Computer Science or a related quantitative discipline",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-22T16:50:18.451372Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
     "external_id": "199893000002318371",
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:quadeye:199893000002318371",
@@ -517,7 +527,17 @@
     "company": "Quadeye",
     "company_slug": "quadeye",
     "date_posted": "2026-06-29",
-    "enrichment": null,
+    "enrichment": {
+      "category": "swe",
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-22T16:50:18.451372Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
     "external_id": "199893000002318430",
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:quadeye:199893000002318430",
@@ -1840,6 +1860,105 @@
     "status": "closed",
     "title": "Intern - AI/ML",
     "url": "https://www.tower-research.com/open-positions/?gh_jid=8143756"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Enveu",
+    "company_slug": "enveu",
+    "date_posted": "2026-11-12",
+    "enrichment": {
+      "category": "swe",
+      "degree": "B.Tech / B.E. / MCA / B.Sc. in CS, IT, or related fields",
+      "duration_months": 6,
+      "eligible_batches": [
+        2025,
+        2026
+      ],
+      "enriched_at": "2026-12-22T16:50:18.451372Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "six_month",
+      "version": 2
+    },
+    "external_id": "169958",
+    "first_seen": "2026-12-22T16:45:46.919168Z",
+    "id": "keka:enveu:169958",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Noida, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "keka",
+    "status": "open",
+    "title": "Full-Stack Developer Intern",
+    "url": "https://enveu.keka.com/careers/jobdetails/169958"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Enveu",
+    "company_slug": "enveu",
+    "date_posted": "2026-11-18",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-22T16:50:18.451372Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "170726",
+    "first_seen": "2026-12-22T16:45:46.919168Z",
+    "id": "keka:enveu:170726",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Noida, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "keka",
+    "status": "open",
+    "title": "Devops Intern",
+    "url": "https://enveu.keka.com/careers/jobdetails/170726"
+  },
+  {
+    "category": "data_ml",
+    "closed_at": null,
+    "company": "Minfy",
+    "company_slug": "minfy",
+    "date_posted": "2026-08-24",
+    "enrichment": {
+      "category": "data_ml",
+      "degree": null,
+      "duration_months": 3,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-22T16:50:18.451372Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "157984",
+    "first_seen": "2026-12-22T16:45:46.919168Z",
+    "id": "keka:minfy:157984",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Gurugram, India",
+      "Hyderabad, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "keka",
+    "status": "open",
+    "title": "Associate Intern",
+    "url": "https://minfy.keka.com/careers/jobdetails/157984"
   },
   {
     "category": "swe",
@@ -3858,6 +3977,50 @@
     "status": "open",
     "title": "Visual Design Intern",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008818"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Lokal",
+    "company_slug": "lokal",
+    "date_posted": "2026-12-21",
+    "enrichment": null,
+    "external_id": "5BCB305DD1",
+    "first_seen": "2026-12-22T16:45:46.919168Z",
+    "id": "workable:lokal:5BCB305DD1",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workable",
+    "status": "open",
+    "title": "Human Resource Business Patner-Intern",
+    "url": "https://apply.workable.com/lokal-app/j/5BCB305DD1/"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Richpanel",
+    "company_slug": "richpanel",
+    "date_posted": "2026-12-01",
+    "enrichment": null,
+    "external_id": "A77CD637AC",
+    "first_seen": "2026-12-22T16:45:46.919168Z",
+    "id": "workable:richpanel:A77CD637AC",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workable",
+    "status": "open",
+    "title": "Full Stack Developer Intern",
+    "url": "https://apply.workable.com/richpanel-1/j/A77CD637AC/"
   },
   {
     "category": "other",
@@ -8827,7 +8990,7 @@
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -10430,7 +10593,7 @@
   },
   {
     "category": "data_ml",
-    "closed_at": "2026-12-22T13:31:08.308362Z",
+    "closed_at": null,
     "company": "Motorola Solutions",
     "company_slug": "motorola-solutions",
     "date_posted": null,
@@ -10452,10 +10615,10 @@
     "locations": [
       "Bangalore, India (ZIN114)"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "AI Native Experience Design Intern",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679"
   },
@@ -14498,5 +14661,49 @@
     "status": "closed",
     "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104331"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "GeeksforGeeks",
+    "company_slug": "geeksforgeeks",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "61093000010108029",
+    "first_seen": "2026-12-22T16:45:46.919168Z",
+    "id": "zoho_recruit:geeksforgeeks:61093000010108029",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Noida, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "zoho_recruit",
+    "status": "open",
+    "title": "DSA Problem Setter Intern",
+    "url": "https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010108029"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "GeeksforGeeks",
+    "company_slug": "geeksforgeeks",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "61093000010108144",
+    "first_seen": "2026-12-22T16:45:46.919168Z",
+    "id": "zoho_recruit:geeksforgeeks:61093000010108144",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Noida, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "zoho_recruit",
+    "status": "open",
+    "title": "Technical Content Engineer Intern (System Design)",
+    "url": "https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010108144"
   }
 ]
