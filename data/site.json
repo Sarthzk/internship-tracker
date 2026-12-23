@@ -3926,7 +3926,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": "2026-11-27T19:20:48.635777+00:00",
+    "closed_at": null,
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -3935,7 +3935,7 @@
     "id": "workday:johnson-controls:WD30286320",
     "is_remote": false,
     "start_year": null,
-    "status": "closed",
+    "status": "open",
     "term": "unknown",
     "title": "IT Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Bengaluru-Karnataka-India/IT-Intern_WD30286320"

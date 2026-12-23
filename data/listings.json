@@ -9581,7 +9581,7 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-11-27T19:20:48.635777Z",
+    "closed_at": null,
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -9589,23 +9589,24 @@
       "degree": "Bachelor's degree in engineering, Information Systems, or equivalent.",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-26T12:23:46.957696Z",
+      "enriched_at": "2026-12-23T06:34:48.410074Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "WD30286320",
     "first_seen": "2026-11-26T12:20:45.561940Z",
     "id": "workday:johnson-controls:WD30286320",
     "is_remote": false,
-    "last_seen": "2026-11-27",
+    "last_seen": "2026-12-23",
     "locations": [
       "Bengaluru-Karnataka-India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "IT Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Bengaluru-Karnataka-India/IT-Intern_WD30286320"
   },
