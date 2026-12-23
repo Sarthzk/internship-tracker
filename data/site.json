@@ -1518,7 +1518,7 @@
       "Hyderabad",
       "Noida"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-23T10:45:47.160733+00:00",
     "company": "Oracle",
     "company_slug": "oracle",
     "date_posted": "2026-12-23",
@@ -1527,7 +1527,7 @@
     "id": "oracle_hcm:oracle:355116",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Student / Intern",
     "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355116"

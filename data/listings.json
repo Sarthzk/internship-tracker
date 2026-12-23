@@ -3333,7 +3333,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-23T10:45:47.160733Z",
     "company": "Oracle",
     "company_slug": "oracle",
     "date_posted": "2026-12-23",
@@ -3357,10 +3357,10 @@
       "HYDERABAD, TELANGANA, India",
       "NOIDA, UTTAR PRADESH, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Student / Intern",
     "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355116"
   },
@@ -10148,7 +10148,7 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
