@@ -4121,7 +4121,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-23T19:31:04.121885Z",
     "company": "Lokal",
     "company_slug": "lokal",
     "date_posted": "2026-12-21",
@@ -4134,10 +4134,10 @@
     "locations": [
       "Bengaluru, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workable",
-    "status": "open",
+    "status": "closed",
     "title": "Human Resource Business Patner-Intern",
     "url": "https://apply.workable.com/lokal-app/j/5BCB305DD1/"
   },
