@@ -2,12 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**228 companies tracked** · 226 OK · 1 failing · 1 blocked by site protection · 27 not tracked · Last updated: 2026-12-23 (IST)
+**228 companies tracked** · 224 OK · 1 failing · 3 blocked by site protection · 27 not tracked · Last updated: 2026-12-23 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 532 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 533 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 1 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
+| Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-23 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-23 | 1 |
@@ -18,7 +20,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Atlassian | custom | ✅ OK | 2026-12-23 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-23 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-23 | 0 |
-| Cadence | workday | ✅ OK | 2026-12-23 | 1 |
 | Capital One | workday | ✅ OK | 2026-12-23 | 0 |
 | Cisco | workday | ✅ OK | 2026-12-23 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-23 | 0 |
@@ -191,7 +192,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | SigNoz | ashby | ✅ OK | 2026-12-23 | 0 |
 | Signzy | keka | ✅ OK | 2026-12-23 | 0 |
 | Skyroot Aerospace | zoho_recruit | ✅ OK | 2026-12-23 | 0 |
-| Sprinklr | workday | ✅ OK | 2026-12-23 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | State Street | workday | ✅ OK | 2026-12-23 | 0 |
 | Stryker | workday | ✅ OK | 2026-12-23 | 1 |
