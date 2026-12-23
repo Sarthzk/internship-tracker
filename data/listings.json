@@ -3971,7 +3971,7 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "smartrecruiters",
     "status": "open",
@@ -3980,7 +3980,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-23T08:16:05.621199Z",
     "company": "PhonePe",
     "company_slug": "phonepe",
     "date_posted": "2026-12-17",
@@ -4003,10 +4003,10 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "smartrecruiters",
-    "status": "open",
+    "status": "closed",
     "title": "Visual Design Intern",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008818"
   },
@@ -4864,7 +4864,7 @@
     "locations": [
       "India, Bangalore, Nova"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -10035,6 +10035,102 @@
     "status": "open",
     "title": "Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286890-1"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "enrichment": {
+      "category": "swe",
+      "degree": "Computer Science, Information Technology, or a related field",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-23T08:20:13.310246Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "WD30286896-1",
+    "first_seen": "2026-12-23T08:16:05.621199Z",
+    "id": "workday:johnson-controls:WD30286896-1",
+    "is_remote": false,
+    "last_seen": "2026-12-23",
+    "locations": [
+      "Bengaluru-Karnataka-India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "IT Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Bengaluru-Karnataka-India/IT-Intern_WD30286896-1"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "enrichment": {
+      "category": "swe",
+      "degree": "Computer Science, Information Technology, or a related field",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-23T08:20:13.310246Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "WD30286983-1",
+    "first_seen": "2026-12-23T08:16:05.621199Z",
+    "id": "workday:johnson-controls:WD30286983-1",
+    "is_remote": false,
+    "last_seen": "2026-12-23",
+    "locations": [
+      "Pune-Maharashtra-India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286983-1"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "enrichment": {
+      "category": "swe",
+      "degree": "Computer Science, Information Technology, or a related field",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-23T08:20:13.310246Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "WD30286984-2",
+    "first_seen": "2026-12-23T08:16:05.621199Z",
+    "id": "workday:johnson-controls:WD30286984-2",
+    "is_remote": false,
+    "last_seen": "2026-12-23",
+    "locations": [
+      "Pune-Maharashtra-India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286984-2"
   },
   {
     "category": "other",

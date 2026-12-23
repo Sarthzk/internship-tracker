@@ -4202,6 +4202,66 @@
   },
   {
     "batches": [],
+    "category": "swe",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "duration_months": null,
+    "first_seen": "2026-12-23T08:16:05.621199+00:00",
+    "id": "workday:johnson-controls:WD30286896-1",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "IT Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Bengaluru-Karnataka-India/IT-Intern_WD30286896-1"
+  },
+  {
+    "batches": [],
+    "category": "swe",
+    "cities": [
+      "Pune"
+    ],
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "duration_months": null,
+    "first_seen": "2026-12-23T08:16:05.621199+00:00",
+    "id": "workday:johnson-controls:WD30286983-1",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286983-1"
+  },
+  {
+    "batches": [],
+    "category": "swe",
+    "cities": [
+      "Pune"
+    ],
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "duration_months": null,
+    "first_seen": "2026-12-23T08:16:05.621199+00:00",
+    "id": "workday:johnson-controls:WD30286984-2",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286984-2"
+  },
+  {
+    "batches": [],
     "category": "data_ml",
     "cities": [
       "Bengaluru"
