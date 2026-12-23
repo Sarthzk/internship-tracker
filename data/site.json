@@ -4193,6 +4193,46 @@
     "company_slug": "johnson-controls",
     "date_posted": null,
     "duration_months": null,
+    "first_seen": "2026-12-23T09:45:56.358779+00:00",
+    "id": "workday:johnson-controls:WD30286885-1",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "IT Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286885-1"
+  },
+  {
+    "batches": [],
+    "category": "swe",
+    "cities": [
+      "Pune"
+    ],
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "duration_months": null,
+    "first_seen": "2026-12-23T09:45:56.358779+00:00",
+    "id": "workday:johnson-controls:WD30286886-1",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286886-1"
+  },
+  {
+    "batches": [],
+    "category": "swe",
+    "cities": [
+      "Pune"
+    ],
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "duration_months": null,
     "first_seen": "2026-12-18T04:46:00.181599+00:00",
     "id": "workday:johnson-controls:WD30286889-1",
     "is_remote": false,
