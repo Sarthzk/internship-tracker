@@ -842,28 +842,6 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": "2026-11-23T14:20:48.611289+00:00",
-    "company": "Rubrik",
-    "company_slug": "rubrik",
-    "date_posted": "2026-09-06",
-    "duration_months": null,
-    "first_seen": "2026-11-20T04:40:43.189085+00:00",
-    "id": "greenhouse:rubrik:8166523",
-    "is_remote": false,
-    "start_year": null,
-    "status": "closed",
-    "term": "winter",
-    "title": "Software Engineer - Winter Intern",
-    "url": "https://www.rubrik.com/company/careers/departments/job.8166523?gh_jid=8166523"
-  },
-  {
-    "batches": [
-      2027
-    ],
-    "category": "swe",
-    "cities": [
-      "Bengaluru"
-    ],
     "closed_at": null,
     "company": "Rubrik",
     "company_slug": "rubrik",
