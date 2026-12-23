@@ -27,9 +27,9 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**91 open internships** across 37 companies · Last updated: 2026-12-23 (IST)
+**90 open internships** across 37 companies · Last updated: 2026-12-23 (IST)
 
-### Software Engineering (41)
+### Software Engineering (40)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
@@ -43,7 +43,6 @@ Term, Batch and Duration show "—" unless the posting states them.
 | PayPal<br><sub>Fintech</sub> | Cyber Security Engineer – Intern | Bangalore, Karnataka, India | — | 2028 | 3 mo | [Apply](https://paypal.eightfold.ai/careers/job/274924182109) | 1d |
 | CloudSEK<br><sub>SaaS</sub> | Security Researcher - Intern | Bengaluru, Karnataka, India | — | — | — | [Apply](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) | 2d |
 | Micron<br><sub>Semiconductor</sub> | Automation Intern/Engineer<br><sub>🎓 B.E./ B. Tech</sub> | Sanand - 303A - AT/SSD/MOD, India | — | — | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412) | 2d |
-| Johnson Controls<br><sub>Industrial</sub> | Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286889-1) | 5d |
 | Guidewire<br><sub>SaaS</sub> | Marketplace and Technology Alliance Operations Intern | India - Bangalore | 6 months | — | 6 mo | [Apply](https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569) | 8d |
 | Amazon<br><sub>Big Tech</sub> | Data Center Security Intern, Data Center Security | Mumbai, Maharashtra, India | — | — | — | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) | 9d |
 | Salesforce<br><sub>Big Tech</sub> | Summer 2027 Intern- Technical Support<br><sub>🎓 Computer Science, Data Science, or AI</sub> | India - Bangalore | Summer 2027 | — | — | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) | 11d |

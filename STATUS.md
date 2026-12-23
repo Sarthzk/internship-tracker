@@ -2,25 +2,23 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**228 companies tracked** · 221 OK · 1 failing · 6 blocked by site protection · 27 not tracked · Last updated: 2026-12-23 (IST)
+**228 companies tracked** · 226 OK · 1 failing · 1 blocked by site protection · 27 not tracked · Last updated: 2026-12-23 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 568 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
-| BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
-| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
-| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 1 |
+| AMD | custom | ⚠️ failing for 569 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
-| PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-23 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-23 | 1 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-23 | 0 |
 | Analog Devices | workday | ✅ OK | 2026-12-23 | 0 |
 | Apple | custom | ✅ OK | 2026-12-23 | 0 |
+| Applied Materials | workday | ✅ OK | 2026-12-23 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-23 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-23 | 0 |
+| BlackRock | workday | ✅ OK | 2026-12-23 | 0 |
+| Cadence | workday | ✅ OK | 2026-12-23 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-23 | 0 |
 | Cisco | workday | ✅ OK | 2026-12-23 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-23 | 0 |
@@ -32,6 +30,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-23 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-23 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-23 | 0 |
+| Micron | workday | ✅ OK | 2026-12-23 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-23 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-23 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-23 | 1 |
@@ -134,7 +133,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-23 | 0 |
 | JFrog | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | John Deere | eightfold | ✅ OK | 2026-12-23 | 0 |
-| Johnson Controls | workday | ✅ OK | 2026-12-23 | 8 |
+| Johnson Controls | workday | ✅ OK | 2026-12-23 | 7 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Jungleworks | zoho_recruit | ✅ OK | 2026-12-23 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-23 | 6 |
@@ -173,6 +172,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Pocket FM | lever | ✅ OK | 2026-12-23 | 0 |
 | Postman | workday | ✅ OK | 2026-12-23 | 0 |
 | Proximity Works | workable | ✅ OK | 2026-12-23 | 0 |
+| PTC | workday | ✅ OK | 2026-12-23 | 0 |
 | PubMatic | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-23 | 0 |
