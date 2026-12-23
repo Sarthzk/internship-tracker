@@ -9791,7 +9791,7 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-12-01T09:01:18.792045Z",
+    "closed_at": null,
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -9799,23 +9799,24 @@
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-30T16:04:11.609138Z",
+      "enriched_at": "2026-12-23T11:35:04.239603Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "WD30286370",
     "first_seen": "2026-11-30T16:01:19.246655Z",
     "id": "workday:johnson-controls:WD30286370",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-23",
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "IT Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286370"
   },
@@ -10148,7 +10149,7 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -10157,7 +10158,7 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-23T10:01:18.050188Z",
+    "closed_at": null,
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -10180,10 +10181,10 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286890-1"
   },
@@ -10244,7 +10245,7 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -10276,7 +10277,7 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
