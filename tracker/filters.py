@@ -207,6 +207,7 @@ CATEGORY_KEYWORDS: list[tuple[Category, re.Pattern[str]]] = [
 
 NON_TECH = _words(
     "hr",
+    "human resource",
     "human resources",
     "people",
     "talent",
@@ -272,6 +273,7 @@ ALWAYS_NON_TECH = _words(
     "recruiter",
     "recruitment",
     "talent acquisition",
+    "human resource",
     "human resources",
     "company secretary",
 )

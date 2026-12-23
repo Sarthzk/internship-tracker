@@ -2,7 +2,7 @@ from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 
 from tracker import readme
-from tracker.models import Enrichment, Listing
+from tracker.models import Company, Enrichment, Listing, Status
 from tracker.readme import (
     END,
     START,
@@ -14,6 +14,7 @@ from tracker.readme import (
     render_listings,
     replace_section,
 )
+from tracker.site_export import build
 from tracker.storage import save_listings
 
 NOW = datetime(2026, 10, 29, 12, 0, tzinfo=UTC)  # 17:30 IST on 2026-10-29
@@ -333,3 +334,26 @@ def test_company_tag_is_shown_in_small_text_under_the_name():
 def test_company_tag_is_escaped_and_in_the_archive():
     text = render_archive([closed(1, 5)], NOW, {"acme": "Fin|tech"})
     assert "<sub>Fin\\|tech</sub>" in text
+
+
+def test_open_listings_of_switched_off_companies_are_hidden_but_not_closed():
+    def company(slug: str, enabled: bool) -> Company:
+        return Company(
+            name=slug, slug=slug, tier=1, ats="lever", ats_config={"site": slug}, enabled=enabled
+        )
+
+    def mine(slug: str, n: int, **extra) -> Listing:
+        ids = {"id": f"lever:{slug}:{n}", "company_slug": slug}
+        return listing(n, url=f"https://jobs.lever.co/{slug}/{n}", **ids, **extra)
+
+    open_one = mine("off", 1)
+    gone = mine("off", 2, status="closed", closed_at=NOW)
+    on = mine("on", 3)
+    companies = {"off": company("off", False), "on": company("on", True)}
+    ids = [r["id"] for r in build([open_one, gone, on], NOW, companies)]
+    assert ids == [gone.id, on.id]
+    assert open_one.status == Status.open
+
+
+def test_an_hr_listing_let_in_earlier_is_hidden():
+    assert build([listing(1, title="Human Resource Business Patner-Intern")], NOW) == []

@@ -1,7 +1,8 @@
 """data/site.json: the slim, public copy of the listings that the website reads.
 
 Only fields the site shows. No descriptions (rule 2), no `notified`/`missed_runs` bookkeeping.
-Same rules as the README: links on unexpected hosts and non-tech postings are left out.
+Same rules as the README: links on unexpected hosts, non-tech postings and open listings of
+switched-off companies are left out.
 Sorted and stable, so a quiet run leaves the file identical.
 """
 
@@ -18,6 +19,7 @@ from tracker.derive import (
     canonical_cities,
     effective_category,
     is_non_tech,
+    is_unchecked,
     start_year,
     term,
 )
@@ -59,7 +61,7 @@ def build(
     cutoff = now - timedelta(days=CLOSED_DAYS)
 
     def shown(li: Listing) -> bool:
-        if li.id in held or is_non_tech(li):
+        if li.id in held or is_non_tech(li) or is_unchecked(li, companies or {}):
             return False
         if li.status == Status.open:
             return True
