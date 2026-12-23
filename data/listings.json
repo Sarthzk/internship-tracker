@@ -3971,7 +3971,7 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "smartrecruiters",
     "status": "open",
@@ -4003,7 +4003,7 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "smartrecruiters",
     "status": "open",
@@ -4864,7 +4864,7 @@
     "locations": [
       "India, Bangalore, Nova"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9028,6 +9028,38 @@
     "status": "closed",
     "title": "Application Service Delivery Management Intern",
     "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karntaka-India/Application-Service-Delivery-Management-Intern_UNI4390-1"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "HP",
+    "company_slug": "hp",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "Pursuing Chartered Accountancy (CA) from ICAI",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-23T08:04:09.226982Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "UNI4993-1",
+    "first_seen": "2026-12-23T08:01:14.047496Z",
+    "id": "workday:hp:UNI4993-1",
+    "is_remote": false,
+    "last_seen": "2026-12-23",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "College Intern",
+    "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1"
   },
   {
     "category": "data_ml",
