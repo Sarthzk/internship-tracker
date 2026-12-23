@@ -2520,7 +2520,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-23T05:15:48.249531+00:00",
     "company": "Cadence",
     "company_slug": "cadence",
     "date_posted": null,
@@ -2529,7 +2529,7 @@
     "id": "workday:cadence:R56629",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "six_month",
     "title": "Intern-CST",
     "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629"
@@ -4159,6 +4159,26 @@
     "term": "unknown",
     "title": "Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286889-1"
+  },
+  {
+    "batches": [],
+    "category": "swe",
+    "cities": [
+      "Pune"
+    ],
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "duration_months": null,
+    "first_seen": "2026-12-23T05:15:48.249531+00:00",
+    "id": "workday:johnson-controls:WD30286890-1",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286890-1"
   },
   {
     "batches": [],
