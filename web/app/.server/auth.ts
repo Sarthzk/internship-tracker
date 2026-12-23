@@ -9,7 +9,7 @@ export function providers(env: Env) {
 	return {
 		google: Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET),
 		github: Boolean(env.GITHUB_CLIENT_ID && env.GITHUB_CLIENT_SECRET),
-		telegram: Boolean(env.TELEGRAM_LOGIN_BOT_TOKEN && env.TELEGRAM_LOGIN_BOT_USERNAME),
+		telegram: Boolean(env.TELEGRAM_LOGIN_BOT_TOKEN),
 	};
 }
 
