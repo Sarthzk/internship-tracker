@@ -1,10 +1,11 @@
 import { eq } from "drizzle-orm";
 import { Form, redirect } from "react-router";
 import { alertsOn, hasTelegram } from "~/.server/alerts";
-import { getUser } from "~/.server/auth";
+import { providers as enabledProviders, getUser, telegramBotId } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { getProfile } from "~/.server/personal";
 import { account } from "~/.server/schema";
+import { ConnectAccounts } from "~/components/ConnectAccounts";
 import { authClient } from "~/lib/auth-client";
 import { CATEGORY_LABEL } from "~/lib/filters";
 import { CATEGORIES } from "~/lib/listing";
@@ -27,19 +28,20 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		profile: await getProfile(getDb(context.cloudflare.env.DB), user.id),
 		telegram: await hasTelegram(getDb(context.cloudflare.env.DB), user.id),
 		alertsOn: await alertsOn(getDb(context.cloudflare.env.DB), user.id),
+		on: enabledProviders(context.cloudflare.env),
+		botId: telegramBotId(context.cloudflare.env),
+		linkError: new URL(request.url).searchParams.get("error"),
 	};
 }
 
 export default function Account({ loaderData }: Route.ComponentProps) {
-	const { user, providers, profile, telegram, alertsOn: on } = loaderData;
+	const { user, providers, profile, telegram, alertsOn: alerts } = loaderData;
 	return (
 		<main className="container page narrow">
 			<div className="page-head">
 				<h1>Your account</h1>
 				<p className="notice">
-					{user.email.endsWith(".invalid")
-						? "Signed in with Telegram"
-						: `${user.email}, signed in with ${providers.join(", ")}`}
+					{user.email.endsWith(".invalid") ? `Signed in as ${user.name}` : user.email}
 				</p>
 			</div>
 			<div className="stack">
@@ -108,20 +110,30 @@ export default function Account({ loaderData }: Route.ComponentProps) {
 				{telegram ? (
 					<Form method="post" action="/api/me" className="stack">
 						<input type="hidden" name="intent" value="alerts" />
-						<input type="hidden" name="on" value={on ? "0" : "1"} />
+						<input type="hidden" name="on" value={alerts ? "0" : "1"} />
 						<h2>Telegram alerts</h2>
 						<p className="notice">
 							{profile
 								? "Get a message when a new internship matches your profile. At most 20 a day."
 								: "Save your profile above first, then switch alerts on."}
 						</p>
-						<button type="submit" className={on ? "btn" : "btn btn-primary"} disabled={!profile}>
-							{on ? "Turn alerts off" : "Turn alerts on"}
+						<button
+							type="submit"
+							className={alerts ? "btn" : "btn btn-primary"}
+							disabled={!profile}
+						>
+							{alerts ? "Turn alerts off" : "Turn alerts on"}
 						</button>
 					</Form>
 				) : (
-					<p className="notice">Sign in with Telegram to get personal alerts there.</p>
+					<p className="notice">Connect Telegram below to get personal alerts there.</p>
 				)}
+				<ConnectAccounts
+					connected={providers}
+					on={loaderData.on}
+					botId={loaderData.botId}
+					error={loaderData.linkError}
+				/>
 				<button
 					type="button"
 					className="btn"

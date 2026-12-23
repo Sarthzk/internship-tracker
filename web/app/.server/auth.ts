@@ -13,6 +13,9 @@ export function providers(env: Env) {
 	};
 }
 
+/** The part of a bot token before ":" is the bot's public id; the rest is the secret and stays here. */
+export const telegramBotId = (env: Env) => env.TELEGRAM_LOGIN_BOT_TOKEN?.split(":")[0] ?? "";
+
 /** One auth instance per request: the D1 binding only exists inside a request. */
 export function getAuth(env: Env, baseURL: string) {
 	const on = providers(env);
@@ -51,7 +54,14 @@ export function getAuth(env: Env, baseURL: string) {
 			additionalFields: { role: { type: "string", defaultValue: "user", input: false } },
 			deleteUser: { enabled: true },
 		},
-		account: { accountLinking: { enabled: true, trustedProviders: ["google", "github"] } },
+		account: {
+			accountLinking: {
+				enabled: true,
+				trustedProviders: ["google", "github"],
+				// Only for "Connect" while signed in: a Telegram account has no real email to match.
+				allowDifferentEmails: true,
+			},
+		},
 		session: {
 			expiresIn: 60 * 60 * 24 * 30,
 			updateAge: 60 * 60 * 24,

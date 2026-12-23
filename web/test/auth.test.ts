@@ -1,4 +1,4 @@
-import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from "vitest";
 import { getAuth } from "~/.server/auth";
 import { verifyTelegram } from "~/.server/telegram-login";
 import { safeNext } from "~/lib/safe-next";
@@ -98,5 +98,75 @@ describe("account deletion", () => {
 			expect((await ctx.d1.prepare(`select count(*) n from ${table}`).first<{ n: number }>())?.n).toBe(0);
 		}
 		await ctx.dispose();
+	});
+});
+
+describe("connecting a second way to sign in", () => {
+	const ORIGIN = "http://localhost:5173";
+	let requests = 0; // a new address each time, or the sign-in rate limit (3 in 10 s) kicks in
+	let ctx: Awaited<ReturnType<typeof makeD1>>;
+	beforeAll(async () => {
+		ctx = await makeD1();
+	});
+	afterAll(() => ctx.dispose());
+	afterEach(() => vi.unstubAllGlobals());
+
+	const call = (path: string, cookie = "", body?: unknown) =>
+		getAuth(
+			{ DB: ctx.d1, BETTER_AUTH_SECRET: "x".repeat(40), TELEGRAM_LOGIN_BOT_TOKEN: BOT, GOOGLE_CLIENT_ID: "gid", GOOGLE_CLIENT_SECRET: "gs" } as unknown as Env,
+			ORIGIN,
+		).handler(
+			new Request(`${ORIGIN}/api/auth${path}`, {
+				method: body ? "POST" : "GET",
+				headers: { origin: ORIGIN, cookie, "cf-connecting-ip": `10.0.0.${++requests}`, ...(body ? { "content-type": "application/json" } : {}) },
+				body: body ? JSON.stringify(body) : undefined,
+			}),
+		);
+	const cookies = (res: Response) => res.headers.getSetCookie().map((c) => c.split(";")[0]).filter((c) => !c.endsWith("=")).join("; ");
+	const telegram = (id: number) => signed({ ...base, id, auth_date: Math.floor(Date.now() / 1000) });
+	const accounts = async () =>
+		(await ctx.d1.prepare("select provider_id || ':' || account_id k, user_id u from account order by k").all<{ k: string; u: string }>()).results;
+
+	/** Goes through Google's redirect with Google's token endpoint faked. */
+	async function google(path: "/link-social" | "/sign-in/social", sub: string, cookie = "") {
+		const start = await call(path, cookie, { provider: "google", callbackURL: "/account", errorCallbackURL: "/account" });
+		const state = new URL(((await start.json()) as { url: string }).url).searchParams.get("state");
+		const part = (v: unknown) => Buffer.from(JSON.stringify(v)).toString("base64url");
+		const now = Math.floor(Date.now() / 1000);
+		const idToken = `${part({ alg: "none" })}.${part({ sub, email: `${sub}@gmail.test`, email_verified: true, name: "Asha G", aud: "gid", iss: "https://accounts.google.com", iat: now, exp: now + 600 })}.x`;
+		vi.stubGlobal("fetch", async () => Response.json({ access_token: "a", id_token: idToken, token_type: "Bearer", expires_in: 3600 }));
+		return call(`/callback/google?code=c&state=${state}`, `${cookie}; ${cookies(start)}`);
+	}
+
+	it("adds Google to a Telegram account, and Google then opens that same account", async () => {
+		const cookie = cookies(await call("/sign-in/telegram", "", await telegram(1)));
+		const linked = await google("/link-social", "g1", cookie);
+		expect(linked.headers.get("location")).toBe("/account");
+		await google("/sign-in/social", "g1");
+		const rows = await accounts();
+		expect(rows.map((r) => r.k)).toEqual(["google:g1", "telegram:1"]);
+		expect(new Set(rows.map((r) => r.u)).size).toBe(1);
+		expect((await ctx.d1.prepare("select count(*) n from user").first<{ n: number }>())?.n).toBe(1);
+	});
+
+	it("adds Telegram to a Google account, once", async () => {
+		const cookie = cookies(await google("/sign-in/social", "g2"));
+		expect((await call("/link/telegram", cookie, await telegram(2))).status).toBe(200);
+		expect((await call("/link/telegram", cookie, await telegram(2))).status).toBe(200);
+		expect((await call("/link/telegram", cookie, await telegram(3))).status).toBe(409); // one Telegram per account
+		const rows = (await accounts()).filter((r) => /g2|:2|:3/.test(r.k));
+		expect(rows.map((r) => r.k)).toEqual(["google:g2", "telegram:2"]);
+		expect(rows[0].u).toBe(rows[1].u);
+	});
+
+	it("never takes a sign-in away from another account, and needs a session and a real signature", async () => {
+		const before = await accounts();
+		const cookie = cookies(await google("/sign-in/social", "g3"));
+		expect((await call("/link/telegram", cookie, await telegram(1))).status).toBe(409);
+		expect((await call("/link/telegram", cookie, { ...(await telegram(9)), id: 10 })).status).toBe(401);
+		expect((await call("/link/telegram", "", await telegram(9))).status).toBe(401);
+		const taken = await google("/link-social", "g1", cookie);
+		expect(taken.headers.get("location")).toContain("error=account_already_linked_to_different_user");
+		expect((await accounts()).filter((r) => r.k !== "google:g3")).toEqual(before);
 	});
 });
