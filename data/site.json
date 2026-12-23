@@ -1372,7 +1372,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-23T14:01:18.109289+00:00",
     "company": "Honeywell",
     "company_slug": "honeywell",
     "date_posted": "2026-12-23",
@@ -1381,7 +1381,7 @@
     "id": "oracle_hcm:honeywell:163128",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Intern Masters Embedded Eng",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163128"
