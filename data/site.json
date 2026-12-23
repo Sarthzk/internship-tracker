@@ -1492,6 +1492,26 @@
   },
   {
     "batches": [],
+    "category": "data_ml",
+    "cities": [
+      "Pune"
+    ],
+    "closed_at": null,
+    "company": "Honeywell",
+    "company_slug": "honeywell",
+    "date_posted": "2026-12-23",
+    "duration_months": null,
+    "first_seen": "2026-12-23T10:15:47.918802+00:00",
+    "id": "oracle_hcm:honeywell:164588",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Intern Bachelors AI",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164588"
+  },
+  {
+    "batches": [],
     "category": "other",
     "cities": [
       "Bengaluru",
@@ -3948,7 +3968,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-23T10:15:47.918802+00:00",
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -3957,7 +3977,7 @@
     "id": "workday:johnson-controls:WD30286320",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "IT Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Bengaluru-Karnataka-India/IT-Intern_WD30286320"
