@@ -3198,26 +3198,6 @@
   },
   {
     "batches": [],
-    "category": "swe",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-11-23T13:10:47.461100+00:00",
-    "company": "GE HealthCare",
-    "company_slug": "ge-healthcare",
-    "date_posted": "2026-11-06",
-    "duration_months": null,
-    "first_seen": "2026-11-06T13:50:44.762750+00:00",
-    "id": "workday:ge-healthcare:R4040613",
-    "is_remote": false,
-    "start_year": null,
-    "status": "closed",
-    "term": "unknown",
-    "title": "Software Engineer Intern",
-    "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Krakow/Software-Engineer-Intern_R4040613"
-  },
-  {
-    "batches": [],
     "category": "data_ml",
     "cities": [
       "Bengaluru"
@@ -3868,7 +3848,7 @@
     "cities": [
       "Pune"
     ],
-    "closed_at": "2026-12-01T19:20:42.802772+00:00",
+    "closed_at": null,
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -3877,7 +3857,7 @@
     "id": "workday:johnson-controls:WD30286261",
     "is_remote": false,
     "start_year": null,
-    "status": "closed",
+    "status": "open",
     "term": "unknown",
     "title": "IT Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286261"
@@ -4308,7 +4288,7 @@
     "cities": [
       "Pune"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-23T13:15:49.153602+00:00",
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -4317,7 +4297,7 @@
     "id": "workday:johnson-controls:WD30286890-1",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286890-1"
