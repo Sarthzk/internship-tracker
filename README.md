@@ -27,130 +27,130 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**88 open internships** across 37 companies · Last updated: 2026-12-23 (IST)
+**88 open internships** across 37 companies · Last updated: 2026-12-24 (IST)
 
 ### Software Engineering (38)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
-| Johnson Controls<br><sub>Industrial</sub> | IT Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Bengaluru-Karnataka-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Bengaluru-Karnataka-India/IT-Intern_WD30286896-1) | 0d |
-| Johnson Controls<br><sub>Industrial</sub> | Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286886-1) | 0d |
-| Johnson Controls<br><sub>Industrial</sub> | Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286887-1) | 0d |
-| GeeksforGeeks<br><sub>Consumer</sub> | Technical Content Engineer Intern (System Design) | Noida, India | — | — | — | [Apply](https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010108144) | 1d |
-| PayPal<br><sub>Fintech</sub> | Cyber Security Engineer – Intern | Bangalore, Karnataka, India | — | 2028 | 3 mo | [Apply](https://paypal.eightfold.ai/careers/job/274924182109) | 1d |
-| CloudSEK<br><sub>SaaS</sub> | Security Researcher - Intern | Bengaluru, Karnataka, India | — | — | — | [Apply](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) | 2d |
-| Micron<br><sub>Semiconductor</sub> | Automation Intern/Engineer<br><sub>🎓 B.E./ B. Tech</sub> | Sanand - 303A - AT/SSD/MOD, India | — | — | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412) | 2d |
-| Guidewire<br><sub>SaaS</sub> | Marketplace and Technology Alliance Operations Intern | India - Bangalore | 6 months | — | 6 mo | [Apply](https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569) | 8d |
-| Amazon<br><sub>Big Tech</sub> | Data Center Security Intern, Data Center Security | Mumbai, Maharashtra, India | — | — | — | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) | 9d |
-| Salesforce<br><sub>Big Tech</sub> | Summer 2027 Intern- Technical Support<br><sub>🎓 Computer Science, Data Science, or AI</sub> | India - Bangalore | Summer 2027 | — | — | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) | 11d |
-| Qualcomm<br><sub>Semiconductor</sub> | Interim Engineering Intern\_2027\_SW<br><sub>🎓 Masters, Bachelors: Computer Science Engineering, Communica…</sub> | Hyderabad, Telangāna, India | 2027 | — | — | [Apply](https://careers.qualcomm.com/careers/job/446719785836) | 13d |
-| Airbus<br><sub>Industrial</sub> | Retrofit Solutions Associate Engineer - Intern<br><sub>🎓 BE(Mechanical or Aeronautical)</sub> | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Retrofit-Solutions-Associate-Engineer---Intern_JR10462015) | 16d |
-| Airbus<br><sub>Industrial</sub> | Retrofit Solutions Associate Engineer - Intern<br><sub>🎓 BE(Mechanical or Aeronautical)</sub> | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Retrofit-Solutions-Associate-Engineer---Intern_JR10462020) | 16d |
-| Target<br><sub>Consumer</sub> | Apprentice - Retail Ops | L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065; Bangalore,India | — | — | — | [Apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Retail-Ops_R0000483035) | 16d |
-| Target<br><sub>Consumer</sub> | Apprentice - Technology | L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065; Bangalore,India | — | — | — | [Apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1) | 16d |
-| SambaNova<br><sub>Semiconductor</sub> | Cloud Platform Engineer Intern (India)<br><sub>🎓 B.S. or M.S. in Computer Science, Computer Engineering, or…</sub> | Bengaluru, Karnataka, India | Summer | — | 3 mo | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004) | 19d |
-| Eaton<br><sub>Industrial</sub> | Apprentice. IT. Infrastructure Admin Program | Pune, Maharashtra, IND, 411014 | — | — | — | [Apply](https://eaton.eightfold.ai/careers/job/687239705382) | 20d |
-| Johnson Controls<br><sub>Industrial</sub> | IT Intern | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286261) | 22d |
-| Richpanel<br><sub>SaaS</sub> | Full Stack Developer Intern | Bengaluru, India | — | — | — | [Apply](https://apply.workable.com/richpanel-1/j/A77CD637AC/) | 22d |
-| Johnson Controls<br><sub>Industrial</sub> | IT Intern | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286370) | 23d |
-| Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program<br><sub>🎓 Bachelor’s degree in engineering, IT, or related field</sub> | Pune, Maharashtra, IND, 411014 | — | — | — | [Apply](https://eaton.eightfold.ai/careers/job/687240496341) | 27d |
-| Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program<br><sub>🎓 Bachelor’s degree in engineering, IT, or related field</sub> | Pune, Maharashtra, IND, 411014 | — | — | — | [Apply](https://eaton.eightfold.ai/careers/job/687240496622) | 27d |
-| Enveu<br><sub>SaaS</sub> | Devops Intern | Noida, India | — | — | — | [Apply](https://enveu.keka.com/careers/jobdetails/170726) | 35d |
-| Hewlett Packard Enterprise<br><sub>Big Tech</sub> | Intern | Bengaluru, Karnātaka, India | — | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Intern_1211844) | 35d |
-| Juspay<br><sub>Fintech</sub> | Quality Engineer Intern | Bangalore | — | — | — | [Apply](https://joinus.juspay.in/?jobId=QE05) | 36d |
-| Enveu<br><sub>SaaS</sub> | Full-Stack Developer Intern<br><sub>🎓 B.Tech / B.E. / MCA / B.Sc. in CS, IT, or related fields</sub> | Noida, India | 6 months | 2025, 2026 | 6 mo | [Apply](https://enveu.keka.com/careers/jobdetails/169958) | 41d |
-| Thales<br><sub>Industrial</sub> | Software Intern | Bangalore, 560027 | — | — | — | [Apply](https://careers.thalesgroup.com/global/en/job/R0347867) | 43d |
-| Juspay<br><sub>Fintech</sub> | Product Solution Engineer Intern | Bangalore | — | — | — | [Apply](https://joinus.juspay.in/?jobId=PSE02) | 55d |
-| Juspay<br><sub>Fintech</sub> | Software Development Engineer Backend Intern | Bangalore | — | — | — | [Apply](https://joinus.juspay.in/?jobId=DEV-BE02) | 55d |
-| Juspay<br><sub>Fintech</sub> | Software Development Engineer Backend Intern | Mumbai | — | — | — | [Apply](https://joinus.juspay.in/?jobId=DEV-BE04) | 55d |
-| Marvell<br><sub>Semiconductor</sub> | Research Intern (PhD), Autonomous Infrastructure and Telemetry | Hyderabad | — | — | — | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257) | 55d |
-| Google<br><sub>Big Tech</sub> | Software Engineering PhD Intern, Summer 2027 | Bengaluru, Karnataka, India; Hyderabad, Telangana, India; Pune, Maharashtra, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/109976286780105414) | 107d |
-| NXP<br><sub>Semiconductor</sub> | Technical Internship 2027 | Bangalore; Noida | 2027 | — | — | [Apply](https://nxp.wd3.myworkdayjobs.com/careers/job/Bangalore/Technical-Internship-2027_R-10066434) | 107d |
-| Rubrik<br><sub>Big Tech</sub> | Software Engineer (CPD) - Winter Intern<br><sub>🎓 Bachelor’s or Master’s degree, preferably in Computer Scien…</sub> | Bangalore | Winter | 2027 | — | [Apply](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) | 108d |
-| Enterpret<br><sub>AI</sub> | \[Backend, Onsite\] Software Engineering Intern<br><sub>🎓 Computer Science or Engineering</sub> | Bengaluru, Onsite | — | — | — | [Apply](https://job-boards.greenhouse.io/enterpret/jobs/7847134003) | 135d |
-| CloudSEK<br><sub>SaaS</sub> | Security Consultant Intern<br><sub>🎓 Computer Science, Information Security, or related field</sub> | Bengaluru, Karnataka, India | — | — | — | [Apply](https://job-boards.greenhouse.io/cloudsek/jobs/6115382004) | 162d |
-| Quadeye<br><sub>Quant</sub> | Intern - Systems Engineer | Gurgaon, Haryana, India | — | — | — | [Apply](https://quadeye.zohorecruit.in/jobs/Careers/199893000002318430) | 177d |
-| NXP<br><sub>Semiconductor</sub> | Technical Internship (2026) | Noida; Bangalore | 2026 | — | — | [Apply](https://nxp.wd3.myworkdayjobs.com/careers/job/Noida/Internship----SoC--IP-Design---2024-_R-10052538) | 496d |
+| Johnson Controls<br><sub>Industrial</sub> | IT Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Bengaluru-Karnataka-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Bengaluru-Karnataka-India/IT-Intern_WD30286896-1) | 1d |
+| Johnson Controls<br><sub>Industrial</sub> | Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286886-1) | 1d |
+| Johnson Controls<br><sub>Industrial</sub> | Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286887-1) | 1d |
+| GeeksforGeeks<br><sub>Consumer</sub> | Technical Content Engineer Intern (System Design) | Noida, India | — | — | — | [Apply](https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010108144) | 2d |
+| PayPal<br><sub>Fintech</sub> | Cyber Security Engineer – Intern | Bangalore, Karnataka, India | — | 2028 | 3 mo | [Apply](https://paypal.eightfold.ai/careers/job/274924182109) | 2d |
+| CloudSEK<br><sub>SaaS</sub> | Security Researcher - Intern | Bengaluru, Karnataka, India | — | — | — | [Apply](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) | 3d |
+| Micron<br><sub>Semiconductor</sub> | Automation Intern/Engineer<br><sub>🎓 B.E./ B. Tech</sub> | Sanand - 303A - AT/SSD/MOD, India | — | — | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412) | 3d |
+| Guidewire<br><sub>SaaS</sub> | Marketplace and Technology Alliance Operations Intern | India - Bangalore | 6 months | — | 6 mo | [Apply](https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569) | 9d |
+| Amazon<br><sub>Big Tech</sub> | Data Center Security Intern, Data Center Security | Mumbai, Maharashtra, India | — | — | — | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) | 10d |
+| Salesforce<br><sub>Big Tech</sub> | Summer 2027 Intern- Technical Support<br><sub>🎓 Computer Science, Data Science, or AI</sub> | India - Bangalore | Summer 2027 | — | — | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) | 12d |
+| Qualcomm<br><sub>Semiconductor</sub> | Interim Engineering Intern\_2027\_SW<br><sub>🎓 Masters, Bachelors: Computer Science Engineering, Communica…</sub> | Hyderabad, Telangāna, India | 2027 | — | — | [Apply](https://careers.qualcomm.com/careers/job/446719785836) | 14d |
+| Airbus<br><sub>Industrial</sub> | Retrofit Solutions Associate Engineer - Intern<br><sub>🎓 BE(Mechanical or Aeronautical)</sub> | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Retrofit-Solutions-Associate-Engineer---Intern_JR10462015) | 17d |
+| Airbus<br><sub>Industrial</sub> | Retrofit Solutions Associate Engineer - Intern<br><sub>🎓 BE(Mechanical or Aeronautical)</sub> | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Retrofit-Solutions-Associate-Engineer---Intern_JR10462020) | 17d |
+| Target<br><sub>Consumer</sub> | Apprentice - Retail Ops | L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065; Bangalore,India | — | — | — | [Apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Retail-Ops_R0000483035) | 17d |
+| Target<br><sub>Consumer</sub> | Apprentice - Technology | L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065; Bangalore,India | — | — | — | [Apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1) | 17d |
+| SambaNova<br><sub>Semiconductor</sub> | Cloud Platform Engineer Intern (India)<br><sub>🎓 B.S. or M.S. in Computer Science, Computer Engineering, or…</sub> | Bengaluru, Karnataka, India | Summer | — | 3 mo | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004) | 20d |
+| Eaton<br><sub>Industrial</sub> | Apprentice. IT. Infrastructure Admin Program | Pune, Maharashtra, IND, 411014 | — | — | — | [Apply](https://eaton.eightfold.ai/careers/job/687239705382) | 21d |
+| Johnson Controls<br><sub>Industrial</sub> | IT Intern | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286261) | 23d |
+| Richpanel<br><sub>SaaS</sub> | Full Stack Developer Intern | Bengaluru, India | — | — | — | [Apply](https://apply.workable.com/richpanel-1/j/A77CD637AC/) | 23d |
+| Johnson Controls<br><sub>Industrial</sub> | IT Intern | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286370) | 24d |
+| Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program<br><sub>🎓 Bachelor’s degree in engineering, IT, or related field</sub> | Pune, Maharashtra, IND, 411014 | — | — | — | [Apply](https://eaton.eightfold.ai/careers/job/687240496341) | 28d |
+| Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program<br><sub>🎓 Bachelor’s degree in engineering, IT, or related field</sub> | Pune, Maharashtra, IND, 411014 | — | — | — | [Apply](https://eaton.eightfold.ai/careers/job/687240496622) | 28d |
+| Enveu<br><sub>SaaS</sub> | Devops Intern | Noida, India | — | — | — | [Apply](https://enveu.keka.com/careers/jobdetails/170726) | 36d |
+| Hewlett Packard Enterprise<br><sub>Big Tech</sub> | Intern | Bengaluru, Karnātaka, India | — | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Intern_1211844) | 36d |
+| Juspay<br><sub>Fintech</sub> | Quality Engineer Intern | Bangalore | — | — | — | [Apply](https://joinus.juspay.in/?jobId=QE05) | 37d |
+| Enveu<br><sub>SaaS</sub> | Full-Stack Developer Intern<br><sub>🎓 B.Tech / B.E. / MCA / B.Sc. in CS, IT, or related fields</sub> | Noida, India | 6 months | 2025, 2026 | 6 mo | [Apply](https://enveu.keka.com/careers/jobdetails/169958) | 42d |
+| Thales<br><sub>Industrial</sub> | Software Intern | Bangalore, 560027 | — | — | — | [Apply](https://careers.thalesgroup.com/global/en/job/R0347867) | 44d |
+| Juspay<br><sub>Fintech</sub> | Product Solution Engineer Intern | Bangalore | — | — | — | [Apply](https://joinus.juspay.in/?jobId=PSE02) | 56d |
+| Juspay<br><sub>Fintech</sub> | Software Development Engineer Backend Intern | Bangalore | — | — | — | [Apply](https://joinus.juspay.in/?jobId=DEV-BE02) | 56d |
+| Juspay<br><sub>Fintech</sub> | Software Development Engineer Backend Intern | Mumbai | — | — | — | [Apply](https://joinus.juspay.in/?jobId=DEV-BE04) | 56d |
+| Marvell<br><sub>Semiconductor</sub> | Research Intern (PhD), Autonomous Infrastructure and Telemetry | Hyderabad | — | — | — | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257) | 56d |
+| Google<br><sub>Big Tech</sub> | Software Engineering PhD Intern, Summer 2027 | Bengaluru, Karnataka, India; Hyderabad, Telangana, India; Pune, Maharashtra, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/109976286780105414) | 108d |
+| NXP<br><sub>Semiconductor</sub> | Technical Internship 2027 | Bangalore; Noida | 2027 | — | — | [Apply](https://nxp.wd3.myworkdayjobs.com/careers/job/Bangalore/Technical-Internship-2027_R-10066434) | 108d |
+| Rubrik<br><sub>Big Tech</sub> | Software Engineer (CPD) - Winter Intern<br><sub>🎓 Bachelor’s or Master’s degree, preferably in Computer Scien…</sub> | Bangalore | Winter | 2027 | — | [Apply](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) | 109d |
+| Enterpret<br><sub>AI</sub> | \[Backend, Onsite\] Software Engineering Intern<br><sub>🎓 Computer Science or Engineering</sub> | Bengaluru, Onsite | — | — | — | [Apply](https://job-boards.greenhouse.io/enterpret/jobs/7847134003) | 136d |
+| CloudSEK<br><sub>SaaS</sub> | Security Consultant Intern<br><sub>🎓 Computer Science, Information Security, or related field</sub> | Bengaluru, Karnataka, India | — | — | — | [Apply](https://job-boards.greenhouse.io/cloudsek/jobs/6115382004) | 163d |
+| Quadeye<br><sub>Quant</sub> | Intern - Systems Engineer | Gurgaon, Haryana, India | — | — | — | [Apply](https://quadeye.zohorecruit.in/jobs/Careers/199893000002318430) | 178d |
+| NXP<br><sub>Semiconductor</sub> | Technical Internship (2026) | Noida; Bangalore | 2026 | — | — | [Apply](https://nxp.wd3.myworkdayjobs.com/careers/job/Noida/Internship----SoC--IP-Design---2024-_R-10052538) | 497d |
 
 ### Data & ML (15)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
-| Honeywell<br><sub>Industrial</sub> | Intern Bachelors AI | Pune, Maharashtra, India | — | — | — | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164588) | 0d |
-| PayPal<br><sub>Fintech</sub> | Machine Learning, AI Intern | Bangalore, Karnataka, India; Chennai, Tamil Nadu, India | — | — | 3 mo | [Apply](https://paypal.eightfold.ai/careers/job/274924213809) | 1d |
-| Motorola Solutions<br><sub>Big Tech</sub> | AI Native Experience Design Intern<br><sub>🎓 Bachelor's or Master's degree in design, HCI, or a related…</sub> | Bangalore, India (ZIN114) | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679) | 2d |
-| Google<br><sub>Big Tech</sub> | Research Scientist PhD Intern, Summer 2027 | Hyderabad, Telangana, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/116926126638408390) | 5d |
-| PayPal<br><sub>Fintech</sub> | Data Science Intern | Chennai, Tamil Nadu, India | — | 2028, 2029 | — | [Apply](https://paypal.eightfold.ai/careers/job/274924005687) | 8d |
-| Valeo<br><sub>Industrial</sub> | Intern - AI | Chennai | — | — | — | [Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---AI_REQ2025061319) | 8d |
-| Microsoft<br><sub>Big Tech</sub> | Applied Sciences INTERN | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556917519) | 9d |
-| Hewlett Packard Enterprise<br><sub>Big Tech</sub> | Ph D/Research Intern - AI Research Lab<br><sub>🎓 PhD</sub> | Bengaluru, Karnātaka, India | 6 months | — | 6 mo | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Research-PhD_1191423) | 41d |
-| Marvell<br><sub>Semiconductor</sub> | Research Intern (PhD), AI-Scale Protocols & Simulation | Hyderabad | — | — | — | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255) | 55d |
-| Marvell<br><sub>Semiconductor</sub> | Research Intern (PhD), Storage Systems for AI<br><sub>🎓 PhD, MS by Research, or MTech by Research program</sub> | Hyderabad | — | — | — | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Storage-Systems-for-AI_2604256) | 55d |
-| Marvell<br><sub>Semiconductor</sub> | Research Intern, Physical AI and Robotics Systems (PhD)<br><sub>🎓 PhD</sub> | Hyderabad | — | — | — | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253) | 55d |
-| Nvidia<br><sub>Semiconductor</sub> | PhD Intern, AI ML in Wireless L1/L2 - Fall 2026<br><sub>🎓 PhD</sub> | India, Bengaluru | Fall 2026 | — | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423) | 56d |
-| Adobe<br><sub>Big Tech</sub> | 2027 Intern - Research PhD Intern | Bangalore, Karnātaka, India | 2027 | — | — | [Apply](https://careers.adobe.com/us/en/job/R173016) | 65d |
-| Minfy<br><sub>SaaS</sub> | Associate Intern | Gurugram, India; Hyderabad, India | — | — | 3 mo | [Apply](https://minfy.keka.com/careers/jobdetails/157984) | 121d |
-| Enterpret<br><sub>AI</sub> | Machine Learning Intern | Bengaluru | — | — | — | [Apply](https://job-boards.greenhouse.io/enterpret/jobs/7723230003) | 233d |
+| Honeywell<br><sub>Industrial</sub> | Intern Bachelors AI | Pune, Maharashtra, India | — | — | — | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164588) | 1d |
+| PayPal<br><sub>Fintech</sub> | Machine Learning, AI Intern | Bangalore, Karnataka, India; Chennai, Tamil Nadu, India | — | — | 3 mo | [Apply](https://paypal.eightfold.ai/careers/job/274924213809) | 2d |
+| Motorola Solutions<br><sub>Big Tech</sub> | AI Native Experience Design Intern<br><sub>🎓 Bachelor's or Master's degree in design, HCI, or a related…</sub> | Bangalore, India (ZIN114) | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679) | 3d |
+| Google<br><sub>Big Tech</sub> | Research Scientist PhD Intern, Summer 2027 | Hyderabad, Telangana, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/116926126638408390) | 6d |
+| PayPal<br><sub>Fintech</sub> | Data Science Intern | Chennai, Tamil Nadu, India | — | 2028, 2029 | — | [Apply](https://paypal.eightfold.ai/careers/job/274924005687) | 9d |
+| Valeo<br><sub>Industrial</sub> | Intern - AI | Chennai | — | — | — | [Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---AI_REQ2025061319) | 9d |
+| Microsoft<br><sub>Big Tech</sub> | Applied Sciences INTERN | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556917519) | 10d |
+| Hewlett Packard Enterprise<br><sub>Big Tech</sub> | Ph D/Research Intern - AI Research Lab<br><sub>🎓 PhD</sub> | Bengaluru, Karnātaka, India | 6 months | — | 6 mo | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Research-PhD_1191423) | 42d |
+| Marvell<br><sub>Semiconductor</sub> | Research Intern (PhD), AI-Scale Protocols & Simulation | Hyderabad | — | — | — | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255) | 56d |
+| Marvell<br><sub>Semiconductor</sub> | Research Intern (PhD), Storage Systems for AI<br><sub>🎓 PhD, MS by Research, or MTech by Research program</sub> | Hyderabad | — | — | — | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Storage-Systems-for-AI_2604256) | 56d |
+| Marvell<br><sub>Semiconductor</sub> | Research Intern, Physical AI and Robotics Systems (PhD)<br><sub>🎓 PhD</sub> | Hyderabad | — | — | — | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253) | 56d |
+| Nvidia<br><sub>Semiconductor</sub> | PhD Intern, AI ML in Wireless L1/L2 - Fall 2026<br><sub>🎓 PhD</sub> | India, Bengaluru | Fall 2026 | — | — | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423) | 57d |
+| Adobe<br><sub>Big Tech</sub> | 2027 Intern - Research PhD Intern | Bangalore, Karnātaka, India | 2027 | — | — | [Apply](https://careers.adobe.com/us/en/job/R173016) | 66d |
+| Minfy<br><sub>SaaS</sub> | Associate Intern | Gurugram, India; Hyderabad, India | — | — | 3 mo | [Apply](https://minfy.keka.com/careers/jobdetails/157984) | 122d |
+| Enterpret<br><sub>AI</sub> | Machine Learning Intern | Bengaluru | — | — | — | [Apply](https://job-boards.greenhouse.io/enterpret/jobs/7723230003) | 234d |
 
 ### Quant & Trading (1)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
-| Quadeye<br><sub>Quant</sub> | Intern - Quant Researcher<br><sub>🎓 engineering degree in Computer Science or a related quantit…</sub> | Gurgaon, Haryana, India | — | — | — | [Apply](https://quadeye.zohorecruit.in/jobs/Careers/199893000002318371) | 177d |
+| Quadeye<br><sub>Quant</sub> | Intern - Quant Researcher<br><sub>🎓 engineering degree in Computer Science or a related quantit…</sub> | Gurgaon, Haryana, India | — | — | — | [Apply](https://quadeye.zohorecruit.in/jobs/Careers/199893000002318371) | 178d |
 
 ### Hardware & Silicon (8)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
-| GE Vernova<br><sub>Industrial</sub> | Research Intern - Electrical Systems<br><sub>🎓 Masters/PhD in Electrical Engineering</sub> | Bengaluru | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Intern---Electrical-Systems_R5053913-1) | 2d |
-| Motorola Solutions<br><sub>Big Tech</sub> | Industrial Design Intern<br><sub>🎓 bachelor’s degree from an accredited industrial design prog…</sub> | Bangalore, India | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591) | 9d |
-| Thales<br><sub>Industrial</sub> | Embedded Software Intern | Bangalore, 560027 | — | — | — | [Apply](https://careers.thalesgroup.com/global/en/job/R0347902) | 43d |
-| Thales<br><sub>Industrial</sub> | Hardware Intern | Bangalore, 560027 | — | — | — | [Apply](https://careers.thalesgroup.com/global/en/job/R0347897) | 43d |
-| GE Vernova<br><sub>Industrial</sub> | DT Intern | Chennai | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/DT-Intern_R5027950-2) | 48d |
-| Marvell<br><sub>Semiconductor</sub> | Research Intern (PhD), FPGA & Silicon Prototyping<br><sub>🎓 PhD, MS by Research, or MTech by Research program</sub> | Hyderabad | — | — | — | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD----FPGA---Silicon-Prototyping_2604254) | 55d |
-| Qualcomm<br><sub>Semiconductor</sub> | Interim Engineering Intern\_2027\_HW<br><sub>🎓 Masters, Bachelors: Electrical Engineering , VLSI , Embedde…</sub> | Bangalore, India; Hyderabad, Telangāna, India | 2027 | — | — | [Apply](https://careers.qualcomm.com/careers/job/446719784824) | 105d |
-| Google<br><sub>Big Tech</sub> | Silicon Engineering Intern, PhD, Summer 2027 | Bengaluru, Karnataka, India; Hyderabad, Telangana, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/109375266236572358) | 107d |
+| GE Vernova<br><sub>Industrial</sub> | Research Intern - Electrical Systems<br><sub>🎓 Masters/PhD in Electrical Engineering</sub> | Bengaluru | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Intern---Electrical-Systems_R5053913-1) | 3d |
+| Motorola Solutions<br><sub>Big Tech</sub> | Industrial Design Intern<br><sub>🎓 bachelor’s degree from an accredited industrial design prog…</sub> | Bangalore, India | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591) | 10d |
+| Thales<br><sub>Industrial</sub> | Embedded Software Intern | Bangalore, 560027 | — | — | — | [Apply](https://careers.thalesgroup.com/global/en/job/R0347902) | 44d |
+| Thales<br><sub>Industrial</sub> | Hardware Intern | Bangalore, 560027 | — | — | — | [Apply](https://careers.thalesgroup.com/global/en/job/R0347897) | 44d |
+| GE Vernova<br><sub>Industrial</sub> | DT Intern | Chennai | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/DT-Intern_R5027950-2) | 49d |
+| Marvell<br><sub>Semiconductor</sub> | Research Intern (PhD), FPGA & Silicon Prototyping<br><sub>🎓 PhD, MS by Research, or MTech by Research program</sub> | Hyderabad | — | — | — | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD----FPGA---Silicon-Prototyping_2604254) | 56d |
+| Qualcomm<br><sub>Semiconductor</sub> | Interim Engineering Intern\_2027\_HW<br><sub>🎓 Masters, Bachelors: Electrical Engineering , VLSI , Embedde…</sub> | Bangalore, India; Hyderabad, Telangāna, India | 2027 | — | — | [Apply](https://careers.qualcomm.com/careers/job/446719784824) | 106d |
+| Google<br><sub>Big Tech</sub> | Silicon Engineering Intern, PhD, Summer 2027 | Bengaluru, Karnataka, India; Hyderabad, Telangana, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/109375266236572358) | 108d |
 
 ### Product (4)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
-| CloudSEK<br><sub>SaaS</sub> | Product Specialist - Intern<br><sub>🎓 Bachelors degree in Technology (B.Tech) or any other gradua…</sub> | Bengaluru, Karnataka, India | 6 months | — | 6 mo | [Apply](https://job-boards.greenhouse.io/cloudsek/jobs/6272361004) | 26d |
-| Rubrik<br><sub>Big Tech</sub> | Product Management Intern<br><sub>🎓 MBA/management program</sub> | Bangalore | — | 2027 | 2 mo | [Apply](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) | 49d |
-| Juspay<br><sub>Fintech</sub> | Product Designer Intern | Bangalore | — | — | — | [Apply](https://joinus.juspay.in/?jobId=PDE01) | 55d |
-| Microsoft<br><sub>Big Tech</sub> | Product Management INTERN<br><sub>🎓 Master of Business Administration (MBA)</sub> | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556978896) | 120d |
+| CloudSEK<br><sub>SaaS</sub> | Product Specialist - Intern<br><sub>🎓 Bachelors degree in Technology (B.Tech) or any other gradua…</sub> | Bengaluru, Karnataka, India | 6 months | — | 6 mo | [Apply](https://job-boards.greenhouse.io/cloudsek/jobs/6272361004) | 27d |
+| Rubrik<br><sub>Big Tech</sub> | Product Management Intern<br><sub>🎓 MBA/management program</sub> | Bangalore | — | 2027 | 2 mo | [Apply](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) | 50d |
+| Juspay<br><sub>Fintech</sub> | Product Designer Intern | Bangalore | — | — | — | [Apply](https://joinus.juspay.in/?jobId=PDE01) | 56d |
+| Microsoft<br><sub>Big Tech</sub> | Product Management INTERN<br><sub>🎓 Master of Business Administration (MBA)</sub> | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556978896) | 121d |
 
 ### Core Engineering (5)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
-| S&P Global<br><sub>Finance</sub> | Apprentice | Gurugram, Haryana; IN - AHMEDABAD | — | — | — | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice_333657-1) | 1d |
-| CloudSEK<br><sub>SaaS</sub> | Customer Threat Advisor - Intern (Offensive) | Bengaluru, Karnataka, India | — | — | — | [Apply](https://job-boards.greenhouse.io/cloudsek/jobs/6272366004) | 26d |
-| Thales<br><sub>Industrial</sub> | Mechanical Intern | Bangalore, 560027 | — | — | — | [Apply](https://careers.thalesgroup.com/global/en/job/R0347954) | 43d |
-| Hewlett Packard Enterprise<br><sub>Big Tech</sub> | College Intern | Bengaluru, Karnātaka, India | — | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/College-Intern_1211843-2) | 48d |
-| Honeywell<br><sub>Industrial</sub> | Intern Bachelors Chemical Eng<br><sub>🎓 Chemical Engineering program</sub> | Bengaluru, Karnataka, India | — | — | — | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161162) | 55d |
+| S&P Global<br><sub>Finance</sub> | Apprentice | Gurugram, Haryana; IN - AHMEDABAD | — | — | — | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice_333657-1) | 2d |
+| CloudSEK<br><sub>SaaS</sub> | Customer Threat Advisor - Intern (Offensive) | Bengaluru, Karnataka, India | — | — | — | [Apply](https://job-boards.greenhouse.io/cloudsek/jobs/6272366004) | 27d |
+| Thales<br><sub>Industrial</sub> | Mechanical Intern | Bangalore, 560027 | — | — | — | [Apply](https://careers.thalesgroup.com/global/en/job/R0347954) | 44d |
+| Hewlett Packard Enterprise<br><sub>Big Tech</sub> | College Intern | Bengaluru, Karnātaka, India | — | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/College-Intern_1211843-2) | 49d |
+| Honeywell<br><sub>Industrial</sub> | Intern Bachelors Chemical Eng<br><sub>🎓 Chemical Engineering program</sub> | Bengaluru, Karnataka, India | — | — | — | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161162) | 56d |
 
 ### Other (17)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
-| Juspay<br><sub>Fintech</sub> | AML Associate Intern | Bangalore | — | — | — | [Apply](https://joinus.juspay.in/?jobId=AA01) | 0d |
-| Emerson<br><sub>Industrial</sub> | Apprentice | PUNE, MAHARASHTRA, India | — | — | — | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015998) | 1d |
-| GeeksforGeeks<br><sub>Consumer</sub> | DSA Problem Setter Intern | Noida, India | — | — | — | [Apply](https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010108029) | 1d |
-| Lokal<br><sub>Consumer</sub> | Human Resource Business Patner-Intern | Bengaluru, India | — | — | — | [Apply](https://apply.workable.com/lokal-app/j/5BCB305DD1/) | 2d |
-| Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: Stellar, STPI, Noida | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Interns_JR10035701) | 8d |
-| Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: JLN Marg, STPI, Jaipur | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Interns_JR10039723) | 8d |
-| Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: Imagine Tech Park, Plot no 6,Kolkata | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Imagine-Tech-Park-Plot-no-6Kolkata/Interns_JR10039804) | 8d |
-| Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: Imagine Tech Park, Plot no 6,Kolkata | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Imagine-Tech-Park-Plot-no-6Kolkata/Interns_JR10039807) | 8d |
-| Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Interns_JR10040079) | 8d |
-| Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: JLN Marg, STPI, Jaipur | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Interns_JR10040440) | 8d |
-| Valeo<br><sub>Industrial</sub> | Intern | Chennai | — | — | — | [Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern_REQ2026082042) | 8d |
-| Valeo<br><sub>Industrial</sub> | Intern - HSE | Ahmedabad | — | — | — | [Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Ahmedabad/Intern---HSE_REQ2025057657) | 8d |
-| Valeo<br><sub>Industrial</sub> | Intern - System Contributor | Chennai | — | — | — | [Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---System-Contributor_REQ2024048083) | 8d |
-| Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578272) | 20d |
-| Stryker<br><sub>Industrial</sub> | Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Intern_R578197) | 35d |
-| Thales<br><sub>Industrial</sub> | TechPub Intern | Bangalore, 560027 | — | — | — | [Apply](https://careers.thalesgroup.com/global/en/job/R0347993) | 43d |
-| Juspay<br><sub>Fintech</sub> | BD - Intern | Bangalore | — | — | — | [Apply](https://joinus.juspay.in/?jobId=B-I01) | 48d |
+| Juspay<br><sub>Fintech</sub> | AML Associate Intern | Bangalore | — | — | — | [Apply](https://joinus.juspay.in/?jobId=AA01) | 1d |
+| Emerson<br><sub>Industrial</sub> | Apprentice | PUNE, MAHARASHTRA, India | — | — | — | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015998) | 2d |
+| GeeksforGeeks<br><sub>Consumer</sub> | DSA Problem Setter Intern | Noida, India | — | — | — | [Apply](https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010108029) | 2d |
+| Lokal<br><sub>Consumer</sub> | Human Resource Business Patner-Intern | Bengaluru, India | — | — | — | [Apply](https://apply.workable.com/lokal-app/j/5BCB305DD1/) | 3d |
+| Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: Stellar, STPI, Noida | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Interns_JR10035701) | 9d |
+| Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: JLN Marg, STPI, Jaipur | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Interns_JR10039723) | 9d |
+| Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: Imagine Tech Park, Plot no 6,Kolkata | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Imagine-Tech-Park-Plot-no-6Kolkata/Interns_JR10039804) | 9d |
+| Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: Imagine Tech Park, Plot no 6,Kolkata | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Imagine-Tech-Park-Plot-no-6Kolkata/Interns_JR10039807) | 9d |
+| Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Interns_JR10040079) | 9d |
+| Genpact<br><sub>Finance</sub> | Interns | 1401-G-India: JLN Marg, STPI, Jaipur | — | — | — | [Apply](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Interns_JR10040440) | 9d |
+| Valeo<br><sub>Industrial</sub> | Intern | Chennai | — | — | — | [Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern_REQ2026082042) | 9d |
+| Valeo<br><sub>Industrial</sub> | Intern - HSE | Ahmedabad | — | — | — | [Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Ahmedabad/Intern---HSE_REQ2025057657) | 9d |
+| Valeo<br><sub>Industrial</sub> | Intern - System Contributor | Chennai | — | — | — | [Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---System-Contributor_REQ2024048083) | 9d |
+| Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578272) | 21d |
+| Stryker<br><sub>Industrial</sub> | Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Intern_R578197) | 36d |
+| Thales<br><sub>Industrial</sub> | TechPub Intern | Bangalore, 560027 | — | — | — | [Apply](https://careers.thalesgroup.com/global/en/job/R0347993) | 44d |
+| Juspay<br><sub>Fintech</sub> | BD - Intern | Bangalore | — | — | — | [Apply](https://joinus.juspay.in/?jobId=B-I01) | 49d |
 <!-- LISTINGS:END -->
 
 ## Contributing
