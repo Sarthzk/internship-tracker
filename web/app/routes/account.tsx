@@ -37,14 +37,13 @@ export default function Account({ loaderData }: Route.ComponentProps) {
 			<div className="page-head">
 				<h1>Your account</h1>
 				<p className="notice">
-					{user.email.endsWith(".invalid") ? "Signed in with Telegram" : user.email}
+					{user.email.endsWith(".invalid")
+						? "Signed in with Telegram"
+						: `${user.email}, signed in with ${providers.join(", ")}`}
 				</p>
 			</div>
 			<div className="stack">
-				<p>
-					Signed in with: <strong>{providers.join(", ") || "none"}</strong>
-				</p>
-				<Form method="post" action="/api/me" className="stack">
+				<Form method="post" action="/api/me" className="stack form">
 					<input type="hidden" name="intent" value="profile" />
 					<h2>Profile</h2>
 					<p className="notice">Used for the "For you" view. Optional.</p>
@@ -86,19 +85,21 @@ export default function Account({ loaderData }: Route.ComponentProps) {
 							placeholder="Bengaluru, Pune"
 						/>
 					</label>
-					<fieldset>
+					<fieldset className="picks">
 						<legend>Role types</legend>
-						{CATEGORIES.map((c) => (
-							<label key={c} style={{ display: "block" }}>
-								<input
-									type="checkbox"
-									name="categories"
-									value={c}
-									defaultChecked={profile?.categories.includes(c)}
-								/>{" "}
-								{CATEGORY_LABEL[c]}
-							</label>
-						))}
+						<div className="pick-row">
+							{CATEGORIES.map((c) => (
+								<label className="pick" key={c}>
+									<input
+										type="checkbox"
+										name="categories"
+										value={c}
+										defaultChecked={profile?.categories.includes(c)}
+									/>
+									<span>{CATEGORY_LABEL[c]}</span>
+								</label>
+							))}
+						</div>
 					</fieldset>
 					<button type="submit" className="btn btn-primary">
 						Save profile

@@ -56,7 +56,7 @@ describe("Telegram sign-in endpoint", () => {
 	});
 	afterAll(() => ctx.dispose());
 	const env = () =>
-		({ DB: ctx.d1, BETTER_AUTH_SECRET: "x".repeat(40), TELEGRAM_LOGIN_BOT_TOKEN: BOT, TELEGRAM_LOGIN_BOT_USERNAME: "bot" }) as unknown as Env;
+		({ DB: ctx.d1, BETTER_AUTH_SECRET: "x".repeat(40), TELEGRAM_LOGIN_BOT_TOKEN: BOT }) as unknown as Env;
 	const post = async (body: unknown) =>
 		getAuth(env(), "http://localhost:5173").handler(
 			new Request("http://localhost:5173/api/auth/sign-in/telegram", {

@@ -1,6 +1,7 @@
 /** Security headers for every HTML response. React Router's SSR output contains inline bootstrap scripts,
  *  so script-src keeps 'unsafe-inline' (a nonce is the upgrade path); everything else is locked down.
- *  Telegram is allowed only for its login widget, challenges.cloudflare.com only for Turnstile. */
+ *  challenges.cloudflare.com is allowed only for Turnstile. Telegram sign-in is a full-page redirect because
+ *  Cross-Origin-Opener-Policy cuts off its pop-up. */
 export const SECURITY_HEADERS: Record<string, string> = {
 	"Content-Security-Policy": [
 		"default-src 'self'",
@@ -9,7 +10,7 @@ export const SECURITY_HEADERS: Record<string, string> = {
 		"img-src 'self' data: https:",
 		"font-src 'self'",
 		"connect-src 'self' https://cloudflareinsights.com wss://zeroyoe.app ws://localhost:* ws://127.0.0.1:*",
-		"frame-src https://oauth.telegram.org https://challenges.cloudflare.com",
+		"frame-src https://challenges.cloudflare.com",
 		"frame-ancestors 'none'",
 		"base-uri 'self'",
 		"form-action 'self'",

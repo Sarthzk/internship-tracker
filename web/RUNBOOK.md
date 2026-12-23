@@ -3,7 +3,7 @@
 ## First deploy (owner)
 1. `npx wrangler login`, then create the alert queues (see Personal alerts). Nothing else by hand: the first deploy creates the D1 database.
 2. Workers Builds: root `web`, build `npm run build`, deploy `npx wrangler d1 migrations apply DB --remote && npx wrangler deploy`.
-3. Secrets (`npx wrangler secret put NAME`): `INGEST_SECRET`, `BETTER_AUTH_SECRET`, and when ready `GOOGLE_CLIENT_ID/SECRET`, `GITHUB_CLIENT_ID/SECRET`, `TELEGRAM_LOGIN_BOT_TOKEN`, `TELEGRAM_LOGIN_BOT_USERNAME`.
+3. Secrets (`npx wrangler secret put NAME`): `INGEST_SECRET`, `BETTER_AUTH_SECRET`, and when ready `GOOGLE_CLIENT_ID/SECRET`, `GITHUB_CLIENT_ID/SECRET`, `TELEGRAM_LOGIN_BOT_TOKEN`.
 4. GitHub repo secrets: `SITE_INGEST_URL` (`https://<worker>/api/ingest`) and `INGEST_SECRET` (same value).
 
 ## Make yourself admin
@@ -14,6 +14,7 @@ Sign in once, then:
 ## Staying on the free plan
 A Worker gets 10 ms of CPU per request, a Durable Object 30 seconds. So `workers/app.ts` only checks limits and serves saved pages, and `Renderer` (a Durable Object) runs the app itself. Keep heavy code out of `workers/app.ts`.
 Daily free limits, reset at 05:30 IST: 100,000 Worker requests, 100,000 Durable Object requests, 5 million D1 rows read.
+Cloudflare security rules (dashboard, not in this repo) stop requests before they count: scanner addresses; meta-webindexer and OVH (AS16276) on home page filter addresses; any visitor over 200 requests in 10 s.
 
 ## Roll back a bad deploy
 Cloudflare cannot roll back past the version that added `Renderer` (migration `v2`). To undo that one, revert the code but keep the class and its migration, and deploy again.

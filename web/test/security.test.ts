@@ -8,6 +8,8 @@ describe("security headers", () => {
 		expect(await out.text()).toBe("hi");
 		expect(out.headers.get("x-keep")).toBe("1");
 		expect(out.headers.get("content-security-policy")).toContain("frame-ancestors 'none'");
+		// Telegram sign-in relies on not needing a pop-up; see login.tsx.
+		expect(out.headers.get("cross-origin-opener-policy")).toBe("same-origin");
 		expect(out.headers.get("strict-transport-security")).toContain("max-age=");
 		expect(out.headers.get("x-content-type-options")).toBe("nosniff");
 	});
