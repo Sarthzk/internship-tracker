@@ -2,21 +2,26 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**228 companies tracked** · 223 OK · 1 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-23 (IST)
+**228 companies tracked** · 219 OK · 1 failing · 8 blocked by site protection · 27 not tracked · Last updated: 2026-12-23 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 561 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
+| AMD | custom | ⚠️ failing for 562 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
+| Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
 | Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
+| Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
+| Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 2 |
+| Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
+| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-23 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-23 | 1 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-23 | 0 |
 | Analog Devices | workday | ✅ OK | 2026-12-23 | 0 |
 | Apple | custom | ✅ OK | 2026-12-23 | 0 |
+| Applied Materials | workday | ✅ OK | 2026-12-23 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-23 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-23 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-23 | 0 |
@@ -48,7 +53,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-23 | 0 |
-| Visa | workday | ✅ OK | 2026-12-23 | 0 |
 | Wells Fargo | workday | ✅ OK | 2026-12-23 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-23 | 0 |
 | Abbott | workday | ✅ OK | 2026-12-23 | 0 |
@@ -77,7 +81,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | BrowserStack | workday | ✅ OK | 2026-12-23 | 0 |
 | Cars24 | smartrecruiters | ✅ OK | 2026-12-23 | 0 |
 | Cerebras | ashby | ✅ OK | 2026-12-23 | 0 |
-| Cigna | workday | ✅ OK | 2026-12-23 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-23 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2026-12-23 | 0 |
 | CloudSEK | greenhouse | ✅ OK | 2026-12-23 | 4 |
@@ -133,7 +136,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-23 | 0 |
 | JFrog | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | John Deere | eightfold | ✅ OK | 2026-12-23 | 0 |
-| Johnson Controls | workday | ✅ OK | 2026-12-23 | 8 |
+| Johnson Controls | workday | ✅ OK | 2026-12-23 | 7 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Jungleworks | zoho_recruit | ✅ OK | 2026-12-23 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-23 | 6 |
@@ -151,7 +154,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Minfy | keka | ✅ OK | 2026-12-23 | 1 |
 | Mixpanel | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2026-12-23 | 0 |
-| Motorola Solutions | workday | ✅ OK | 2026-12-23 | 2 |
 | Nasdaq | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Navan | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Netomi | lever | ✅ OK | 2026-12-23 | 0 |
@@ -204,9 +206,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thales | phenom | ✅ OK | 2026-12-23 | 5 |
 | Thermo Fisher Scientific | phenom | ✅ OK | 2026-12-23 | 0 |
 | Think41 | keka | ✅ OK | 2026-12-23 | 0 |
-| Thomson Reuters | workday | ✅ OK | 2026-12-23 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-23 | 0 |
-| TransUnion | workday | ✅ OK | 2026-12-23 | 0 |
 | Trimble | workday | ✅ OK | 2026-12-23 | 0 |
 | Truemeds | keka | ✅ OK | 2026-12-23 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-23 | 0 |
