@@ -27,9 +27,9 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**83 open internships** across 39 companies · Last updated: 2026-12-23 (IST)
+**85 open internships** across 39 companies · Last updated: 2026-12-23 (IST)
 
-### Software Engineering (34)
+### Software Engineering (35)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
@@ -38,6 +38,7 @@ Term, Batch and Duration show "—" unless the posting states them.
 | PayPal<br><sub>Fintech</sub> | Cyber Security Engineer – Intern | Bangalore, Karnataka, India | — | 2028 | 3 mo | [Apply](https://paypal.eightfold.ai/careers/job/274924182109) | 1d |
 | CloudSEK<br><sub>SaaS</sub> | Security Researcher - Intern | Bengaluru, Karnataka, India | — | — | — | [Apply](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) | 2d |
 | Micron<br><sub>Semiconductor</sub> | Automation Intern/Engineer<br><sub>🎓 B.E./ B. Tech</sub> | Sanand - 303A - AT/SSD/MOD, India | — | — | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412) | 2d |
+| Johnson Controls<br><sub>Industrial</sub> | Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286889-1) | 5d |
 | Guidewire<br><sub>SaaS</sub> | Marketplace and Technology Alliance Operations Intern | India - Bangalore | 6 months | — | 6 mo | [Apply](https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569) | 8d |
 | Amazon<br><sub>Big Tech</sub> | Data Center Security Intern, Data Center Security | Mumbai, Maharashtra, India | — | — | — | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) | 9d |
 | Salesforce<br><sub>Big Tech</sub> | Summer 2027 Intern- Technical Support<br><sub>🎓 Computer Science, Data Science, or AI</sub> | India - Bangalore | Summer 2027 | — | — | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) | 11d |
@@ -93,10 +94,11 @@ Term, Batch and Duration show "—" unless the posting states them.
 |---|---|---|---|---|---|---|---|
 | Quadeye<br><sub>Quant</sub> | Intern - Quant Researcher<br><sub>🎓 engineering degree in Computer Science or a related quantit…</sub> | Gurgaon, Haryana, India | — | — | — | [Apply](https://quadeye.zohorecruit.in/jobs/Careers/199893000002318371) | 177d |
 
-### Hardware & Silicon (9)
+### Hardware & Silicon (10)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
+| Honeywell<br><sub>Industrial</sub> | Intern Masters Embedded Eng | Bengaluru, Karnataka, India | — | — | — | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163128) | 0d |
 | Analog Devices<br><sub>Semiconductor</sub> | Embedded Intern | India, Bangalore, Nova | — | — | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269123) | 1d |
 | GE Vernova<br><sub>Industrial</sub> | Research Intern - Electrical Systems<br><sub>🎓 Masters/PhD in Electrical Engineering</sub> | Bengaluru | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Intern---Electrical-Systems_R5053913-1) | 2d |
 | Motorola Solutions<br><sub>Big Tech</sub> | Industrial Design Intern<br><sub>🎓 bachelor’s degree from an accredited industrial design prog…</sub> | Bangalore, India | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591) | 9d |

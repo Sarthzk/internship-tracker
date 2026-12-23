@@ -2774,6 +2774,38 @@
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162282"
   },
   {
+    "category": "hardware",
+    "closed_at": null,
+    "company": "Honeywell",
+    "company_slug": "honeywell",
+    "date_posted": "2026-12-23",
+    "enrichment": {
+      "category": "hardware",
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-23T06:05:30.839596Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "163128",
+    "first_seen": "2026-12-23T06:01:19.661291Z",
+    "id": "oracle_hcm:honeywell:163128",
+    "is_remote": false,
+    "last_seen": "2026-12-23",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Intern Masters Embedded Eng",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163128"
+  },
+  {
     "category": "other",
     "closed_at": "2026-12-17T07:45:41.940615Z",
     "company": "Honeywell",
@@ -9909,7 +9941,7 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-22T19:10:47.103911Z",
+    "closed_at": null,
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -9928,14 +9960,14 @@
     "first_seen": "2026-12-18T04:46:00.181599Z",
     "id": "workday:johnson-controls:WD30286889-1",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286889-1"
   },

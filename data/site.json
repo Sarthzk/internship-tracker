@@ -1348,6 +1348,26 @@
   },
   {
     "batches": [],
+    "category": "hardware",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Honeywell",
+    "company_slug": "honeywell",
+    "date_posted": "2026-12-23",
+    "duration_months": null,
+    "first_seen": "2026-12-23T06:01:19.661291+00:00",
+    "id": "oracle_hcm:honeywell:163128",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Intern Masters Embedded Eng",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163128"
+  },
+  {
+    "batches": [],
     "category": "other",
     "cities": [
       "Gurugram"
@@ -4146,7 +4166,7 @@
     "cities": [
       "Pune"
     ],
-    "closed_at": "2026-12-22T19:10:47.103911+00:00",
+    "closed_at": null,
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -4155,7 +4175,7 @@
     "id": "workday:johnson-controls:WD30286889-1",
     "is_remote": false,
     "start_year": null,
-    "status": "closed",
+    "status": "open",
     "term": "unknown",
     "title": "Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286889-1"
