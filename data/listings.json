@@ -9565,7 +9565,7 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -9837,7 +9837,7 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -10141,7 +10141,7 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -10173,7 +10173,7 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -10269,7 +10269,7 @@
     "locations": [
       "Bengaluru-Karnataka-India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -15063,6 +15063,38 @@
     "status": "closed",
     "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104331"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Zebra Technologies",
+    "company_slug": "zebra-technologies",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "degree-seeking post-secondary educational institution",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-23T18:49:22.045741Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "JR104436",
+    "first_seen": "2026-12-23T18:45:45.861507Z",
+    "id": "workday:zebra-technologies:JR104436",
+    "is_remote": false,
+    "last_seen": "2026-12-23",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern",
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/Intern_JR104436"
   },
   {
     "category": "other",
