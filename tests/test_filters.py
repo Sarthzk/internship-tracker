@@ -93,6 +93,7 @@ def test_classify_category(title, expected):
         ("Software Engineer Intern, Finance Systems", True),
         ("Marketing Intern", False),
         ("HR Intern", False),
+        ("Human Resource Business Patner-Intern", False),
         ("Legal Intern", False),
         ("Sales Development Intern", False),
         ("Finance Operations Intern", False),

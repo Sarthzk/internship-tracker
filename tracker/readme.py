@@ -13,7 +13,7 @@ from collections.abc import Iterable, Mapping
 from datetime import UTC, date, datetime, timedelta, timezone
 from pathlib import Path
 
-from tracker.derive import effective_category, is_non_tech
+from tracker.derive import effective_category, is_non_tech, is_unchecked
 from tracker.health import is_verifying_drop
 from tracker.linkcheck import unexpected
 from tracker.models import Category, Company, HealthRecord, Listing, Status, Term, load_companies
@@ -317,8 +317,9 @@ def generate(data_dir: Path, root: Path, now: datetime | None = None) -> bool:
     tags = {c.slug: c.tag for c in companies or [] if c.tag}
     if companies is not None:
         # Links held for review (unexpected host) are not published here either.
-        held = {li.id for li in unexpected(listings, {c.slug: c for c in companies})}
-        listings = [li for li in listings if li.id not in held]
+        by_slug = {c.slug: c for c in companies}
+        held = {li.id for li in unexpected(listings, by_slug)}
+        listings = [li for li in listings if li.id not in held and not is_unchecked(li, by_slug)]
     readme_path = root / "README.md"
     current = readme_path.read_text(encoding="utf-8") if readme_path.exists() else ""
     changed = write_if_changed(

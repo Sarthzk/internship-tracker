@@ -7,10 +7,11 @@ from __future__ import annotations
 
 import re
 import unicodedata
+from collections.abc import Mapping
 from dataclasses import dataclass
 
-from tracker.filters import INDIA, _words
-from tracker.models import Category, Listing, Term
+from tracker.filters import INDIA, _words, is_tech
+from tracker.models import Category, Company, Listing, Status, Term
 
 REMOTE = "Remote"
 INDIA_GENERIC = "India (multiple)"
@@ -101,7 +102,16 @@ def effective_category(listing: Listing) -> Category:
 
 
 def is_non_tech(listing: Listing) -> bool:
-    return bool(listing.enrichment and listing.enrichment.non_tech)
+    # The title is checked again so that a filter fix also hides what an older filter let in.
+    return not is_tech(listing.title) or bool(listing.enrichment and listing.enrichment.non_tech)
+
+
+def is_unchecked(listing: Listing, companies: Mapping[str, Company]) -> bool:
+    """Open at a company that is switched off: nobody checks it any more, so do not show it.
+
+    It is not closed (we do not know that it ended) and comes back if the company is re-enabled."""
+    company = companies.get(listing.company_slug)
+    return listing.status == Status.open and company is not None and not company.enabled
 
 
 def batches(listing: Listing) -> list[int]:
