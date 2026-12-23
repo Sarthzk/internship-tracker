@@ -3279,6 +3279,39 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "Oracle",
+    "company_slug": "oracle",
+    "date_posted": "2026-12-23",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-23T08:35:18.584521Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "355116",
+    "first_seen": "2026-12-23T08:31:02.974514Z",
+    "id": "oracle_hcm:oracle:355116",
+    "is_remote": false,
+    "last_seen": "2026-12-23",
+    "locations": [
+      "BENGALURU, KARNATAKA, India",
+      "HYDERABAD, TELANGANA, India",
+      "NOIDA, UTTAR PRADESH, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Student / Intern",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355116"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-11-10T09:31:06.114010Z",
     "company": "Adobe",
     "company_slug": "adobe",
@@ -3948,7 +3981,7 @@
   },
   {
     "category": "product",
-    "closed_at": null,
+    "closed_at": "2026-12-23T08:31:02.974514Z",
     "company": "PhonePe",
     "company_slug": "phonepe",
     "date_posted": "2026-12-17",
@@ -3971,10 +4004,10 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "smartrecruiters",
-    "status": "open",
+    "status": "closed",
     "title": "Product Design Intern",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812"
   },
@@ -4841,7 +4874,7 @@
   },
   {
     "category": "hardware",
-    "closed_at": null,
+    "closed_at": "2026-12-23T08:31:02.974514Z",
     "company": "Analog Devices",
     "company_slug": "analog-devices",
     "date_posted": null,
@@ -4864,10 +4897,10 @@
     "locations": [
       "India, Bangalore, Nova"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Embedded Intern",
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269123"
   },

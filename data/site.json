@@ -1492,6 +1492,28 @@
   },
   {
     "batches": [],
+    "category": "other",
+    "cities": [
+      "Bengaluru",
+      "Hyderabad",
+      "Noida"
+    ],
+    "closed_at": null,
+    "company": "Oracle",
+    "company_slug": "oracle",
+    "date_posted": "2026-12-23",
+    "duration_months": null,
+    "first_seen": "2026-12-23T08:31:02.974514+00:00",
+    "id": "oracle_hcm:oracle:355116",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "Student / Intern",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355116"
+  },
+  {
+    "batches": [],
     "category": "data_ml",
     "cities": [
       "Bengaluru"
@@ -2056,7 +2078,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-23T08:31:02.974514+00:00",
     "company": "PhonePe",
     "company_slug": "phonepe",
     "date_posted": "2026-12-17",
@@ -2065,7 +2087,7 @@
     "id": "smartrecruiters:phonepe:1000000000008812",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Product Design Intern",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812"
@@ -2396,7 +2418,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-23T08:31:02.974514+00:00",
     "company": "Analog Devices",
     "company_slug": "analog-devices",
     "date_posted": null,
@@ -2405,7 +2427,7 @@
     "id": "workday:analog-devices:R269123",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Embedded Intern",
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269123"
