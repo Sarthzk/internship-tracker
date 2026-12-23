@@ -299,7 +299,7 @@
     "date_posted": null,
     "enrichment": null,
     "external_id": "AA01",
-    "first_seen": "2026-12-23T12:45:02.335058Z",
+    "first_seen": "2026-12-23T12:48:46.413716Z",
     "id": "custom:juspay:AA01",
     "is_remote": false,
     "last_seen": "2026-12-23",
@@ -10235,7 +10235,7 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
