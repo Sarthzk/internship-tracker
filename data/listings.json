@@ -10126,6 +10126,28 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "WD30286887-1",
+    "first_seen": "2026-12-23T12:31:03.975509Z",
+    "id": "workday:johnson-controls:WD30286887-1",
+    "is_remote": false,
+    "last_seen": "2026-12-23",
+    "locations": [
+      "Pune-Maharashtra-India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286887-1"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-12-23T11:45:47.452133Z",
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
@@ -10181,7 +10203,7 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -10222,7 +10244,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-23T12:31:03.975509Z",
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -10245,16 +10267,16 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286983-1"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-23T12:31:03.975509Z",
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -10277,10 +10299,10 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286984-2"
   },
