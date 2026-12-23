@@ -27,15 +27,16 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**89 open internships** across 37 companies · Last updated: 2026-12-23 (IST)
+**90 open internships** across 37 companies · Last updated: 2026-12-23 (IST)
 
-### Software Engineering (38)
+### Software Engineering (39)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
 | Johnson Controls<br><sub>Industrial</sub> | IT Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286885-1) | 0d |
 | Johnson Controls<br><sub>Industrial</sub> | IT Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Bengaluru-Karnataka-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Bengaluru-Karnataka-India/IT-Intern_WD30286896-1) | 0d |
 | Johnson Controls<br><sub>Industrial</sub> | Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286886-1) | 0d |
+| Johnson Controls<br><sub>Industrial</sub> | Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286887-1) | 0d |
 | Johnson Controls<br><sub>Industrial</sub> | Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286890-1) | 0d |
 | GeeksforGeeks<br><sub>Consumer</sub> | Technical Content Engineer Intern (System Design) | Noida, India | — | — | — | [Apply](https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010108144) | 1d |
 | PayPal<br><sub>Fintech</sub> | Cyber Security Engineer – Intern | Bangalore, Karnataka, India | — | 2028 | 3 mo | [Apply](https://paypal.eightfold.ai/careers/job/274924182109) | 1d |
@@ -135,7 +136,7 @@ Term, Batch and Duration show "—" unless the posting states them.
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
-| Johnson Controls<br><sub>Industrial</sub> | Intern | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286887-1) | 0d |
+| Juspay<br><sub>Fintech</sub> | AML Associate Intern | Bangalore | — | — | — | [Apply](https://joinus.juspay.in/?jobId=AA01) | 0d |
 | Emerson<br><sub>Industrial</sub> | Apprentice | PUNE, MAHARASHTRA, India | — | — | — | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015998) | 1d |
 | GeeksforGeeks<br><sub>Consumer</sub> | DSA Problem Setter Intern | Noida, India | — | — | — | [Apply](https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010108029) | 1d |
 | Lokal<br><sub>Consumer</sub> | Human Resource Business Patner-Intern | Bengaluru, India | — | — | — | [Apply](https://apply.workable.com/lokal-app/j/5BCB305DD1/) | 2d |

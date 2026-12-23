@@ -173,6 +173,26 @@
     "company_slug": "juspay",
     "date_posted": null,
     "duration_months": null,
+    "first_seen": "2026-12-23T12:45:02.335058+00:00",
+    "id": "custom:juspay:AA01",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "unknown",
+    "title": "AML Associate Intern",
+    "url": "https://joinus.juspay.in/?jobId=AA01"
+  },
+  {
+    "batches": [],
+    "category": "other",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Juspay",
+    "company_slug": "juspay",
+    "date_posted": null,
+    "duration_months": null,
     "first_seen": "2026-11-05T06:40:40.713522+00:00",
     "id": "custom:juspay:B-I01",
     "is_remote": false,
@@ -4244,7 +4264,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "swe",
     "cities": [
       "Pune"
     ],
