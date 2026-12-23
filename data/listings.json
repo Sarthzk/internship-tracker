@@ -2651,6 +2651,38 @@
   {
     "category": "other",
     "closed_at": null,
+    "company": "American Express",
+    "company_slug": "american-express",
+    "date_posted": "2026-12-23",
+    "enrichment": {
+      "degree": "Bachelor’s degree",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-23T09:34:11.132262Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "26018265",
+    "first_seen": "2026-12-23T09:31:05.545685Z",
+    "id": "oracle_hcm:american-express:26018265",
+    "is_remote": false,
+    "last_seen": "2026-12-23",
+    "locations": [
+      "Gurugram, HR, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Apprentice",
+    "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26018265"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
     "company": "Emerson",
     "company_slug": "emerson",
     "date_posted": "2026-12-08",
@@ -10062,7 +10094,7 @@
     "locations": [
       "Pune-Maharashtra-India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
