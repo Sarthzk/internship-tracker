@@ -1332,7 +1332,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-23T05:45:44.576130+00:00",
     "company": "Honeywell",
     "company_slug": "honeywell",
     "date_posted": "2026-11-20",
@@ -1341,7 +1341,7 @@
     "id": "oracle_hcm:honeywell:162282",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Intern (Bachelor's)",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162282"
