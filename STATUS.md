@@ -2,14 +2,18 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**228 companies tracked** · 224 OK · 1 failing · 3 blocked by site protection · 27 not tracked · Last updated: 2026-12-23 (IST)
+**228 companies tracked** · 220 OK · 1 failing · 7 blocked by site protection · 27 not tracked · Last updated: 2026-12-23 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 533 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 534 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 1 |
+| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
-| Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
+| Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
+| F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
+| GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 2 |
+| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-23 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-23 | 1 |
@@ -21,7 +25,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Barclays | custom | ✅ OK | 2026-12-23 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-23 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-23 | 0 |
-| Cisco | workday | ✅ OK | 2026-12-23 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-23 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-23 | 0 |
@@ -48,7 +51,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-23 | 0 |
-| Visa | workday | ✅ OK | 2026-12-23 | 0 |
 | Wells Fargo | workday | ✅ OK | 2026-12-23 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-23 | 0 |
 | Abbott | workday | ✅ OK | 2026-12-23 | 0 |
@@ -103,7 +105,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ericsson | eightfold | ✅ OK | 2026-12-23 | 0 |
 | EXL | oracle_hcm | ✅ OK | 2026-12-23 | 0 |
 | Extreme Networks | lever | ✅ OK | 2026-12-23 | 0 |
-| F5 | workday | ✅ OK | 2026-12-23 | 0 |
 | FamPay | lever | ✅ OK | 2026-12-23 | 0 |
 | Fastly | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Fidelity Investments | workday | ✅ OK | 2026-12-23 | 0 |
@@ -114,7 +115,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-23 | 0 |
 | Gainsight | ashby | ✅ OK | 2026-12-23 | 0 |
 | GE HealthCare | workday | ✅ OK | 2026-12-23 | 0 |
-| GE Vernova | workday | ✅ OK | 2026-12-23 | 2 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2026-12-23 | 2 |
 | GitLab | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Glance | greenhouse | ✅ OK | 2026-12-23 | 0 |
@@ -192,6 +192,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | SigNoz | ashby | ✅ OK | 2026-12-23 | 0 |
 | Signzy | keka | ✅ OK | 2026-12-23 | 0 |
 | Skyroot Aerospace | zoho_recruit | ✅ OK | 2026-12-23 | 0 |
+| Sprinklr | workday | ✅ OK | 2026-12-23 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | State Street | workday | ✅ OK | 2026-12-23 | 0 |
 | Stryker | workday | ✅ OK | 2026-12-23 | 1 |
@@ -207,7 +208,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thomson Reuters | workday | ✅ OK | 2026-12-23 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | TransUnion | workday | ✅ OK | 2026-12-23 | 0 |
-| Trimble | workday | ✅ OK | 2026-12-23 | 0 |
 | Truemeds | keka | ✅ OK | 2026-12-23 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-23 | 0 |
