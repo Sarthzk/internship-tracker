@@ -1,11 +1,11 @@
 /** Telegram's full-page sign-in: we send the visitor to Telegram, and it sends them back with the signed
  *  result in the address (`#tgAuthResult=`). No pop-up, so nothing depends on two windows talking. */
-export function telegramLoginUrl(botId: string, origin: string, next: string): string {
+export function telegramLoginUrl(botId: string, origin: string, returnTo: string): string {
 	const url = new URL("https://oauth.telegram.org/auth");
 	url.searchParams.set("bot_id", botId);
 	url.searchParams.set("origin", origin);
 	url.searchParams.set("request_access", "write");
-	url.searchParams.set("return_to", `${origin}/login?next=${encodeURIComponent(next)}`);
+	url.searchParams.set("return_to", origin + returnTo);
 	return url.href;
 }
 

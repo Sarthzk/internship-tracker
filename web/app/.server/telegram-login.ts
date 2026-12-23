@@ -1,5 +1,5 @@
 import type { BetterAuthPlugin } from "better-auth";
-import { createAuthEndpoint } from "better-auth/api";
+import { createAuthEndpoint, sensitiveSessionMiddleware } from "better-auth/api";
 import { setSessionCookie } from "better-auth/cookies";
 import { z } from "zod";
 
@@ -99,6 +99,36 @@ export const telegramLogin = (botToken: string): BetterAuthPlugin => ({
 				if (!user) throw ctx.error("INTERNAL_SERVER_ERROR", { message: "user missing" });
 				const session = await ctx.context.internalAdapter.createSession(user.id);
 				await setSessionCookie(ctx, { session, user });
+				return ctx.json({ ok: true });
+			},
+		),
+		/** Adds Telegram to the signed-in account. Never moves it from another account: 409 instead. */
+		linkTelegram: createAuthEndpoint(
+			"/link/telegram",
+			{ method: "POST", body: telegramPayload, use: [sensitiveSessionMiddleware] },
+			async (ctx) => {
+				if (!(await verifyTelegram(ctx.body, botToken))) {
+					throw ctx.error("UNAUTHORIZED", { message: "Telegram sign-in could not be verified" });
+				}
+				const accountId = String(ctx.body.id);
+				const userId = ctx.context.session.user.id;
+				const owner = await ctx.context.adapter.findOne<{ userId: string }>({
+					model: "account",
+					where: [
+						{ field: "providerId", value: "telegram" },
+						{ field: "accountId", value: accountId },
+					],
+				});
+				if (owner?.userId === userId) return ctx.json({ ok: true });
+				const mine = await ctx.context.internalAdapter.findAccounts(userId);
+				if (owner || mine.some((a) => a.providerId === "telegram")) {
+					throw ctx.error("CONFLICT", { message: "Telegram is already connected elsewhere" });
+				}
+				await ctx.context.internalAdapter.linkAccount({
+					userId,
+					providerId: "telegram",
+					accountId,
+				});
 				return ctx.json({ ok: true });
 			},
 		),

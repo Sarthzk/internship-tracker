@@ -5,8 +5,8 @@ const encode = (v: unknown) =>
 	Buffer.from(JSON.stringify(v)).toString("base64").replaceAll("+", "-").replaceAll("/", "_");
 
 describe("telegram redirect sign-in", () => {
-	it("asks Telegram to come back to our login page with the destination kept", () => {
-		const url = new URL(telegramLoginUrl("42", "https://zeroyoe.app", "/saved?tab=a&b=1"));
+	it("asks Telegram to come back to the same page with the destination kept", () => {
+		const url = new URL(telegramLoginUrl("42", "https://zeroyoe.app", `/login?next=${encodeURIComponent("/saved?tab=a&b=1")}`));
 		expect(url.origin).toBe("https://oauth.telegram.org");
 		expect(url.searchParams.get("bot_id")).toBe("42");
 		const back = new URL(url.searchParams.get("return_to") as string);
