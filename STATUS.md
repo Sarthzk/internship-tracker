@@ -6,12 +6,12 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 546 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 547 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 3 |
-| HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
-| S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 1 |
-| Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
+| Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
+| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 2 |
+| Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-23 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-23 | 1 |
@@ -128,6 +128,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hevo Data | lever | ✅ OK | 2026-12-23 | 0 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-23 | 2 |
+| HP | workday | ✅ OK | 2026-12-23 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Impact Analytics | keka | ✅ OK | 2026-12-23 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-23 | 0 |
@@ -182,6 +183,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Roblox | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Rockwell Automation | workday | ✅ OK | 2026-12-23 | 0 |
 | RTX | phenom | ✅ OK | 2026-12-23 | 0 |
+| S&P Global | workday | ✅ OK | 2026-12-23 | 1 |
 | Sabre | workday | ✅ OK | 2026-12-23 | 0 |
 | SambaNova | greenhouse | ✅ OK | 2026-12-23 | 1 |
 | Samsara | greenhouse | ✅ OK | 2026-12-23 | 0 |
@@ -192,20 +194,17 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | SigNoz | ashby | ✅ OK | 2026-12-23 | 0 |
 | Signzy | keka | ✅ OK | 2026-12-23 | 0 |
 | Skyroot Aerospace | zoho_recruit | ✅ OK | 2026-12-23 | 0 |
-| Sprinklr | workday | ✅ OK | 2026-12-23 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | State Street | workday | ✅ OK | 2026-12-23 | 0 |
-| Stryker | workday | ✅ OK | 2026-12-23 | 1 |
+| Stryker | workday | ✅ OK | 2026-12-23 | 2 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-23 | 0 |
-| Target | workday | ✅ OK | 2026-12-23 | 2 |
 | Tekion | ashby | ✅ OK | 2026-12-23 | 0 |
 | Temporal | ashby | ✅ OK | 2026-12-23 | 0 |
 | Tenstorrent | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Thales | phenom | ✅ OK | 2026-12-23 | 5 |
 | Thermo Fisher Scientific | phenom | ✅ OK | 2026-12-23 | 0 |
 | Think41 | keka | ✅ OK | 2026-12-23 | 0 |
-| Thomson Reuters | workday | ✅ OK | 2026-12-23 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | TransUnion | workday | ✅ OK | 2026-12-23 | 0 |
 | Trimble | workday | ✅ OK | 2026-12-23 | 0 |
@@ -223,6 +222,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Western Digital | smartrecruiters | ✅ OK | 2026-12-23 | 0 |
 | Wise | smartrecruiters | ✅ OK | 2026-12-23 | 0 |
 | Wolters Kluwer | workday | ✅ OK | 2026-12-23 | 0 |
+| Workday | workday | ✅ OK | 2026-12-23 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Zapier | ashby | ✅ OK | 2026-12-23 | 0 |
 | Zebra Technologies | workday | ✅ OK | 2026-12-23 | 0 |
