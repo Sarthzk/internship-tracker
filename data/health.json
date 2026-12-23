@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 539,
+    "consecutive_failures": 540,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -118,10 +118,10 @@
   },
   {
     "company_slug": "ameriprise-financial",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 20,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-23",
     "zero_since": null
   },
@@ -352,10 +352,10 @@
   },
   {
     "company_slug": "cadence",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 29,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-23",
     "zero_since": null
   },
@@ -784,10 +784,10 @@
   },
   {
     "company_slug": "ge-vernova",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": true,
     "last_count": 169,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-23",
     "zero_since": null
   },
@@ -1009,10 +1009,10 @@
   },
   {
     "company_slug": "johnson-controls",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 62,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-23",
     "zero_since": null
   },
@@ -1162,10 +1162,10 @@
   },
   {
     "company_slug": "micron",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 332,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-23",
     "zero_since": null
   },
@@ -1306,10 +1306,10 @@
   },
   {
     "company_slug": "northern-trust",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 39,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-23",
     "zero_since": null
   },
@@ -1531,7 +1531,7 @@
   },
   {
     "company_slug": "rippling",
-    "consecutive_failures": 509,
+    "consecutive_failures": 510,
     "failure_alerted": true,
     "last_count": 9,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",

@@ -2152,26 +2152,6 @@
   },
   {
     "batches": [],
-    "category": "other",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-11-23T04:20:43.030854+00:00",
-    "company": "Airbus",
-    "company_slug": "airbus",
-    "date_posted": null,
-    "duration_months": 6,
-    "first_seen": "2026-11-04T21:01:18.095155+00:00",
-    "id": "workday:airbus:JR10448390",
-    "is_remote": false,
-    "start_year": null,
-    "status": "closed",
-    "term": "six_month",
-    "title": "FTM Intern",
-    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/FTM-Intern_JR10448390"
-  },
-  {
-    "batches": [],
     "category": "core",
     "cities": [
       "Bengaluru"
