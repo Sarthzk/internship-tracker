@@ -5318,7 +5318,7 @@
     "cities": [
       "Gurugram"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-24T10:58:27.727150+00:00",
     "company": "Stryker",
     "company_slug": "stryker",
     "date_posted": null,
@@ -5327,7 +5327,7 @@
     "id": "workday:stryker:R578197",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Intern",
     "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Intern_R578197"
