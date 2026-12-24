@@ -1,11 +1,11 @@
 import { data, Link } from "react-router";
 import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
-import { readListings } from "~/.server/ingest";
+import { readHistory, readListings } from "~/.server/ingest";
 import { listBookmarks } from "~/.server/personal";
 import { type Item, ListingCard } from "~/components/ListingCard";
 import { isNew } from "~/lib/filters";
-import { ages, plural } from "~/lib/format";
+import { ages, monthName, plural } from "~/lib/format";
 import { groupPostings } from "~/lib/group";
 import { SITE_NAME } from "~/lib/site";
 import type { Route } from "./+types/company";
@@ -35,6 +35,7 @@ export async function loader({ request, params, context }: Route.LoaderArgs) {
 		saved: user ? marked.has(l.id) : null,
 	});
 	return {
+		history: await readHistory(db, params.slug),
 		company: all[0].company,
 		openCount: all.filter((l) => l.status === "open").length,
 		open: groupPostings(all.filter((l) => l.status === "open").map(decorate)),
@@ -43,7 +44,8 @@ export async function loader({ request, params, context }: Route.LoaderArgs) {
 }
 
 export default function Company({ loaderData }: Route.ComponentProps) {
-	const { company, open, openCount, closed } = loaderData;
+	const { company, open, openCount, closed, history } = loaderData;
+	const seen = history.reduce((sum, [, n]) => sum + n, 0);
 	return (
 		<main className="container page">
 			<div className="page-head">
@@ -69,6 +71,22 @@ export default function Company({ loaderData }: Route.ComponentProps) {
 					<p>We check {company} every 15 minutes. Recently closed postings are below.</p>
 				</div>
 			)}
+			{seen ? (
+				<section className="history" aria-labelledby="history">
+					<h2 id="history">Hiring history</h2>
+					<p>
+						{plural(seen, "internship posting")} seen since {monthName(history[0][0])}. The first
+						month includes roles that were already open when we started watching.
+					</p>
+					<ul>
+						{history.map(([month, n]) => (
+							<li key={month}>
+								<span>{monthName(month)}</span> <strong className="num">{n}</strong>
+							</li>
+						))}
+					</ul>
+				</section>
+			) : null}
 			{closed.length ? (
 				<details style={{ marginTop: "var(--space-lg)" }}>
 					<summary>Recently closed ({closed.length})</summary>

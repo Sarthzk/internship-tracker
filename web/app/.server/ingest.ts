@@ -1,4 +1,4 @@
-import { eq, inArray } from "drizzle-orm";
+import { eq, inArray, ne } from "drizzle-orm";
 import { z } from "zod";
 import { type Health, type IngestPayload, type Listing, listingSchema } from "~/lib/listing";
 import type { Db } from "./db";
@@ -121,6 +121,7 @@ export async function applyIngest(
 	}
 
 	await applyHealth(db, payload.health, now);
+	if (payload.history) await saveHistory(db, payload.history);
 	await db
 		.insert(meta)
 		.values({ key: "last_ingest", value: now })
@@ -142,6 +143,22 @@ export async function applyIngest(
 		payload.listings.filter((l) => !hidden.has(l.id)),
 	);
 	return { total: payload.listings.length, newIds, changed: writes.length, removed: gone.length };
+}
+
+async function saveHistory(db: Db, history: NonNullable<IngestPayload["history"]>) {
+	const value = JSON.stringify(history);
+	// Written only when it changed: most runs add nothing.
+	await db
+		.insert(meta)
+		.values({ key: HISTORY, value })
+		.onConflictDoUpdate({ target: meta.key, set: { value }, setWhere: ne(meta.value, value) });
+}
+
+/** One company's month by month counts, oldest first. */
+export async function readHistory(db: Db, slug: string): Promise<[string, number][]> {
+	const [row] = await db.select().from(meta).where(eq(meta.key, HISTORY));
+	const months: Record<string, number> = row ? (JSON.parse(row.value)[slug] ?? {}) : {};
+	return Object.entries(months).sort(([a], [b]) => a.localeCompare(b));
 }
 
 async function applyHealth(db: Db, health: Health[], now: string) {
@@ -182,6 +199,7 @@ async function applyHealth(db: Db, health: Health[], now: string) {
 
 /* What the public pages show, kept ready-made in one `meta` row: a page costs two row reads instead of
  * the whole table. Each isolate also keeps it in memory for a minute. */
+const HISTORY = "history";
 const SNAPSHOT = "snapshot"; // shortcut: one D1 value holds up to 2 MB (~4,000 listings), then move it to R2
 const TTL_MS = 60_000;
 const DB_TIMEOUT_MS = 3000;
