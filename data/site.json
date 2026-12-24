@@ -902,6 +902,26 @@
   },
   {
     "batches": [],
+    "category": "product",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Rubrik",
+    "company_slug": "rubrik",
+    "date_posted": "2026-12-24",
+    "duration_months": 6,
+    "first_seen": "2026-12-24T05:45:46.687275+00:00",
+    "id": "greenhouse:rubrik:8506024",
+    "is_remote": false,
+    "start_year": null,
+    "status": "open",
+    "term": "six_month",
+    "title": "Product Management Intern",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024"
+  },
+  {
+    "batches": [],
     "category": "swe",
     "cities": [
       "Bengaluru"
