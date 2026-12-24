@@ -26,5 +26,7 @@ const BY_NAME = new Map(
 	),
 );
 
+export const CITY_NAMES = Object.keys(CITIES);
+
 export const canonicalCity = (typed: string): string | null =>
 	BY_NAME.get(typed.trim().toLowerCase().replace(/\s+/g, " ")) ?? null;

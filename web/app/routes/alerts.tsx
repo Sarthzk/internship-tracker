@@ -4,6 +4,7 @@ import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { isHuman } from "~/.server/turnstile";
 import { joinWaitlist, waitlistSchema } from "~/.server/waitlist";
+import { Picks } from "~/components/Picks";
 import { Turnstile } from "~/components/Turnstile";
 import { CATEGORY_LABEL } from "~/lib/filters";
 import { CATEGORIES } from "~/lib/listing";
@@ -49,32 +50,6 @@ export async function action({ request, context }: Route.ActionArgs) {
 	}
 	await joinWaitlist(getDb(env.DB), parsed.data);
 	return { done: true as const, errors: null };
-}
-
-function Picks({
-	legend,
-	name,
-	options,
-	label,
-}: {
-	legend: string;
-	name: string;
-	options: readonly string[];
-	label: (v: string) => string;
-}) {
-	return (
-		<fieldset className="picks">
-			<legend>{legend}</legend>
-			<div className="pick-row">
-				{options.map((o) => (
-					<label className="pick" key={o}>
-						<input type="checkbox" name={name} value={o} />
-						<span>{label(o)}</span>
-					</label>
-				))}
-			</div>
-		</fieldset>
-	);
 }
 
 export default function Alerts({ actionData, loaderData }: Route.ComponentProps) {
