@@ -5,7 +5,7 @@ const FRESH_MS = 60_000;
 const STALE_MS = 120_000; // served while a new copy is made; useLive waits this out before showing "N new"
 const KEEP_SECONDS = 86_400; // only used if rendering fails
 const PAGES =
-	/^\/(|_root\.data|(stats|companies|privacy|terms|c\/[a-z0-9-]{1,80})(\.data)?|api\/listings|sitemap\.xml|robots\.txt)$/;
+	/^\/(|_root\.data|(stats|companies|privacy|terms|c\/[a-z0-9-]{1,80}|internships\/[a-z-]{1,40})(\.data)?|api\/listings|sitemap\.xml|robots\.txt)$/;
 const HOME_PARAMS = ["q", "category", "city", "term", "posted", "sort", "limit"];
 
 type Store = Pick<Cache, "match" | "put">;
