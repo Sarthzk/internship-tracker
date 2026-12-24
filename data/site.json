@@ -448,7 +448,7 @@
     "cities": [
       "Pune"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-24T06:15:47.873731+00:00",
     "company": "Eaton",
     "company_slug": "eaton",
     "date_posted": "2026-11-26",
@@ -457,7 +457,7 @@
     "id": "eightfold:eaton:687240496341",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Apprentice. IT. Development Program",
     "url": "https://eaton.eightfold.ai/careers/job/687240496341"
