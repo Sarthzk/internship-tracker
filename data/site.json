@@ -568,7 +568,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-24T10:31:06.347064+00:00",
     "company": "Morgan Stanley",
     "company_slug": "morgan-stanley",
     "date_posted": "2026-12-24",
@@ -577,7 +577,7 @@
     "id": "eightfold:morgan-stanley:549802176770",
     "is_remote": false,
     "start_year": 2027,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "RTW Intern - Technology",
     "url": "https://morganstanley.eightfold.ai/careers/job/549802176770"

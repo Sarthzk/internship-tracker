@@ -1121,7 +1121,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-24T10:31:06.347064Z",
     "company": "Morgan Stanley",
     "company_slug": "morgan-stanley",
     "date_posted": "2026-12-24",
@@ -1144,10 +1144,10 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "eightfold",
-    "status": "open",
+    "status": "closed",
     "title": "RTW Intern - Technology",
     "url": "https://morganstanley.eightfold.ai/careers/job/549802176770"
   },
@@ -12641,7 +12641,7 @@
     "locations": [
       "Gurugram, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
