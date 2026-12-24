@@ -1121,6 +1121,38 @@
   },
   {
     "category": "swe",
+    "closed_at": null,
+    "company": "Morgan Stanley",
+    "company_slug": "morgan-stanley",
+    "date_posted": "2026-12-24",
+    "enrichment": {
+      "degree": null,
+      "duration_months": 4,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-24T08:34:03.101275Z",
+      "model": "openai/gpt-oss-20b",
+      "start_year": 2027,
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "549802176770",
+    "first_seen": "2026-12-24T08:31:05.545578Z",
+    "id": "eightfold:morgan-stanley:549802176770",
+    "is_remote": false,
+    "last_seen": "2026-12-24",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "eightfold",
+    "status": "open",
+    "title": "RTW Intern - Technology",
+    "url": "https://morganstanley.eightfold.ai/careers/job/549802176770"
+  },
+  {
+    "category": "swe",
     "closed_at": "2026-12-22T16:01:24.564293Z",
     "company": "PayPal",
     "company_slug": "paypal",
@@ -7366,6 +7398,76 @@
     "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015247"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Cigna",
+    "company_slug": "cigna",
+    "date_posted": null,
+    "enrichment": {
+      "category": "swe",
+      "degree": "B.E./B.Tech",
+      "duration_months": null,
+      "eligible_batches": [
+        2027
+      ],
+      "enriched_at": "2026-12-24T08:34:03.101275Z",
+      "model": "openai/gpt-oss-20b",
+      "start_year": 2027,
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "26015536",
+    "first_seen": "2026-12-24T08:31:05.545578Z",
+    "id": "workday:cigna:26015536",
+    "is_remote": false,
+    "last_seen": "2026-12-24",
+    "locations": [
+      "Hyderabad, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "HIH - Co-Op/Intern (Non-US Only)",
+    "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015536"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Cigna",
+    "company_slug": "cigna",
+    "date_posted": null,
+    "enrichment": {
+      "category": "swe",
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": [
+        2027
+      ],
+      "enriched_at": "2026-12-24T08:34:03.101275Z",
+      "model": "openai/gpt-oss-20b",
+      "start_year": 2027,
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "26015537-1",
+    "first_seen": "2026-12-24T08:31:05.545578Z",
+    "id": "workday:cigna:26015537-1",
+    "is_remote": false,
+    "last_seen": "2026-12-24",
+    "locations": [
+      "Hyderabad, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "HIH - Co-Op/Intern (Non-US Only)",
+    "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015537-1"
+  },
+  {
     "category": "hardware",
     "closed_at": "2026-12-16T13:31:02.289250Z",
     "company": "Cisco",
@@ -12389,6 +12491,41 @@
     "status": "open",
     "title": "Apprentice",
     "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice_333657-1"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "S&P Global",
+    "company_slug": "sp-global",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "PGDM/MBA specializing in Finance",
+      "duration_months": 12,
+      "eligible_batches": [
+        2026,
+        2027
+      ],
+      "enriched_at": "2026-12-24T08:34:03.101275Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "333898-2",
+    "first_seen": "2026-12-24T08:31:05.545578Z",
+    "id": "workday:sp-global:333898-2",
+    "is_remote": false,
+    "last_seen": "2026-12-24",
+    "locations": [
+      "Ahmedabad, Gujarat"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Apprentice, Data Research",
+    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Ahmedabad-Gujarat/Apprentice--Data-Research_333898-2"
   },
   {
     "category": "other",

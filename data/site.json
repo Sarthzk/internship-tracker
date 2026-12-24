@@ -563,6 +563,26 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557043380"
   },
   {
+    "batches": [],
+    "category": "swe",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Morgan Stanley",
+    "company_slug": "morgan-stanley",
+    "date_posted": "2026-12-24",
+    "duration_months": 4,
+    "first_seen": "2026-12-24T08:31:05.545578+00:00",
+    "id": "eightfold:morgan-stanley:549802176770",
+    "is_remote": false,
+    "start_year": 2027,
+    "status": "open",
+    "term": "unknown",
+    "title": "RTW Intern - Technology",
+    "url": "https://morganstanley.eightfold.ai/careers/job/549802176770"
+  },
+  {
     "batches": [
       2028
     ],
@@ -2192,26 +2212,6 @@
   },
   {
     "batches": [],
-    "category": "other",
-    "cities": [
-      "Delhi"
-    ],
-    "closed_at": "2026-11-24T08:20:46.672749+00:00",
-    "company": "Airbus",
-    "company_slug": "airbus",
-    "date_posted": null,
-    "duration_months": 6,
-    "first_seen": "2026-11-04T21:01:18.095155+00:00",
-    "id": "workday:airbus:JR10448073",
-    "is_remote": false,
-    "start_year": null,
-    "status": "closed",
-    "term": "six_month",
-    "title": "Internship_FSTD",
-    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/New-Delhi/Internship-FSTD_JR10448073"
-  },
-  {
-    "batches": [],
     "category": "core",
     "cities": [
       "Bengaluru"
@@ -2808,6 +2808,50 @@
     "term": "unknown",
     "title": "HIH - Co-Op/Intern (Non-US Only)",
     "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015247"
+  },
+  {
+    "batches": [
+      2027
+    ],
+    "category": "swe",
+    "cities": [
+      "Hyderabad"
+    ],
+    "closed_at": null,
+    "company": "Cigna",
+    "company_slug": "cigna",
+    "date_posted": null,
+    "duration_months": null,
+    "first_seen": "2026-12-24T08:31:05.545578+00:00",
+    "id": "workday:cigna:26015536",
+    "is_remote": false,
+    "start_year": 2027,
+    "status": "open",
+    "term": "unknown",
+    "title": "HIH - Co-Op/Intern (Non-US Only)",
+    "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015536"
+  },
+  {
+    "batches": [
+      2027
+    ],
+    "category": "swe",
+    "cities": [
+      "Hyderabad"
+    ],
+    "closed_at": null,
+    "company": "Cigna",
+    "company_slug": "cigna",
+    "date_posted": null,
+    "duration_months": null,
+    "first_seen": "2026-12-24T08:31:05.545578+00:00",
+    "id": "workday:cigna:26015537-1",
+    "is_remote": false,
+    "start_year": 2027,
+    "status": "open",
+    "term": "unknown",
+    "title": "HIH - Co-Op/Intern (Non-US Only)",
+    "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015537-1"
   },
   {
     "batches": [
