@@ -4,6 +4,7 @@ import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { readPublished } from "~/.server/ingest";
 import { getProfile, listBookmarks } from "~/.server/personal";
+import { BrowseLinks } from "~/components/BrowseLinks";
 import { type FacetData, FilterBar } from "~/components/FilterBar";
 import { type Item, ListingCard } from "~/components/ListingCard";
 import {
@@ -20,6 +21,7 @@ import {
 import { ages, plural, timeAgo } from "~/lib/format";
 import { groupPostings } from "~/lib/group";
 import { canMatch, match } from "~/lib/match";
+import { livePages } from "~/lib/pages";
 import { SITE_NAME, TELEGRAM_URL } from "~/lib/site";
 import { useLive } from "~/lib/use-live";
 import type { Route } from "./+types/home";
@@ -79,6 +81,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		filters,
 		facets,
 		ranked,
+		browse: livePages(open),
 	};
 }
 
@@ -113,7 +116,7 @@ function SearchForm({ filters }: { filters: Filters }) {
 }
 
 export default function Home({ loaderData }: Route.ComponentProps) {
-	const { items, left, total, openCount, companyCount, updated, filters, facets, ranked } =
+	const { items, left, total, openCount, companyCount, updated, filters, facets, ranked, browse } =
 		loaderData;
 	const navigation = useNavigation();
 	const live = useLive();
@@ -217,6 +220,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 							</Link>
 						</div>
 					) : null}
+					<BrowseLinks pages={browse} />
 				</section>
 			</div>
 		</main>

@@ -1052,3 +1052,19 @@ dialog.confirm::backdrop {
 		animation: none !important;
 	}
 }
+
+/* Links to the role and city pages */
+.browse {
+	display: grid;
+	gap: var(--space-md);
+	margin-top: var(--space-xl);
+}
+.browse h2 {
+	font-size: var(--text-md);
+	margin-bottom: var(--space-xs);
+}
+.browse ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-xs) var(--space-md);
+}
