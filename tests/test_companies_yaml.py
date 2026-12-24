@@ -80,6 +80,11 @@ def test_platform_report_verified_companies():
             assert not by_slug[slug].enabled, slug
 
 
+def test_coursera_is_not_fetched_after_its_board_was_removed():
+    by_slug = {c.slug: c for c in load_companies(COMPANIES_YAML)}
+    assert not by_slug["coursera"].enabled
+
+
 def test_removed_companies_are_gone():
     slugs = {c.slug for c in load_companies(COMPANIES_YAML)}
     assert not {"dream11", "sharechat"} & slugs
