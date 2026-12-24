@@ -46,7 +46,7 @@ export default function Company({ loaderData }: Route.ComponentProps) {
 		<main className="container page">
 			<div className="page-head">
 				<p>
-					<Link to="/">All internships</Link>
+					<Link to="/companies">All companies</Link>
 				</p>
 				<h1>{company}</h1>
 				<p className="status-line">
