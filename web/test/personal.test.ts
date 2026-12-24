@@ -53,6 +53,10 @@ describe("personal data", () => {
 		expect(await updateApplication(db, "A", app.id, { status: "applied", notes: "referred" })).toBe(true);
 		const [after] = await listApplications(db, "A");
 		expect([after.status, after.notes, after.appliedAt !== null]).toEqual(["applied", "referred", true]);
+		const first = after.appliedAt?.getTime();
+		await new Promise((r) => setTimeout(r, 5));
+		await updateApplication(db, "A", app.id, { status: "applied" });
+		expect((await listApplications(db, "A"))[0].appliedAt?.getTime()).toBe(first);
 		await expect(updateApplication(db, "A", app.id, { status: "hired!" })).rejects.toThrow();
 	});
 

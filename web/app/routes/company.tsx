@@ -1,9 +1,11 @@
 import { data, Link } from "react-router";
+import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { readListings } from "~/.server/ingest";
+import { listBookmarks } from "~/.server/personal";
 import { type Item, ListingCard } from "~/components/ListingCard";
 import { isNew } from "~/lib/filters";
-import { plural, timeAgo } from "~/lib/format";
+import { ages, plural } from "~/lib/format";
 import { SITE_NAME } from "~/lib/site";
 import type { Route } from "./+types/company";
 
@@ -18,16 +20,18 @@ export function meta({ data }: Route.MetaArgs) {
 	];
 }
 
-export async function loader({ params, context }: Route.LoaderArgs) {
-	const all = (await readListings(getDb(context.cloudflare.env.DB))).filter(
-		(l) => l.company_slug === params.slug,
-	);
+export async function loader({ request, params, context }: Route.LoaderArgs) {
+	const db = getDb(context.cloudflare.env.DB);
+	const all = (await readListings(db)).filter((l) => l.company_slug === params.slug);
 	if (all.length === 0) throw data("Company not found", { status: 404 });
+	const user = await getUser(request, context.cloudflare.env);
+	const marked = new Set(user ? (await listBookmarks(db, user.id)).map((b) => b.listingId) : []);
 	const now = Date.now();
 	const decorate = (l: (typeof all)[number]): Item => ({
 		...l,
 		isNew: isNew(l, now),
-		posted: timeAgo(l.date_posted ?? l.first_seen, now),
+		...ages(l, now),
+		saved: user ? marked.has(l.id) : null,
 	});
 	return {
 		company: all[0].company,

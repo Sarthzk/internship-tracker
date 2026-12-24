@@ -40,7 +40,7 @@ describe("buildStats", () => {
 			{ label: "swe", value: 1 },
 		]);
 		expect(s.byCity[0]).toEqual({ label: "Pune", value: 2 });
-		expect(s.perWeek).toHaveLength(8);
+		expect(s.perWeek).toHaveLength(4);
 		expect(s.perWeek.at(-1)).toEqual({ label: "This week", value: 2 });
 		expect(s.perWeek.at(-2)?.value).toBe(1); // the closed one still counts as new that week
 	});

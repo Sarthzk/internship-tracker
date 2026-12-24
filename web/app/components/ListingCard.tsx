@@ -2,7 +2,12 @@ import { Link, useFetcher } from "react-router";
 import { CATEGORY_LABEL, TERM_LABEL } from "~/lib/filters";
 import type { Listing } from "~/lib/listing";
 
-export type Item = Listing & { isNew: boolean; posted: string; saved?: boolean | null };
+export type Item = Listing & {
+	isNew: boolean;
+	posted: string;
+	companyDate: string | null;
+	saved?: boolean | null;
+};
 
 function SaveButton({ id, saved }: { id: string; saved: boolean }) {
 	const f = useFetcher();
@@ -54,6 +59,7 @@ export function ListingCard({ item, showCompany = true }: { item: Item; showComp
 			</div>
 			<div className="listing-side">
 				<span className="posted">{item.posted}</span>
+				{item.companyDate ? <span className="posted">{item.companyDate}</span> : null}
 				{item.saved === null || item.saved === undefined ? null : (
 					<SaveButton id={item.id} saved={item.saved} />
 				)}

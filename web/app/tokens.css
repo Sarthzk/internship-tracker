@@ -56,7 +56,7 @@
 	--color-focus: #8c4a32;
 	--font-display: "Newsreader Variable", Georgia, serif;
 	--font-mono: "Spline Sans Mono", ui-monospace, monospace;
-	--font-body: "Instrument Sans", ui-sans-serif, sans-serif;
+	--font-body: "Instrument Sans Variable", ui-sans-serif, sans-serif;
 	--radius-card: 8px;
 	--radius-input: 8px;
 	--radius-pill: 999px;
@@ -81,6 +81,7 @@
 		--color-accent-soft: #2d211c;
 		--color-accent-ink: #1c110d;
 		--color-focus: #c87d62;
+		--color-error: oklch(72% 0.17 27);
 		--shadow-card: none;
 	}
 }
@@ -98,5 +99,6 @@
 	--color-accent-soft: #2d211c;
 	--color-accent-ink: #1c110d;
 	--color-focus: #c87d62;
+	--color-error: oklch(72% 0.17 27);
 	--shadow-card: none;
 }

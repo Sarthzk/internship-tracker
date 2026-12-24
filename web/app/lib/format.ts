@@ -11,4 +11,16 @@ export function timeAgo(iso: string, now: number): string {
 	return `${Math.round(days / 30)} months ago`;
 }
 
+const day = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+
+/** Lists are sorted by when we found a role, so that is the age shown first. */
+export function ages(l: { first_seen: string; date_posted: string | null }, now: number) {
+	const older =
+		l.date_posted && Date.parse(l.first_seen) - Date.parse(l.date_posted) > 7 * 86_400_000;
+	return {
+		posted: `Found ${timeAgo(l.first_seen, now)}`,
+		companyDate: older ? `Posted ${day.format(Date.parse(l.date_posted as string))}` : null,
+	};
+}
+
 export const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
