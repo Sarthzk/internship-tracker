@@ -728,6 +728,11 @@ dialog.confirm::backdrop {
 	font-size: var(--text-xs);
 	color: var(--color-muted);
 }
+.tag-why {
+	border-color: var(--color-accent);
+	background: var(--color-accent-soft);
+	color: var(--color-accent);
+}
 .opening {
 	font-size: var(--text-xs);
 }

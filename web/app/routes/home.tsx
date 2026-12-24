@@ -19,6 +19,7 @@ import {
 } from "~/lib/filters";
 import { ages, plural, timeAgo } from "~/lib/format";
 import { groupPostings } from "~/lib/group";
+import { canMatch, match } from "~/lib/match";
 import { SITE_NAME, TELEGRAM_URL } from "~/lib/site";
 import { useLive } from "~/lib/use-live";
 import type { Route } from "./+types/home";
@@ -49,7 +50,14 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		cities: [...new Set(open.flatMap((l) => l.cities))],
 	};
 	const filters = parseFilters(new URL(request.url).searchParams, known);
+	const ranked = Boolean(prof && canMatch(prof));
+	if (filters.sort === "match" && !ranked) filters.sort = "new";
 	const matched = applyFilters(open, filters, now);
+	const fit = new Map(
+		prof && filters.sort === "match" ? matched.map((l) => [l.id, match(l, prof)]) : [],
+	);
+	// Stable: equal scores stay newest first.
+	if (fit.size) matched.sort((a, b) => (fit.get(b.id)?.score ?? 0) - (fit.get(a.id)?.score ?? 0));
 	const facets = Object.fromEntries(
 		FACETS.map((f) => [f, facetCounts(open, filters, f, now)]),
 	) as FacetData;
@@ -58,19 +66,9 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		isNew: isNew(l, now),
 		...ages(l, now),
 		saved: user ? marked.has(l.id) : null,
+		why: fit.get(l.id)?.why,
 	}));
 	const cards = groupPostings(decorated);
-	let forYou: { to: string; on: boolean } | null = null;
-	if (prof) {
-		const city = prof.cities.filter((c) => known.cities.includes(c));
-		if (city.length || prof.categories.length) {
-			const same = (x: string[], y: string[]) => [...x].sort().join() === [...y].sort().join();
-			forYou = {
-				to: toSearch({ ...filters, city, category: prof.categories, limit: PAGE }),
-				on: same(filters.city, city) && same(filters.category, prof.categories),
-			};
-		}
-	}
 	return {
 		items: cards.slice(0, filters.limit),
 		left: Math.max(cards.length - filters.limit, 0),
@@ -80,7 +78,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		updated: ingested ? timeAgo(ingested, now) : null,
 		filters,
 		facets,
-		forYou,
+		ranked,
 	};
 }
 
@@ -115,7 +113,7 @@ function SearchForm({ filters }: { filters: Filters }) {
 }
 
 export default function Home({ loaderData }: Route.ComponentProps) {
-	const { items, left, total, openCount, companyCount, updated, filters, facets, forYou } =
+	const { items, left, total, openCount, companyCount, updated, filters, facets, ranked } =
 		loaderData;
 	const navigation = useNavigation();
 	const live = useLive();
@@ -147,28 +145,37 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 				<section aria-label="Internships">
 					<div className="toolbar">
 						<SearchForm filters={filters} />
-						<FilterBar filters={filters} facets={facets} />
+						<FilterBar filters={filters} facets={facets} ranked={ranked} />
 					</div>
 					<div className="results-head">
 						<span aria-live="polite">
 							{plural(total, "internship")}
 							{hasFilters(filters) ? " match" : ""}
 						</span>
-						{forYou ? (
-							<nav className="segmented" aria-label="Which internships">
+						{ranked ? (
+							<nav className="segmented" aria-label="Order">
 								<Link
-									to={toSearch({ ...filters, city: [], category: [], limit: PAGE }) || "."}
+									to={toSearch({ ...filters, sort: "new", limit: PAGE }) || "."}
 									preventScrollReset
-									aria-current={!forYou.on}
+									aria-current={filters.sort !== "match"}
 								>
 									All
 								</Link>
-								<Link to={forYou.to || "."} preventScrollReset aria-current={forYou.on}>
+								<Link
+									to={toSearch({ ...filters, sort: "match", limit: PAGE })}
+									preventScrollReset
+									aria-current={filters.sort === "match"}
+								>
 									For you
 								</Link>
 							</nav>
 						) : null}
 					</div>
+					{filters.sort === "match" ? (
+						<p className="notice">
+							Best matches for your profile first. <Link to="/account#profile">Change it</Link>
+						</p>
+					) : null}
 					{items.length === 0 ? (
 						<div className="empty">
 							<h2>

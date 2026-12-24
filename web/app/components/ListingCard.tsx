@@ -8,6 +8,8 @@ export type Item = Listing & {
 	posted: string;
 	companyDate: string | null;
 	saved?: boolean | null;
+	/** Why it fits the profile, in the "For you" order. */
+	why?: string[];
 	/** Official links of further postings of the same role. */
 	others?: string[];
 };
@@ -62,6 +64,11 @@ export function ListingCard({ item, showCompany = true }: { item: Item; showComp
 					))}
 				</p>
 				<div className="tags">
+					{item.why?.map((reason) => (
+						<span key={reason} className="tag tag-why">
+							{reason}
+						</span>
+					))}
 					<span className="tag">{CATEGORY_LABEL[item.category] ?? item.category}</span>
 					{others.length ? <span className="tag">{others.length + 1} openings</span> : null}
 					{others.map((url, i) => (

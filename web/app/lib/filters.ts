@@ -3,7 +3,7 @@ import { CATEGORIES, TERMS } from "./listing";
 
 /** All filter state lives in the URL, so a filtered view can be shared and survives reload. */
 export type Posted = "24h" | "7d" | "30d";
-export type Sort = "new" | "company";
+export type Sort = "new" | "company" | "match";
 export type Filters = {
 	q: string;
 	category: string[];
@@ -58,7 +58,8 @@ export function parseFilters(params: URLSearchParams, known: { cities: string[] 
 		city: pick(params.getAll("city"), known.cities),
 		term: pick(params.getAll("term"), TERMS),
 		posted: posted === "24h" || posted === "7d" || posted === "30d" ? posted : null,
-		sort: params.get("sort") === "company" ? "company" : "new",
+		// "match" needs a profile: the loader ranks it, or drops it when there is none.
+		sort: (["company", "match"] as const).find((s) => s === params.get("sort")) ?? "new",
 		limit: Number.isFinite(limit) ? Math.min(Math.max(limit, PAGE), MAX_LIMIT) : PAGE,
 	};
 }
