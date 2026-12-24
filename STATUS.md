@@ -2,16 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**228 companies tracked** · 222 OK · 3 failing · 3 blocked by site protection · 27 not tracked · Last updated: 2026-12-25 (IST)
+**228 companies tracked** · 224 OK · 3 failing · 1 blocked by site protection · 27 not tracked · Last updated: 2026-12-25 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 705 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 75 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-24 | 0 |
-| Coursera | greenhouse | ⚠️ failing for 110 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
+| AMD | custom | ⚠️ failing for 706 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 76 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-24 | 0 |
+| Coursera | greenhouse | ⚠️ failing for 111 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
-| GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-24 | 0 |
-| Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-24 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-24 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-24 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-24 | 1 |
@@ -114,6 +112,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freecharge | smartrecruiters | ✅ OK | 2026-12-24 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-24 | 0 |
 | Gainsight | ashby | ✅ OK | 2026-12-24 | 0 |
+| GE HealthCare | workday | ✅ OK | 2026-12-24 | 0 |
 | GE Vernova | workday | ✅ OK | 2026-12-24 | 2 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2026-12-24 | 2 |
 | GitLab | greenhouse | ✅ OK | 2026-12-24 | 0 |
@@ -192,6 +191,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | SigNoz | ashby | ✅ OK | 2026-12-24 | 0 |
 | Signzy | keka | ✅ OK | 2026-12-24 | 0 |
 | Skyroot Aerospace | zoho_recruit | ✅ OK | 2026-12-24 | 0 |
+| Sprinklr | workday | ✅ OK | 2026-12-24 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-24 | 0 |
 | State Street | workday | ✅ OK | 2026-12-24 | 0 |
 | Stryker | workday | ✅ OK | 2026-12-24 | 1 |
