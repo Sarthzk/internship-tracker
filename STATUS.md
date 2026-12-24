@@ -6,11 +6,11 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 658 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 28 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-24 | 0 |
-| Coursera | greenhouse | ⚠️ failing for 63 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
+| AMD | custom | ⚠️ failing for 659 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 29 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-24 | 0 |
+| Coursera | greenhouse | ⚠️ failing for 64 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
+| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-24 | 1 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
-| HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-24 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-24 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-24 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-24 | 1 |
@@ -32,7 +32,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Intel | workday | ✅ OK | 2026-12-24 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-24 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-24 | 0 |
-| Micron | workday | ✅ OK | 2026-12-24 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-24 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-24 | 1 |
 | Nvidia | workday | ✅ OK | 2026-12-24 | 1 |
@@ -126,6 +125,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-24 | 4 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-24 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-24 | 1 |
+| HP | workday | ✅ OK | 2026-12-24 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-24 | 0 |
 | Impact Analytics | keka | ✅ OK | 2026-12-24 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-24 | 0 |
