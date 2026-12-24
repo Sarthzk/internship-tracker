@@ -5025,7 +5025,7 @@
       "model": "openai/gpt-oss-20b",
       "stipend": null,
       "term": "six_month",
-      "version": 2
+      "version": 3
     },
     "external_id": "JR10462020",
     "first_seen": "2026-12-07T14:40:42.581240Z",
