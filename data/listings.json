@@ -3357,6 +3357,38 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "Honeywell",
+    "company_slug": "honeywell",
+    "date_posted": "2026-12-24",
+    "enrichment": {
+      "degree": "Bachelor's degree program in Business, Economics, Finance, or a related field",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-24T07:04:53.243554Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "164629",
+    "first_seen": "2026-12-24T07:01:14.621233Z",
+    "id": "oracle_hcm:honeywell:164629",
+    "is_remote": false,
+    "last_seen": "2026-12-24",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Intern (Bachelor's) Strat Plan",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164629"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-11-11T00:50:42.495109Z",
     "company": "Nokia",
     "company_slug": "nokia",
@@ -9392,7 +9424,7 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-16T18:51:58.214854Z",
+    "closed_at": null,
     "company": "Hewlett Packard Enterprise",
     "company_slug": "hpe",
     "date_posted": null,
@@ -9409,14 +9441,14 @@
     "first_seen": "2026-11-18T06:50:46.748294Z",
     "id": "workday:hpe:1215491-3",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "External Intern",
     "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215491-3"
   },
@@ -12233,7 +12265,7 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-13T19:40:38.617717Z",
+    "closed_at": null,
     "company": "S&P Global",
     "company_slug": "sp-global",
     "date_posted": null,
@@ -12250,14 +12282,14 @@
     "first_seen": "2026-11-17T18:40:47.574810Z",
     "id": "workday:sp-global:332883-1",
     "is_remote": false,
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-24",
     "locations": [
       "Ahmedabad, Gujarat"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Apprentice, Insurance Client Services",
     "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Ahmedabad-Gujarat/Apprentice--Insurance-Client-Services_332883-1"
   },
