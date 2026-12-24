@@ -9429,13 +9429,15 @@
     "company_slug": "hpe",
     "date_posted": null,
     "enrichment": {
+      "category": "core",
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-18T06:54:03.058290Z",
+      "enriched_at": "2026-12-24T07:19:58.404556Z",
       "model": "openai/gpt-oss-20b",
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "1215491-3",
     "first_seen": "2026-11-18T06:50:46.748294Z",
@@ -12273,10 +12275,12 @@
       "degree": "Bachelor's degree in finance or equivalent",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-17T18:43:45.204054Z",
+      "enriched_at": "2026-12-24T07:19:58.404556Z",
       "model": "openai/gpt-oss-20b",
+      "non_tech": true,
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 2
     },
     "external_id": "332883-1",
     "first_seen": "2026-11-17T18:40:47.574810Z",
