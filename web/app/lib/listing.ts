@@ -30,6 +30,12 @@ export const listingSchema = z.object({
 	term: z.enum(TERMS),
 	start_year: z.number().int().min(2000).max(2100).nullable(),
 	duration_months: z.number().int().min(1).max(24).nullable(),
+	// Optional: a copy saved before these existed is still shown.
+	degrees: z
+		.array(z.enum(["UG", "PG", "MBA"]))
+		.max(3)
+		.optional(),
+	stipend: z.string().max(80).nullish(),
 	status: z.enum(["open", "closed"]),
 	closed_at: isoDate.nullable(),
 });

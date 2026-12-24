@@ -127,3 +127,38 @@ def term(listing: Listing) -> Term:
 def start_year(listing: Listing) -> int | None:
     stored = listing.enrichment.start_year if listing.enrichment else None
     return stored or title_hints(listing.title).start_year
+
+
+_MBA = re.compile(r"\b(?:mba|pgdm|master of business administration)\b", re.IGNORECASE)
+# Upper case "BE", "ME", "BS" and "MS" are degrees; the same letters in lower case are words.
+_LEVELS = (
+    (
+        "UG",
+        re.compile(
+            r"(?i:bachelor|\bb\.?\s?tech\b|\bb\.\s?e\b|\bb\.?\s?sc\b|\bb\.s\.|\bbca\b|undergrad)"
+            r"|\bB[ES]\b"
+        ),
+    ),
+    (
+        "PG",
+        re.compile(
+            r"(?i:master|\bm\.?\s?tech\b|\bm\.\s?e\b|\bm\.?\s?sc\b|\bm\.s\.|\bmca\b|\bph\.?\s?d\b"
+            r"|post[- ]?graduat)|\bM[ES]\b"
+        ),
+    ),
+)
+
+
+def degree_levels(listing: Listing) -> list[str]:
+    """UG / PG / MBA, from the degree the posting asks for. A subject alone ("Computer Science")
+    names no level."""
+    text = (listing.enrichment.degree if listing.enrichment else None) or ""
+    rest = _MBA.sub(" ", text)  # "Master of Business Administration" is MBA, not also PG
+    found = [name for name, pattern in _LEVELS if pattern.search(rest)]
+    return found + ["MBA"] if rest != text else found
+
+
+def paid(listing: Listing) -> str | None:
+    """The stipend, only when it says an amount: "competitive stipend" tells a student nothing."""
+    text = (listing.enrichment.stipend if listing.enrichment else None) or ""
+    return text if len(text) <= 80 and any(ch.isdigit() for ch in text) else None

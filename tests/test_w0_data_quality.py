@@ -164,7 +164,7 @@ def test_site_json_is_slim_stable_and_leaves_out_hidden_listings():
     assert set(first) == {
         "id", "company", "company_slug", "title", "category", "cities", "is_remote", "url",
         "first_seen", "date_posted", "batches", "term", "start_year", "duration_months",
-        "status", "closed_at",
+        "status", "closed_at", "degrees", "stipend",
     }  # fmt: skip
     text = site_export.site_text(records)
     assert text == site_export.site_text(json.loads(text))  # round-trips byte for byte
@@ -200,3 +200,32 @@ def test_version_2_fields_are_left_out_until_set():
         old(version=ENRICHMENT_VERSION, category=Category.swe, non_tech=True).model_dump_json()
     )
     assert full["version"] == 2 and full["category"] == "swe" and full["non_tech"] is True
+
+
+def test_degree_levels_and_stipend_shown_on_the_site():
+    def record(degree=None, stipend=None):
+        enrichment = Enrichment(
+            degree=degree,
+            stipend=stipend,
+            term="unknown",
+            model="m",
+            enriched_at="2026-12-01T00:00:00+00:00",
+        )
+        li = listing(1)
+        li.enrichment = enrichment
+        return site_export.to_record(li)
+
+    for text, expected in {
+        "B.Tech / B.E. / MCA / B.Sc. in CS": ["UG", "PG"],
+        "BE(Mechanical or Aeronautical)": ["UG"],
+        "Bachelor’s or Master’s degree": ["UG", "PG"],
+        "PhD, MS by Research": ["PG"],
+        "Master of Business Administration (MBA)": ["MBA"],
+        "PGDM/MBA specializing in Finance": ["MBA"],
+        "Computer Science or Engineering": [],
+        "a degree-seeking post-secondary institution, to be completed": [],
+    }.items():
+        assert record(degree=text)["degrees"] == expected, text
+    assert record(stipend="40 K monthly")["stipend"] == "40 K monthly"
+    assert record(stipend="Competitive internship stipend")["stipend"] is None
+    assert site_export.to_record(listing(2))["degrees"] == []
