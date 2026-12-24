@@ -134,7 +134,10 @@ export function facetCounts(all: Listing[], f: Filters, facet: Facet, now: numbe
 		return rows.sort(
 			(a, b) => CATEGORIES.indexOf(a.value as never) - CATEGORIES.indexOf(b.value as never),
 		);
-	return rows.sort((a, b) => b.count - a.count || a.value.localeCompare(b.value));
+	const last = (v: string) => Number(v === "unknown"); // "Not stated" after the real terms
+	return rows.sort(
+		(a, b) => last(a.value) - last(b.value) || b.count - a.count || a.value.localeCompare(b.value),
+	);
 }
 
 export const isNew = (l: Listing, now: number) =>
