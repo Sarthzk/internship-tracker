@@ -8,8 +8,8 @@ const top = (counts: Map<string, number>, n: number): Bar[] =>
 		.sort((a, b) => b.value - a.value || a.label.localeCompare(b.label))
 		.slice(0, n);
 
-/** Numbers for the public stats page. Pure so it is easy to test. `weeks` = how many weeks back to count. */
-export function buildStats(all: Listing[], now: number, weeks = 8) {
+/** Numbers for the public stats page. Pure so it is easy to test. `weeks` stays within the 30 days closed listings are kept. */
+export function buildStats(all: Listing[], now: number, weeks = 4) {
 	const open = all.filter((l) => l.status === "open");
 	const byCategory = new Map<string, number>();
 	const byCity = new Map<string, number>();

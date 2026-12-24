@@ -11,6 +11,7 @@ import { getUser } from "./.server/auth";
 import type { Route } from "./+types/root";
 import { Footer, Header } from "./components/Header";
 import "./app.css";
+import { SITE_NAME, SITE_URL } from "./lib/site";
 
 // Runs before first paint so there is no flash of the wrong theme.
 const THEME_SCRIPT = `try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}`;
@@ -20,7 +21,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 }
 
 export function Layout({ children }: { children: React.ReactNode }) {
-	const user = useRouteLoaderData<typeof loader>("root")?.user ?? null;
+	const user = useRouteLoaderData<typeof loader>("root")?.user;
 	return (
 		<html lang="en" suppressHydrationWarning>
 			<head>
@@ -28,6 +29,13 @@ export function Layout({ children }: { children: React.ReactNode }) {
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
 				<meta name="color-scheme" content="light dark" />
 				<script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+				<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+				<meta property="og:site_name" content={SITE_NAME} />
+				<meta property="og:type" content="website" />
+				<meta property="og:image" content={`${SITE_URL}/og.png`} />
+				<meta property="og:image:width" content="1200" />
+				<meta property="og:image:height" content="630" />
+				<meta name="twitter:card" content="summary_large_image" />
 				<Meta />
 				<Links />
 			</head>

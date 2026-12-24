@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
-import { Form, Link, useNavigation } from "react-router";
+import { Form, Link, redirect, useNavigation } from "react-router";
+import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { isHuman } from "~/.server/turnstile";
 import { joinWaitlist, waitlistSchema } from "~/.server/waitlist";
@@ -20,7 +21,8 @@ export function meta() {
 	];
 }
 
-export function loader({ context }: Route.LoaderArgs) {
+export async function loader({ request, context }: Route.LoaderArgs) {
+	if (await getUser(request, context.cloudflare.env)) throw redirect("/account#alerts");
 	return { sitekey: context.cloudflare.env.TURNSTILE_SITEKEY };
 }
 

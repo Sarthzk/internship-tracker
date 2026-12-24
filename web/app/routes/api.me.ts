@@ -10,6 +10,7 @@ import {
 	trackListing,
 	updateApplication,
 } from "~/.server/personal";
+import { canonicalCity } from "~/lib/cities";
 import { safeNext } from "~/lib/safe-next";
 import type { Route } from "./+types/api.me";
 
@@ -46,7 +47,7 @@ export async function action({ request, context }: Route.ActionArgs) {
 			cities: form
 				.getAll("cities")
 				.flatMap((c) => String(c).split(","))
-				.map((c) => c.trim())
+				.map((c) => canonicalCity(c) ?? c.trim())
 				.filter(Boolean),
 			categories: form.getAll("categories").map(String),
 		});

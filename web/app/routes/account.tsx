@@ -1,5 +1,5 @@
 import { eq } from "drizzle-orm";
-import { Form, redirect } from "react-router";
+import { Form, redirect, useFetcher } from "react-router";
 import { alertsOn, hasTelegram } from "~/.server/alerts";
 import { providers as enabledProviders, getUser, telegramBotId } from "~/.server/auth";
 import { getDb } from "~/.server/db";
@@ -7,6 +7,7 @@ import { getProfile } from "~/.server/personal";
 import { account } from "~/.server/schema";
 import { ConnectAccounts } from "~/components/ConnectAccounts";
 import { authClient } from "~/lib/auth-client";
+import { canonicalCity } from "~/lib/cities";
 import { CATEGORY_LABEL } from "~/lib/filters";
 import { CATEGORIES } from "~/lib/listing";
 import type { Route } from "./+types/account";
@@ -31,11 +32,14 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		on: enabledProviders(context.cloudflare.env),
 		botId: telegramBotId(context.cloudflare.env),
 		linkError: new URL(request.url).searchParams.get("error"),
+		saved: new URL(request.url).searchParams.has("saved"),
 	};
 }
 
 export default function Account({ loaderData }: Route.ComponentProps) {
 	const { user, providers, profile, telegram, alertsOn: alerts } = loaderData;
+	const toggle = useFetcher();
+	const unknown = profile?.cities.filter((c) => !canonicalCity(c)) ?? [];
 	return (
 		<main className="container page narrow">
 			<div className="page-head">
@@ -45,8 +49,15 @@ export default function Account({ loaderData }: Route.ComponentProps) {
 				</p>
 			</div>
 			<div className="stack">
-				<Form method="post" action="/api/me" className="stack form">
+				<Form
+					method="post"
+					action="/api/me"
+					className="stack form"
+					key={JSON.stringify(profile)}
+					preventScrollReset
+				>
 					<input type="hidden" name="intent" value="profile" />
+					<input type="hidden" name="next" value="/account?saved=1" />
 					<h2>Profile</h2>
 					<p className="notice">Used for the "For you" view. Optional.</p>
 					<label>
@@ -106,9 +117,19 @@ export default function Account({ loaderData }: Route.ComponentProps) {
 					<button type="submit" className="btn btn-primary">
 						Save profile
 					</button>
+					{loaderData.saved ? (
+						<p className="notice" role="status">
+							Profile saved.
+						</p>
+					) : null}
+					{unknown.length ? (
+						<p className="notice" role="alert">
+							We don't know {unknown.join(", ")}, so it may match nothing. Check the spelling.
+						</p>
+					) : null}
 				</Form>
 				{telegram ? (
-					<Form method="post" action="/api/me" className="stack">
+					<toggle.Form method="post" action="/api/me" className="stack" id="alerts">
 						<input type="hidden" name="intent" value="alerts" />
 						<input type="hidden" name="on" value={alerts ? "0" : "1"} />
 						<h2>Telegram alerts</h2>
@@ -120,13 +141,15 @@ export default function Account({ loaderData }: Route.ComponentProps) {
 						<button
 							type="submit"
 							className={alerts ? "btn" : "btn btn-primary"}
-							disabled={!profile}
+							disabled={!profile || toggle.state !== "idle"}
 						>
 							{alerts ? "Turn alerts off" : "Turn alerts on"}
 						</button>
-					</Form>
+					</toggle.Form>
 				) : (
-					<p className="notice">Connect Telegram below to get personal alerts there.</p>
+					<p className="notice" id="alerts">
+						Telegram below to get personal alerts there.
+					</p>
 				)}
 				<ConnectAccounts
 					connected={providers}

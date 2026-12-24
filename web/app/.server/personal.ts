@@ -1,4 +1,5 @@
-import { and, desc, eq } from "drizzle-orm";
+import { and, desc, eq, sql } from "drizzle-orm";
+import type { SQLiteUpdateSetSource } from "drizzle-orm/sqlite-core";
 import { z } from "zod";
 import type { Db } from "./db";
 import { APPLICATION_STATUSES, application, bookmark, listings, profile } from "./schema";
@@ -71,10 +72,14 @@ export async function updateApplication(
 	id: string,
 	patch: { status?: string; notes?: string },
 ): Promise<boolean> {
-	const set: Partial<typeof application.$inferInsert> = { updatedAt: new Date() };
+	const set: SQLiteUpdateSetSource<typeof application> = {
+		updatedAt: new Date(),
+	};
 	if (patch.status !== undefined) {
 		set.status = statusSchema.parse(patch.status);
-		if (set.status === "applied") set.appliedAt = new Date();
+		// Choosing "applied" again must not move the date the student first applied.
+		if (set.status === "applied")
+			set.appliedAt = sql`coalesce(${application.appliedAt}, ${Date.now()})`;
 	}
 	if (patch.notes !== undefined) set.notes = z.string().max(2000).parse(patch.notes);
 	const res = await db

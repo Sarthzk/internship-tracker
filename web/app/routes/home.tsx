@@ -20,7 +20,7 @@ import {
 	parseFilters,
 	toSearch,
 } from "~/lib/filters";
-import { plural, timeAgo } from "~/lib/format";
+import { ages, plural, timeAgo } from "~/lib/format";
 import { SITE_NAME, TELEGRAM_URL } from "~/lib/site";
 import { useLive } from "~/lib/use-live";
 import type { Route } from "./+types/home";
@@ -58,7 +58,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 	const items: Item[] = matched.slice(0, filters.limit).map((l) => ({
 		...l,
 		isNew: isNew(l, now),
-		posted: timeAgo(l.date_posted ?? l.first_seen, now),
+		...ages(l, now),
 		saved: user ? marked.has(l.id) : null,
 	}));
 	return {
