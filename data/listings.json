@@ -71,9 +71,12 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "AWS"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "10627610",
     "first_seen": "2026-12-14T05:01:11.221980Z",
@@ -524,9 +527,16 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-22T16:50:18.451372Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Data structures",
+        "Algorithms",
+        "C++",
+        "Linux",
+        "Python"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "199893000002318371",
     "first_seen": "2026-10-28T20:02:15.898496Z",
@@ -556,9 +566,16 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-22T16:50:18.451372Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Algorithms",
+        "Data structures",
+        "C++",
+        "Linux",
+        "Python"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "199893000002318430",
     "first_seen": "2026-10-28T20:02:15.898496Z",
@@ -702,9 +719,12 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Azure"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "687239705382",
     "first_seen": "2026-11-04T20:51:05.533083Z",
@@ -976,9 +996,13 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Machine learning",
+        "Algorithms"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "1970393556917519",
     "first_seen": "2026-10-28T14:56:24.864120Z",
@@ -1010,7 +1034,7 @@
       "model": "openai/gpt-oss-20b",
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "1970393556978896",
     "first_seen": "2026-10-28T14:56:24.864120Z",
@@ -1102,7 +1126,7 @@
       "non_tech": true,
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "1970393557114754",
     "first_seen": "2026-12-08T04:50:40.592227Z",
@@ -1202,9 +1226,16 @@
       ],
       "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Tableau",
+        "SQL",
+        "Python",
+        "Machine learning",
+        "Algorithms"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "274924005687",
     "first_seen": "2026-12-15T13:31:00.310173Z",
@@ -1235,9 +1266,15 @@
       ],
       "enriched_at": "2026-12-22T11:35:31.478220Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Python",
+        "Git",
+        "LLMs",
+        "Linux"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "274924182109",
     "first_seen": "2026-12-22T11:31:03.897407Z",
@@ -1267,9 +1304,16 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-22T11:35:31.478220Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Machine learning",
+        "LLMs",
+        "Python",
+        "SQL",
+        "Deep learning"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "274924213809",
     "first_seen": "2026-12-22T11:31:03.897407Z",
@@ -1300,9 +1344,16 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "FPGA",
+        "Verilog",
+        "VHDL",
+        "C++",
+        "RTL"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "446719784824",
     "first_seen": "2026-10-28T14:56:24.864120Z",
@@ -1333,9 +1384,15 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Linux",
+        "Embedded systems",
+        "Data structures",
+        "C++"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "446719785836",
     "first_seen": "2026-10-28T14:56:24.864120Z",
@@ -1394,9 +1451,12 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-22T10:35:21.076605Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Machine learning"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "6115382004",
     "first_seen": "2026-12-22T10:31:04.514338Z",
@@ -1426,9 +1486,16 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-22T10:35:21.076605Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Machine learning",
+        "Python",
+        "Go",
+        "Rust",
+        "Java"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "6251277004",
     "first_seen": "2026-12-22T10:31:04.514338Z",
@@ -1458,9 +1525,12 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-22T10:35:21.076605Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Machine learning"
+      ],
       "stipend": null,
       "term": "six_month",
-      "version": 2
+      "version": 3
     },
     "external_id": "6272361004",
     "first_seen": "2026-12-22T10:31:04.514338Z",
@@ -1490,9 +1560,16 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-22T10:35:21.076605Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Machine learning",
+        "Python",
+        "AWS",
+        "Azure",
+        "GCP"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "6272366004",
     "first_seen": "2026-12-22T10:31:04.514338Z",
@@ -1522,9 +1599,14 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-22T10:35:21.076605Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Machine learning",
+        "LLMs",
+        "Python"
+      ],
       "stipend": "Competitive internship stipend.",
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "7723230003",
     "first_seen": "2026-12-22T10:31:04.514338Z",
@@ -1554,9 +1636,13 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-22T10:35:21.076605Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "NLP",
+        "AWS"
+      ],
       "stipend": "Competitive internship stipend",
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "7847134003",
     "first_seen": "2026-12-22T10:31:04.514338Z",
@@ -1682,10 +1768,15 @@
       ],
       "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Java",
+        "C++",
+        "Python"
+      ],
       "start_year": 2027,
       "stipend": null,
       "term": "winter",
-      "version": 2
+      "version": 3
     },
     "external_id": "8166537",
     "first_seen": "2026-11-03T04:40:40.226192Z",
@@ -1749,7 +1840,7 @@
       "model": "openai/gpt-oss-20b",
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "8345283",
     "first_seen": "2026-11-04T07:40:46.618761Z",
@@ -1811,9 +1902,12 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-24T05:49:36.550481Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Linux"
+      ],
       "stipend": null,
       "term": "six_month",
-      "version": 2
+      "version": 3
     },
     "external_id": "8506024",
     "first_seen": "2026-12-24T05:45:46.687275Z",
@@ -1843,9 +1937,16 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-22T10:35:21.076605Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Kubernetes",
+        "Python",
+        "Linux",
+        "Docker",
+        "AWS"
+      ],
       "stipend": null,
       "term": "summer",
-      "version": 2
+      "version": 3
     },
     "external_id": "6271382004",
     "first_seen": "2026-12-22T10:31:04.514338Z",
@@ -1963,9 +2064,16 @@
       ],
       "enriched_at": "2026-12-22T16:50:18.451372Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Java",
+        "Angular",
+        "SQL",
+        "REST APIs",
+        "TypeScript"
+      ],
       "stipend": null,
       "term": "six_month",
-      "version": 2
+      "version": 3
     },
     "external_id": "169958",
     "first_seen": "2026-12-22T16:45:46.919168Z",
@@ -1994,9 +2102,16 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-22T16:50:18.451372Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Linux",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Docker"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "170726",
     "first_seen": "2026-12-22T16:45:46.919168Z",
@@ -2026,9 +2141,14 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-22T16:50:18.451372Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "LLMs",
+        "Java",
+        "Python"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "157984",
     "first_seen": "2026-12-22T16:45:46.919168Z",
@@ -2260,7 +2380,7 @@
       "non_tech": true,
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "e3c540e6-83f6-442e-a8ad-4943d0e49aba",
     "first_seen": "2026-12-18T08:31:00.601913Z",
@@ -2595,7 +2715,7 @@
       "non_tech": true,
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "26017162",
     "first_seen": "2026-11-30T06:31:05.921387Z",
@@ -2749,7 +2869,7 @@
       "non_tech": true,
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "26018265",
     "first_seen": "2026-12-23T09:31:05.545685Z",
@@ -2781,7 +2901,7 @@
       "non_tech": true,
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "26014729",
     "first_seen": "2026-12-22T10:31:04.514338Z",
@@ -2812,7 +2932,7 @@
       "model": "openai/gpt-oss-20b",
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "26015998",
     "first_seen": "2026-12-22T10:31:04.514338Z",
@@ -2843,7 +2963,7 @@
       "model": "openai/gpt-oss-20b",
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "161162",
     "first_seen": "2026-12-15T16:31:08.198653Z",
@@ -3002,7 +3122,7 @@
       "non_tech": true,
       "stipend": "40 K monthly",
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "163545",
     "first_seen": "2026-12-16T11:56:29.690744Z",
@@ -11175,7 +11295,7 @@
       "model": "openai/gpt-oss-20b",
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "R71591",
     "first_seen": "2026-12-14T09:30:59.618699Z",
@@ -12136,10 +12256,17 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-22T13:35:09.534943Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Git",
+        "SQL",
+        "Python",
+        "JavaScript",
+        "Machine learning"
+      ],
       "start_year": 2027,
       "stipend": null,
       "term": "summer",
-      "version": 2
+      "version": 3
     },
     "external_id": "JR369932",
     "first_seen": "2026-12-12T03:50:38.079473Z",
@@ -14372,9 +14499,12 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-19T18:17:04.210501Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Algorithms"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "R0000483032-1",
     "first_seen": "2026-12-07T21:01:22.889927Z",
@@ -14405,9 +14535,12 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Algorithms"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "R0000483035",
     "first_seen": "2026-12-07T21:01:22.889927Z",
@@ -15316,7 +15449,7 @@
       "non_tech": true,
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "JR104436",
     "first_seen": "2026-12-23T18:45:45.861507Z",
