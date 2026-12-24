@@ -1,6 +1,7 @@
 import { and, desc, eq, sql } from "drizzle-orm";
 import type { SQLiteUpdateSetSource } from "drizzle-orm/sqlite-core";
 import { z } from "zod";
+import { CITY_NAMES } from "~/lib/cities";
 import type { Db } from "./db";
 import { APPLICATION_STATUSES, application, bookmark, listings, profile } from "./schema";
 
@@ -105,7 +106,7 @@ export const profileSchema = z.object({
 	gradYear: z.coerce.number().int().min(2020).max(2035).nullable().catch(null),
 	college: z.string().trim().max(120).nullable(),
 	degree: z.string().trim().max(80).nullable(),
-	cities: z.array(z.string().max(40)).max(10),
+	cities: z.array(z.string().max(40)).max(CITY_NAMES.length + 10),
 	categories: z.array(z.string().max(30)).max(7),
 });
 export type ProfileInput = z.infer<typeof profileSchema>;

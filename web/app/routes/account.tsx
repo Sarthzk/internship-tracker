@@ -1,15 +1,18 @@
 import { eq } from "drizzle-orm";
+import { useRef, useState } from "react";
 import { Form, redirect, useFetcher } from "react-router";
-import { alertsOn, hasTelegram } from "~/.server/alerts";
+import { alertsOn, DAILY_LIMIT, hasTelegram } from "~/.server/alerts";
 import { providers as enabledProviders, getUser, telegramBotId } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { getProfile } from "~/.server/personal";
 import { account } from "~/.server/schema";
-import { ConnectAccounts } from "~/components/ConnectAccounts";
+import { ConnectAccounts, PROVIDER_NAMES } from "~/components/ConnectAccounts";
+import { Picks } from "~/components/Picks";
 import { authClient } from "~/lib/auth-client";
-import { canonicalCity } from "~/lib/cities";
+import { CITY_NAMES, canonicalCity } from "~/lib/cities";
 import { CATEGORY_LABEL } from "~/lib/filters";
 import { CATEGORIES } from "~/lib/listing";
+import { alertSummary, PROFILE_PARTS, profileParts } from "~/lib/profile";
 import type { Route } from "./+types/account";
 
 export function meta() {
@@ -29,6 +32,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		profile: await getProfile(getDb(context.cloudflare.env.DB), user.id),
 		telegram: await hasTelegram(getDb(context.cloudflare.env.DB), user.id),
 		alertsOn: await alertsOn(getDb(context.cloudflare.env.DB), user.id),
+		dailyLimit: DAILY_LIMIT,
 		on: enabledProviders(context.cloudflare.env),
 		botId: telegramBotId(context.cloudflare.env),
 		linkError: new URL(request.url).searchParams.get("error"),
@@ -36,155 +40,200 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 	};
 }
 
+const YEARS = [2024, 2025, 2026, 2027, 2028, 2029, 2030, 2031];
+const DEGREES = ["B.Tech/B.E.", "M.Tech/M.E.", "MCA", "BCA/B.Sc", "MBA", "Other"];
+
+/** A saved value that is not offered stays selectable, so saving does not silently drop it. */
+const withSaved = <T,>(options: T[], saved: T[]) => [
+	...options,
+	...saved.filter((v) => !options.includes(v)),
+];
+
 export default function Account({ loaderData }: Route.ComponentProps) {
 	const { user, providers, profile, telegram, alertsOn: alerts } = loaderData;
 	const toggle = useFetcher();
 	const unknown = profile?.cities.filter((c) => !canonicalCity(c)) ?? [];
+	const methods = providers.map((p) => PROVIDER_NAMES[p as keyof typeof PROVIDER_NAMES] ?? p);
 	return (
-		<main className="container page narrow">
-			<div className="page-head">
-				<h1>Your account</h1>
-				<p className="notice">
-					{user.email.endsWith(".invalid") ? `Signed in as ${user.name}` : user.email}
-				</p>
-			</div>
-			<div className="stack">
-				<Form
-					method="post"
-					action="/api/me"
-					className="stack form"
-					key={JSON.stringify(profile)}
-					preventScrollReset
-				>
-					<input type="hidden" name="intent" value="profile" />
-					<input type="hidden" name="next" value="/account?saved=1" />
-					<h2>Profile</h2>
-					<p className="notice">Used for the "For you" view. Optional.</p>
-					<label>
-						Graduation year
-						<input
-							className="field"
-							name="gradYear"
-							type="number"
-							min={2020}
-							max={2035}
-							defaultValue={profile?.gradYear ?? ""}
-						/>
-					</label>
-					<label>
-						College
-						<input
-							className="field"
-							name="college"
-							maxLength={120}
-							defaultValue={profile?.college ?? ""}
-						/>
-					</label>
-					<label>
-						Degree
-						<input
-							className="field"
-							name="degree"
-							maxLength={80}
-							defaultValue={profile?.degree ?? ""}
-						/>
-					</label>
-					<label>
-						Preferred cities, comma separated
-						<input
-							className="field"
-							name="cities"
-							defaultValue={profile?.cities.join(", ") ?? ""}
-							placeholder="Bengaluru, Pune"
-						/>
-					</label>
-					<fieldset className="picks">
-						<legend>Role types</legend>
-						<div className="pick-row">
-							{CATEGORIES.map((c) => (
-								<label className="pick" key={c}>
-									<input
-										type="checkbox"
-										name="categories"
-										value={c}
-										defaultChecked={profile?.categories.includes(c)}
-									/>
-									<span>{CATEGORY_LABEL[c]}</span>
-								</label>
-							))}
-						</div>
-					</fieldset>
-					<button type="submit" className="btn btn-primary">
-						Save profile
-					</button>
-					{loaderData.saved ? (
-						<p className="notice" role="status">
-							Profile saved.
-						</p>
-					) : null}
-					{unknown.length ? (
-						<p className="notice" role="alert">
-							We don't know {unknown.join(", ")}, so it may match nothing. Check the spelling.
-						</p>
-					) : null}
-				</Form>
-				{telegram ? (
-					<toggle.Form method="post" action="/api/me" className="stack" id="alerts">
-						<input type="hidden" name="intent" value="alerts" />
-						<input type="hidden" name="on" value={alerts ? "0" : "1"} />
-						<h2>Telegram alerts</h2>
-						<p className="notice">
-							{profile
-								? "Get a message when a new internship matches your profile. At most 20 a day."
-								: "Save your profile above first, then switch alerts on."}
-						</p>
-						<button
-							type="submit"
-							className={alerts ? "btn" : "btn btn-primary"}
-							disabled={!profile || toggle.state !== "idle"}
-						>
-							{alerts ? "Turn alerts off" : "Turn alerts on"}
-						</button>
-					</toggle.Form>
-				) : (
-					<p className="notice" id="alerts">
-						Telegram below to get personal alerts there.
+		<main className="container page">
+			<div className="account-head">
+				<span className="avatar avatar-lg" aria-hidden="true">
+					{user.name.trim().charAt(0).toUpperCase() || "?"}
+				</span>
+				<div>
+					<h1>{user.name}</h1>
+					<p className="notice">
+						{user.email.endsWith(".invalid") ? null : `${user.email}. `}
+						Signs in with {methods.join(", ")}.
 					</p>
-				)}
-				<ConnectAccounts
-					connected={providers}
-					on={loaderData.on}
-					botId={loaderData.botId}
-					error={loaderData.linkError}
-				/>
-				<button
-					type="button"
-					className="btn"
-					onClick={async () => {
-						await authClient.signOut();
-						window.location.assign("/");
-					}}
-				>
-					Sign out
-				</button>
-				<a className="btn" href="/account/export" download="my-zeroyoe-data.json">
-					Download my data
-				</a>
-				<Form
-					method="post"
-					onSubmit={async (e) => {
-						e.preventDefault();
-						if (!window.confirm("Delete your account and all saved data? This cannot be undone."))
-							return;
-						const res = await authClient.deleteUser();
-						if (!res.error) window.location.assign("/");
-					}}
-				>
-					<button type="submit" className="btn danger">
-						Delete my account
-					</button>
-				</Form>
+					<p className="notice">
+						Profile {profileParts(profile)} of {PROFILE_PARTS} complete
+					</p>
+				</div>
+			</div>
+			<div className="account">
+				<nav className="account-nav only-wide" aria-label="Account sections">
+					<a href="#profile">Profile</a>
+					<a href="#alerts">Alerts</a>
+					<a href="#sign-in">Sign-in methods</a>
+					<a href="#data">Your data</a>
+				</nav>
+				<div className="account-cards">
+					<section className="panel" id="profile" aria-labelledby="profile-h">
+						<h2 id="profile-h">Profile</h2>
+						<p className="notice">Used for the "For you" view. Optional.</p>
+						<Form
+							method="post"
+							action="/api/me"
+							className="stack form"
+							key={JSON.stringify(profile)}
+							preventScrollReset
+						>
+							<input type="hidden" name="intent" value="profile" />
+							<input type="hidden" name="next" value="/account?saved=1" />
+							<div className="fields">
+								<label>
+									Graduation year
+									<select className="field" name="gradYear" defaultValue={profile?.gradYear ?? ""}>
+										<option value="">Not set</option>
+										{withSaved(YEARS, profile?.gradYear ? [profile.gradYear] : []).map((y) => (
+											<option key={y} value={y}>
+												{y} batch
+											</option>
+										))}
+									</select>
+								</label>
+								<label>
+									Degree
+									<select className="field" name="degree" defaultValue={profile?.degree ?? ""}>
+										<option value="">Not set</option>
+										{withSaved(DEGREES, profile?.degree ? [profile.degree] : []).map((d) => (
+											<option key={d}>{d}</option>
+										))}
+									</select>
+								</label>
+								<label>
+									College
+									<input
+										className="field"
+										name="college"
+										maxLength={120}
+										defaultValue={profile?.college ?? ""}
+									/>
+								</label>
+							</div>
+							<Picks
+								legend="Preferred cities"
+								name="cities"
+								options={withSaved(CITY_NAMES, profile?.cities ?? [])}
+								label={(v) => v}
+								selected={profile?.cities}
+							/>
+							<Picks
+								legend="Role types"
+								name="categories"
+								options={CATEGORIES}
+								label={(v) => CATEGORY_LABEL[v] ?? v}
+								selected={profile?.categories}
+							/>
+							{unknown.length ? (
+								<p className="notice" role="alert">
+									We don't know {unknown.join(", ")}, so it may match nothing. Untick it and pick a
+									city from the list.
+								</p>
+							) : null}
+							<div className="save-row">
+								<button type="submit" className="btn btn-primary">
+									Save profile
+								</button>
+								{loaderData.saved ? (
+									<p className="notice" role="status">
+										Saved
+									</p>
+								) : null}
+							</div>
+						</Form>
+					</section>
+
+					<section className="panel" id="alerts" aria-labelledby="alerts-h">
+						<h2 id="alerts-h">Alerts</h2>
+						{telegram && profile ? (
+							<toggle.Form method="post" action="/api/me">
+								<input type="hidden" name="intent" value="alerts" />
+								<input type="hidden" name="on" value={alerts ? "0" : "1"} />
+								<button
+									type="submit"
+									role="switch"
+									aria-checked={alerts}
+									className="switch"
+									disabled={toggle.state !== "idle"}
+								>
+									Telegram alerts
+								</button>
+							</toggle.Form>
+						) : null}
+						<p className="notice">
+							{!telegram
+								? "Connect Telegram under Sign-in methods to get alerts there."
+								: !profile
+									? "Save your profile above first, then switch alerts on."
+									: alertSummary(profile, loaderData.dailyLimit)}
+						</p>
+					</section>
+
+					<ConnectAccounts
+						connected={providers}
+						on={loaderData.on}
+						botId={loaderData.botId}
+						error={loaderData.linkError}
+					/>
+
+					<section className="panel" id="data" aria-labelledby="data-h">
+						<h2 id="data-h">Your data</h2>
+						<p className="notice">Your profile, saved internships and applications.</p>
+						<a className="btn" href="/account/export" download="my-zeroyoe-data.json">
+							Download my data
+						</a>
+					</section>
+
+					<DeleteAccount />
+				</div>
 			</div>
 		</main>
+	);
+}
+
+function DeleteAccount() {
+	const dialog = useRef<HTMLDialogElement>(null);
+	const [state, setState] = useState<"idle" | "busy" | "failed">("idle");
+	const remove = async () => {
+		setState("busy");
+		const res = await authClient.deleteUser();
+		if (res.error) setState("failed");
+		else window.location.assign("/");
+	};
+	return (
+		<div className="delete-row">
+			<button type="button" className="btn danger" onClick={() => dialog.current?.showModal()}>
+				Delete my account
+			</button>
+			<dialog ref={dialog} className="confirm" aria-labelledby="delete-h">
+				<h2 id="delete-h">Delete your account?</h2>
+				<p>Your profile, saved internships and applications are removed. This cannot be undone.</p>
+				{state === "failed" ? (
+					<p className="notice" role="alert" style={{ color: "var(--color-error)" }}>
+						That did not work. Sign out, sign in again and retry.
+					</p>
+				) : null}
+				<form method="dialog" className="save-row">
+					<button type="submit" className="btn">
+						Cancel
+					</button>
+					<button type="button" className="btn danger" disabled={state === "busy"} onClick={remove}>
+						{state === "busy" ? "Deleting…" : "Delete"}
+					</button>
+				</form>
+			</dialog>
+		</div>
 	);
 }
