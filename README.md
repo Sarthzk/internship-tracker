@@ -27,9 +27,9 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**71 open internships** across 33 companies · Last updated: 2026-12-24 (IST)
+**72 open internships** across 33 companies · Last updated: 2026-12-24 (IST)
 
-### Software Engineering (32)
+### Software Engineering (33)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
@@ -49,6 +49,7 @@ Term, Batch and Duration show "—" unless the posting states them.
 | SambaNova<br><sub>Semiconductor</sub> | Cloud Platform Engineer Intern (India)<br><sub>🎓 B.S. or M.S. in Computer Science, Computer Engineering, or…</sub> | Bengaluru, Karnataka, India | Summer | — | 3 mo | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004) | 20d |
 | Eaton<br><sub>Industrial</sub> | Apprentice. IT. Infrastructure Admin Program | Pune, Maharashtra, IND, 411014 | — | — | — | [Apply](https://eaton.eightfold.ai/careers/job/687239705382) | 21d |
 | Richpanel<br><sub>SaaS</sub> | Full Stack Developer Intern | Bengaluru, India | — | — | — | [Apply](https://apply.workable.com/richpanel-1/j/A77CD637AC/) | 23d |
+| Johnson Controls<br><sub>Industrial</sub> | IT Intern | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286370) | 24d |
 | Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program<br><sub>🎓 Bachelor’s degree in engineering, IT, or related field</sub> | Pune, Maharashtra, IND, 411014 | — | — | — | [Apply](https://eaton.eightfold.ai/careers/job/687240496341) | 28d |
 | Eaton<br><sub>Industrial</sub> | Apprentice. IT. Development Program<br><sub>🎓 Bachelor’s degree in engineering, IT, or related field</sub> | Pune, Maharashtra, IND, 411014 | — | — | — | [Apply](https://eaton.eightfold.ai/careers/job/687240496622) | 28d |
 | Enveu<br><sub>SaaS</sub> | Devops Intern | Noida, India | — | — | — | [Apply](https://enveu.keka.com/careers/jobdetails/170726) | 36d |

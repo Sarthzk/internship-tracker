@@ -3844,7 +3844,7 @@
     "cities": [
       "Pune"
     ],
-    "closed_at": "2026-12-23T19:01:19.242697+00:00",
+    "closed_at": null,
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -3853,7 +3853,7 @@
     "id": "workday:johnson-controls:WD30286370",
     "is_remote": false,
     "start_year": null,
-    "status": "closed",
+    "status": "open",
     "term": "unknown",
     "title": "IT Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286370"
