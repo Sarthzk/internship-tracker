@@ -3625,27 +3625,6 @@
     "batches": [],
     "category": "other",
     "cities": [
-      "Bengaluru",
-      "Chennai"
-    ],
-    "closed_at": "2026-11-24T19:31:11.164499+00:00",
-    "company": "Hewlett Packard Enterprise",
-    "company_slug": "hpe",
-    "date_posted": "2026-11-23",
-    "duration_months": null,
-    "first_seen": "2026-11-23T12:50:45.186588+00:00",
-    "id": "workday:hpe:1215609-2",
-    "is_remote": false,
-    "start_year": null,
-    "status": "closed",
-    "term": "summer",
-    "title": "External Intern",
-    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215609-2"
-  },
-  {
-    "batches": [],
-    "category": "other",
-    "cities": [
       "Bengaluru"
     ],
     "closed_at": "2026-12-04T14:01:20.158131+00:00",
@@ -6471,26 +6450,6 @@
     "term": "unknown",
     "title": "Apprentice - Retail Ops",
     "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Retail-Ops_R0000483035"
-  },
-  {
-    "batches": [],
-    "category": "other",
-    "cities": [
-      "Hyderabad"
-    ],
-    "closed_at": "2026-11-24T19:20:45.645489+00:00",
-    "company": "TransUnion",
-    "company_slug": "transunion",
-    "date_posted": null,
-    "duration_months": null,
-    "first_seen": "2026-11-19T12:20:45.530208+00:00",
-    "id": "workday:transunion:19043345",
-    "is_remote": false,
-    "start_year": null,
-    "status": "closed",
-    "term": "unknown",
-    "title": "Intern - Process Excellence",
-    "url": "https://transunion.wd5.myworkdayjobs.com/TransUnion/job/Hyderabad/Intern---Process-Excellence_19043345"
   },
   {
     "batches": [],
