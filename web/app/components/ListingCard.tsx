@@ -1,3 +1,4 @@
+import { Bookmark } from "lucide-react";
 import { Link, useFetcher } from "react-router";
 import { CATEGORY_LABEL, TERM_LABEL } from "~/lib/filters";
 import type { Listing } from "~/lib/listing";
@@ -7,36 +8,41 @@ export type Item = Listing & {
 	posted: string;
 	companyDate: string | null;
 	saved?: boolean | null;
+	/** Official links of further postings of the same role. */
+	others?: string[];
 };
 
-function SaveButton({ id, saved }: { id: string; saved: boolean }) {
+function SaveButton({ id, title, saved }: { id: string; title: string; saved: boolean }) {
 	const f = useFetcher();
-	const on = f.formData ? f.formData.get("intent") === "bookmark" && !saved : saved;
+	const on = f.formData ? !saved : saved;
 	return (
 		<f.Form method="post" action="/api/me">
 			<input type="hidden" name="intent" value="bookmark" />
 			<input type="hidden" name="listingId" value={id} />
-			<button type="submit" className="btn btn-sm" aria-pressed={on}>
-				{on ? "Saved" : "Save"}
+			<button type="submit" className="btn btn-icon" aria-pressed={on} aria-label={`Save ${title}`}>
+				<Bookmark size={18} aria-hidden="true" fill={on ? "currentColor" : "none"} />
 			</button>
 		</f.Form>
 	);
 }
 
-function tags(l: Listing): string[] {
-	const out = [CATEGORY_LABEL[l.category] ?? l.category];
-	if (l.batches.length) out.push(`${l.batches.join(", ")} batch`);
+function facts(l: Listing): string[] {
+	const out = [l.cities.length ? l.cities.join(", ") : "India"];
 	if (l.duration_months) out.push(`${l.duration_months} months`);
 	else if (l.term !== "unknown") out.push(TERM_LABEL[l.term] ?? l.term);
+	if (l.batches.length) out.push(`${l.batches.join(", ")} batch`);
 	if (l.start_year) out.push(`Starts ${l.start_year}`);
 	return out;
 }
 
 export function ListingCard({ item, showCompany = true }: { item: Item; showCompany?: boolean }) {
-	const where = item.cities.length ? item.cities.join(", ") : "India";
 	const closed = item.status === "closed";
+	const others = item.others ?? [];
 	return (
 		<li className="listing" data-closed={closed}>
+			<span className="tile" aria-hidden="true">
+				{item.company.charAt(0).toUpperCase()}
+			</span>
 			<div className="listing-main">
 				<div className="listing-company">
 					{showCompany ? <Link to={`/c/${item.company_slug}`}>{item.company}</Link> : null}
@@ -48,35 +54,53 @@ export function ListingCard({ item, showCompany = true }: { item: Item; showComp
 						{item.title}
 					</a>
 				</h2>
-				<p className="listing-where">{where}</p>
-				<ul className="tags" style={{ listStyle: "none", padding: 0, margin: 0 }}>
-					{tags(item).map((t) => (
-						<li className="tag" key={t}>
-							{t}
-						</li>
+				<p className="listing-facts">
+					{facts(item).map((t) => (
+						<span key={t}>{t}</span>
 					))}
-				</ul>
+				</p>
+				<div className="tags">
+					<span className="tag">{CATEGORY_LABEL[item.category] ?? item.category}</span>
+					{others.length ? <span className="tag">{others.length + 1} openings</span> : null}
+					{others.map((url, i) => (
+						<a key={url} className="opening" href={url} target="_blank" rel="noopener noreferrer">
+							Opening {i + 2}
+							<span className="visually-hidden">
+								{" "}
+								of {item.title} at {item.company}, opens in a new tab
+							</span>
+						</a>
+					))}
+				</div>
 			</div>
 			<div className="listing-side">
-				<span className="posted">{item.posted}</span>
-				{item.companyDate ? <span className="posted">{item.companyDate}</span> : null}
-				{item.saved === null || item.saved === undefined ? null : (
-					<SaveButton id={item.id} saved={item.saved} />
-				)}
-				{closed ? null : (
-					<a
-						className="btn btn-primary btn-sm"
-						href={item.url}
-						target="_blank"
-						rel="noopener noreferrer"
-					>
-						Apply on official site
-						<span className="visually-hidden">
-							{" "}
-							for {item.title} at {item.company}, opens in a new tab
-						</span>
-					</a>
-				)}
+				<div className="listing-when">
+					<span className="posted">{item.posted}</span>
+					{item.companyDate ? <span className="posted">{item.companyDate}</span> : null}
+				</div>
+				<div className="listing-actions">
+					{item.saved === null || item.saved === undefined ? (
+						<Link className="btn btn-icon" to="/login" aria-label={`Sign in to save ${item.title}`}>
+							<Bookmark size={18} aria-hidden="true" />
+						</Link>
+					) : (
+						<SaveButton id={item.id} title={item.title} saved={item.saved} />
+					)}
+					{closed ? null : (
+						<a
+							className="btn btn-primary btn-sm"
+							href={item.url}
+							target="_blank"
+							rel="noopener noreferrer"
+						>
+							Apply on official site
+							<span className="visually-hidden">
+								{" "}
+								for {item.title} at {item.company}, opens in a new tab
+							</span>
+						</a>
+					)}
+				</div>
 			</div>
 		</li>
 	);

@@ -113,6 +113,15 @@ describe("facetCounts", () => {
 		);
 		expect(cats).toEqual({ swe: 2, data_ml: 1 });
 	});
+	it('puts "Not stated" after the real terms', () => {
+		const terms = facetCounts(
+			[make(1), make(2), make(3, { term: "summer" })],
+			parse(""),
+			"term",
+			NOW,
+		);
+		expect(terms.map((t) => t.value)).toEqual(["summer", "unknown"]);
+	});
 	it("keeps a selected zero-count value visible", () => {
 		expect(facetCounts([], parse("city=Pune"), "city", NOW)).toEqual([{ value: "Pune", count: 0 }]);
 	});

@@ -6,6 +6,7 @@ import { listBookmarks } from "~/.server/personal";
 import { type Item, ListingCard } from "~/components/ListingCard";
 import { isNew } from "~/lib/filters";
 import { ages, plural } from "~/lib/format";
+import { groupPostings } from "~/lib/group";
 import { SITE_NAME } from "~/lib/site";
 import type { Route } from "./+types/company";
 
@@ -15,7 +16,7 @@ export function meta({ data }: Route.MetaArgs) {
 		{ title: `${data.company} internships in India | ${SITE_NAME}` },
 		{
 			name: "description",
-			content: `${plural(data.open.length, "open internship")} at ${data.company} in India, from the official careers page.`,
+			content: `${plural(data.openCount, "open internship")} at ${data.company} in India, from the official careers page.`,
 		},
 	];
 }
@@ -35,13 +36,14 @@ export async function loader({ request, params, context }: Route.LoaderArgs) {
 	});
 	return {
 		company: all[0].company,
-		open: all.filter((l) => l.status === "open").map(decorate),
-		closed: all.filter((l) => l.status === "closed").map(decorate),
+		openCount: all.filter((l) => l.status === "open").length,
+		open: groupPostings(all.filter((l) => l.status === "open").map(decorate)),
+		closed: groupPostings(all.filter((l) => l.status === "closed").map(decorate)),
 	};
 }
 
 export default function Company({ loaderData }: Route.ComponentProps) {
-	const { company, open, closed } = loaderData;
+	const { company, open, openCount, closed } = loaderData;
 	return (
 		<main className="container page">
 			<div className="page-head">
@@ -51,7 +53,7 @@ export default function Company({ loaderData }: Route.ComponentProps) {
 				<h1>{company}</h1>
 				<p className="status-line">
 					<span>
-						<strong className="num">{open.length}</strong> open in India
+						<strong className="num">{openCount}</strong> open in India
 					</span>
 				</p>
 			</div>

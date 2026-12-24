@@ -1,78 +1,164 @@
+import { ChevronDown, X } from "lucide-react";
+import { type ReactNode, useEffect, useRef } from "react";
 import { Link } from "react-router";
 import {
 	CATEGORY_LABEL,
 	type Facet,
+	type FacetCount,
 	type Filters,
 	hasFilters,
+	PAGE,
 	POSTED_LABEL,
 	type Posted,
 	TERM_LABEL,
 	toggle,
 	toSearch,
 } from "~/lib/filters";
-import type { FacetData } from "./FilterPanel";
 
-const ROWS: { facet: Facet; title: string; max?: number }[] = [
-	{ facet: "category", title: "Category" },
-	{ facet: "city", title: "City", max: 8 },
-	{ facet: "term", title: "Term" },
-];
+export type FacetData = Record<Facet, FacetCount[]>;
 
-function label(facet: Facet, value: string) {
+const TITLES: Record<Facet, string> = { category: "Role", city: "City", term: "Term" };
+const SORTS = { new: "Newest", company: "Company A to Z" } as const;
+
+function label(facet: Facet, value: string): string {
 	if (facet === "category") return CATEGORY_LABEL[value] ?? value;
 	if (facet === "term") return TERM_LABEL[value] ?? value;
 	return value;
 }
 
-/** Desktop filter strip: rows of link chips, state in the URL. Hidden below 60rem (the sheet is used there). */
-export function FilterBar({ filters, facets }: { filters: Filters; facets: FacetData }) {
+function Option({
+	to,
+	on,
+	children,
+	close,
+}: {
+	to: Filters;
+	on: boolean;
+	children: ReactNode;
+	/** Pick-one lists close on choosing; multi-select lists stay open. */
+	close?: boolean;
+}) {
 	return (
-		<section className="bar only-wide" aria-label="Filters">
-			{ROWS.map(({ facet, title, max }) => {
-				const items = facets[facet].slice(0, max);
-				if (!items.length) return null;
-				return (
-					<div className="bar-row" key={facet}>
-						<span className="bar-label">{title}</span>
-						{items.map(({ value, count }) => {
-							const on = filters[facet].includes(value);
-							return (
-								<Link
-									key={value}
-									className="chip"
-									to={toSearch(toggle(filters, facet, value)) || "."}
-									preventScrollReset
-									aria-current={on}
-								>
-									{label(facet, value)} <span className="count">{count}</span>
-								</Link>
-							);
-						})}
+		<li>
+			<Link
+				to={toSearch(to) || "."}
+				preventScrollReset
+				aria-current={on}
+				onClick={(e) => close && e.currentTarget.closest("details")?.removeAttribute("open")}
+			>
+				{children}
+			</Link>
+		</li>
+	);
+}
+
+/** One row of dropdowns and the chips for what is active. All state is in the URL. */
+export function FilterBar({ filters, facets }: { filters: Filters; facets: FacetData }) {
+	const row = useRef<HTMLDivElement>(null);
+	// <details> has no "click elsewhere" or Esc of its own.
+	useEffect(() => {
+		const close = (keep: Node | null) => {
+			for (const d of row.current?.querySelectorAll("details[open]") ?? [])
+				if (!keep || !d.contains(keep)) d.removeAttribute("open");
+		};
+		const down = (e: PointerEvent) => close(e.target as Node);
+		const key = (e: KeyboardEvent) => {
+			if (e.key !== "Escape") return;
+			row.current?.querySelector<HTMLElement>("details[open] summary")?.focus();
+			close(null);
+		};
+		document.addEventListener("pointerdown", down);
+		document.addEventListener("keydown", key);
+		return () => {
+			document.removeEventListener("pointerdown", down);
+			document.removeEventListener("keydown", key);
+		};
+	}, []);
+
+	const menu = (title: string, active: boolean, options: ReactNode) => (
+		<details className="drop" name="filter" data-active={active}>
+			<summary>
+				{title}
+				<ChevronDown size={14} aria-hidden="true" />
+			</summary>
+			<ul>{options}</ul>
+		</details>
+	);
+	const chips: { text: string; to: Filters }[] = [
+		...(filters.q ? [{ text: `"${filters.q}"`, to: { ...filters, q: "", limit: PAGE } }] : []),
+		...(Object.keys(TITLES) as Facet[]).flatMap((f) =>
+			filters[f].map((v) => ({ text: label(f, v), to: toggle(filters, f, v) })),
+		),
+		...(filters.posted
+			? [{ text: POSTED_LABEL[filters.posted], to: { ...filters, posted: null, limit: PAGE } }]
+			: []),
+	];
+	return (
+		<>
+			<div className="drops" ref={row}>
+				{(Object.keys(TITLES) as Facet[]).map((f) => (
+					<div key={f} style={{ display: "contents" }}>
+						{facets[f].length
+							? menu(
+									filters[f].length ? `${TITLES[f]} (${filters[f].length})` : TITLES[f],
+									filters[f].length > 0,
+									facets[f].map(({ value, count }) => (
+										<Option
+											key={value}
+											to={toggle(filters, f, value)}
+											on={filters[f].includes(value)}
+										>
+											<span>{label(f, value)}</span>
+											<span className="count">{count}</span>
+										</Option>
+									)),
+								)
+							: null}
 					</div>
-				);
-			})}
-			<div className="bar-row">
-				<span className="bar-label">Posted</span>
-				{(Object.keys(POSTED_LABEL) as Posted[]).map((p) => {
-					const on = filters.posted === p;
-					return (
-						<Link
+				))}
+				{menu(
+					"Posted",
+					Boolean(filters.posted),
+					(Object.keys(POSTED_LABEL) as Posted[]).map((p) => (
+						<Option
 							key={p}
-							className="chip"
-							to={toSearch({ ...filters, posted: on ? null : p, limit: 30 }) || "."}
-							preventScrollReset
-							aria-current={on}
+							close
+							on={filters.posted === p}
+							to={{ ...filters, posted: filters.posted === p ? null : p, limit: PAGE }}
 						>
 							{POSTED_LABEL[p]}
+						</Option>
+					)),
+				)}
+				{menu(
+					`Sort: ${SORTS[filters.sort]}`,
+					false,
+					(Object.keys(SORTS) as Filters["sort"][]).map((s) => (
+						<Option key={s} close on={filters.sort === s} to={{ ...filters, sort: s }}>
+							{SORTS[s]}
+						</Option>
+					)),
+				)}
+			</div>
+			{hasFilters(filters) ? (
+				<div className="active-filters">
+					{chips.map(({ text, to }) => (
+						<Link
+							key={text}
+							className="chip"
+							to={toSearch(to) || "."}
+							preventScrollReset
+							aria-label={`Remove filter ${text}`}
+						>
+							{text}
+							<X size={14} aria-hidden="true" />
 						</Link>
-					);
-				})}
-				{hasFilters(filters) ? (
+					))}
 					<Link className="chip" to="." preventScrollReset>
 						Clear all
 					</Link>
-				) : null}
-			</div>
-		</section>
+				</div>
+			) : null}
+		</>
 	);
 }
