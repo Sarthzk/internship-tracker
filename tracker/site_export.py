@@ -17,9 +17,11 @@ from typing import Any
 from tracker.derive import (
     batches,
     canonical_cities,
+    degree_levels,
     effective_category,
     is_non_tech,
     is_unchecked,
+    paid,
     start_year,
     term,
 )
@@ -47,6 +49,8 @@ def to_record(listing: Listing) -> dict[str, Any]:
         "term": term(listing).value,
         "start_year": start_year(listing),
         "duration_months": enrichment.duration_months if enrichment else None,
+        "degrees": degree_levels(listing),
+        "stipend": paid(listing),
         "status": listing.status.value,
         "closed_at": listing.closed_at.isoformat() if listing.closed_at else None,
     }

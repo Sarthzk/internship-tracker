@@ -32,6 +32,8 @@ function facts(l: Listing): string[] {
 	else if (l.term !== "unknown") out.push(TERM_LABEL[l.term] ?? l.term);
 	if (l.batches.length) out.push(`${l.batches.join(", ")} batch`);
 	if (l.start_year) out.push(`Starts ${l.start_year}`);
+	if (l.degrees?.length) out.push(l.degrees.join(" / "));
+	if (l.stipend) out.push(`Stipend ${l.stipend}`);
 	return out;
 }
 
