@@ -1,39 +1,84 @@
-import { Link } from "react-router";
+import { Bell, Bookmark, Briefcase, Building2 } from "lucide-react";
+import { Link, NavLink, useLocation } from "react-router";
 import { GITHUB_URL, SITE_NAME, TELEGRAM_URL } from "~/lib/site";
 import { ThemeToggle } from "./ThemeToggle";
 
+type User = { name: string; role: string };
+
+/** The account menu uses the browser's popover: outside clicks and Escape close it for free. */
+function UserMenu({ user }: { user: User }) {
+	// A new key on every navigation gives a fresh, closed menu.
+	const navigated = useLocation().key;
+	const signOut = async () => {
+		const { authClient } = await import("~/lib/auth-client"); // not needed until now
+		await authClient.signOut();
+		window.location.assign("/");
+	};
+	return (
+		<>
+			<button type="button" className="avatar" popoverTarget="user-menu" aria-label="Account menu">
+				{(user.name.trim()[0] ?? "?").toUpperCase()}
+			</button>
+			<div id="user-menu" className="menu" popover="auto" key={navigated}>
+				<p className="menu-name">{user.name}</p>
+				<Link to="/account">Account</Link>
+				{user.role === "admin" ? <Link to="/admin">Admin</Link> : null}
+				<button type="button" onClick={signOut}>
+					Sign out
+				</button>
+			</div>
+		</>
+	);
+}
+
 /** `user` is undefined when nothing loaded it (an unknown address), so neither state is claimed. */
-export function Header({ user }: { user?: { name: string } | null }) {
+export function Header({ user }: { user?: User | null }) {
+	const icon = { size: 20, "aria-hidden": true } as const;
 	return (
 		<header className="topbar">
 			<div className="container topbar-inner">
 				<Link to="/" className="wordmark">
 					{SITE_NAME}
 				</Link>
-				<nav className="nav" aria-label="Main">
-					<ThemeToggle />
-					<a className="btn btn-sm" href={GITHUB_URL} rel="noopener noreferrer">
-						GitHub
-					</a>
-					{/* On a phone a signed-in header has no room for this: alerts live in the account page. */}
-					<Link className={user ? "btn btn-sm" : "btn btn-sm btn-keep"} to="/alerts">
-						Personal alerts
-					</Link>
+				{/* On a phone this same list is the bar at the bottom of the screen. */}
+				<nav className="mainnav" aria-label="Main">
+					<NavLink to="/" end>
+						<Briefcase {...icon} />
+						Internships
+					</NavLink>
+					<NavLink to="/companies">
+						<Building2 {...icon} />
+						Companies
+					</NavLink>
 					{user ? (
-						<Link className="btn btn-sm btn-keep" to="/saved">
+						// Signed in, alerts are a section of the account page, so it is never "the current page".
+						<Link to="/account#alerts">
+							<Bell {...icon} />
+							Alerts
+						</Link>
+					) : (
+						<NavLink to="/alerts">
+							<Bell {...icon} />
+							Alerts
+						</NavLink>
+					)}
+					{user ? (
+						<NavLink to="/saved">
+							<Bookmark {...icon} />
 							Saved
-						</Link>
+						</NavLink>
 					) : null}
+				</nav>
+				<div className="topbar-end">
+					<ThemeToggle />
 					{user ? (
-						<Link className="btn btn-sm btn-primary" to="/account">
-							{user.name.split(" ")[0] || "Account"}
-						</Link>
+						<UserMenu user={user} />
 					) : user === null ? (
 						<Link className="btn btn-sm btn-primary" to="/login">
 							Sign in
 						</Link>
 					) : null}
-				</nav>
+				</div>
 			</div>
 		</header>
 	);
