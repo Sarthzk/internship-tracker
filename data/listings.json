@@ -10182,6 +10182,38 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "enrichment": {
+      "category": "swe",
+      "degree": "Computer Science, Information Technology, or a related field",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-24T04:34:26.696501Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 2
+    },
+    "external_id": "WD30286888-1",
+    "first_seen": "2026-12-24T04:31:03.166911Z",
+    "id": "workday:johnson-controls:WD30286888-1",
+    "is_remote": false,
+    "last_seen": "2026-12-24",
+    "locations": [
+      "Pune-Maharashtra-India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30286888-1"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-12-23T11:45:47.452133Z",
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
