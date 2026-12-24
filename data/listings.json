@@ -3335,7 +3335,7 @@
   },
   {
     "category": "data_ml",
-    "closed_at": null,
+    "closed_at": "2026-12-24T06:46:03.829685Z",
     "company": "Honeywell",
     "company_slug": "honeywell",
     "date_posted": "2026-12-23",
@@ -3348,10 +3348,10 @@
     "locations": [
       "Pune, Maharashtra, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Intern Bachelors AI",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164588"
   },

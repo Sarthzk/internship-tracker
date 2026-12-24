@@ -1514,7 +1514,7 @@
     "cities": [
       "Pune"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-24T06:46:03.829685+00:00",
     "company": "Honeywell",
     "company_slug": "honeywell",
     "date_posted": "2026-12-23",
@@ -1523,7 +1523,7 @@
     "id": "oracle_hcm:honeywell:164588",
     "is_remote": false,
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "term": "unknown",
     "title": "Intern Bachelors AI",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164588"
