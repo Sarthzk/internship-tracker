@@ -4246,26 +4246,6 @@
     "batches": [],
     "category": "data_ml",
     "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-11-24T19:10:47.272082+00:00",
-    "company": "LSEG",
-    "company_slug": "lseg",
-    "date_posted": null,
-    "duration_months": null,
-    "first_seen": "2026-11-24T09:31:02.943857+00:00",
-    "id": "workday:lseg:R0123143",
-    "is_remote": false,
-    "start_year": null,
-    "status": "closed",
-    "term": "unknown",
-    "title": "AI/ML Intern",
-    "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/IND-Bangalore-TowerERMZ-Infin/AI-ML-Intern_R0123143"
-  },
-  {
-    "batches": [],
-    "category": "data_ml",
-    "cities": [
       "Hyderabad"
     ],
     "closed_at": null,
