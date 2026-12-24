@@ -8793,7 +8793,7 @@
       "model": "openai/gpt-oss-20b",
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "R5027950-2",
     "first_seen": "2026-11-04T20:51:05.533083Z",
@@ -8916,7 +8916,7 @@
       "model": "openai/gpt-oss-20b",
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "R5053913-1",
     "first_seen": "2026-12-21T03:45:45.417032Z",
@@ -9341,7 +9341,7 @@
       "model": "openai/gpt-oss-20b",
       "stipend": null,
       "term": "six_month",
-      "version": 2
+      "version": 3
     },
     "external_id": "15569",
     "first_seen": "2026-12-15T05:31:02.478882Z",
@@ -9437,9 +9437,12 @@
       "enriched_at": "2026-12-23T08:04:09.226982Z",
       "model": "openai/gpt-oss-20b",
       "non_tech": true,
+      "skills": [
+        "Excel"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "UNI4993-1",
     "first_seen": "2026-12-23T08:01:14.047496Z",
@@ -9469,9 +9472,16 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Algorithms",
+        "Machine learning",
+        "NLP",
+        "LLMs",
+        "Deep learning"
+      ],
       "stipend": null,
       "term": "six_month",
-      "version": 2
+      "version": 3
     },
     "external_id": "1191423",
     "first_seen": "2026-11-12T06:10:43.589728Z",
@@ -9501,9 +9511,14 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Python",
+        "Java",
+        "C++"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "1211843-2",
     "first_seen": "2026-11-04T20:51:05.533083Z",
@@ -9533,9 +9548,14 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Python",
+        "Java",
+        "C++"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "1211844",
     "first_seen": "2026-11-18T04:50:45.448080Z",
@@ -9657,9 +9677,14 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-24T07:19:58.404556Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Python",
+        "Java",
+        "C++"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "1215491-3",
     "first_seen": "2026-11-18T06:50:46.748294Z",
@@ -10795,9 +10820,14 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "PyTorch",
+        "C++",
+        "Python"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "2604253",
     "first_seen": "2026-10-29T09:10:42.406658Z",
@@ -10827,9 +10857,16 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "FPGA",
+        "Verilog",
+        "SystemVerilog",
+        "VHDL",
+        "C++"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "2604254",
     "first_seen": "2026-10-29T09:10:42.406658Z",
@@ -10859,9 +10896,14 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "LLMs",
+        "C++",
+        "Python"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "2604255",
     "first_seen": "2026-10-29T09:10:42.406658Z",
@@ -10891,9 +10933,13 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "C++",
+        "Python"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "2604256",
     "first_seen": "2026-10-29T09:10:42.406658Z",
@@ -10923,9 +10969,13 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-19T18:47:25.572768Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "C++",
+        "Python"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "2604257",
     "first_seen": "2026-10-29T09:10:42.406658Z",
@@ -10987,7 +11037,7 @@
       "model": "openai/gpt-oss-20b",
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "JR107412",
     "first_seen": "2026-12-21T10:45:49.355039Z",
@@ -11422,10 +11472,17 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-19T18:32:32.953909Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Deep learning",
+        "Algorithms",
+        "MATLAB",
+        "Python",
+        "C++"
+      ],
       "start_year": 2026,
       "stipend": null,
       "term": "six_month",
-      "version": 2
+      "version": 3
     },
     "external_id": "JR2024423",
     "first_seen": "2026-10-28T14:56:24.864120Z",
@@ -12507,9 +12564,12 @@
       "enriched_at": "2026-12-24T07:19:58.404556Z",
       "model": "openai/gpt-oss-20b",
       "non_tech": true,
+      "skills": [
+        "Excel"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "332883-1",
     "first_seen": "2026-11-17T18:40:47.574810Z",
@@ -12601,7 +12661,7 @@
       "model": "openai/gpt-oss-20b",
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "333657-1",
     "first_seen": "2026-12-22T09:31:03.499365Z",
@@ -12637,7 +12697,7 @@
       "non_tech": true,
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "333898-2",
     "first_seen": "2026-12-24T08:31:05.545578Z",
@@ -13929,7 +13989,7 @@
       "model": "openai/gpt-oss-20b",
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "R578272",
     "first_seen": "2026-12-03T17:50:43.475070Z",

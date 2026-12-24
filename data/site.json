@@ -4257,7 +4257,13 @@
     "first_seen": "2026-11-12T06:10:43.589728+00:00",
     "id": "workday:hpe:1191423",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "Algorithms",
+      "Machine learning",
+      "NLP",
+      "LLMs",
+      "Deep learning"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,
@@ -4280,7 +4286,11 @@
     "first_seen": "2026-11-04T20:51:05.533083+00:00",
     "id": "workday:hpe:1211843-2",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "Python",
+      "Java",
+      "C++"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,
@@ -4303,7 +4313,11 @@
     "first_seen": "2026-11-18T04:50:45.448080+00:00",
     "id": "workday:hpe:1211844",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "Python",
+      "Java",
+      "C++"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,
@@ -4349,7 +4363,11 @@
     "first_seen": "2026-11-18T06:50:46.748294+00:00",
     "id": "workday:hpe:1215491-3",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "Python",
+      "Java",
+      "C++"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,
@@ -5100,7 +5118,11 @@
     "first_seen": "2026-10-29T09:10:42.406658+00:00",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "PyTorch",
+      "C++",
+      "Python"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,
@@ -5125,7 +5147,13 @@
     "first_seen": "2026-10-29T09:10:42.406658+00:00",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "FPGA",
+      "Verilog",
+      "SystemVerilog",
+      "VHDL",
+      "C++"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,
@@ -5148,7 +5176,11 @@
     "first_seen": "2026-10-29T09:10:42.406658+00:00",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "LLMs",
+      "C++",
+      "Python"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,
@@ -5173,7 +5205,10 @@
     "first_seen": "2026-10-29T09:10:42.406658+00:00",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "C++",
+      "Python"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,
@@ -5196,7 +5231,10 @@
     "first_seen": "2026-10-29T09:10:42.406658+00:00",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "C++",
+      "Python"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,
@@ -5585,7 +5623,13 @@
     "first_seen": "2026-10-28T14:56:24.864120+00:00",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "Deep learning",
+      "Algorithms",
+      "MATLAB",
+      "Python",
+      "C++"
+    ],
     "start_year": 2026,
     "status": "open",
     "stipend": null,
