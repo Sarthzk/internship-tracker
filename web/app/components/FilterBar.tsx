@@ -18,7 +18,7 @@ import {
 export type FacetData = Record<Facet, FacetCount[]>;
 
 const TITLES: Record<Facet, string> = { category: "Role", city: "City", term: "Term" };
-const SORTS = { new: "Newest", company: "Company A to Z" } as const;
+const SORTS = { new: "Newest", company: "Company A to Z", match: "Best match" } as const;
 
 function label(facet: Facet, value: string): string {
 	if (facet === "category") return CATEGORY_LABEL[value] ?? value;
@@ -53,7 +53,16 @@ function Option({
 }
 
 /** One row of dropdowns and the chips for what is active. All state is in the URL. */
-export function FilterBar({ filters, facets }: { filters: Filters; facets: FacetData }) {
+export function FilterBar({
+	filters,
+	facets,
+	ranked,
+}: {
+	filters: Filters;
+	facets: FacetData;
+	/** Whether there is a profile to order by. */
+	ranked: boolean;
+}) {
 	const row = useRef<HTMLDivElement>(null);
 	// <details> has no "click elsewhere" or Esc of its own.
 	useEffect(() => {
@@ -133,11 +142,13 @@ export function FilterBar({ filters, facets }: { filters: Filters; facets: Facet
 				{menu(
 					`Sort: ${SORTS[filters.sort]}`,
 					false,
-					(Object.keys(SORTS) as Filters["sort"][]).map((s) => (
-						<Option key={s} close on={filters.sort === s} to={{ ...filters, sort: s }}>
-							{SORTS[s]}
-						</Option>
-					)),
+					(Object.keys(SORTS) as Filters["sort"][])
+						.filter((s) => ranked || s !== "match")
+						.map((s) => (
+							<Option key={s} close on={filters.sort === s} to={{ ...filters, sort: s }}>
+								{SORTS[s]}
+							</Option>
+						)),
 				)}
 			</div>
 			{hasFilters(filters) ? (
