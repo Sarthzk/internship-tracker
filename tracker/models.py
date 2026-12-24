@@ -190,7 +190,7 @@ class RawPosting(_Model):
     department: str | None = Field(default=None, exclude=True, repr=False)
 
 
-ENRICHMENT_VERSION = 2
+ENRICHMENT_VERSION = 3
 """Bumped when the extraction gains fields; open listings with an older version are redone."""
 
 
@@ -204,6 +204,8 @@ class Enrichment(_Model):
     category: Category | None = None  # only used when the title-based category is `other`
     non_tech: bool = False  # the text shows it is not a tech internship: hidden everywhere
     start_year: BatchYear | None = None  # the year it runs/starts; NOT a graduation batch
+    # Version 3: skills the text names, from the fixed list in tracker/skills.py.
+    skills: list[str] = Field(default_factory=list)
     version: int = 1
     model: str
     enriched_at: UtcDatetime
@@ -217,6 +219,7 @@ class Enrichment(_Model):
             ("category", None),
             ("non_tech", False),
             ("start_year", None),
+            ("skills", []),
             ("version", 1),
         ):
             if data.get(key) == default:

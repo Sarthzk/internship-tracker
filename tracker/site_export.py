@@ -52,6 +52,7 @@ def to_record(listing: Listing) -> dict[str, Any]:
         "duration_months": enrichment.duration_months if enrichment else None,
         "degrees": degree_levels(listing),
         "stipend": paid(listing),
+        "skills": enrichment.skills if enrichment else [],
         "status": listing.status.value,
         "closed_at": listing.closed_at.isoformat() if listing.closed_at else None,
     }

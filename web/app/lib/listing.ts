@@ -36,6 +36,7 @@ export const listingSchema = z.object({
 		.max(3)
 		.optional(),
 	stipend: z.string().max(80).nullish(),
+	skills: z.array(z.string().max(40)).max(5).optional(),
 	status: z.enum(["open", "closed"]),
 	closed_at: isoDate.nullable(),
 });
