@@ -164,7 +164,7 @@ def test_site_json_is_slim_stable_and_leaves_out_hidden_listings():
     assert set(first) == {
         "id", "company", "company_slug", "title", "category", "cities", "is_remote", "url",
         "first_seen", "date_posted", "batches", "term", "start_year", "duration_months",
-        "status", "closed_at", "degrees", "stipend",
+        "status", "closed_at", "degrees", "stipend", "skills",
     }  # fmt: skip
     text = site_export.site_text(records)
     assert text == site_export.site_text(json.loads(text))  # round-trips byte for byte
@@ -199,7 +199,11 @@ def test_version_2_fields_are_left_out_until_set():
     full = json.loads(
         old(version=ENRICHMENT_VERSION, category=Category.swe, non_tech=True).model_dump_json()
     )
-    assert full["version"] == 2 and full["category"] == "swe" and full["non_tech"] is True
+    assert (
+        full["version"] == ENRICHMENT_VERSION
+        and full["category"] == "swe"
+        and full["non_tech"] is True
+    )
 
 
 def test_degree_levels_and_stipend_shown_on_the_site():

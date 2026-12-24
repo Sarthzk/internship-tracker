@@ -33,6 +33,7 @@ export function toRow(l: Listing, now: string): Omit<Row, "hidden"> {
 		durationMonths: l.duration_months,
 		degrees: JSON.stringify(l.degrees ?? []),
 		stipend: l.stipend ?? null,
+		skills: JSON.stringify(l.skills ?? []),
 		status: l.status,
 		closedAt: l.closed_at,
 		updatedAt: now,
@@ -57,6 +58,7 @@ export function fromRow(r: typeof listings.$inferSelect): Listing {
 		duration_months: r.durationMonths,
 		degrees: JSON.parse(r.degrees),
 		stipend: r.stipend,
+		skills: JSON.parse(r.skills),
 		status: r.status as Listing["status"],
 		closed_at: r.closedAt,
 	};

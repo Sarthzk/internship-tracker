@@ -19,6 +19,7 @@ from typing import Protocol
 from pydantic import BaseModel, ConfigDict, ValidationError
 
 from tracker.models import ENRICHMENT_VERSION, Category, Enrichment, Listing, Status, Term
+from tracker.skills import find_skills
 
 log = logging.getLogger(__name__)
 
@@ -211,7 +212,11 @@ async def extract(
             log.warning("enrichment request failed: %s", type(exc).__name__)
             return None
         return Enrichment(
-            model=model, enriched_at=now, version=ENRICHMENT_VERSION, **validate(extraction, text)
+            model=model,
+            enriched_at=now,
+            version=ENRICHMENT_VERSION,
+            skills=find_skills(f"{title}\n{description or ''}"),
+            **validate(extraction, text),
         )
     return None
 
@@ -229,9 +234,18 @@ def merge_enrichment(old: Enrichment | None, new: Enrichment) -> Enrichment:
         return new
     keep = {
         name: getattr(old, name)
-        for name in ("eligible_batches", "duration_months", "stipend", "degree")
+        for name in (
+            "eligible_batches",
+            "duration_months",
+            "stipend",
+            "degree",
+            "category",
+            "start_year",
+        )
         if getattr(old, name) is not None
     }
+    if old.non_tech:
+        keep["non_tech"] = True
     if old.term != Term.unknown:
         keep["term"] = old.term
     return new.model_copy(update=keep)
@@ -259,6 +273,16 @@ async def enrich_new(
             break
         description = await describe(listing)
         if not description:
+            continue
+        old = listing.enrichment
+        if old is not None and old.version == 2:
+            # Only the skills are new, and they need no model call.
+            found = find_skills(f"{listing.title}\n{description}")
+            listing.enrichment = old.model_copy(
+                update={"skills": found, "version": ENRICHMENT_VERSION}
+            )
+            attempted += 1
+            done += 1
             continue
         if attempted and pause:
             await asyncio.sleep(pause)

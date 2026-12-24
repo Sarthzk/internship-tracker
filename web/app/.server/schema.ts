@@ -20,6 +20,7 @@ export const listings = sqliteTable(
 		durationMonths: integer("duration_months"),
 		degrees: text("degrees").notNull().default("[]"), // JSON array
 		stipend: text("stipend"),
+		skills: text("skills").notNull().default("[]"), // JSON array
 		status: text("status").notNull(),
 		closedAt: text("closed_at"),
 		hidden: integer("hidden", { mode: "boolean" }).notNull().default(false), // admin switch, kept across ingests

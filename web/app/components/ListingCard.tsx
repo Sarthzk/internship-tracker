@@ -63,6 +63,9 @@ export function ListingCard({ item, showCompany = true }: { item: Item; showComp
 						<span key={t}>{t}</span>
 					))}
 				</p>
+				{item.skills?.length ? (
+					<p className="listing-skills">Skills: {item.skills.join(", ")}</p>
+				) : null}
 				<div className="tags">
 					{item.why?.map((reason) => (
 						<span key={reason} className="tag tag-why">
