@@ -44,6 +44,9 @@ def build_payload(data_dir: Path) -> bytes:
         for _, record in sorted(load_health(data_dir / "health.json").items())
     ]
     payload: dict[str, Any] = {"listings": listings, "health": health}
+    history_path = data_dir / "history.json"
+    if history_path.exists():
+        payload["history"] = json.loads(history_path.read_text(encoding="utf-8"))
     return json.dumps(payload, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode()
 
 

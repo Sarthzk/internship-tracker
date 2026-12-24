@@ -24,3 +24,11 @@ export function ages(l: { first_seen: string; date_posted: string | null }, now:
 }
 
 export const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+
+const MONTH = new Intl.DateTimeFormat("en-IN", {
+	month: "short",
+	year: "numeric",
+	timeZone: "UTC",
+});
+/** "2026-12" -> "Dec 2026" */
+export const monthName = (key: string) => MONTH.format(new Date(`${key}-01T00:00:00Z`));

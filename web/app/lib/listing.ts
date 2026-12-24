@@ -55,5 +55,12 @@ export type Health = z.infer<typeof healthSchema>;
 export const ingestSchema = z.object({
 	listings: z.array(listingSchema).max(5000),
 	health: z.array(healthSchema).max(2000),
+	// company slug -> "YYYY-MM" -> postings first seen that month (tracker/history.py)
+	history: z
+		.record(
+			z.string().max(80),
+			z.record(z.string().regex(/^\d{4}-\d{2}$/), z.number().int().min(0).max(100_000)),
+		)
+		.optional(),
 });
 export type IngestPayload = z.infer<typeof ingestSchema>;

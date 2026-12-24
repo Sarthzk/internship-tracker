@@ -14,6 +14,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any
 
+from tracker import history
 from tracker.derive import (
     batches,
     canonical_cities,
@@ -87,4 +88,5 @@ def generate(data_dir: Path, now: datetime) -> bool:
         {c.slug: c for c in load_companies(companies_path)} if companies_path.exists() else None
     )
     listings = load_listings(data_dir / "listings.json")
+    history.generate(data_dir, listings, now)
     return write_if_changed(data_dir / "site.json", site_text(build(listings, now, companies)))

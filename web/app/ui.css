@@ -1068,3 +1068,18 @@ dialog.confirm::backdrop {
 	flex-wrap: wrap;
 	gap: var(--space-xs) var(--space-md);
 }
+
+/* Month by month counts on a company page */
+.history {
+	margin-top: var(--space-lg);
+}
+.history h2 {
+	font-size: var(--text-md);
+	margin-bottom: var(--space-xs);
+}
+.history ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-xs) var(--space-md);
+	margin-top: var(--space-xs);
+}
