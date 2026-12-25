@@ -3,6 +3,7 @@ interface Env {
 	INGEST_SECRET: string;
 	RESEND_API_KEY?: string; // unset: the daily email is off
 	BETTER_AUTH_SECRET: string;
+	GROQ_API_KEY?: string; // unset: the application kit is off
 	GOOGLE_CLIENT_ID?: string;
 	GOOGLE_CLIENT_SECRET?: string;
 	GITHUB_CLIENT_ID?: string;

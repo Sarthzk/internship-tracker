@@ -1,5 +1,5 @@
 import { Bookmark } from "lucide-react";
-import { Link, useFetcher } from "react-router";
+import { Link, useFetcher, useRouteLoaderData } from "react-router";
 import { CATEGORY_LABEL, TERM_LABEL } from "~/lib/filters";
 import type { Listing } from "~/lib/listing";
 
@@ -28,6 +28,15 @@ function SaveButton({ id, title, saved }: { id: string; title: string; saved: bo
 	);
 }
 
+export function PrepareLink({ id, title }: { id: string; title: string }) {
+	return (
+		<Link className="btn btn-sm" to={`/kit?role=${encodeURIComponent(id)}`} rel="nofollow">
+			Prepare
+			<span className="visually-hidden"> an application for {title}</span>
+		</Link>
+	);
+}
+
 function facts(l: Listing): string[] {
 	const out = [l.cities.length ? l.cities.join(", ") : "India"];
 	if (l.duration_months) out.push(`${l.duration_months} months`);
@@ -42,6 +51,7 @@ function facts(l: Listing): string[] {
 export function ListingCard({ item, showCompany = true }: { item: Item; showCompany?: boolean }) {
 	const closed = item.status === "closed";
 	const others = item.others ?? [];
+	const kit = useRouteLoaderData<{ kit?: boolean }>("root")?.kit;
 	return (
 		<li className="listing" data-closed={closed}>
 			<span className="tile" aria-hidden="true">
@@ -98,6 +108,7 @@ export function ListingCard({ item, showCompany = true }: { item: Item; showComp
 					) : (
 						<SaveButton id={item.id} title={item.title} saved={item.saved} />
 					)}
+					{kit && !closed ? <PrepareLink id={item.id} title={item.title} /> : null}
 					{closed ? null : (
 						<a
 							className="btn btn-primary btn-sm"

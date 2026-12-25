@@ -56,3 +56,11 @@ Off, and hidden on the account page, until the `RESEND_API_KEY` secret is set. T
 
 Free plan: 100 emails a day, so there are 100 places (`EMAIL_PLACES`). Failures log `digest_failed`.
 To switch it off, delete the secret.
+
+## Application kit
+
+For one role, resume fit and words to apply with; code in `app/.server/kit.ts`, limits in `plan.ts`.
+Off, and hidden everywhere, until `npx wrangler secret put GROQ_API_KEY` is run. To switch it off,
+delete the secret. Model: `KIT_MODEL` (a Groq preview model; change it there if it is withdrawn).
+Free plan: about one kit a minute (8,000 tokens a minute) and 80 a day (`KITS_PER_DAY`).
+Failures log `kit_failed` with the status only.

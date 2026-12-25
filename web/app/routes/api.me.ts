@@ -3,6 +3,7 @@ import { setAlerts } from "~/.server/alerts";
 import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { canEmail, setEmail } from "~/.server/digest";
+import { saveResume } from "~/.server/kit";
 import {
 	profileSchema,
 	removeApplication,
@@ -44,6 +45,11 @@ export async function action({ request, context }: Route.ActionArgs) {
 		const on = form.get("on") === "1";
 		const allowed = !on || (Boolean(env.RESEND_API_KEY) && canEmail(user));
 		return { ok: allowed && (await setEmail(db, user.id, on)) };
+	}
+
+	if (form.get("intent") === "resume") {
+		if (!env.GROQ_API_KEY) return new Response("Not found", { status: 404 });
+		return { ok: await saveResume(db, user.id, String(form.get("text") ?? "")) };
 	}
 
 	if (form.get("intent") === "profile") {

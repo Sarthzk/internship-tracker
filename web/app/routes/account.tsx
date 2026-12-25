@@ -5,10 +5,12 @@ import { alertsOn, DAILY_LIMIT, hasTelegram } from "~/.server/alerts";
 import { providers as enabledProviders, getUser, telegramBotId } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { canEmail, emailOn } from "~/.server/digest";
+import { getResume, RESUME_MAX } from "~/.server/kit";
 import { getProfile } from "~/.server/personal";
 import { account } from "~/.server/schema";
 import { ConnectAccounts, PROVIDER_NAMES } from "~/components/ConnectAccounts";
 import { Picks } from "~/components/Picks";
+import { ResumeCard } from "~/components/ResumeCard";
 import { authClient } from "~/lib/auth-client";
 import { CITY_NAMES, canonicalCity } from "~/lib/cities";
 import { CATEGORY_LABEL } from "~/lib/filters";
@@ -34,6 +36,12 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		telegram: await hasTelegram(getDb(context.cloudflare.env.DB), user.id),
 		alertsOn: await alertsOn(getDb(context.cloudflare.env.DB), user.id),
 		dailyLimit: DAILY_LIMIT,
+		resume: context.cloudflare.env.GROQ_API_KEY
+			? {
+					text: (await getResume(getDb(context.cloudflare.env.DB), user.id))?.text ?? "",
+					max: RESUME_MAX,
+				}
+			: null,
 		// null hides the daily email until it can actually be sent.
 		email: context.cloudflare.env.RESEND_API_KEY
 			? { can: canEmail(user), on: await emailOn(getDb(context.cloudflare.env.DB), user.id) }
@@ -80,6 +88,7 @@ export default function Account({ loaderData }: Route.ComponentProps) {
 			<div className="account">
 				<nav className="account-nav only-wide" aria-label="Account sections">
 					<a href="#profile">Profile</a>
+					{loaderData.resume ? <a href="#resume">Resume</a> : null}
 					<a href="#alerts">Alerts</a>
 					<a href="#sign-in">Sign-in methods</a>
 					<a href="#data">Your data</a>
@@ -160,6 +169,10 @@ export default function Account({ loaderData }: Route.ComponentProps) {
 							</div>
 						</Form>
 					</section>
+
+					{loaderData.resume ? (
+						<ResumeCard saved={loaderData.resume.text} max={loaderData.resume.max} />
+					) : null}
 
 					<section className="panel" id="alerts" aria-labelledby="alerts-h">
 						<h2 id="alerts-h">Alerts</h2>

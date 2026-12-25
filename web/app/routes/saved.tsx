@@ -1,9 +1,10 @@
 import { useEffect, useRef } from "react";
-import { Link, redirect, useFetcher, useSearchParams } from "react-router";
+import { Link, redirect, useFetcher, useRouteLoaderData, useSearchParams } from "react-router";
 import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { listApplications, listBookmarks } from "~/.server/personal";
 import { APPLICATION_STATUSES } from "~/.server/schema";
+import { PrepareLink } from "~/components/ListingCard";
 import type { Route } from "./+types/saved";
 
 export function meta() {
@@ -34,6 +35,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 			.map((b) => ({ listingId: b.listingId, company: b.company, title: b.title, url: b.url })),
 		applications: applications.map((a) => ({
 			id: a.id,
+			listingId: a.listingId,
 			company: a.company,
 			title: a.title,
 			url: a.url,
@@ -103,6 +105,7 @@ function Notes({ id, title, notes }: { id: string; title: string; notes: string 
 export default function Saved({ loaderData }: Route.ComponentProps) {
 	const { bookmarks, applications, statuses } = loaderData;
 	const [params] = useSearchParams();
+	const kit = useRouteLoaderData<{ kit?: boolean }>("root")?.kit;
 	const asked = params.get("stage");
 	const stage = statuses.find((s) => s === asked) ?? "saved";
 	const count = (s: string) =>
@@ -151,6 +154,7 @@ export default function Saved({ loaderData }: Route.ComponentProps) {
 								</h2>
 							</div>
 							<div className="listing-actions">
+								{kit ? <PrepareLink id={b.listingId} title={b.title} /> : null}
 								<Post fields={{ intent: "track", listingId: b.listingId }}>
 									<button type="submit" className="btn btn-sm btn-primary">
 										Track application
@@ -176,6 +180,7 @@ export default function Saved({ loaderData }: Route.ComponentProps) {
 								<Notes id={a.id} title={a.title} notes={a.notes} />
 							</div>
 							<div className="listing-actions">
+								{kit ? <PrepareLink id={a.listingId} title={a.title} /> : null}
 								<Post fields={{ intent: "update", id: a.id }}>
 									<label className="visually-hidden" htmlFor={`s-${a.id}`}>
 										Stage for {a.title}

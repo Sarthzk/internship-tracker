@@ -4,7 +4,7 @@ import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { emailOn } from "~/.server/digest";
 import { getProfile, listApplications, listBookmarks } from "~/.server/personal";
-import { account, session } from "~/.server/schema";
+import { account, kit, resume, session } from "~/.server/schema";
 import type { Route } from "./+types/account.export";
 
 /** Everything we hold about the signed-in user (DPDP access right). Tokens and secrets are left out.
@@ -36,6 +36,8 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 				exportedAt: new Date().toISOString(),
 				user,
 				profile,
+				resume: (await db.select().from(resume).where(eq(resume.userId, user.id)))[0] ?? null,
+				applicationKits: await db.select().from(kit).where(eq(kit.userId, user.id)),
 				settings: {
 					telegramAlerts: await alertsOn(db, user.id),
 					dailyEmail: await emailOn(db, user.id),
