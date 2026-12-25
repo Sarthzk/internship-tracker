@@ -2,6 +2,7 @@ import { z } from "zod";
 import { setAlerts } from "~/.server/alerts";
 import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
+import { canEmail, setEmail } from "~/.server/digest";
 import {
 	profileSchema,
 	removeApplication,
@@ -37,6 +38,12 @@ export async function action({ request, context }: Route.ActionArgs) {
 	if (form.get("intent") === "alerts") {
 		const ok = await setAlerts(db, user.id, form.get("on") === "1");
 		return ok ? { ok: true } : new Response("Save your profile first", { status: 409 });
+	}
+
+	if (form.get("intent") === "email") {
+		const on = form.get("on") === "1";
+		const allowed = !on || (Boolean(env.RESEND_API_KEY) && canEmail(user));
+		return { ok: allowed && (await setEmail(db, user.id, on)) };
 	}
 
 	if (form.get("intent") === "profile") {

@@ -4,6 +4,7 @@ import { Form, redirect, useFetcher } from "react-router";
 import { alertsOn, DAILY_LIMIT, hasTelegram } from "~/.server/alerts";
 import { providers as enabledProviders, getUser, telegramBotId } from "~/.server/auth";
 import { getDb } from "~/.server/db";
+import { canEmail, emailOn } from "~/.server/digest";
 import { getProfile } from "~/.server/personal";
 import { account } from "~/.server/schema";
 import { ConnectAccounts, PROVIDER_NAMES } from "~/components/ConnectAccounts";
@@ -33,6 +34,10 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		telegram: await hasTelegram(getDb(context.cloudflare.env.DB), user.id),
 		alertsOn: await alertsOn(getDb(context.cloudflare.env.DB), user.id),
 		dailyLimit: DAILY_LIMIT,
+		// null hides the daily email until it can actually be sent.
+		email: context.cloudflare.env.RESEND_API_KEY
+			? { can: canEmail(user), on: await emailOn(getDb(context.cloudflare.env.DB), user.id) }
+			: null,
 		on: enabledProviders(context.cloudflare.env),
 		botId: telegramBotId(context.cloudflare.env),
 		linkError: new URL(request.url).searchParams.get("error"),
@@ -50,8 +55,9 @@ const withSaved = <T,>(options: T[], saved: T[]) => [
 ];
 
 export default function Account({ loaderData }: Route.ComponentProps) {
-	const { user, providers, profile, telegram, alertsOn: alerts } = loaderData;
+	const { user, providers, profile, telegram, alertsOn: alerts, email } = loaderData;
 	const toggle = useFetcher();
+	const mail = useFetcher<{ ok: boolean }>();
 	const unknown = profile?.cities.filter((c) => !canonicalCity(c)) ?? [];
 	const methods = providers.map((p) => PROVIDER_NAMES[p as keyof typeof PROVIDER_NAMES] ?? p);
 	return (
@@ -179,6 +185,32 @@ export default function Account({ loaderData }: Route.ComponentProps) {
 									? "Save your profile above first, then switch alerts on."
 									: alertSummary(profile, loaderData.dailyLimit)}
 						</p>
+						{email?.can && profile ? (
+							<mail.Form method="post" action="/api/me">
+								<input type="hidden" name="intent" value="email" />
+								<input type="hidden" name="on" value={email.on ? "0" : "1"} />
+								<button
+									type="submit"
+									role="switch"
+									aria-checked={email.on}
+									className="switch"
+									disabled={mail.state !== "idle"}
+								>
+									Daily email
+								</button>
+							</mail.Form>
+						) : null}
+						{email ? (
+							<p className="notice">
+								{!email.can
+									? "We have no confirmed email address for this account. Accounts first created with Google or GitHub have one."
+									: !profile
+										? "Save your profile above first, then switch the daily email on."
+										: mail.data && !mail.data.ok
+											? "All email places are taken right now."
+											: `Each morning at 8, the new roles that fit your profile, sent to ${user.email}.`}
+							</p>
+						) : null}
 					</section>
 
 					<ConnectAccounts

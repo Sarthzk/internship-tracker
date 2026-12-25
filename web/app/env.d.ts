@@ -1,6 +1,7 @@
 /** Secrets are set with `wrangler secret put` and are not in wrangler.jsonc, so type them here. */
 interface Env {
 	INGEST_SECRET: string;
+	RESEND_API_KEY?: string; // unset: the daily email is off
 	BETTER_AUTH_SECRET: string;
 	GOOGLE_CLIENT_ID?: string;
 	GOOGLE_CLIENT_SECRET?: string;

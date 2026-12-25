@@ -1,0 +1,1 @@
+ALTER TABLE `profile` ADD `email_on` integer DEFAULT false NOT NULL;

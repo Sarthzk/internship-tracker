@@ -24,6 +24,11 @@ export default function Privacy() {
 					We do not sell data, show ads, or share your details with companies. Sign-in passwords
 					never reach us: Google, GitHub and Telegram handle them.
 				</p>
+				<h2>Daily email</h2>
+				<p>
+					Off unless you turn it on. Resend, an email service, receives your address and the message
+					in order to deliver it. Every email has a link that stops them.
+				</p>
 				<h2>Your control</h2>
 				<p>
 					On your account page you can download everything we hold about you, or delete your

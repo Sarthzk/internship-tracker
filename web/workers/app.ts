@@ -1,5 +1,6 @@
 import { type AlertJob, consumeAlerts, telegramSender } from "../app/.server/alerts";
 import { getDb } from "../app/.server/db";
+import { type DigestJob, sendDigest } from "../app/.server/digest";
 import { HUB_SHARDS, hubName } from "../app/lib/hub-shards";
 import { clientKey, guard, overLimit, tooMany } from "./guard";
 import { isShared, sharedPage } from "./page-cache";
@@ -84,13 +85,33 @@ export default {
 			);
 		}
 	},
+	async scheduled(controller, env) {
+		if (!env.RESEND_API_KEY) return;
+		// Through the queue, which retries: the cron itself runs once.
+		const until = new Date(controller.scheduledTime).toISOString();
+		await env.ALERTS.send({ kind: "digest", until });
+	},
 	async queue(batch, env) {
+		const db = getDb(env.DB);
+		const alerts = [];
+		for (const m of batch.messages) {
+			const job = m.body;
+			if (job.kind !== "digest") {
+				alerts.push(m as Message<AlertJob>);
+				continue;
+			}
+			const apiKey = env.RESEND_API_KEY;
+			const result = apiKey
+				? await sendDigest(db, job, { apiKey, secret: env.BETTER_AUTH_SECRET }).catch(
+						() => "retry" as const,
+					)
+				: "done";
+			if (result === "done") m.ack();
+			else m.retry({ delaySeconds: Math.min(60 * 2 ** (m.attempts - 1), 3600) });
+		}
+		if (!alerts.length) return;
 		const token = env.TELEGRAM_LOGIN_BOT_TOKEN;
 		if (!token) throw new Error("TELEGRAM_LOGIN_BOT_TOKEN is not set"); // retried, then dead-lettered
-		await consumeAlerts(batch.messages, {
-			db: getDb(env.DB),
-			queue: env.ALERTS,
-			send: telegramSender(token),
-		});
+		await consumeAlerts(alerts, { db, queue: env.ALERTS, send: telegramSender(token) });
 	},
-} satisfies ExportedHandler<Env, AlertJob>;
+} satisfies ExportedHandler<Env, AlertJob | DigestJob>;

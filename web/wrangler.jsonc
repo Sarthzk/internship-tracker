@@ -28,6 +28,8 @@
 			}
 		]
 	},
+	// The daily email (app/.server/digest.ts): 02:30 UTC is 08:00 in India.
+	"triggers": { "crons": ["30 2 * * *"] },
 	"upload_source_maps": true,
 	"version_metadata": { "binding": "VERSION" },
 	// Approximate, per Cloudflare location. READS counts page renders (cached pages are not counted, so a

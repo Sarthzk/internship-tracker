@@ -13,6 +13,7 @@ export default [
 	route("login", "routes/login.tsx"),
 	route("account", "routes/account.tsx"),
 	route("account/export", "routes/account.export.ts"),
+	route("unsubscribe", "routes/unsubscribe.tsx"),
 	route("privacy", "routes/privacy.tsx"),
 	route("terms", "routes/terms.tsx"),
 	route("sitemap.xml", "routes/sitemap.ts"),
