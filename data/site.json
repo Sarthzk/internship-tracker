@@ -507,29 +507,6 @@
     "cities": [
       "Pune"
     ],
-    "closed_at": "2026-11-25T06:50:43.275554+00:00",
-    "company": "Eaton",
-    "company_slug": "eaton",
-    "date_posted": "2026-11-11",
-    "degrees": [],
-    "duration_months": null,
-    "first_seen": "2026-11-11T10:50:41.388369+00:00",
-    "id": "eightfold:eaton:687240121118",
-    "is_remote": false,
-    "skills": [],
-    "start_year": null,
-    "status": "closed",
-    "stipend": null,
-    "term": "unknown",
-    "title": "Apprentice. IT. Development Program",
-    "url": "https://eaton.eightfold.ai/careers/job/687240121118"
-  },
-  {
-    "batches": [],
-    "category": "swe",
-    "cities": [
-      "Pune"
-    ],
     "closed_at": "2026-12-24T06:15:47.873731+00:00",
     "company": "Eaton",
     "company_slug": "eaton",
