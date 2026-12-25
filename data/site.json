@@ -167,29 +167,6 @@
   },
   {
     "batches": [],
-    "category": "swe",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-11-25T18:01:16.850046+00:00",
-    "company": "Google",
-    "company_slug": "google",
-    "date_posted": "2026-11-16",
-    "degrees": [],
-    "duration_months": null,
-    "first_seen": "2026-11-16T07:40:43.386328+00:00",
-    "id": "custom:google:96299220855595718",
-    "is_remote": false,
-    "skills": [],
-    "start_year": 2027,
-    "status": "closed",
-    "stipend": null,
-    "term": "unknown",
-    "title": "Forward Deployed Engineer Intern, 2027",
-    "url": "https://www.google.com/about/careers/applications/jobs/results/96299220855595718"
-  },
-  {
-    "batches": [],
     "category": "other",
     "cities": [
       "Bengaluru"
