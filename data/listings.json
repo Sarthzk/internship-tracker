@@ -8799,7 +8799,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "workday:ge-vernova:R5027950-2",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "locations": [
       "Chennai"
     ],
@@ -8922,7 +8922,7 @@
     "first_seen": "2026-12-21T03:45:45.417032Z",
     "id": "workday:ge-vernova:R5053913-1",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "locations": [
       "Bengaluru"
     ],
@@ -9347,7 +9347,7 @@
     "first_seen": "2026-12-15T05:31:02.478882Z",
     "id": "workday:guidewire:15569",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "locations": [
       "India - Bangalore"
     ],
@@ -9448,7 +9448,7 @@
     "first_seen": "2026-12-23T08:01:14.047496Z",
     "id": "workday:hp:UNI4993-1",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
@@ -11043,7 +11043,7 @@
     "first_seen": "2026-12-21T10:45:49.355039Z",
     "id": "workday:micron:JR107412",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "locations": [
       "Sanand - 303A - AT/SSD/MOD, India"
     ],
@@ -11351,7 +11351,7 @@
     "first_seen": "2026-12-14T09:30:59.618699Z",
     "id": "workday:motorola-solutions:R71591",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "locations": [
       "Bangalore, India"
     ],
@@ -13995,7 +13995,7 @@
     "first_seen": "2026-12-03T17:50:43.475070Z",
     "id": "workday:stryker:R578272",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-25",
     "locations": [
       "Gurugram, India"
     ],
