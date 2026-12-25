@@ -124,14 +124,14 @@ export default function Kit({ loaderData, actionData }: Route.ComponentProps) {
 		<main className="container page narrow">
 			<div className="page-head">
 				<h1>{title}</h1>
-				<p className="notice aside-note">
+				<p className="notice kit-head">
 					{company}.{" "}
 					<a href={url} target="_blank" rel="noopener noreferrer">
 						Open the official page
 					</a>
 				</p>
 			</div>
-			{eligibility.length ? <p>{eligibility.join(" ")}</p> : null}
+			{eligibility.length ? <p className="kit-facts">{eligibility.join(" ")}</p> : null}
 			{kit ? (
 				<div className="stack">
 					<p className="notice">
@@ -192,7 +192,8 @@ export default function Kit({ loaderData, actionData }: Route.ComponentProps) {
 						<label className="tick">
 							<input type="checkbox" name="agree" required />
 							<span>
-								Send my resume text and this description to Groq, an AI service, to write the kit.
+								Send my resume text, degree, graduation year and this description to Groq, an AI
+								service, to write the kit.
 							</span>
 						</label>
 					)}

@@ -52,6 +52,15 @@ describe("checks", () => {
 		expect(invented("for 300 students", RESUME)).toBe(true);
 		expect(invented("Docker", RESUME)).toBe(true);
 	});
+	it("drops a guessed year of study, sentence by sentence", () => {
+		const k = checked(
+			{ ...ANSWER, why_you: "I am a final-year student. I built a portal in Python." },
+			RESUME,
+			"Intern at Acme",
+		);
+		expect(k.why_you).toBe("I built a portal in Python.");
+		expect(invented("As a third year student", "I am a third year student")).toBe(false);
+	});
 	it("keeps only what traces back to the resume", () => {
 		const k = checked(ANSWER, RESUME, "Intern at Acme");
 		expect(k.fit).toEqual([
