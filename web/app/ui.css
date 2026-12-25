@@ -1077,6 +1077,30 @@ dialog.confirm::backdrop {
 	text-decoration: underline;
 }
 
+.box {
+	width: 100%;
+	padding: var(--space-xs);
+	border: var(--rule-hair) solid var(--color-rule);
+	border-radius: var(--radius-card);
+	background: transparent;
+	color: var(--color-ink);
+	resize: vertical;
+}
+.form .tick {
+	display: flex;
+	align-items: start;
+	gap: var(--space-xs);
+}
+.kit-list {
+	display: grid;
+	gap: var(--space-md);
+}
+.kit-list li {
+	display: grid;
+	justify-items: start;
+	gap: var(--space-2xs);
+}
+
 /* Month by month counts on a company page */
 .history {
 	margin-top: var(--space-lg);

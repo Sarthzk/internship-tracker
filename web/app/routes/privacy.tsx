@@ -29,6 +29,13 @@ export default function Privacy() {
 					Off unless you turn it on. Resend, an email service, receives your address and the message
 					in order to deliver it. Every email has a link that stops them.
 				</p>
+				<h2>Resume and application kit</h2>
+				<p>
+					If you add a resume we store its text, without email addresses, phone numbers or links,
+					and the kits you make. The PDF stays on your device. When you ask for a kit, your resume
+					text and the job description you paste go to Groq, an AI service, which writes it. We do
+					not keep the description.
+				</p>
 				<h2>Your control</h2>
 				<p>
 					On your account page you can download everything we hold about you, or delete your

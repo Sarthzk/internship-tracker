@@ -1,3 +1,5 @@
 # Copy to .dev.vars. Cloudflare's public Turnstile test keys: always pass, work on localhost.
 TURNSTILE_SITEKEY=1x00000000000000000000AA
 TURNSTILE_SECRET=1x0000000000000000000000000000000AA
+# Optional: turns the application kit on. Never commit a real key.
+# GROQ_API_KEY=

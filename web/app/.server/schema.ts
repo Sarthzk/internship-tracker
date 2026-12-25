@@ -232,3 +232,32 @@ export const notification = sqliteTable(
 		index("notification_sent").on(t.userId, t.sentAt),
 	],
 );
+
+/** Resume text for the application kit, with contact details removed. */
+export const resume = sqliteTable("resume", {
+	userId: text("user_id")
+		.primaryKey()
+		.references(() => user.id, { onDelete: "cascade" }),
+	text: text("text").notNull(),
+	consentAt: integer("consent_at", { mode: "timestamp_ms" }), // agreed to send it to the AI service
+	updatedAt: timestamp("updated_at"),
+});
+
+/** One application kit per user and role. `result` is null while it is being made. The pasted job
+ *  description is never stored. */
+export const kit = sqliteTable(
+	"kit",
+	{
+		userId: owner(),
+		listingId: text("listing_id").notNull(),
+		company: text("company").notNull(),
+		title: text("title").notNull(),
+		url: text("url").notNull(),
+		result: text("result"), // JSON
+		createdAt: timestamp("created_at"),
+	},
+	(t) => [
+		uniqueIndex("kit_unique").on(t.userId, t.listingId),
+		index("kit_created").on(t.createdAt),
+	],
+);

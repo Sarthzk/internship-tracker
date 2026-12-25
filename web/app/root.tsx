@@ -17,7 +17,8 @@ import { SITE_NAME, SITE_URL } from "./lib/site";
 const THEME_SCRIPT = `try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}`;
 
 export async function loader({ request, context }: Route.LoaderArgs) {
-	return { user: await getUser(request, context.cloudflare.env) };
+	const env = context.cloudflare.env;
+	return { user: await getUser(request, env), kit: Boolean(env.GROQ_API_KEY) };
 }
 
 export function Layout({ children }: { children: React.ReactNode }) {
