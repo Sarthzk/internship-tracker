@@ -44,3 +44,15 @@ Create both queues once, **before** deploying a version that uses them:
 - Stop live updates: remove the `/api/live` branch in `workers/app.ts` (pages fall back to refetch on focus).
 - Stop ingest writes: delete the Worker secret `INGEST_SECRET` (every ingest then answers 401).
 - Hide a bad listing: `/admin`.
+
+## Daily email
+
+Sent by Resend at 02:30 UTC (08:00 IST) from `daily@zeroyoe.app`; code in `app/.server/digest.ts`.
+Off, and hidden on the account page, until the `RESEND_API_KEY` secret is set. To switch it on:
+
+1. Create a Resend account and add the domain `zeroyoe.app`.
+2. Add the DNS records Resend shows to the Cloudflare zone, then press Verify in Resend.
+3. Create an API key with sending access only and run `npx wrangler secret put RESEND_API_KEY`.
+
+Free plan: 100 emails a day, so there are 100 places (`EMAIL_PLACES`). Failures log `digest_failed`.
+To switch it off, delete the secret.

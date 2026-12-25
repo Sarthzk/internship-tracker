@@ -151,6 +151,7 @@ export const profile = sqliteTable(
 		cities: text("cities").notNull().default("[]"), // JSON array
 		categories: text("categories").notNull().default("[]"), // JSON array
 		alertsOn: integer("alerts_on", { mode: "boolean" }).notNull().default(false),
+		emailOn: integer("email_on", { mode: "boolean" }).notNull().default(false), // daily email
 		updatedAt: timestamp("updated_at"),
 	},
 	// Alert matching pages through subscribers in user_id order.

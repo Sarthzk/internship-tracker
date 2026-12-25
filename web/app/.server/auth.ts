@@ -80,6 +80,7 @@ export type AppUser = {
 	id: string;
 	name: string;
 	email: string;
+	emailVerified: boolean;
 	image: string | null;
 	role: string;
 };
@@ -97,6 +98,7 @@ export async function getUser(request: Request, env: Env): Promise<AppUser | nul
 			id: u.id,
 			name: u.name,
 			email: u.email,
+			emailVerified: u.emailVerified,
 			image: u.image ?? null,
 			role: u.role ?? "user",
 		};
