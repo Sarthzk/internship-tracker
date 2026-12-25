@@ -2914,29 +2914,6 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": "2026-11-25T19:31:04.413768+00:00",
-    "company": "Analog Devices",
-    "company_slug": "analog-devices",
-    "date_posted": null,
-    "degrees": [],
-    "duration_months": null,
-    "first_seen": "2026-11-25T19:01:16.267622+00:00",
-    "id": "workday:analog-devices:R269139",
-    "is_remote": false,
-    "skills": [],
-    "start_year": null,
-    "status": "closed",
-    "stipend": null,
-    "term": "unknown",
-    "title": "Product Application Intern",
-    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Product-Application-Intern_R269139"
-  },
-  {
-    "batches": [],
-    "category": "other",
-    "cities": [
-      "Bengaluru"
-    ],
     "closed_at": "2026-12-10T15:40:47.814540+00:00",
     "company": "Analog Devices",
     "company_slug": "analog-devices",
@@ -4259,7 +4236,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-25T19:30:59.258178+00:00",
     "company": "Hewlett Packard Enterprise",
     "company_slug": "hpe",
     "date_posted": null,
@@ -4274,7 +4251,7 @@
       "C++"
     ],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "External Intern",
