@@ -1192,32 +1192,6 @@
     "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004"
   },
   {
-    "batches": [],
-    "category": "swe",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-11-25T16:40:46.970721+00:00",
-    "company": "Stripe",
-    "company_slug": "stripe",
-    "date_posted": "2026-07-10",
-    "degrees": [
-      "UG",
-      "PG"
-    ],
-    "duration_months": null,
-    "first_seen": "2026-10-27T07:36:29.514766+00:00",
-    "id": "greenhouse:stripe:8031833",
-    "is_remote": false,
-    "skills": [],
-    "start_year": null,
-    "status": "closed",
-    "stipend": null,
-    "term": "unknown",
-    "title": "Software Engineer, Intern",
-    "url": "https://stripe.com/jobs/search?gh_jid=8031833"
-  },
-  {
     "batches": [
       2025,
       2026
