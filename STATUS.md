@@ -2,19 +2,21 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**228 companies tracked** · 224 OK · 3 failing · 1 blocked by site protection · 27 not tracked · Last updated: 2026-12-25 (IST)
+**228 companies tracked** · 221 OK · 3 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-25 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 721 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 91 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-24 | 0 |
-| Coursera | greenhouse | ⚠️ failing for 126 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
+| AMD | custom | ⚠️ failing for 722 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 92 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-24 | 0 |
+| Coursera | greenhouse | ⚠️ failing for 127 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
+| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-25 | 0 |
+| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-25 | 5 |
+| Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-25 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-25 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-25 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-25 | 1 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-25 | 0 |
-| Analog Devices | workday | ✅ OK | 2026-12-25 | 0 |
 | Apple | custom | ✅ OK | 2026-12-25 | 0 |
 | Applied Materials | workday | ✅ OK | 2026-12-25 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-25 | 0 |
@@ -29,8 +31,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Google | custom | ✅ OK | 2026-12-25 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-25 | 0 |
 | Intel | workday | ✅ OK | 2026-12-25 | 0 |
-| Marvell | workday | ✅ OK | 2026-12-25 | 5 |
-| Mastercard | workday | ✅ OK | 2026-12-25 | 0 |
 | Micron | workday | ✅ OK | 2026-12-25 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-25 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-25 | 0 |
