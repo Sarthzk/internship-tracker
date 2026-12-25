@@ -73,10 +73,10 @@
   },
   {
     "company_slug": "airbus",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": true,
     "last_count": 132,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-25",
     "zero_since": null
   },
@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 728,
+    "consecutive_failures": 729,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -136,10 +136,10 @@
   },
   {
     "company_slug": "analog-devices",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 13,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-25",
     "zero_since": null
   },
@@ -181,10 +181,10 @@
   },
   {
     "company_slug": "applied-materials",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 71,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-25",
     "zero_since": null
   },
@@ -343,10 +343,10 @@
   },
   {
     "company_slug": "browserstack",
-    "consecutive_failures": 2,
+    "consecutive_failures": 0,
     "failure_alerted": true,
     "last_count": 13,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2026-12-25",
     "zero_since": null
   },
@@ -415,10 +415,10 @@
   },
   {
     "company_slug": "cisco",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 99,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-25",
     "zero_since": null
   },
@@ -496,7 +496,7 @@
   },
   {
     "company_slug": "coursera",
-    "consecutive_failures": 133,
+    "consecutive_failures": 134,
     "failure_alerted": false,
     "last_count": 0,
     "last_error": "FetchError: HTTP 404 from boards-api.greenhouse.io",
@@ -541,7 +541,7 @@
   },
   {
     "company_slug": "deutsche-bank",
-    "consecutive_failures": 5,
+    "consecutive_failures": 6,
     "failure_alerted": true,
     "last_count": 125,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -640,10 +640,10 @@
   },
   {
     "company_slug": "equifax",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 0,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-25",
     "zero_since": null
   },
@@ -775,19 +775,19 @@
   },
   {
     "company_slug": "ge-healthcare",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 65,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-25",
     "zero_since": null
   },
   {
     "company_slug": "ge-vernova",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": true,
     "last_count": 169,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-25",
     "zero_since": null
   },
@@ -874,10 +874,10 @@
   },
   {
     "company_slug": "guidewire",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 33,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-25",
     "zero_since": null
   },
@@ -964,19 +964,19 @@
   },
   {
     "company_slug": "intel",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 22,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-25",
     "zero_since": null
   },
   {
     "company_slug": "invesco",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 47,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2026-12-25",
     "zero_since": null
   },
@@ -1018,7 +1018,7 @@
   },
   {
     "company_slug": "jpmorgan-chase",
-    "consecutive_failures": 98,
+    "consecutive_failures": 99,
     "failure_alerted": false,
     "last_count": 129,
     "last_error": "FetchError: HTTP 302 from jpmc.fa.oraclecloud.com",
@@ -1117,7 +1117,7 @@
   },
   {
     "company_slug": "lseg",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "failure_alerted": false,
     "last_count": 71,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1135,10 +1135,10 @@
   },
   {
     "company_slug": "mastercard",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 31,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-25",
     "zero_since": null
   },
@@ -1324,10 +1324,10 @@
   },
   {
     "company_slug": "nvidia",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 71,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-25",
     "zero_since": null
   },
@@ -1414,7 +1414,7 @@
   },
   {
     "company_slug": "philips",
-    "consecutive_failures": 5,
+    "consecutive_failures": 6,
     "failure_alerted": true,
     "last_count": 23,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1531,7 +1531,7 @@
   },
   {
     "company_slug": "rippling",
-    "consecutive_failures": 698,
+    "consecutive_failures": 699,
     "failure_alerted": true,
     "last_count": 9,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1549,10 +1549,10 @@
   },
   {
     "company_slug": "rockwell-automation",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 17,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-25",
     "zero_since": null
   },
@@ -1648,10 +1648,10 @@
   },
   {
     "company_slug": "shell",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": true,
     "last_count": 7,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-25",
     "zero_since": null
   },
@@ -1711,10 +1711,10 @@
   },
   {
     "company_slug": "sprinklr",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 6,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-25",
     "zero_since": null
   },
@@ -1846,10 +1846,10 @@
   },
   {
     "company_slug": "thomson-reuters",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 23,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-25",
     "zero_since": null
   },
@@ -1945,10 +1945,10 @@
   },
   {
     "company_slug": "unisys",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 27,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-25",
     "zero_since": null
   },
