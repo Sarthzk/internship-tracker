@@ -3,7 +3,7 @@ import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { readListings } from "~/.server/ingest";
 import { listBookmarks } from "~/.server/personal";
-import { BrowseLinks } from "~/components/BrowseLinks";
+import { BrowseLinks, RoastifyNote } from "~/components/BrowseLinks";
 import { type Item, ListingCard } from "~/components/ListingCard";
 import { isNew, parseFilters, toSearch } from "~/lib/filters";
 import { ages, plural } from "~/lib/format";
@@ -91,6 +91,7 @@ export default function Internships({ loaderData }: Route.ComponentProps) {
 				))}
 			</ul>
 			<BrowseLinks pages={others} />
+			<RoastifyNote />
 		</main>
 	);
 }

@@ -1069,6 +1069,14 @@ dialog.confirm::backdrop {
 	gap: var(--space-xs) var(--space-md);
 }
 
+.aside-note {
+	margin-top: var(--space-xl);
+}
+.aside-note a {
+	color: var(--color-accent);
+	text-decoration: underline;
+}
+
 /* Month by month counts on a company page */
 .history {
 	margin-top: var(--space-lg);
