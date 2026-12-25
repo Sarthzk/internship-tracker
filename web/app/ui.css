@@ -1077,6 +1077,13 @@ dialog.confirm::backdrop {
 	text-decoration: underline;
 }
 
+.kit-head a {
+	color: var(--color-accent);
+	text-decoration: underline;
+}
+.kit-facts {
+	margin-bottom: var(--space-md);
+}
 .box {
 	width: 100%;
 	padding: var(--space-xs);

@@ -33,8 +33,8 @@ export default function Privacy() {
 				<p>
 					If you add a resume we store its text, without email addresses, phone numbers or links,
 					and the kits you make. The PDF stays on your device. When you ask for a kit, your resume
-					text and the job description you paste go to Groq, an AI service, which writes it. We do
-					not keep the description.
+					text, degree, graduation year and the job description you paste go to Groq, an AI service,
+					which writes it. We do not keep the description.
 				</p>
 				<h2>Your control</h2>
 				<p>

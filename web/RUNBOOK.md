@@ -61,6 +61,7 @@ To switch it off, delete the secret.
 
 For one role, resume fit and words to apply with; code in `app/.server/kit.ts`, limits in `plan.ts`.
 Off, and hidden everywhere, until `npx wrangler secret put GROQ_API_KEY` is run. To switch it off,
-delete the secret. Model: `KIT_MODEL` (a Groq preview model; change it there if it is withdrawn).
+delete the secret. Model: `KIT_MODEL`. Keep it a Groq production model: preview models are outside its data agreement.
+It shares the model's limit with anything else on the same Groq account.
 Free plan: about one kit a minute (8,000 tokens a minute) and 80 a day (`KITS_PER_DAY`).
 Failures log `kit_failed` with the status only.
