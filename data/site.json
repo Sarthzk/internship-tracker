@@ -1452,29 +1452,6 @@
     "batches": [],
     "category": "other",
     "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-11-25T19:10:45.739230+00:00",
-    "company": "American Express",
-    "company_slug": "american-express",
-    "date_posted": "2026-11-18",
-    "degrees": [],
-    "duration_months": null,
-    "first_seen": "2026-11-18T07:10:51.783851+00:00",
-    "id": "oracle_hcm:american-express:26016754",
-    "is_remote": false,
-    "skills": [],
-    "start_year": null,
-    "status": "closed",
-    "stipend": null,
-    "term": "unknown",
-    "title": "Apprentice",
-    "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016754"
-  },
-  {
-    "batches": [],
-    "category": "other",
-    "cities": [
       "Gurugram"
     ],
     "closed_at": "2026-12-09T05:34:30.988928+00:00",
