@@ -203,7 +203,7 @@ export default function Account({ loaderData }: Route.ComponentProps) {
 						{email ? (
 							<p className="notice">
 								{!email.can
-									? "The daily email needs a Google or GitHub sign-in: Telegram gives us no address."
+									? "We have no confirmed email address for this account. Accounts first created with Google or GitHub have one."
 									: !profile
 										? "Save your profile above first, then switch the daily email on."
 										: mail.data && !mail.data.ok
