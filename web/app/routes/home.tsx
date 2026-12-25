@@ -4,7 +4,7 @@ import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { readPublished } from "~/.server/ingest";
 import { getProfile, listBookmarks } from "~/.server/personal";
-import { BrowseLinks } from "~/components/BrowseLinks";
+import { BrowseLinks, RoastifyNote } from "~/components/BrowseLinks";
 import { type FacetData, FilterBar } from "~/components/FilterBar";
 import { type Item, ListingCard } from "~/components/ListingCard";
 import {
@@ -221,6 +221,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 						</div>
 					) : null}
 					<BrowseLinks pages={browse} />
+					<RoastifyNote />
 				</section>
 			</div>
 		</main>

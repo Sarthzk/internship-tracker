@@ -1,6 +1,6 @@
 import { Bell, Bookmark, Briefcase, Building2 } from "lucide-react";
 import { Link, NavLink, useLocation } from "react-router";
-import { GITHUB_URL, SITE_NAME, TELEGRAM_URL } from "~/lib/site";
+import { GITHUB_URL, ROASTIFY_URL, SITE_NAME, TELEGRAM_URL } from "~/lib/site";
 import { ThemeToggle } from "./ThemeToggle";
 
 type User = { name: string; role: string };
@@ -101,6 +101,11 @@ export function Footer() {
 					<li>
 						<a href={GITHUB_URL} rel="noopener noreferrer">
 							Source on GitHub
+						</a>
+					</li>
+					<li>
+						<a href={ROASTIFY_URL} target="_blank" rel="noopener noreferrer">
+							Roastify
 						</a>
 					</li>
 					<li>
