@@ -8873,6 +8873,28 @@
     "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Hyderabad/Software-Engineering-Intern_R5050069-1"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "GE Vernova",
+    "company_slug": "ge-vernova",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R5050740",
+    "first_seen": "2026-12-26T18:15:47.564561Z",
+    "id": "workday:ge-vernova:R5050740",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Bengaluru"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Intern_R5050740"
+  },
+  {
     "category": "core",
     "closed_at": "2026-12-16T18:51:58.214854Z",
     "company": "GE Vernova",

@@ -3808,6 +3808,29 @@
   },
   {
     "batches": [],
+    "category": "other",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "GE Vernova",
+    "company_slug": "ge-vernova",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T18:15:47.564561+00:00",
+    "id": "workday:ge-vernova:R5050740",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Intern_R5050740"
+  },
+  {
+    "batches": [],
     "category": "core",
     "cities": [
       "Bengaluru"
