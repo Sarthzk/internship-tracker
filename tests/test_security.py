@@ -277,6 +277,11 @@ def test_silent_notified_marks_do_not_use_up_the_channel_cap():
     waiting = [li("acme", 3, now, notified=False)]
     old = [li("acme", 4, now - timedelta(hours=30))]
     assert alerts_sent_since(first_fetch + real + waiting + old, since, set()) == 2
+    # Non-tech listings are marked without an alert too (they are only on the website).
+    hr = [li("acme", n, now - timedelta(hours=1)) for n in range(5, 9)]
+    for listing in hr:
+        listing.category = "hr"
+    assert alerts_sent_since(real + hr, since, set()) == 2
     # This run's silent marks are excluded even when there are only a few of them.
     small = [li("tiny", 1, now), li("tiny", 2, now)]
     assert alerts_sent_since(real + small, since, {"greenhouse:tiny:1", "greenhouse:tiny:2"}) == 2

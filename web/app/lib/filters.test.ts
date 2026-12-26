@@ -126,3 +126,23 @@ describe("facetCounts", () => {
 		expect(facetCounts([], parse("city=Pune"), "city", NOW)).toEqual([{ value: "Pune", count: 0 }]);
 	});
 });
+
+describe("tech only", () => {
+	const mixed = [make(1), make(2, { category: "hr" }), make(3, { category: "other" })];
+
+	it("keeps every tech role and drops the rest", () => {
+		const f = parse("category=tech&category=hr");
+		expect(f.category).toEqual(["tech"]);
+		expect(applyFilters(mixed, f, NOW).map((l) => l.id)).toEqual(["x:1", "x:3"]);
+		expect(facetCounts(mixed, f, "category", NOW).map((c) => c.value)).toEqual([
+			"swe",
+			"other",
+			"hr",
+		]);
+	});
+
+	it("is replaced by a specific role, and replaces one", () => {
+		expect(toggle(parse("category=tech"), "category", "hr").category).toEqual(["hr"]);
+		expect(toggle(parse("category=hr"), "category", "tech").category).toEqual(["tech"]);
+	});
+});

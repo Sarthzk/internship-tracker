@@ -28,11 +28,11 @@ import type { Route } from "./+types/listings";
 
 export function meta(_: Route.MetaArgs) {
 	return [
-		{ title: `Open tech internships in India | ${SITE_NAME}` },
+		{ title: `Open internships in India | ${SITE_NAME}` },
 		{
 			name: "description",
 			content:
-				"Tech internships in India from official company career pages, checked every 15 minutes. Filter by role, city and term.",
+				"Internships in India from official company career pages, checked every 15 minutes. Filter by role, city and term.",
 		},
 		{ tagName: "link", rel: "canonical", href: `${SITE_URL}/internships` },
 	];
@@ -125,7 +125,7 @@ export default function Listings({ loaderData }: Route.ComponentProps) {
 	return (
 		<main className="container page">
 			<div className="page-head">
-				<h1>Tech internships in India</h1>
+				<h1>Internships in India</h1>
 				<p className="status-line">
 					<span>
 						<strong className="num">{openCount}</strong> open
@@ -190,7 +190,7 @@ export default function Listings({ loaderData }: Route.ComponentProps) {
 							<p>
 								{hasFilters(filters)
 									? "Try removing a filter, or get a message the moment a new one opens."
-									: "New ones are checked every 15 minutes. Join the channel to hear first."}
+									: "New ones are checked every 15 minutes. Join the Telegram channel to hear about tech roles first."}
 							</p>
 							<div className="searchrow">
 								{hasFilters(filters) ? (

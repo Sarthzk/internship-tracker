@@ -58,6 +58,8 @@ INTERNSHIP = _words(
 )
 
 SENIORITY = _words("senior", "staff", "principal", "lead", "manager", "director")
+# "Intern" closing its phrase is the job itself, whatever the words around it say.
+INTERN_LAST = re.compile(r"(?<![^\W_])interns?(?=\s*(?:$|[-–—/|,:;()\[]))", re.IGNORECASE)
 
 # Checked in this order; the first match wins. Anything tech-looking but unmatched is `other`.
 CATEGORY_KEYWORDS: list[tuple[Category, re.Pattern[str]]] = [
@@ -205,51 +207,83 @@ CATEGORY_KEYWORDS: list[tuple[Category, re.Pattern[str]]] = [
     ),
 ]
 
-NON_TECH = _words(
-    "hr",
-    "human resource",
-    "human resources",
-    "people",
-    "talent",
-    "recruiting",
-    "recruiter",
-    "recruitment",
-    "marketing",
-    "brand",
-    "content",
-    "video",
-    "editor",
-    "copywriter",
-    "copywriting",
-    "social media",
-    "graphic",
-    "communications",
-    "public relations",
-    "legal",
-    "patent",
-    "company secretary",
-    "counsel",
-    "sales",
-    "business development",
-    "account manager",
-    "customer success",
-    "customer support",
-    "finance",
-    "financial",
-    "accounting",
-    "accountant",
-    "audit",
-    "tax",
-    "treasury",
-    "payroll",
-    "procurement",
-    "operations",
-    "administrative",
-    "office",
-    "compliance",
-    "cfo",
-    "technician",
-)
+# The same for everything that is not tech, checked only when no tech word above matched.
+NON_TECH_KEYWORDS: list[tuple[Category, re.Pattern[str]]] = [
+    (
+        Category.hr,
+        _words(
+            "hr",
+            "human resource",
+            "human resources",
+            "people",
+            "talent",
+            "recruiting",
+            "recruiter",
+            "recruitment",
+            "payroll",
+        ),
+    ),
+    (
+        Category.finance,
+        _words(
+            "finance",
+            "financial",
+            "accounting",
+            "accountant",
+            "audit",
+            "tax",
+            "treasury",
+            "cfo",
+            "accounts",
+        ),
+    ),
+    (
+        Category.marketing,
+        _words(
+            "marketing",
+            "brand",
+            "content",
+            "video",
+            "editor",
+            "copywriter",
+            "copywriting",
+            "social media",
+            "graphic",
+            "communications",
+            "public relations",
+            "growth",
+        ),
+    ),
+    (
+        Category.business,
+        _words(
+            "legal",
+            "patent",
+            "company secretary",
+            "counsel",
+            "sales",
+            "business development",
+            "bd",
+            "aml",
+            "client services",
+            "account manager",
+            "customer success",
+            "customer support",
+            "procurement",
+            "sourcing",
+            "supply chain",
+            "operations",
+            "administrative",
+            "office",
+            "compliance",
+            "catalogue",
+        ),
+    ),
+    (
+        Category.non_tech,
+        _words("technician", "medical", "clinical", "wellness", "geoscience", "volunteer"),
+    ),
+]
 
 
 def is_india_location(locations: list[str]) -> bool:
@@ -257,7 +291,10 @@ def is_india_location(locations: list[str]) -> bool:
 
 
 def is_internship(title: str) -> bool:
-    return bool(INTERNSHIP.search(title)) and not SENIORITY.search(title)
+    """ "Product Manager Intern" is an internship; "Intern Program Manager" is not."""
+    if not INTERNSHIP.search(title):
+        return False
+    return not SENIORITY.search(title) or bool(INTERN_LAST.search(title))
 
 
 def _tech_category(title: str) -> Category | None:
@@ -279,13 +316,31 @@ ALWAYS_NON_TECH = _words(
 )
 
 
+# An engineering job named before those words wins: "SDE I Intern, University Talent Acquisition"
+# is the recruiting team's name, "Talent Acquisition Intern - Software Engineer hiring" is the job.
+ENGINEER = _words("sde", "swe", "software engineer", "software developer", "software development")
+
+
 def is_tech(title: str) -> bool:
     """Tech keywords win over non-tech ones ("Software Engineer Intern, Finance Systems" is tech),
-    except for ALWAYS_NON_TECH words. A title with neither (e.g. "Summer Analyst 2027") is kept as
-    `other`."""
-    if ALWAYS_NON_TECH.search(title):
-        return False
-    return _tech_category(title) is not None or not NON_TECH.search(title)
+    except for ALWAYS_NON_TECH words. A title with neither (e.g. "Summer Analyst 2027") counts as
+    tech, in `other`."""
+    if always := ALWAYS_NON_TECH.search(title):
+        engineer = ENGINEER.search(title)
+        return engineer is not None and engineer.start() < always.start()
+    return _tech_category(title) is not None or _non_tech_kind(title) is None
+
+
+def _non_tech_kind(title: str) -> Category | None:
+    for category, pattern in NON_TECH_KEYWORDS:
+        if pattern.search(title):
+            return category
+    return None
+
+
+def non_tech_category(title: str) -> Category:
+    """For a role already known not to be tech."""
+    return _non_tech_kind(title) or Category.non_tech
 
 
 def classify_category(title: str, department: str | None = None) -> Category:
@@ -298,14 +353,12 @@ def classify_category(title: str, department: str | None = None) -> Category:
 NON_TECH_URL = re.compile(r"non[-_ ]?tech(?:nology|nical)?(?![a-z])", re.IGNORECASE)
 
 
-def keep(posting: RawPosting) -> Category | None:
-    """The category if this is an India tech internship, else None (drop it)."""
-    if not is_internship(posting.title):
+def keep(posting: RawPosting, *, non_tech: bool = False) -> Category | None:
+    """The category if this is an internship in India, else None (drop it).
+
+    `non_tech` says the company's own title rule marks it as not tech."""
+    if not is_internship(posting.title) or not is_india_location(posting.locations):
         return None
-    if NON_TECH_URL.search(posting.url):
-        return None
-    if not is_india_location(posting.locations):
-        return None
-    if not is_tech(posting.title):
-        return None
+    if non_tech or NON_TECH_URL.search(posting.url) or not is_tech(posting.title):
+        return non_tech_category(posting.title)
     return classify_category(posting.title, posting.department)

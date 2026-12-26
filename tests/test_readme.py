@@ -355,5 +355,13 @@ def test_open_listings_of_switched_off_companies_are_hidden_but_not_closed():
     assert open_one.status == Status.open
 
 
-def test_an_hr_listing_let_in_earlier_is_hidden():
-    assert build([listing(1, title="Human Resource Business Patner-Intern")], NOW) == []
+def test_non_tech_listings_are_on_the_site_but_not_in_the_readme(tmp_path):
+    earlier = listing(1, title="Human Resource Business Patner-Intern")  # stored as swe back then
+    legal = listing(2, title="Legal Intern", category="business")
+    both = [earlier, legal, listing(3)]
+    assert [r["category"] for r in build(both, NOW)] == ["hr", "business", "swe"]
+    save_listings(tmp_path / "listings.json", both)
+    readme.generate(tmp_path, tmp_path, NOW)
+    text = (tmp_path / "README.md").read_text()
+    assert "Software Engineer Intern 3" in text
+    assert "Human Resource" not in text and "Legal" not in text

@@ -1,4 +1,4 @@
-import type { Listing } from "./listing";
+import { CATEGORIES, type Listing } from "./listing";
 
 export type Bar = { label: string; value: number };
 
@@ -34,7 +34,7 @@ export function buildStats(all: Listing[], now: number, weeks = 4) {
 	return {
 		open: open.length,
 		companies: new Set(open.map((l) => l.company_slug)).size,
-		byCategory: top(byCategory, 8),
+		byCategory: top(byCategory, CATEGORIES.length),
 		byCity: top(byCity, 8),
 		perWeek,
 	};

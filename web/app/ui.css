@@ -578,6 +578,9 @@ dialog.confirm::backdrop {
 	border: var(--rule-hair) solid var(--color-rule);
 	border-radius: var(--radius-pill);
 }
+.drops .segmented {
+	font-size: var(--text-sm);
+}
 .segmented a {
 	display: flex;
 	align-items: center;

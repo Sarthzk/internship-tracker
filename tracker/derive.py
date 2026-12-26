@@ -10,8 +10,8 @@ import unicodedata
 from collections.abc import Mapping
 from dataclasses import dataclass
 
-from tracker.filters import INDIA, _words, is_tech
-from tracker.models import Category, Company, Listing, Status, Term
+from tracker.filters import INDIA, _words, is_tech, non_tech_category
+from tracker.models import NON_TECH_CATEGORIES, Category, Company, Listing, Status, Term
 
 REMOTE = "Remote"
 INDIA_GENERIC = "India (multiple)"
@@ -96,14 +96,22 @@ def title_hints(title: str) -> TitleHints:
 
 def effective_category(listing: Listing) -> Category:
     """The title's category; when the title says nothing, the one the posting text supports."""
+    if is_non_tech(listing):
+        kept = listing.category in NON_TECH_CATEGORIES
+        return listing.category if kept else non_tech_category(listing.title)
     if listing.category == Category.other and listing.enrichment and listing.enrichment.category:
         return listing.enrichment.category
     return listing.category
 
 
 def is_non_tech(listing: Listing) -> bool:
-    # The title is checked again so that a filter fix also hides what an older filter let in.
-    return not is_tech(listing.title) or bool(listing.enrichment and listing.enrichment.non_tech)
+    """Not a tech internship: on the website, but not in the channel or the README."""
+    # The title is checked again so that a filter fix also reaches what an older filter let in.
+    return (
+        listing.category in NON_TECH_CATEGORIES
+        or not is_tech(listing.title)
+        or bool(listing.enrichment and listing.enrichment.non_tech)
+    )
 
 
 def is_unchecked(listing: Listing, companies: Mapping[str, Company]) -> bool:

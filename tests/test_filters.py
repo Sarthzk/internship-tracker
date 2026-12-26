@@ -43,6 +43,10 @@ def test_is_india_location(locations, expected):
         ("International Sales Manager", False),
         ("Senior Intern Program Manager", False),
         ("Intern Lead", False),
+        ("Manager, Internship Programs", False),
+        ("Product Manager Intern", True),
+        ("Associate Product Manager - Intern (2027)", True),
+        ("Unpaid Intern / Volunteer - Lead, Learning", True),
         ("Software Engineer", False),
     ],
 )
@@ -128,10 +132,37 @@ def test_keep_requires_all_three():
     assert keep(posting("Software Engineer Intern", ["Bengaluru"])) is Category.swe
     assert keep(posting("Software Engineer Intern", ["Indianapolis, IN"])) is None
     assert keep(posting("Software Engineer", ["Bengaluru"])) is None
-    assert keep(posting("Marketing Intern", ["Bengaluru"])) is None
 
 
-def test_postings_labelled_non_technology_in_their_link_are_dropped():
+@pytest.mark.parametrize(
+    "title,expected",
+    [
+        ("Marketing Intern", Category.marketing),
+        ("Graphic Designer - Intern", Category.marketing),
+        ("Talent Acquisition Intern - IT Recruitment", Category.hr),
+        ("Talent Acquisition Intern - Software Engineer hiring", Category.hr),
+        ("SDE I Intern, Amazon University Talent Acquisition", Category.swe),
+        ("Junior Payroll & HR Operations Intern", Category.hr),
+        ("Corporate Finance Intern", Category.finance),
+        ("Legal Intern", Category.business),
+        ("BD - Intern", Category.business),
+        ("Intern, Accounts Receivables", Category.finance),
+        ("Inside Sales - Internship", Category.business),
+        ("Technician Apprentice", Category.non_tech),
+        ("Summer Analyst 2027", Category.other),
+    ],
+)
+def test_every_kind_of_internship_is_kept(title, expected):
+    assert keep(posting(title, ["Pune"])) is expected
+
+
+def test_a_company_rule_marks_a_title_as_non_tech():
+    apprentice = posting("Technology Apprentice Hiring", ["Pune"])
+    assert keep(apprentice) is Category.swe
+    assert keep(apprentice, non_tech=True) is Category.non_tech
+
+
+def test_postings_labelled_non_technology_in_their_link_are_non_tech():
     from tracker.models import RawPosting
 
     def posting(url: str) -> RawPosting:
@@ -144,9 +175,14 @@ def test_postings_labelled_non_technology_in_their_link_are_dropped():
             url=url,
         )
 
-    assert keep(posting("https://db.example/job/Mumbai/Apprentice---Non-Technology_R1")) is None
-    assert keep(posting("https://db.example/job/Mumbai/Apprentice---Technology_R1")) is not None
-    assert keep(posting("https://db.example/job/Pune/Nontechnical-Intern_R2")) is None
+    assert (
+        keep(posting("https://db.example/job/Mumbai/Apprentice---Non-Technology_R1"))
+        is Category.non_tech
+    )
+    assert (
+        keep(posting("https://db.example/job/Mumbai/Apprentice---Technology_R1")) is Category.other
+    )
+    assert keep(posting("https://db.example/job/Pune/Nontechnical-Intern_R2")) is Category.non_tech
 
 
 def test_department_only_decides_when_the_title_says_nothing():

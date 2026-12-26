@@ -134,7 +134,7 @@ async def test_backfill_redoes_old_enrichment_without_losing_it():
     assert li.enrichment.category == Category.swe and li.enrichment.version == ENRICHMENT_VERSION
 
 
-async def test_non_tech_listing_is_never_announced_or_published(tmp_path):
+async def test_non_tech_listing_is_only_on_the_website(tmp_path):
     old_health(tmp_path)
     sender = FakeSender()
     completer = FakeCompleter(reply(non_tech=True, evidence="clinical affairs team"))
@@ -145,7 +145,7 @@ async def test_non_tech_listing_is_never_announced_or_published(tmp_path):
         await go(tmp_path, completer, sender=sender)
     [li] = load_listings(tmp_path / "listings.json")
     assert li.enrichment.non_tech and li.notified and sender.sent == []
-    assert site_export.build([li], T0) == []
+    assert [r["category"] for r in site_export.build([li], T0)] == ["non_tech"]
 
 
 def test_site_json_is_slim_stable_and_leaves_out_hidden_listings():
@@ -170,12 +170,12 @@ def test_site_json_is_slim_stable_and_leaves_out_hidden_listings():
     assert text == site_export.site_text(json.loads(text))  # round-trips byte for byte
 
 
-def test_quality_counts_only_open_tech_listings():
-    a, b, hidden = listing(1), listing(2), listing(3)
+def test_quality_counts_only_open_listings():
+    a, b, closed = listing(1), listing(2), listing(3)
     a.category = Category.other
     b.locations = ["Atlantis"]
-    hidden.enrichment = old(non_tech=True)
-    q = quality.measure([a, b, hidden])
+    closed.status = Status.closed
+    q = quality.measure([a, b, closed])
     assert (q.total, q.other, q.with_city) == (2, 1, 1)
     assert q.unmapped["Atlantis"] == 1 and "category 'other': 1 (50.0%)" in quality.report(q)
     assert "other" in quality.digest_line(q)

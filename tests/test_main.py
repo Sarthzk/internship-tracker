@@ -66,7 +66,10 @@ async def test_end_to_end_filters_saves_and_survives_one_failure(tmp_path):
         summary = await go(tmp_path)
     assert summary.ok == ["acme"] and list(summary.failed) == ["beta"]
     listings = load_listings(tmp_path / "listings.json")
-    assert [li.external_id for li in listings] == ["100"]
+    assert [(li.external_id, li.category) for li in listings] == [
+        ("100", "swe"),
+        ("103", "marketing"),
+    ]
     health = load_health(tmp_path / "health.json")
     assert health["acme"].last_count == 4 and health["beta"].consecutive_failures == 1
     assert "off" not in health

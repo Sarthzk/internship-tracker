@@ -15,7 +15,12 @@ const SHORT: Record<(typeof CATEGORIES)[number], string> = {
 	hardware: "Hardware",
 	product: "Product",
 	core: "Core engineering",
-	other: "Other",
+	other: "Role not stated",
+	finance: "Finance",
+	hr: "HR",
+	marketing: "Marketing",
+	business: "Business",
+	non_tech: "Other fields",
 };
 
 const list = (items: string[], last: "and" | "or") =>

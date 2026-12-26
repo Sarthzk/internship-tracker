@@ -11,7 +11,7 @@ export function meta() {
 		{ title: `Companies hiring interns in India | ${SITE_NAME}` },
 		{
 			name: "description",
-			content: "Every company with a recent tech internship in India, and how many are open now.",
+			content: "Every company with a recent internship in India, and how many are open now.",
 		},
 	];
 }
