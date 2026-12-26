@@ -3,6 +3,7 @@ import { Link } from "react-router";
 import { getDb } from "~/.server/db";
 import { readListings } from "~/.server/ingest";
 import { listCompanies } from "~/lib/companies";
+import { usePrefetch } from "~/lib/preload";
 import { SITE_NAME } from "~/lib/site";
 import type { Route } from "./+types/companies";
 
@@ -21,6 +22,7 @@ export async function loader({ context }: Route.LoaderArgs) {
 }
 
 export default function Companies({ loaderData }: Route.ComponentProps) {
+	const prefetch = usePrefetch();
 	const [q, setQ] = useState("");
 	const shown = loaderData.companies.filter((c) =>
 		c.name.toLowerCase().includes(q.trim().toLowerCase()),
@@ -54,7 +56,7 @@ export default function Companies({ loaderData }: Route.ComponentProps) {
 				<ul className="companies">
 					{shown.map((c) => (
 						<li key={c.slug}>
-							<Link to={`/c/${c.slug}`}>
+							<Link to={`/c/${c.slug}`} prefetch={prefetch}>
 								<span>{c.name}</span>
 								<span className="posted">{c.open ? `${c.open} open` : "none now"}</span>
 							</Link>

@@ -3,9 +3,10 @@ import { useRevalidator } from "react-router";
 
 const FALLBACK_MS = 5 * 60 * 1000;
 const CONNECT_AFTER_MS = 5000; // visitors who leave at once never open a socket
-// Shared pages can be up to 2 min old and server memory 1 min, so wait until "Show" really shows it.
+// Shared pages can be up to 2 min old, server memory and the browser's copy 1 min each, so wait until
+// "Show" really shows it.
 // The random part keeps thousands of tabs from refetching in the same second.
-const SHOW_AFTER_MS = 3 * 60 * 1000;
+const SHOW_AFTER_MS = 4 * 60 * 1000;
 const SPREAD_MS = 60 * 1000;
 
 /** Live "N new" count from the hub socket. Refetches when the tab regains focus and, only while the socket

@@ -25,7 +25,10 @@ export async function loader({ request, params, context }: Route.LoaderArgs) {
 	const db = getDb(context.cloudflare.env.DB);
 	const all = (await readListings(db)).filter((l) => l.company_slug === params.slug);
 	if (all.length === 0) throw data("Company not found", { status: 404 });
-	const user = await getUser(request, context.cloudflare.env);
+	const [user, history] = await Promise.all([
+		getUser(request, context.cloudflare.env),
+		readHistory(db, params.slug),
+	]);
 	const marked = new Set(user ? (await listBookmarks(db, user.id)).map((b) => b.listingId) : []);
 	const now = Date.now();
 	const decorate = (l: (typeof all)[number]): Item => ({
@@ -35,7 +38,7 @@ export async function loader({ request, params, context }: Route.LoaderArgs) {
 		saved: user ? marked.has(l.id) : null,
 	});
 	return {
-		history: await readHistory(db, params.slug),
+		history,
 		company: all[0].company,
 		openCount: all.filter((l) => l.status === "open").length,
 		open: groupPostings(all.filter((l) => l.status === "open").map(decorate)),

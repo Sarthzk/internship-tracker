@@ -25,28 +25,28 @@ export function meta() {
 export async function loader({ request, context }: Route.LoaderArgs) {
 	const user = await getUser(request, context.cloudflare.env);
 	if (!user) throw redirect("/login?next=/account");
-	const rows = await getDb(context.cloudflare.env.DB)
-		.select({ providerId: account.providerId })
-		.from(account)
-		.where(eq(account.userId, user.id));
+	const env = context.cloudflare.env;
+	const db = getDb(env.DB);
+	// All at once: one after another, each read was a wait of its own.
+	const [rows, profile, telegram, alerts, resume, email] = await Promise.all([
+		db.select({ providerId: account.providerId }).from(account).where(eq(account.userId, user.id)),
+		getProfile(db, user.id),
+		hasTelegram(db, user.id),
+		alertsOn(db, user.id),
+		env.GROQ_API_KEY ? getResume(db, user.id) : null,
+		env.RESEND_API_KEY ? emailOn(db, user.id) : null,
+	]);
 	return {
 		user,
 		providers: [...new Set(rows.map((r) => r.providerId))],
-		profile: await getProfile(getDb(context.cloudflare.env.DB), user.id),
-		telegram: await hasTelegram(getDb(context.cloudflare.env.DB), user.id),
-		alertsOn: await alertsOn(getDb(context.cloudflare.env.DB), user.id),
+		profile,
+		telegram,
+		alertsOn: alerts,
 		dailyLimit: DAILY_LIMIT,
-		resume: context.cloudflare.env.GROQ_API_KEY
-			? {
-					text: (await getResume(getDb(context.cloudflare.env.DB), user.id))?.text ?? "",
-					max: RESUME_MAX,
-				}
-			: null,
+		resume: env.GROQ_API_KEY ? { text: resume?.text ?? "", max: RESUME_MAX } : null,
 		// null hides the daily email until it can actually be sent.
-		email: context.cloudflare.env.RESEND_API_KEY
-			? { can: canEmail(user), on: await emailOn(getDb(context.cloudflare.env.DB), user.id) }
-			: null,
-		on: enabledProviders(context.cloudflare.env),
+		email: env.RESEND_API_KEY ? { can: canEmail(user), on: Boolean(email) } : null,
+		on: enabledProviders(env),
 		botId: telegramBotId(context.cloudflare.env),
 		linkError: new URL(request.url).searchParams.get("error"),
 		saved: new URL(request.url).searchParams.has("saved"),

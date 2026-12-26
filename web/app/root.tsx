@@ -5,12 +5,14 @@ import {
 	Outlet,
 	Scripts,
 	ScrollRestoration,
+	useNavigation,
 	useRouteLoaderData,
 } from "react-router";
 import { getUser } from "./.server/auth";
 import type { Route } from "./+types/root";
 import { Footer, Header } from "./components/Header";
 import "./app.css";
+import { useSafariPrefetch } from "./lib/preload";
 import { SITE_NAME, SITE_URL } from "./lib/site";
 
 // Runs before first paint so there is no flash of the wrong theme.
@@ -23,6 +25,8 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 
 export function Layout({ children }: { children: React.ReactNode }) {
 	const user = useRouteLoaderData<typeof loader>("root")?.user;
+	const busy = useNavigation().state !== "idle";
+	useSafariPrefetch();
 	return (
 		<html lang="en" suppressHydrationWarning>
 			<head>
@@ -41,6 +45,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
 				<Links />
 			</head>
 			<body>
+				{busy ? <div className="loading-bar" aria-hidden="true" /> : null}
 				<Header user={user} />
 				{children}
 				<Footer />
