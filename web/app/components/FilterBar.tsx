@@ -6,10 +6,10 @@ import {
 	type Facet,
 	type FacetCount,
 	type Filters,
-	hasFilters,
 	PAGE,
 	POSTED_LABEL,
 	type Posted,
+	TECH,
 	TERM_LABEL,
 	toggle,
 	toSearch,
@@ -93,10 +93,12 @@ export function FilterBar({
 			<ul>{options}</ul>
 		</details>
 	);
+	// "Tech only" has its own switch, so it is not repeated as a count or a chip.
+	const chosen = (f: Facet) => filters[f].filter((v) => v !== TECH);
 	const chips: { text: string; to: Filters }[] = [
 		...(filters.q ? [{ text: `"${filters.q}"`, to: { ...filters, q: "", limit: PAGE } }] : []),
 		...(Object.keys(TITLES) as Facet[]).flatMap((f) =>
-			filters[f].map((v) => ({ text: label(f, v), to: toggle(filters, f, v) })),
+			chosen(f).map((v) => ({ text: label(f, v), to: toggle(filters, f, v) })),
 		),
 		...(filters.posted
 			? [{ text: POSTED_LABEL[filters.posted], to: { ...filters, posted: null, limit: PAGE } }]
@@ -105,12 +107,24 @@ export function FilterBar({
 	return (
 		<>
 			<div className="drops" ref={row}>
+				<nav className="segmented" aria-label="Field">
+					{[false, true].map((tech) => (
+						<Link
+							key={String(tech)}
+							to={toSearch({ ...filters, category: tech ? [TECH] : [], limit: PAGE }) || "."}
+							preventScrollReset
+							aria-current={tech ? filters.category[0] === TECH : !filters.category.length}
+						>
+							{tech ? "Tech only" : "All fields"}
+						</Link>
+					))}
+				</nav>
 				{(Object.keys(TITLES) as Facet[]).map((f) => (
 					<div key={f} style={{ display: "contents" }}>
 						{facets[f].length
 							? menu(
-									filters[f].length ? `${TITLES[f]} (${filters[f].length})` : TITLES[f],
-									filters[f].length > 0,
+									chosen(f).length ? `${TITLES[f]} (${chosen(f).length})` : TITLES[f],
+									chosen(f).length > 0,
 									facets[f].map(({ value, count }) => (
 										<Option
 											key={value}
@@ -151,7 +165,7 @@ export function FilterBar({
 						)),
 				)}
 			</div>
-			{hasFilters(filters) ? (
+			{chips.length ? (
 				<div className="active-filters">
 					{chips.map(({ text, to }) => (
 						<Link

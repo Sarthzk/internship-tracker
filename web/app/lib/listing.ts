@@ -1,14 +1,22 @@
 import { z } from "zod";
 
 /** One public listing, exactly as `python -m tracker site` writes it to data/site.json. */
-export const CATEGORIES = [
+export const TECH_CATEGORIES = [
 	"swe",
 	"data_ml",
 	"quant",
 	"hardware",
 	"product",
 	"core",
-	"other",
+	"other", // the title does not say; the tracker counts it as tech
+] as const;
+export const CATEGORIES = [
+	...TECH_CATEGORIES,
+	"finance",
+	"hr",
+	"marketing",
+	"business",
+	"non_tech",
 ] as const;
 export const TERMS = ["summer", "winter", "six_month", "other", "unknown"] as const;
 

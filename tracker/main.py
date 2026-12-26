@@ -138,22 +138,25 @@ async def fetch_company(
         return FetchOutcome(company, error=f"{type(exc).__name__}: {exc}"[:300])
 
 
+def _title_in(title: str, patterns: Sequence[str]) -> bool:
+    return any(re.search(pattern, title, re.IGNORECASE) for pattern in patterns)
+
+
 def build_listings(
     company: Company,
     postings: list[RawPosting],
     now: datetime,
     malformed: set[str] | None = None,
 ) -> list[Listing]:
-    """Filter to India tech internships and turn them into (not yet merged) Listings.
+    """Filter to India internships and turn them into (not yet merged) Listings.
 
     The ids of postings dropped as malformed are added to `malformed` (if given): they are still
     on the site, so the merge must not count them as gone."""
     listings: dict[str, Listing] = {}
-    excluded = [re.compile(pattern, re.IGNORECASE) for pattern in company.exclude_titles]
     for posting in postings:
-        if any(pattern.search(posting.title) for pattern in excluded):
+        if _title_in(posting.title, company.exclude_titles):
             continue
-        category = keep(posting)
+        category = keep(posting, non_tech=_title_in(posting.title, company.non_tech_titles))
         if category is None:
             continue
         # One malformed posting must not stop the whole run at the data check: drop it here.
@@ -258,8 +261,8 @@ ENRICH_TIMEOUT = 150  # seconds for the whole step; whatever is done by then is 
 def alerts_sent_since(listings: Sequence[Listing], since: datetime, silent: set[str]) -> int:
     """How many listings were really announced since `since`, for the channel's daily cap.
 
-    `notified` is also set, without any alert, for a company's first fetch and for listings held
-    back as a site change, and those must not use up the cap. This run's are in `silent`. The
+    `notified` is also set, without any alert, for non-tech listings, a company's first fetch and
+    listings held back as a site change, and those must not use up the cap. This run's are in `silent`. The
     first-fetch batches of earlier runs are recognised as a company's earliest batch of
     BULK_FIRST_FETCH or more listings first seen at the same moment. Later batches of that size
     are real alerts (a flood) and do count."""
@@ -267,7 +270,9 @@ def alerts_sent_since(listings: Sequence[Listing], since: datetime, silent: set[
     for li in listings:
         earliest[li.company_slug] = min(li.first_seen, earliest.get(li.company_slug, li.first_seen))
     recent = [
-        li for li in listings if li.notified and li.first_seen >= since and li.id not in silent
+        li
+        for li in listings
+        if li.notified and li.first_seen >= since and li.id not in silent and not is_non_tech(li)
     ]
     batch = Counter((li.company_slug, li.first_seen) for li in recent)
     return sum(
@@ -356,7 +361,7 @@ async def _notify(
         if sender is not None and not await sender.send(format_churn(report)):
             log.warning("could not send the 'possible site change' message")
 
-    # A posting whose text shows it is not a tech internship is never announced.
+    # The channel is for tech internships: the others are only on the website.
     for li in listings:
         if is_non_tech(li) and not li.notified:
             li.notified = True

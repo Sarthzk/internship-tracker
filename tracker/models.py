@@ -90,7 +90,18 @@ class Category(StrEnum):
     hardware = "hardware"
     product = "product"
     core = "core"  # mechanical, aerospace, civil, manufacturing and other core engineering
-    other = "other"
+    other = "other"  # the title does not say; counted as tech
+    # Everything below is not tech: on the website, never in the channel or the README.
+    finance = "finance"
+    hr = "hr"
+    marketing = "marketing"
+    business = "business"  # sales, legal, operations, supply chain
+    non_tech = "non_tech"  # any other field
+
+
+NON_TECH_CATEGORIES = frozenset(
+    {Category.finance, Category.hr, Category.marketing, Category.business, Category.non_tech}
+)
 
 
 class Status(StrEnum):
@@ -142,9 +153,11 @@ class Company(_Model):
     # How often to check this company, in minutes: a multiple of 15 (the run interval). All
     # companies use the default; a larger value would be for a site that rate-limits us.
     check_every_minutes: int = Field(default=15, ge=15, le=1440)
-    # Regular expressions (case-insensitive) for titles to drop at this company, for roles that
-    # look like tech internships but are not (e.g. a bank's non-technology apprenticeship program).
+    # Regular expressions (case-insensitive) for titles to drop at this company, e.g. fake postings.
     exclude_titles: list[str] = Field(default_factory=list)
+    # The same, for roles that look like tech internships but are not (e.g. a bank's non-technology
+    # apprenticeship program): kept for the website, left out of the channel and the README.
+    non_tech_titles: list[str] = Field(default_factory=list)
     # Extra hostnames posting links may use (e.g. the company's own careers site). Links on any
     # other host are held for review instead of being posted; see tracker/linkcheck.py.
     link_hosts: list[str] = Field(default_factory=list)
@@ -153,13 +166,11 @@ class Company(_Model):
 
     @model_validator(mode="after")
     def _check_ats_and_config(self) -> Company:
-        for pattern in self.exclude_titles:
+        for pattern in self.exclude_titles + self.non_tech_titles:
             try:
                 re.compile(pattern)
             except re.error as exc:
-                raise ValueError(
-                    f"company {self.slug!r}: bad exclude_titles pattern: {exc}"
-                ) from exc
+                raise ValueError(f"company {self.slug!r}: bad title pattern: {exc}") from exc
         for host in self.link_hosts:
             if not HOSTNAME.fullmatch(host):
                 raise ValueError(f"company {self.slug!r}: bad link_hosts entry {host!r}")
@@ -202,7 +213,7 @@ class Enrichment(_Model):
     degree: str | None = None
     # Version 2: the posting's own words decide these, never the title alone.
     category: Category | None = None  # only used when the title-based category is `other`
-    non_tech: bool = False  # the text shows it is not a tech internship: hidden everywhere
+    non_tech: bool = False  # the text shows it is not a tech internship
     start_year: BatchYear | None = None  # the year it runs/starts; NOT a graduation batch
     # Version 3: skills the text names, from the fixed list in tracker/skills.py.
     skills: list[str] = Field(default_factory=list)

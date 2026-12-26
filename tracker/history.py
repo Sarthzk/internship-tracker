@@ -27,6 +27,7 @@ def count(listings: Iterable[Listing], old: History, now: datetime) -> History:
     complete = month(now - timedelta(days=RETAIN_CLOSED_DAYS))
     fresh: History = {}
     for li in listings:
+        # shortcut: tech only, because older months never had the others; add them after six months.
         if not is_non_tech(li):
             months = fresh.setdefault(li.company_slug, {})
             months[month(li.first_seen)] = months.get(month(li.first_seen), 0) + 1

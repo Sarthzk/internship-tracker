@@ -10,6 +10,7 @@
 # careers_url: where students find the company's openings (also what fingerprint_platforms.py fetches)
 # enabled:     only enabled companies are fetched; requires ats != unknown
 # exclude_titles: optional list of regexes; titles matching one are dropped for this company
+# non_tech_titles: the same, but kept for the website as non-tech (not in the channel or README)
 # link_hosts:  optional extra hostnames posting links may use (the company's own careers site);
 #              links on any other host are held for the owner's review (tracker/linkcheck.py)
 # check_every_minutes: optional, a multiple of 15 (the run interval, default 15). All companies use
@@ -1022,7 +1023,7 @@ companies:
     slug: deutsche-bank
     tier: 1
     tag: Bank
-    exclude_titles: ['apprentice hiring']
+    non_tech_titles: ['apprentice hiring']
     ats: workday
     ats_config: {host: db.wd3.myworkdayjobs.com, tenant: db, site: DBWebsite}
     careers_url: https://db.wd3.myworkdayjobs.com/DBWebsite
@@ -1242,7 +1243,7 @@ companies:
     ats: workday
     ats_config: {host: statestreet.wd1.myworkdayjobs.com, tenant: statestreet, site: Global}
     careers_url: https://statestreet.wd1.myworkdayjobs.com/Global
-    exclude_titles: ['apprentice']
+    non_tech_titles: ['apprentice']
     enabled: true
     notes: Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search.
   - name: Northern Trust
@@ -1297,7 +1298,7 @@ companies:
     ats: eightfold
     ats_config: {host: citi.eightfold.ai, domain: citi.com}
     careers_url: https://citi.eightfold.ai/careers
-    exclude_titles: ['young apprentice']
+    non_tech_titles: ['young apprentice']
     enabled: true
     notes: Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search.
   - name: Target
@@ -1370,7 +1371,7 @@ companies:
     ats: workday
     ats_config: {host: gevernova.wd5.myworkdayjobs.com, tenant: gevernova, site: Vernova_ExternalSite}
     careers_url: https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite
-    exclude_titles: ['sourcing']
+    non_tech_titles: ['sourcing']
     enabled: true
     notes: Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search.
   - name: Caterpillar
@@ -1380,7 +1381,7 @@ companies:
     ats: workday
     ats_config: {host: cat.wd5.myworkdayjobs.com, tenant: cat, site: CaterpillarCareers}
     careers_url: https://cat.wd5.myworkdayjobs.com/CaterpillarCareers
-    exclude_titles: ['supply chain']
+    non_tech_titles: ['supply chain']
     enabled: false
     notes: 'Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search. Switched off 2026-12-22: robots.txt disallows this board and names no other public one.'
   - name: Shell
@@ -1390,7 +1391,7 @@ companies:
     ats: workday
     ats_config: {host: shell.wd3.myworkdayjobs.com, tenant: shell, site: ShellCareers}
     careers_url: https://shell.wd3.myworkdayjobs.com/ShellCareers
-    exclude_titles: ['geoscience']
+    non_tech_titles: ['geoscience']
     enabled: true
     notes: Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search.
   - name: Eaton
@@ -1409,7 +1410,7 @@ companies:
     ats: oracle_hcm
     ats_config: {host: fa-espx-saasfaprod1.fa.ocs.oraclecloud.com, site: CX_1}
     careers_url: https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1
-    exclude_titles: ['supply chain']
+    non_tech_titles: ['supply chain']
     enabled: true
     notes: Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search.
   - name: Johnson Controls
@@ -1419,7 +1420,7 @@ companies:
     ats: workday
     ats_config: {host: jci.wd5.myworkdayjobs.com, tenant: jci, site: JCI}
     careers_url: https://jci.wd5.myworkdayjobs.com/JCI
-    exclude_titles: ['sales']
+    non_tech_titles: ['sales']
     enabled: true
     notes: Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search.
   - name: Rockwell Automation
@@ -1438,7 +1439,7 @@ companies:
     ats: workday
     ats_config: {host: ag.wd3.myworkdayjobs.com, tenant: ag, site: Airbus}
     careers_url: https://ag.wd3.myworkdayjobs.com/Airbus
-    exclude_titles: ['procurement', 'supply chain', 'finance', '\\bhr\\b']
+    non_tech_titles: ['procurement', 'supply chain', 'finance', '\\bhr\\b']
     enabled: true
     notes: Added 2026-11-05 (Phase 10); platform verified by fingerprint_platforms.py, fetched OK with India intern search.
   - name: Ericsson
@@ -2172,7 +2173,7 @@ companies:
     tag: Consumer
     ats: keka
     ats_config: {host: ekacare.keka.com}
-    exclude_titles: ['medical']
+    non_tech_titles: ['medical']
     careers_url: https://ekacare.keka.com/careers
     enabled: true
     notes: 'Added 2026-12-22; Keka portal, company checked from its postings.'
@@ -2209,7 +2210,7 @@ companies:
     tag: Startup
     ats: keka
     ats_config: {host: loop.keka.com}
-    exclude_titles: ['wellness']
+    non_tech_titles: ['wellness']
     careers_url: https://loop.keka.com/careers
     enabled: true
     notes: 'Added 2026-12-22; Keka portal, company checked from its postings.'
@@ -2219,7 +2220,7 @@ companies:
     tag: Consumer
     ats: zoho_recruit
     ats_config: {host: geeksforgeeks.zohorecruit.in}
-    exclude_titles: ['acquisition']
+    non_tech_titles: ['acquisition']
     careers_url: https://geeksforgeeks.zohorecruit.in/jobs/Careers
     enabled: true
     notes: 'Added 2026-12-22; Zoho Recruit page, company checked from the website named on it.'
@@ -2247,7 +2248,7 @@ companies:
     tag: Consumer
     ats: zoho_recruit
     ats_config: {host: clinikally.zohorecruit.in}
-    exclude_titles: ['catalogue']
+    non_tech_titles: ['catalogue']
     careers_url: https://clinikally.zohorecruit.in/jobs/Careers
     enabled: true
     notes: 'Added 2026-12-22; Zoho Recruit page, company checked from the website named on it.'

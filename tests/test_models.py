@@ -66,7 +66,7 @@ def test_listing_defaults():
 
 @pytest.mark.parametrize(
     "field,value",
-    [("category", "marketing"), ("status", "paused"), ("source", "indeed")],
+    [("category", "cooking"), ("status", "paused"), ("source", "indeed")],
 )
 def test_listing_rejects_bad_enum_values(field, value):
     with pytest.raises(ValidationError):
@@ -132,6 +132,11 @@ def test_all_category_values():
         "product",
         "core",
         "other",
+        "finance",
+        "hr",
+        "marketing",
+        "business",
+        "non_tech",
     }
 
 

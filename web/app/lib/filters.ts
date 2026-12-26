@@ -1,5 +1,5 @@
 import type { Listing } from "./listing";
-import { CATEGORIES, TERMS } from "./listing";
+import { CATEGORIES, TECH_CATEGORIES, TERMS } from "./listing";
 
 /** All filter state lives in the URL, so a filtered view can be shared and survives reload. */
 export type Posted = "24h" | "7d" | "30d";
@@ -26,7 +26,13 @@ export const CATEGORY_LABEL: Record<string, string> = {
 	hardware: "Hardware and silicon",
 	product: "Product",
 	core: "Core engineering",
-	other: "Other",
+	other: "Role not stated",
+	finance: "Finance",
+	hr: "Human resources",
+	marketing: "Marketing and design",
+	business: "Business and operations",
+	non_tech: "Other fields",
+	tech: "Tech only",
 };
 export const TERM_LABEL: Record<string, string> = {
 	summer: "Summer",
@@ -46,15 +52,20 @@ const POSTED_MS: Record<Posted, number> = {
 	"30d": 30 * 86_400_000,
 };
 
+/** `category=tech` stands for every tech category, so it goes with no other choice. */
+export const TECH = "tech";
+const isTech = (category: string) => (TECH_CATEGORIES as readonly string[]).includes(category);
+
 const pick = (values: string[], allowed: readonly string[]) =>
 	[...new Set(values)].filter((v) => allowed.includes(v));
 
 export function parseFilters(params: URLSearchParams, known: { cities: string[] }): Filters {
 	const posted = params.get("posted");
 	const limit = Number.parseInt(params.get("limit") ?? "", 10);
+	const categories = params.getAll("category");
 	return {
 		q: (params.get("q") ?? "").trim().slice(0, 80),
-		category: pick(params.getAll("category"), CATEGORIES),
+		category: categories.includes(TECH) ? [TECH] : pick(categories, CATEGORIES),
 		city: pick(params.getAll("city"), known.cities),
 		term: pick(params.getAll("term"), TERMS),
 		posted: posted === "24h" || posted === "7d" || posted === "30d" ? posted : null,
@@ -78,18 +89,15 @@ export function toSearch(f: Filters): string {
 /** The same filters with one value switched on or off (and paging reset). */
 export function toggle(f: Filters, facet: Facet, value: string): Filters {
 	const has = f[facet].includes(value);
-	return {
-		...f,
-		limit: PAGE,
-		[facet]: has ? f[facet].filter((v) => v !== value) : [...f[facet], value],
-	};
+	const others = value === TECH ? [] : f[facet].filter((v) => v !== value && v !== TECH);
+	return { ...f, limit: PAGE, [facet]: has ? others : [...others, value] };
 }
 
 export const hasFilters = (f: Filters) =>
 	Boolean(f.q || f.posted || FACETS.some((facet) => f[facet].length));
 
 function facetValues(l: Listing, facet: Facet): string[] {
-	if (facet === "category") return [l.category];
+	if (facet === "category") return isTech(l.category) ? [l.category, TECH] : [l.category];
 	if (facet === "city") return l.cities;
 	return [l.term];
 }
@@ -127,9 +135,9 @@ export function facetCounts(all: Listing[], f: Filters, facet: Facet, now: numbe
 	const counts = new Map<string, number>();
 	for (const l of all) {
 		if (!matches(l, f, now, facet)) continue;
-		for (const v of facetValues(l, facet)) counts.set(v, (counts.get(v) ?? 0) + 1);
+		for (const v of facetValues(l, facet)) if (v !== TECH) counts.set(v, (counts.get(v) ?? 0) + 1);
 	}
-	for (const v of f[facet]) if (!counts.has(v)) counts.set(v, 0);
+	for (const v of f[facet]) if (v !== TECH && !counts.has(v)) counts.set(v, 0);
 	const rows = [...counts].map(([value, count]) => ({ value, count }));
 	if (facet === "category")
 		return rows.sort(

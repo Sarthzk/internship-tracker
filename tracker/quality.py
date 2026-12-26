@@ -13,7 +13,6 @@ from tracker.derive import (
     batches,
     canonical_cities,
     effective_category,
-    is_non_tech,
     term,
 )
 from tracker.models import Category, Listing, Status, Term
@@ -33,10 +32,10 @@ class Quality:
 
 
 def measure(listings: Iterable[Listing]) -> Quality:
-    """Quality over open, tech listings (what the website shows)."""
+    """Quality over open listings (what the website shows)."""
     q = Quality()
     for li in listings:
-        if li.status != Status.open or is_non_tech(li):
+        if li.status != Status.open:
             continue
         q.total += 1
         q.other += effective_category(li) == Category.other
@@ -51,7 +50,7 @@ def measure(listings: Iterable[Listing]) -> Quality:
 
 def report(q: Quality) -> str:
     lines = [
-        f"open tech listings: {q.total}",
+        f"open listings: {q.total}",
         f"  category 'other': {q.other} ({q.pct(q.other)}%)",
         f"  batch known:      {q.with_batch} ({q.pct(q.with_batch)}%)",
         f"  term known:       {q.with_term} ({q.pct(q.with_term)}%)",

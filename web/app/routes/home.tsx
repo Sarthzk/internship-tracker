@@ -13,11 +13,11 @@ const NEWEST = 5;
 
 export function meta(_: Route.MetaArgs) {
 	return [
-		{ title: `${SITE_NAME}: tech internships in India from official company pages` },
+		{ title: `${SITE_NAME}: internships in India from official company pages` },
 		{
 			name: "description",
 			content:
-				"Tech internships in India from official company career pages, checked every 15 minutes. Free to browse, with tools to help you apply.",
+				"Internships in India from official company career pages, checked every 15 minutes. Free to browse, with tools to help you apply.",
 		},
 		{ tagName: "link", rel: "canonical", href: `${SITE_URL}/` },
 	];
@@ -62,7 +62,7 @@ function Hero({ d }: { d: Data }) {
 			<div className="hero-text">
 				<h1>Zero years of experience? Start here.</h1>
 				<p className="lead">
-					Tech internships in India, straight from company career pages, checked every 15 minutes.
+					Internships in India, straight from company career pages, checked every 15 minutes.
 				</p>
 				<div className="hero-actions">
 					<Link className="btn btn-primary btn-lg" to="/internships">
@@ -341,7 +341,7 @@ export default function Home({ loaderData: d }: Route.ComponentProps) {
 			<div className="container">
 				<Pass asked={d.asked} />
 				<section className="band closing">
-					<h2>New roles, posted to Telegram as we find them</h2>
+					<h2>New tech roles, posted to Telegram as we find them</h2>
 					<a className="btn btn-lg" href={TELEGRAM_URL} rel="noopener noreferrer">
 						Join the free channel
 					</a>

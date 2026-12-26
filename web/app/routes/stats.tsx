@@ -10,7 +10,7 @@ export function meta() {
 		{ title: "Internship market stats | ZeroYOE" },
 		{
 			name: "description",
-			content: "How many tech internships are open in India, by role, city and week.",
+			content: "How many internships are open in India, by role, city and week.",
 		},
 	];
 }

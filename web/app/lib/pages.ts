@@ -22,6 +22,10 @@ const roleSlug: Record<string, string> = {
 	hardware: "hardware",
 	product: "product",
 	core: "core-engineering",
+	finance: "finance",
+	hr: "human-resources",
+	marketing: "marketing-design",
+	business: "business-operations",
 };
 
 export const ROLE_PAGES: RolePage[] = [
