@@ -346,11 +346,33 @@
 }
 
 @media (max-width: 40rem) {
+	.btn-lg {
+		min-height: 44px;
+		padding: 0 var(--space-md);
+	}
 	.pass-offer {
 		padding: var(--space-lg);
 	}
 	.band {
 		padding-block: var(--space-2xl);
+	}
+	.hero-text,
+	.lanes {
+		gap: var(--space-md);
+	}
+	.lanes-roles a {
+		padding-block: var(--space-sm);
+		font-size: var(--text-lg);
+	}
+	.lanes-cities .btn {
+		min-height: 36px;
+	}
+	.rows > div {
+		padding-block: var(--space-sm);
+	}
+	.plans th,
+	.plans td {
+		padding-block: var(--space-sm);
 	}
 	.newest li:nth-child(n + 4) {
 		display: none;
