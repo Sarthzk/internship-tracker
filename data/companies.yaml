@@ -2351,3 +2351,125 @@ companies:
     careers_url: https://jobs.ashbyhq.com/certa
     enabled: true
     notes: 'Added 2026-12-27; Ashby board, 12 jobs incl. a frontend internship in India. Lead noticed on Wellfound, checked on the company board.'
+  - name: KPMG India
+    slug: kpmg-india
+    tier: 2
+    tag: Consulting
+    ats: oracle_hcm
+    ats_config: {host: ejgk.fa.em2.oraclecloud.com, site: CX_3}
+    careers_url: https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3
+    non_tech_titles: [&no_tech_word '(?i)^(?!.*\b(software|developer|engineer(ing)?|sde|swe|data|tech(nology|nical)?|analytics|machine learning|ai|ml|cyber|devops|cloud|product|quant)\b)']
+    enabled: true
+    notes: 'Added 2026-12-27 (non-tech employers). 149 India roles, no internship title that day.'
+  - name: Boston Consulting Group
+    slug: bcg
+    tier: 2
+    tag: Consulting
+    ats: phenom
+    ats_config: {host: careers.bcg.com, locale: global/en}
+    careers_url: https://careers.bcg.com
+    non_tech_titles: [*no_tech_word]
+    enabled: true
+    notes: 'Added 2026-12-27 (non-tech employers). Readable; no India internship that day.'
+  - name: Marsh McLennan
+    slug: marsh-mclennan
+    tier: 2
+    tag: Consulting
+    ats: phenom
+    ats_config: {host: careers.marsh.com}
+    careers_url: https://careers.marsh.com
+    non_tech_titles: [*no_tech_word]
+    enabled: true
+    notes: 'Added 2026-12-27 (non-tech employers). Marsh, Mercer, Oliver Wyman and Guy Carpenter.'
+  - name: WPP
+    slug: wpp
+    tier: 2
+    tag: Media
+    ats: greenhouse
+    ats_config: {board_token: wpp}
+    careers_url: https://job-boards.greenhouse.io/wpp
+    non_tech_titles: [*no_tech_word]
+    enabled: true
+    notes: 'Added 2026-12-27 (non-tech employers).'
+  - name: WPP Media
+    slug: wpp-media
+    tier: 2
+    tag: Media
+    ats: greenhouse
+    ats_config: {board_token: wppmedia}
+    careers_url: https://job-boards.greenhouse.io/wppmedia
+    non_tech_titles: [*no_tech_word]
+    enabled: true
+    notes: 'Added 2026-12-27 (non-tech employers). Separate board from WPP, no shared postings that day.'
+  - name: Landor
+    slug: landor
+    tier: 2
+    tag: Media
+    ats: greenhouse
+    ats_config: {board_token: landor}
+    careers_url: https://job-boards.greenhouse.io/landor
+    non_tech_titles: [*no_tech_word]
+    enabled: true
+    notes: 'Added 2026-12-27 (non-tech employers).'
+  - name: VaynerMedia
+    slug: vaynermedia
+    tier: 2
+    tag: Media
+    ats: greenhouse
+    ats_config: {board_token: vaynermedia}
+    link_hosts: [vaynermedia.com]
+    careers_url: https://job-boards.greenhouse.io/vaynermedia
+    non_tech_titles: [*no_tech_word]
+    enabled: true
+    notes: 'Added 2026-12-27 (non-tech employers).'
+  - name: Monks
+    slug: monks
+    tier: 2
+    tag: Media
+    ats: greenhouse
+    ats_config: {board_token: monks}
+    link_hosts: [www.monks.com]
+    careers_url: https://job-boards.greenhouse.io/monks
+    non_tech_titles: [*no_tech_word]
+    enabled: true
+    notes: 'Added 2026-12-27 (non-tech employers).'
+  - name: Guidepoint
+    slug: guidepoint
+    tier: 2
+    tag: Consulting
+    ats: greenhouse
+    ats_config: {board_token: guidepoint}
+    careers_url: https://job-boards.greenhouse.io/guidepoint
+    non_tech_titles: [*no_tech_word]
+    enabled: true
+    notes: 'Added 2026-12-27 (non-tech employers).'
+  - name: Third Bridge
+    slug: third-bridge
+    tier: 2
+    tag: Consulting
+    ats: greenhouse
+    ats_config: {board_token: thirdbridge}
+    careers_url: https://job-boards.greenhouse.io/thirdbridge
+    non_tech_titles: [*no_tech_word]
+    enabled: true
+    notes: 'Added 2026-12-27 (non-tech employers).'
+  - name: Kuku FM
+    slug: kuku-fm
+    tier: 2
+    tag: Consumer
+    ats: keka
+    ats_config: {host: kukufm.keka.com}
+    careers_url: https://kukufm.keka.com/careers
+    non_tech_titles: [*no_tech_word]
+    enabled: true
+    notes: 'Added 2026-12-27 (non-tech employers).'
+  - name: Snitch
+    slug: snitch
+    tier: 2
+    tag: Consumer
+    ats: keka
+    ats_config: {host: snitch.keka.com}
+    careers_url: https://snitch.keka.com/careers
+    non_tech_titles: [*no_tech_word]
+    enabled: true
+    notes: 'Added 2026-12-27 (non-tech employers).'
