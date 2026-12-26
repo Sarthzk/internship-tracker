@@ -1098,14 +1098,73 @@ dialog.confirm::backdrop {
 	align-items: start;
 	gap: var(--space-xs);
 }
-.kit-list {
+.kit,
+.kit section,
+.kit-cards {
 	display: grid;
-	gap: var(--space-md);
+	gap: var(--space-sm);
 }
-.kit-list li {
+.kit {
+	gap: var(--space-xl);
+}
+.kit-nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-xs);
+}
+.kit-nav a {
+	padding: var(--space-2xs) var(--space-sm);
+	border: var(--rule-hair) solid var(--color-rule);
+	border-radius: 999px;
+	font-size: var(--text-sm);
+}
+.kit section {
+	scroll-margin-top: 80px;
+	padding-top: var(--space-lg);
+	border-top: var(--rule-hair) solid var(--color-rule);
+}
+.kit h2 {
+	font-size: var(--text-xl);
+}
+.kit h3 {
+	font-weight: 600;
+}
+.kit-rows li {
 	display: grid;
-	justify-items: start;
-	gap: var(--space-2xs);
+	grid-template-columns: auto minmax(0, 1fr);
+	gap: var(--space-xs);
+	padding-block: var(--space-xs);
+	border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+.kit-rows svg {
+	margin-top: 0.2em;
+	color: var(--color-accent);
+}
+.kit-rows[data-missing] svg {
+	color: var(--color-muted);
+}
+.kit summary {
+	cursor: pointer;
+}
+.kit details p {
+	margin-top: var(--space-2xs);
+}
+.kit-cards li {
+	display: grid;
+	gap: var(--space-sm);
+	padding: var(--space-md);
+	border: var(--rule-hair) solid var(--color-rule);
+	border-radius: var(--radius-card);
+	line-height: 1.6;
+}
+.kit-actions {
+	display: flex;
+	align-items: start;
+	justify-content: space-between;
+	gap: var(--space-sm);
+}
+.kit-actions details {
+	font-size: var(--text-sm);
 }
 
 /* Month by month counts on a company page */

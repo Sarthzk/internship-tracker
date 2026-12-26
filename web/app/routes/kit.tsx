@@ -1,9 +1,11 @@
 import { and, eq } from "drizzle-orm";
+import { Check, Minus } from "lucide-react";
 import { useState } from "react";
 import { data, Form, Link, redirect, useNavigation } from "react-router";
 import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { fromRow } from "~/.server/ingest";
+import type { Kit as KitResult } from "~/.server/kit";
 import { getKit, getResume, JOB_MAX, kitsLeft, type MakeError, makeKit } from "~/.server/kit";
 import { getProfile } from "~/.server/personal";
 import { listings } from "~/.server/schema";
@@ -108,18 +110,108 @@ function Copy({ text }: { text: string }) {
 	);
 }
 
+function Result({ kit, company }: { kit: KitResult; company: string }) {
+	const shown = kit.fit.filter((f) => f.evidence);
+	const missing = kit.fit.filter((f) => !f.evidence);
+	const answers = (
+		[
+			[`Why ${company}?`, kit.why_company],
+			["Why you?", kit.why_you],
+			["Referral message", kit.referral],
+		] as const
+	).filter(([, text]) => text);
+	return (
+		<div className="kit">
+			<p className="notice">
+				Written by AI from your resume. Read every line before you use it, and remove anything that
+				is not true.
+			</p>
+			<nav className="kit-nav" aria-label="In this kit">
+				<a href="#fit">Fit</a>
+				{kit.rewrites.length ? <a href="#lines">Resume lines</a> : null}
+				{answers.length ? <a href="#answers">Answers</a> : null}
+			</nav>
+
+			<section id="fit" aria-labelledby="fit-h">
+				<h2 id="fit-h">How you fit</h2>
+				<p className="notice">
+					Your resume shows {shown.length} of {kit.fit.length} requirements.
+					{shown.length ? " Open one to see the line that shows it." : null}
+				</p>
+				{shown.length ? (
+					<>
+						<h3>You have</h3>
+						<ul className="kit-rows">
+							{shown.map((f) => (
+								<li key={f.need}>
+									<Check size={18} aria-hidden="true" />
+									<details>
+										<summary>{f.need}</summary>
+										<p className="notice">{f.evidence}</p>
+									</details>
+								</li>
+							))}
+						</ul>
+					</>
+				) : null}
+				{missing.length ? (
+					<>
+						<h3>Not in your resume</h3>
+						<ul className="kit-rows" data-missing="true">
+							{missing.map((f) => (
+								<li key={f.need}>
+									<Minus size={18} aria-hidden="true" />
+									<span>{f.need}</span>
+								</li>
+							))}
+						</ul>
+					</>
+				) : null}
+			</section>
+
+			{kit.rewrites.length ? (
+				<section id="lines" aria-labelledby="lines-h">
+					<h2 id="lines-h">Resume lines for this role</h2>
+					<ol className="kit-cards">
+						{kit.rewrites.map((r) => (
+							<li key={r.new}>
+								<p>{r.new}</p>
+								<div className="kit-actions">
+									<details>
+										<summary>Your current line</summary>
+										<p className="notice">{r.old}</p>
+									</details>
+									<Copy text={r.new} />
+								</div>
+							</li>
+						))}
+					</ol>
+				</section>
+			) : null}
+
+			{answers.length ? (
+				<section id="answers" aria-labelledby="answers-h">
+					<h2 id="answers-h">Answers</h2>
+					<ul className="kit-cards">
+						{answers.map(([heading, text]) => (
+							<li key={heading}>
+								<div className="kit-actions">
+									<h3>{heading}</h3>
+									<Copy text={text} />
+								</div>
+								<p>{text}</p>
+							</li>
+						))}
+					</ul>
+				</section>
+			) : null}
+		</div>
+	);
+}
+
 export default function Kit({ loaderData, actionData }: Route.ComponentProps) {
 	const { kit, title, company, url, eligibility, hasResume, consented, left, jobMax } = loaderData;
 	const busy = useNavigation().state === "submitting";
-	const answers = kit
-		? (
-				[
-					[`Why ${company}?`, kit.why_company],
-					["Why you?", kit.why_you],
-					["Referral message", kit.referral],
-				] as const
-			).filter(([, text]) => text)
-		: [];
 	return (
 		<main className="container page narrow">
 			<div className="page-head">
@@ -133,46 +225,7 @@ export default function Kit({ loaderData, actionData }: Route.ComponentProps) {
 			</div>
 			{eligibility.length ? <p className="kit-facts">{eligibility.join(" ")}</p> : null}
 			{kit ? (
-				<div className="stack">
-					<p className="notice">
-						Written by AI from your resume. Read every line before you use it, and remove anything
-						that is not true.
-					</p>
-					<section className="panel" aria-labelledby="fit-h">
-						<h2 id="fit-h">How you fit</h2>
-						<ul className="kit-list">
-							{kit.fit.map((f) => (
-								<li key={f.need}>
-									<strong>{f.need}</strong>
-									<span className="notice">
-										{f.evidence ? `Your resume: ${f.evidence}` : "Not shown in your resume"}
-									</span>
-								</li>
-							))}
-						</ul>
-					</section>
-					{kit.rewrites.length ? (
-						<section className="panel" aria-labelledby="lines-h">
-							<h2 id="lines-h">Resume lines for this role</h2>
-							<ul className="kit-list">
-								{kit.rewrites.map((r) => (
-									<li key={r.new}>
-										<span className="notice">Was: {r.old}</span>
-										<span>{r.new}</span>
-										<Copy text={r.new} />
-									</li>
-								))}
-							</ul>
-						</section>
-					) : null}
-					{answers.map(([heading, text]) => (
-						<section className="panel" key={heading}>
-							<h2>{heading}</h2>
-							<p>{text}</p>
-							<Copy text={text} />
-						</section>
-					))}
-				</div>
+				<Result kit={kit} company={company} />
 			) : !hasResume ? (
 				<p>
 					<Link className="btn btn-primary" to="/account#resume">
