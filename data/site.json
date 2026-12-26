@@ -4673,7 +4673,10 @@
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITS-Interns-Jan---June-2027_R0455693"
   },
   {
-    "batches": [],
+    "batches": [
+      2026,
+      2027
+    ],
     "category": "non_tech",
     "cities": [
       "Jaipur"
@@ -4683,11 +4686,13 @@
     "company_slug": "deutsche-bank",
     "date_posted": null,
     "degrees": [],
-    "duration_months": null,
+    "duration_months": 12,
     "first_seen": "2026-12-26T21:15:44.292522+00:00",
     "id": "workday:deutsche-bank:R0456062",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "HTML"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,
