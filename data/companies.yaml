@@ -776,9 +776,9 @@ companies:
     tag: Big Tech
     ats: greenhouse
     ats_config: {board_token: coursera}
-    careers_url: https://boards.greenhouse.io/coursera
-    enabled: true
-    notes: 'Public greenhouse board found 2026-10-29 by probing; has India postings. Cloud-checked 2026-10-29.'
+    careers_url: https://careers.coursera.com/jobs/search
+    enabled: false
+    notes: 'Disabled 2026-12-24: the greenhouse board is gone (HTTP 404 since 12-23) and careers moved to careers.coursera.com (Clinch), which lists 0 openings in every country, so there is nothing to build a parser from. Re-enable with a fetcher if it lists jobs again.'
   - name: Mixpanel
     slug: mixpanel
     tier: 2
