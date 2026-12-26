@@ -173,3 +173,15 @@ def test_job_url_uses_public_host_when_configured():
     [p] = oracle_hcm.normalize(c, [req(1)])
     assert p.url == f"https://careers.acme.com/en/sites/{SITE}/job/5001"
     assert p.external_id == "5001"  # the listing id does not change
+
+
+@respx.mock
+async def test_oracle_outage_page_is_a_failure_not_an_empty_board():
+    # What jpmc.fa.oraclecloud.com answered on 2026-12-24: a 302 with no Location.
+    respx.get(API).respond(
+        302,
+        headers={"x-oracle-rats-data": "unplanned-outage"},
+        html="<title>Unplanned Outage</title>",
+    )
+    with pytest.raises(FetchError, match="HTTP 302"):
+        await run_fetch()
