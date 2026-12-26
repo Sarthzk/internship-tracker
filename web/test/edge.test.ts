@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 import { clientKey, guard, overLimit } from "../workers/guard";
-import { isShared, normalize, sharedPage } from "../workers/page-cache";
+import { isShared, movedList, normalize, sharedPage } from "../workers/page-cache";
 import { render, rendererName } from "../workers/render";
 
 const SITE = "https://zeroyoe.app";
@@ -80,10 +80,19 @@ describe("page cache", () => {
 
 	it("gives equal pages one address and keeps real filters", () => {
 		const n = (p: string) => normalize(new URL(SITE + p)).search;
-		expect(n("/?city=Pune&category=swe&x=1")).toBe(n("/?category=swe&city=Pune"));
-		expect(n("/?category=swe&city=Pune")).toBe("?category=swe&city=Pune");
+		expect(n("/internships?city=Pune&category=swe&x=1")).toBe(n("/internships?category=swe&city=Pune"));
+		expect(n("/internships?category=swe&city=Pune")).toBe("?category=swe&city=Pune");
 		expect(n("/stats?category=swe")).toBe("");
+		expect(isShared(req("/internships"))).toBe(true);
+		expect(isShared(req("/internships.data"))).toBe(true);
 		expect(n("/_root.data?_routes=routes%2Fhome")).toBe("?_routes=routes%2Fhome");
+	});
+
+	it("sends old filter links to the list, and leaves campaign links alone", () => {
+		const m = (p: string) => movedList(new URL(SITE + p));
+		expect(m("/?city=Pune&sort=match")).toBe(`${SITE}/internships?city=Pune&sort=match`);
+		expect(m("/?utm_source=telegram")).toBeNull();
+		expect(m("/internships?city=Pune")).toBeNull();
 	});
 });
 

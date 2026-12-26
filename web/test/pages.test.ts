@@ -4,6 +4,7 @@ import { applyIngest } from "~/.server/ingest";
 import type { Listing } from "~/lib/listing";
 import { loader as company } from "~/routes/company";
 import { loader as home } from "~/routes/home";
+import { loader as listings } from "~/routes/listings";
 import { loader as robots } from "~/routes/robots";
 import { loader as sitemap } from "~/routes/sitemap";
 import { makeD1 } from "./helpers/d1";
@@ -46,9 +47,9 @@ beforeAll(async () => {
 });
 afterAll(() => ctx.dispose());
 
-describe("home loader", () => {
+describe("listings loader", () => {
 	it("lists open internships newest first with facet counts and a freshness label", async () => {
-		const d = (await call(home, "https://x.test/")) as Awaited<ReturnType<typeof home>>;
+		const d = (await call(listings, "https://x.test/internships")) as Awaited<ReturnType<typeof listings>>;
 		expect(d.total).toBe(4);
 		expect(d.items.map((i) => i.id)).toEqual([1, 2, 3, 4].map((n) => `greenhouse:acme:${n}`));
 		expect(d.items[0].isNew).toBe(true);
@@ -56,12 +57,20 @@ describe("home loader", () => {
 		expect(d.facets.city.map((c) => [c.value, c.count])).toEqual([["Bengaluru", 2], ["Pune", 2]]);
 	});
 	it("filters from the URL and drops unknown values", async () => {
-		const d = (await call(home, "https://x.test/?city=Pune&category=swe&city=Nowhere")) as Awaited<ReturnType<typeof home>>;
+		const d = (await call(listings, "https://x.test/internships?city=Pune&category=swe&city=Nowhere")) as Awaited<ReturnType<typeof listings>>;
 		expect(d.filters.city).toEqual(["Pune"]);
 		expect(d.total).toBe(0);
-		const all = (await call(home, "https://x.test/")) as Awaited<ReturnType<typeof home>>;
-		const old = (await call(home, "https://x.test/?batch=2027")) as Awaited<ReturnType<typeof home>>;
+		const all = (await call(listings, "https://x.test/internships")) as Awaited<ReturnType<typeof listings>>;
+		const old = (await call(listings, "https://x.test/internships?batch=2027")) as Awaited<ReturnType<typeof listings>>;
 		expect(old.total).toBe(all.total); // the removed batch filter is ignored
+	});
+});
+
+describe("landing page loader", () => {
+	it("shows the newest role of each company, never a closed one, and no one as signed in", async () => {
+		const d = (await call(home, "https://x.test/")) as Awaited<ReturnType<typeof home>>;
+		expect(d.newest.map((l) => l.title)).toEqual(["Intern 1", "Intern 2"]);
+		expect([d.openCount, d.companyCount, d.asked]).toEqual([4, 2, null]);
 	});
 });
 

@@ -61,7 +61,7 @@ export default function Alerts({ actionData, loaderData }: Route.ComponentProps)
 	return (
 		<main className="container page narrow">
 			<p>
-				<Link to="/">All internships</Link>
+				<Link to="/internships">All internships</Link>
 			</p>
 			<div className="page-head">
 				<span className="badge-new" style={{ justifySelf: "start" }}>
@@ -145,7 +145,8 @@ export default function Alerts({ actionData, loaderData }: Route.ComponentProps)
 							Join the waitlist
 						</button>
 						<p className="notice">
-							Free during early access. We only use your details to send these alerts.
+							Alerts will be part of the ZeroYOE Pass, which is not open yet. Joining the waitlist
+							costs nothing. We only use your details for these alerts.
 						</p>
 					</div>
 				</Form>

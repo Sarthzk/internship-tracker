@@ -137,7 +137,7 @@ export default function Saved({ loaderData }: Route.ComponentProps) {
 							: `Nothing under ${LABEL[stage]}`}
 					</h2>
 					<p>Save any internship to keep it here, then track where you applied.</p>
-					<Link className="btn btn-primary" to="/">
+					<Link className="btn btn-primary" to="/internships">
 						Browse internships
 					</Link>
 				</div>

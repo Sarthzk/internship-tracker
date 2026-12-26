@@ -5,8 +5,8 @@ const FRESH_MS = 60_000;
 const STALE_MS = 120_000; // served while a new copy is made; useLive waits this out before showing "N new"
 const KEEP_SECONDS = 86_400; // only used if rendering fails
 const PAGES =
-	/^\/(|_root\.data|(stats|companies|privacy|terms|c\/[a-z0-9-]{1,80}|internships\/[a-z-]{1,40})(\.data)?|api\/listings|sitemap\.xml|robots\.txt)$/;
-const HOME_PARAMS = ["q", "category", "city", "term", "posted", "sort", "limit"];
+	/^\/(|_root\.data|(stats|companies|privacy|terms|c\/[a-z0-9-]{1,80}|internships(\/[a-z-]{1,40})?)(\.data)?|api\/listings|sitemap\.xml|robots\.txt)$/;
+const LIST_PARAMS = ["q", "category", "city", "term", "posted", "sort", "limit"];
 
 type Store = Pick<Cache, "match" | "put">;
 type Deps = {
@@ -22,9 +22,9 @@ type Deps = {
 /** The address without anything that cannot change the page (utm_*, random cache-busters), in one order. */
 export function normalize(url: URL): URL {
 	const out = new URL(url.pathname, url.origin);
-	const home = url.pathname === "/" || url.pathname === "/_root.data";
+	const list = url.pathname === "/internships" || url.pathname === "/internships.data";
 	const allowed = [
-		...(home ? HOME_PARAMS : []),
+		...(list ? LIST_PARAMS : []),
 		...(url.pathname.endsWith(".data") ? ["_routes"] : []),
 	];
 	for (const name of allowed) {
@@ -33,6 +33,12 @@ export function normalize(url: URL): URL {
 		}
 	}
 	return out;
+}
+
+/** The list used to be the home page: old shared links with filters go to its new address. */
+export function movedList(url: URL): string | null {
+	if (url.pathname !== "/" || !LIST_PARAMS.some((p) => url.searchParams.has(p))) return null;
+	return `${url.origin}/internships${url.search}`;
 }
 
 export function isShared(request: Request): boolean {

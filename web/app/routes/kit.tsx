@@ -72,7 +72,7 @@ const PROBLEM: Record<MakeError, string> = {
 	consent: "Tick the box to agree before we can make the kit.",
 	resume: "Add your resume on your account page first.",
 	job: "Paste the whole job description: that was too short.",
-	limit: "You have used all your kits.",
+	limit: "You have used all your kits. The pass will add more: see the home page.",
 	full: "Today's kits are used up for everyone. Please try tomorrow.",
 	busy: "The AI service is busy. Please try again in a minute. No kit was used.",
 	failed: "That did not work, and no kit was used. Please try again.",

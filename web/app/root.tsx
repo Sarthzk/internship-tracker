@@ -74,7 +74,7 @@ export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
 			<h1>{message}</h1>
 			<p>{details}</p>
 			<p>
-				<a className="btn" href="/">
+				<a className="btn" href="/internships">
 					Back to all internships
 				</a>
 			</p>

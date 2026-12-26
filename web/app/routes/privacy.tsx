@@ -16,8 +16,8 @@ export default function Privacy() {
 				<h2>What we store if you sign in</h2>
 				<p>
 					Your name, the email or Telegram id your sign-in provider gives us, and your profile
-					picture link. If you use features that need it later, such as saved internships, we store
-					those too.
+					picture link. If you use features that need it later, such as saved internships or asking
+					to hear when the pass opens, we store those too.
 				</p>
 				<h2>What we do not do</h2>
 				<p>

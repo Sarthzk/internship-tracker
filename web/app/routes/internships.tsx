@@ -34,8 +34,8 @@ export async function loader({ request, params, context }: Route.LoaderArgs) {
 		[page.facet]: [page.value],
 	});
 	const pages = livePages(all);
-	// Too few roles today: show the same filter on the home page, and come back when there are more.
-	if (!pages.some((p) => p.slug === page.slug)) throw redirect(`/${filtered}`);
+	// Too few roles today: show the same filter on the full list, and come back when there are more.
+	if (!pages.some((p) => p.slug === page.slug)) throw redirect(`/internships${filtered}`);
 	const user = await getUser(request, context.cloudflare.env);
 	const marked = new Set(user ? (await listBookmarks(db, user.id)).map((b) => b.listingId) : []);
 	const now = Date.now();
@@ -68,7 +68,7 @@ export default function Internships({ loaderData }: Route.ComponentProps) {
 		<main className="container page">
 			<div className="page-head">
 				<p>
-					<Link to="/">All internships</Link>
+					<Link to="/internships">All internships</Link>
 				</p>
 				<h1>{page.heading}</h1>
 				<p className="status-line">
@@ -81,7 +81,7 @@ export default function Internships({ loaderData }: Route.ComponentProps) {
 					</span>
 				</p>
 				<p>
-					<Link to={`/${filtered}`}>Search and filter these</Link> or{" "}
+					<Link to={`/internships${filtered}`}>Search and filter these</Link> or{" "}
 					<Link to="/alerts">get an alert when a new one opens</Link>.
 				</p>
 			</div>

@@ -22,6 +22,10 @@
 	--text-section: 1.2rem;
 	--text-title: 1rem;
 	--text-lead: 1rem;
+	/* Landing page only. */
+	--text-hero: clamp(2.75rem, 1.6rem + 4.6vw, 4.5rem);
+	--text-head: clamp(1.8rem, 1.3rem + 2vw, 2.6rem);
+	--text-price: clamp(4.5rem, 3rem + 6vw, 7rem);
 	--ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 	--ease-in: cubic-bezier(0.7, 0, 0.84, 0);
 	--ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);

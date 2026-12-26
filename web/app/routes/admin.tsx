@@ -47,6 +47,11 @@ export default function Admin({ loaderData: d }: Route.ComponentProps) {
 					<span>{d.companies} companies reporting</span>
 					<span>{d.users} users</span>
 					<span>{d.waiting} on the alerts waitlist</span>
+					<span>{d.resumes} with a resume</span>
+					<span>
+						{d.kits} kits by {d.kitStudents} students
+					</span>
+					<span>{d.wantPass} asked for the pass</span>
 				</p>
 			</div>
 			<section aria-label="Tracker health">
