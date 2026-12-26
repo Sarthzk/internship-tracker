@@ -116,7 +116,9 @@ export function ListingCard({ item, showCompany = true }: { item: Item; showComp
 							target="_blank"
 							rel="noopener noreferrer"
 						>
-							Apply on official site
+							<span>
+								Apply<span className="apply-where"> on official site</span>
+							</span>
 							<span className="visually-hidden">
 								{" "}
 								for {item.title} at {item.company}, opens in a new tab

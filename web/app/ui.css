@@ -102,13 +102,22 @@
 	background: var(--color-paper-2);
 }
 @media (max-width: 40rem) {
+	:root {
+		--bottom-bar: 54px;
+	}
+	.topbar-inner {
+		min-height: 48px;
+	}
+	.menu {
+		top: 46px;
+	}
 	/* A blurred top bar would trap the fixed bottom bar inside itself. */
 	.topbar {
 		backdrop-filter: none;
 		background: var(--color-paper);
 	}
 	body {
-		padding-bottom: calc(60px + env(safe-area-inset-bottom));
+		padding-bottom: calc(var(--bottom-bar) + env(safe-area-inset-bottom));
 	}
 	.mainnav {
 		position: fixed;
@@ -124,6 +133,7 @@
 		flex: 1;
 		flex-direction: column;
 		justify-content: center;
+		min-height: calc(var(--bottom-bar) - 1px);
 		font-size: var(--text-xs);
 	}
 	.mainnav a.active {
@@ -223,10 +233,12 @@
 }
 .account-cards {
 	display: grid;
+	grid-template-columns: minmax(0, 1fr);
 	gap: var(--space-md);
 }
 .panel {
 	display: grid;
+	grid-template-columns: minmax(0, 1fr);
 	gap: var(--space-sm);
 	justify-items: start;
 	padding: var(--space-lg);
@@ -516,7 +528,6 @@ dialog.confirm::backdrop {
 	color: var(--color-accent);
 	background: var(--color-accent-soft);
 }
-/* On a phone the list spans the whole row, so it cannot leave the screen. */
 .drop ul {
 	position: absolute;
 	z-index: var(--z-dropdown);
@@ -914,6 +925,10 @@ dialog.confirm::backdrop {
 	background: var(--color-accent-soft);
 }
 
+.form,
+.form label {
+	grid-template-columns: minmax(0, 1fr);
+}
 .form label,
 .picks legend {
 	display: grid;
@@ -923,6 +938,7 @@ dialog.confirm::backdrop {
 	width: 100%;
 }
 .picks {
+	min-width: 0;
 	border: 0;
 	padding: 0;
 	margin: 0;
@@ -1188,4 +1204,133 @@ dialog.confirm::backdrop {
 .listing-skills {
 	color: var(--color-ink-2);
 	font-size: var(--text-sm);
+}
+
+/* Phones: less furniture around each role. Kept last so it wins over the rules above. */
+@media (max-width: 39.99rem) {
+	.btn {
+		min-height: 40px;
+		padding: 0 14px;
+	}
+	.btn-sm {
+		min-height: 36px;
+		padding: 0 var(--space-sm);
+	}
+	.topbar .btn-sm {
+		min-height: 32px;
+	}
+	.topbar .avatar {
+		width: 32px;
+		height: 32px;
+	}
+	.btn-icon {
+		width: 36px;
+		min-height: 36px;
+		padding: 0;
+	}
+	.topbar .theme-toggle {
+		width: 32px;
+		padding: 0;
+	}
+	.results-head {
+		margin-bottom: 0;
+	}
+	.page {
+		padding-top: var(--space-md);
+	}
+	.page-head {
+		gap: var(--space-2xs);
+		margin-bottom: var(--space-sm);
+	}
+	.companies a {
+		min-height: 44px;
+	}
+
+	/* The keyboard's own search key submits, so the button is not needed. */
+	.toolbar .searchrow .btn {
+		display: none;
+	}
+	.searchbox {
+		padding-inline: var(--space-sm);
+	}
+	.searchbox input {
+		min-height: 40px;
+	}
+	.toolbar {
+		gap: var(--space-xs);
+		margin-bottom: var(--space-sm);
+	}
+	/* One row that slides sideways, out to the edges of the screen. */
+	.drops,
+	.stages {
+		flex-wrap: nowrap;
+		margin-inline: calc(-1 * var(--gutter));
+		padding-inline: var(--gutter);
+		overflow-x: auto;
+		scrollbar-width: none;
+	}
+	.drops {
+		padding-block: var(--space-3xs);
+	}
+	.stages a,
+	.drops > *,
+	.drop {
+		flex: none;
+	}
+	.drop summary {
+		min-height: 36px;
+		padding: 0 var(--space-xs) 0 var(--space-sm);
+		white-space: nowrap;
+	}
+	.segmented a {
+		min-height: 30px;
+		padding: 0 var(--space-sm);
+	}
+	/* A sheet above the bottom bar: a list inside the sliding row would be cut off. */
+	.drop ul {
+		position: fixed;
+		inset: auto 0 calc(var(--bottom-bar) + env(safe-area-inset-bottom));
+		max-height: 60svh;
+		margin: 0;
+		padding: var(--space-sm) var(--space-xs);
+		overscroll-behavior: contain;
+		border-width: var(--rule-hair) 0 0;
+		border-radius: var(--space-md) var(--space-md) 0 0;
+	}
+	/* Part of the button, so a tap on the dimmed page closes the sheet and nothing else. */
+	.drop[open] summary::before {
+		content: "";
+		position: fixed;
+		inset: 0;
+		z-index: calc(var(--z-dropdown) - 1);
+		background: var(--color-scrim);
+	}
+	.drop a {
+		min-height: 44px;
+		padding: 0 var(--space-sm);
+		font-size: var(--text-md);
+	}
+
+	.listing {
+		grid-template-columns: minmax(0, 1fr);
+		gap: var(--space-xs);
+		padding: 14px 0;
+	}
+	.tile {
+		display: none;
+	}
+	.listing-side {
+		grid-column: 1;
+		flex-wrap: nowrap;
+	}
+	.listing-when {
+		flex-direction: column;
+		min-width: 0;
+	}
+	.listing-when .posted {
+		white-space: normal;
+	}
+	.apply-where {
+		display: none;
+	}
 }
