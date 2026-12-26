@@ -4544,7 +4544,10 @@
     "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/ASIC-Engineer---Spring-Internship-hiring_2032859-1"
   },
   {
-    "batches": [],
+    "batches": [
+      2026,
+      2027
+    ],
     "category": "non_tech",
     "cities": [
       "Mumbai",
@@ -4557,12 +4560,17 @@
     "company_slug": "deutsche-bank",
     "date_posted": "2026-11-26",
     "degrees": [],
-    "duration_months": null,
+    "duration_months": 12,
     "first_seen": "2026-10-29T09:10:42.406658+00:00",
     "id": "workday:deutsche-bank:R0357981",
     "is_remote": false,
-    "skills": [],
-    "start_year": null,
+    "skills": [
+      "Excel",
+      "HTML",
+      "Tableau",
+      "Python"
+    ],
+    "start_year": 2026,
     "status": "open",
     "stipend": null,
     "term": "unknown",
@@ -5090,7 +5098,10 @@
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Apprentice-Hiring-for-2026--2027_R0459195-1"
   },
   {
-    "batches": [],
+    "batches": [
+      2027,
+      2028
+    ],
     "category": "non_tech",
     "cities": [
       "Mumbai"
@@ -5099,13 +5110,17 @@
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": null,
-    "degrees": [],
-    "duration_months": null,
+    "degrees": [
+      "UG"
+    ],
+    "duration_months": 12,
     "first_seen": "2026-12-26T21:15:44.292522+00:00",
     "id": "workday:deutsche-bank:R0460341",
     "is_remote": false,
-    "skills": [],
-    "start_year": null,
+    "skills": [
+      "HTML"
+    ],
+    "start_year": 2027,
     "status": "open",
     "stipend": null,
     "term": "unknown",

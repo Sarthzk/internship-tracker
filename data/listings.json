@@ -8633,7 +8633,27 @@
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": "2026-11-26",
-    "enrichment": null,
+    "enrichment": {
+      "category": "core",
+      "degree": null,
+      "duration_months": 12,
+      "eligible_batches": [
+        2026,
+        2027
+      ],
+      "enriched_at": "2026-12-26T22:05:35.788470Z",
+      "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Excel",
+        "HTML",
+        "Tableau",
+        "Python"
+      ],
+      "start_year": 2026,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "R0357981",
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:deutsche-bank:R0357981",
@@ -9460,7 +9480,24 @@
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": "Bachelor’s degree (any stream)",
+      "duration_months": 12,
+      "eligible_batches": [
+        2027,
+        2028
+      ],
+      "enriched_at": "2026-12-26T22:05:35.788470Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "skills": [
+        "HTML"
+      ],
+      "start_year": 2027,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "R0460341",
     "first_seen": "2026-12-26T21:15:44.292522Z",
     "id": "workday:deutsche-bank:R0460341",
