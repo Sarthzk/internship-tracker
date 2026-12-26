@@ -2,67 +2,67 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**228 companies tracked** · 171 OK · 45 failing · 12 blocked by site protection · 27 not tracked · Last updated: 2026-12-26 (IST)
+**228 companies tracked** · 171 OK · 37 failing · 20 blocked by site protection · 27 not tracked · Last updated: 2026-12-26 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 849 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Analog Devices | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Applied Materials | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| BlackRock | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Cadence | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Cisco | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Deutsche Bank | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Intel | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 219 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-24 | 0 |
-| Marvell | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 5 |
-| Mastercard | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Micron | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 1 |
-| Nvidia | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 1 |
-| Visa | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Wells Fargo | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Airbus | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 2 |
-| Broadcom | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| BrowserStack | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Ciena | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Cigna | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Coursera | greenhouse | ⚠️ failing for 254 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
-| Equifax | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| F5 | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Fidelity Investments | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| GE HealthCare | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| GE Vernova | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 2 |
-| Guidewire | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 1 |
-| Hewlett Packard Enterprise | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 3 |
-| HP | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Invesco | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Johnson Controls | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| LSEG | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Motorola Solutions | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 1 |
-| Philips | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| PTC | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| S&P Global | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 1 |
-| Shell | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Sprinklr | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Target | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 2 |
-| Thomson Reuters | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| TransUnion | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Trimble | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Unisys | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Wolters Kluwer | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
-| Workday | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| AMD | custom | ⚠️ failing for 850 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| BlackRock | workday | ⚠️ failing for 6 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Cadence | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Cisco | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Deutsche Bank | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Intel | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 220 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-24 | 0 |
+| Marvell | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 5 |
+| Mastercard | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Micron | workday | ⚠️ failing for 6 runs: FetchError: Workday maintenance | 2026-12-26 | 1 |
+| Nvidia | workday | ⚠️ failing for 6 runs: FetchError: Workday maintenance | 2026-12-26 | 1 |
+| Visa | workday | ⚠️ failing for 6 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Wells Fargo | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Airbus | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 2 |
+| Ameriprise Financial | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| BrowserStack | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Cigna | workday | ⚠️ failing for 6 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Coursera | greenhouse | ⚠️ failing for 255 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
+| Equifax | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| GE HealthCare | workday | ⚠️ failing for 6 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| HP | workday | ⚠️ failing for 6 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| LSEG | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Medtronic | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Motorola Solutions | workday | ⚠️ failing for 6 runs: FetchError: Workday maintenance | 2026-12-26 | 1 |
+| Northern Trust | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Philips | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| PTC | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Rockwell Automation | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| S&P Global | workday | ⚠️ failing for 6 runs: FetchError: Workday maintenance | 2026-12-26 | 1 |
+| Sabre | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Shell | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Sprinklr | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Thomson Reuters | workday | ⚠️ failing for 6 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| TransUnion | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Unisys | workday | ⚠️ failing for 6 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| US Bank | workday | ⚠️ failing for 6 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Wolters Kluwer | workday | ⚠️ failing for 5 runs: FetchError: Workday maintenance | 2026-12-26 | 0 |
+| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
+| Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
-| Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
+| Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
-| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
-| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
-| Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
-| Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
+| Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
+| F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
+| Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
+| GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 2 |
+| Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 1 |
+| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 3 |
+| Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
+| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 1 |
-| US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
+| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 2 |
+| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
+| Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-26 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-26 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-26 | 1 |
