@@ -5479,32 +5479,6 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": "2026-11-26T14:10:47.915567+00:00",
-    "company": "Nvidia",
-    "company_slug": "nvidia",
-    "date_posted": null,
-    "degrees": [
-      "UG",
-      "PG"
-    ],
-    "duration_months": null,
-    "first_seen": "2026-11-24T14:40:45.809166+00:00",
-    "id": "workday:nvidia:JR2030374-1",
-    "is_remote": false,
-    "skills": [],
-    "start_year": 2027,
-    "status": "closed",
-    "stipend": null,
-    "term": "unknown",
-    "title": "System Software Engineering Intern - Spring 2027",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineering-Intern---Spring-2027_JR2030374-1"
-  },
-  {
-    "batches": [],
-    "category": "swe",
-    "cities": [
-      "Bengaluru"
-    ],
     "closed_at": "2026-11-27T13:20:48.885134+00:00",
     "company": "Philips",
     "company_slug": "philips",
