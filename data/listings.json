@@ -8965,7 +8965,19 @@
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": [
+        2027,
+        2028
+      ],
+      "enriched_at": "2026-12-26T21:34:04.627416Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "R0456165-1",
     "first_seen": "2026-12-26T21:15:44.292522Z",
     "id": "workday:deutsche-bank:R0456165-1",
@@ -9369,7 +9381,25 @@
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": "Commerce Graduate or MBA Finance",
+      "duration_months": 12,
+      "eligible_batches": [
+        2026,
+        2027
+      ],
+      "enriched_at": "2026-12-26T21:34:04.627416Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "skills": [
+        "Python",
+        "HTML"
+      ],
+      "start_year": 2026,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "R0458576",
     "first_seen": "2026-12-26T21:15:44.292522Z",
     "id": "workday:deutsche-bank:R0458576",
@@ -9391,7 +9421,24 @@
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": 12,
+      "eligible_batches": [
+        2026,
+        2027
+      ],
+      "enriched_at": "2026-12-26T21:34:04.627416Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "skills": [
+        "Excel",
+        "HTML"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "R0459195-1",
     "first_seen": "2026-12-26T21:15:44.292522Z",
     "id": "workday:deutsche-bank:R0459195-1",
