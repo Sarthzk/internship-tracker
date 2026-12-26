@@ -3808,7 +3808,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "data_ml",
     "cities": [
       "Bengaluru"
     ],
@@ -3816,12 +3816,20 @@
     "company": "GE Vernova",
     "company_slug": "ge-vernova",
     "date_posted": null,
-    "degrees": [],
+    "degrees": [
+      "PG"
+    ],
     "duration_months": null,
     "first_seen": "2026-12-26T18:15:47.564561+00:00",
     "id": "workday:ge-vernova:R5050740",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "Machine learning",
+      "Deep learning",
+      "Algorithms",
+      "Python",
+      "PyTorch"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,
