@@ -10379,7 +10379,19 @@
     "company": "Guidewire",
     "company_slug": "guidewire",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": 6,
+      "eligible_batches": [
+        2026
+      ],
+      "enriched_at": "2026-12-26T21:03:11.882193Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": "Market-competitive pay and incentive programmes.",
+      "term": "six_month",
+      "version": 3
+    },
     "external_id": "15361",
     "first_seen": "2026-12-26T20:45:45.770356Z",
     "id": "workday:guidewire:15361",
@@ -12105,7 +12117,17 @@
     "company": "Medtronic",
     "company_slug": "medtronic",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": "B.Pharma fresher",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T21:03:11.882193Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "R73575-1",
     "first_seen": "2026-12-26T20:31:02.410163Z",
     "id": "workday:medtronic:R73575-1",
