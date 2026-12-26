@@ -292,12 +292,11 @@ function Pass({ asked }: { asked: boolean | null }) {
 					<span className="price-now">₹99</span> for 30 days
 				</p>
 				<ul className="pass-terms">
-					<li>₹49 for the first 100 students</li>
-					<li>₹249 for 120 days, a full hiring season</li>
-					<li>Paid once. It never renews by itself.</li>
-					<li>Full refund within 7 days if you used 3 kits or fewer</li>
+					<li>₹49 for the first 50 students</li>
+					<li>Cancel anytime</li>
 				</ul>
 				<Interest asked={asked} />
+				<p className="notice">Full refund if you ask within 3 days of paying.</p>
 			</div>
 			<table className="plans">
 				<caption className="visually-hidden">What is free and what the pass adds</caption>
