@@ -4545,6 +4545,56 @@
   },
   {
     "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Mumbai",
+      "Pune",
+      "Jaipur",
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Deutsche Bank",
+    "company_slug": "deutsche-bank",
+    "date_posted": "2026-11-26",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-10-29T09:10:42.406658+00:00",
+    "id": "workday:deutsche-bank:R0357981",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Apprentice Hiring for 2026- 2027",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Mumbai-Nirlon-Know-Pk-B4-B5/Apprentice---Non-Technology_R0357981"
+  },
+  {
+    "batches": [],
+    "category": "finance",
+    "cities": [
+      "Mumbai",
+      "Pune"
+    ],
+    "closed_at": null,
+    "company": "Deutsche Bank",
+    "company_slug": "deutsche-bank",
+    "date_posted": "2025-12-09",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T21:15:44.292522+00:00",
+    "id": "workday:deutsche-bank:R0415916",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "CFO Intern",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Mumbai-Nirlon-Knowledge-Pk-B1/CFO-Intern_R0415916"
+  },
+  {
+    "batches": [],
     "category": "other",
     "cities": [
       "Pune"
@@ -4613,6 +4663,75 @@
     "term": "unknown",
     "title": "BITS Interns Jan - June 2027",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITS-Interns-Jan---June-2027_R0455693"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Jaipur"
+    ],
+    "closed_at": null,
+    "company": "Deutsche Bank",
+    "company_slug": "deutsche-bank",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T21:15:44.292522+00:00",
+    "id": "workday:deutsche-bank:R0456062",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Apprentice Hiring for 2026- 2027",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Jaipur/Job-Posting-Title-Apprentice-Hiring-for-2027--2028_R0456062"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Jaipur"
+    ],
+    "closed_at": null,
+    "company": "Deutsche Bank",
+    "company_slug": "deutsche-bank",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T21:15:44.292522+00:00",
+    "id": "workday:deutsche-bank:R0456164-1",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Job Posting Title Apprentice Hiring for 2027- 2028",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Jaipur/Job-Posting-Title-Apprentice-Hiring-for-2027--2028_R0456164-1"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Jaipur"
+    ],
+    "closed_at": null,
+    "company": "Deutsche Bank",
+    "company_slug": "deutsche-bank",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T21:15:44.292522+00:00",
+    "id": "workday:deutsche-bank:R0456165-1",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Job Posting Title Apprentice Hiring for 2027- 2028",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Jaipur/Job-Posting-Title-Apprentice-Hiring-for-2027--2028_R0456165-1"
   },
   {
     "batches": [],
@@ -4906,6 +5025,75 @@
     "term": "six_month",
     "title": "BITS Intern",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITS-Intern_R0458562"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Mumbai"
+    ],
+    "closed_at": null,
+    "company": "Deutsche Bank",
+    "company_slug": "deutsche-bank",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T21:15:44.292522+00:00",
+    "id": "workday:deutsche-bank:R0458576",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Apprentice Hiring for 2026- 2027",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Apprentice-Hiring-for-2026--2027_R0458576"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Mumbai"
+    ],
+    "closed_at": null,
+    "company": "Deutsche Bank",
+    "company_slug": "deutsche-bank",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T21:15:44.292522+00:00",
+    "id": "workday:deutsche-bank:R0459195-1",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Apprentice Hiring for 2026- 2027",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Apprentice-Hiring-for-2026--2027_R0459195-1"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Mumbai"
+    ],
+    "closed_at": null,
+    "company": "Deutsche Bank",
+    "company_slug": "deutsche-bank",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T21:15:44.292522+00:00",
+    "id": "workday:deutsche-bank:R0460341",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Apprentice Hiring for 2027- 2028",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Apprentice-Hiring-for-2027--2028_R0460341"
   },
   {
     "batches": [],
