@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 867,
+    "consecutive_failures": 868,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -496,7 +496,7 @@
   },
   {
     "company_slug": "coursera",
-    "consecutive_failures": 272,
+    "consecutive_failures": 273,
     "failure_alerted": false,
     "last_count": 0,
     "last_error": "FetchError: HTTP 404 from boards-api.greenhouse.io",
@@ -1018,7 +1018,7 @@
   },
   {
     "company_slug": "jpmorgan-chase",
-    "consecutive_failures": 237,
+    "consecutive_failures": 238,
     "failure_alerted": false,
     "last_count": 129,
     "last_error": "FetchError: HTTP 302 from jpmc.fa.oraclecloud.com",
@@ -1531,7 +1531,7 @@
   },
   {
     "company_slug": "rippling",
-    "consecutive_failures": 837,
+    "consecutive_failures": 838,
     "failure_alerted": true,
     "last_count": 9,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
