@@ -16,7 +16,6 @@ import {
 	updateApplication,
 } from "~/.server/personal";
 import { canonicalCity } from "~/lib/cities";
-import { canMatch } from "~/lib/match";
 import { safeNext } from "~/lib/safe-next";
 import type { Route } from "./+types/api.me";
 
@@ -36,7 +35,7 @@ const intent = z.discriminatedUnion("intent", [
 export async function loader({ request, context }: Route.LoaderArgs) {
 	const env = context.cloudflare.env;
 	const user = await getUser(request, env);
-	if (!user) return { user: null, saved: [], ranked: false, askedPass: false };
+	if (!user) return { user: null, saved: [], profile: null, askedPass: false };
 	const db = getDb(env.DB);
 	const [marks, prof, askedPass] = await Promise.all([
 		listBookmarks(db, user.id),
@@ -46,7 +45,13 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 	return {
 		user: { name: user.name, role: user.role },
 		saved: marks.map((b) => b.listingId),
-		ranked: Boolean(prof && canMatch(prof)),
+		// Only what "For you" ranks by; the browser does the ranking.
+		profile: prof && {
+			gradYear: prof.gradYear,
+			degree: prof.degree,
+			cities: prof.cities,
+			categories: prof.categories,
+		},
 		askedPass,
 	};
 }

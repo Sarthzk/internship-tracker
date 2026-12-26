@@ -1,28 +1,16 @@
 import { Search } from "lucide-react";
-import { Form, Link, useNavigation } from "react-router";
-import { getUser } from "~/.server/auth";
+import { Form, Link, useNavigation, useSearchParams } from "react-router";
 import { getDb } from "~/.server/db";
 import { readPublished } from "~/.server/ingest";
-import { getProfile } from "~/.server/personal";
 import { BrowseLinks, RoastifyNote } from "~/components/BrowseLinks";
-import { type FacetData, FilterBar } from "~/components/FilterBar";
+import { FilterBar } from "~/components/FilterBar";
 import { type Item, ListingCard } from "~/components/ListingCard";
-import {
-	applyFilters,
-	FACETS,
-	type Filters,
-	facetCounts,
-	hasFilters,
-	isNew,
-	PAGE,
-	parseFilters,
-	toSearch,
-} from "~/lib/filters";
+import { FACETS, type Filters, hasFilters, isNew, PAGE, toSearch } from "~/lib/filters";
 import { ages, plural, timeAgo } from "~/lib/format";
-import { groupPostings } from "~/lib/group";
-import { canMatch, match } from "~/lib/match";
+import { listView } from "~/lib/list-view";
 import { useMe } from "~/lib/me";
 import { livePages } from "~/lib/pages";
+import { unlessOnlySearchChanged } from "~/lib/revalidate";
 import { SITE_NAME, SITE_URL } from "~/lib/site";
 import { useLive } from "~/lib/use-live";
 import type { Route } from "./+types/listings";
@@ -39,52 +27,18 @@ export function meta(_: Route.MetaArgs) {
 	];
 }
 
-export async function loader({ request, context }: Route.LoaderArgs) {
-	const db = getDb(context.cloudflare.env.DB);
-	// Only "For you" is personal; every other view is one copy shared by all (workers/page-cache.ts).
-	const forYou = new URL(request.url).searchParams.get("sort") === "match";
-	const user = forYou ? await getUser(request, context.cloudflare.env) : null;
-	const [{ listings: all, at: ingested }, prof] = await Promise.all([
-		readPublished(db),
-		user ? getProfile(db, user.id) : null,
-	]);
+/** Every open role, not one filtered view: the browser filters, sorts and searches them itself.
+ *  shortcut: about 12 KB compressed at ~120 roles; page it on the server again past ~1,000. */
+export async function loader({ context }: Route.LoaderArgs) {
+	const { listings, at } = await readPublished(getDb(context.cloudflare.env.DB));
 	const now = Date.now();
-	const open = all.filter((l) => l.status === "open");
-	const known = {
-		cities: [...new Set(open.flatMap((l) => l.cities))],
-	};
-	const filters = parseFilters(new URL(request.url).searchParams, known);
-	const ranked = Boolean(prof && canMatch(prof));
-	if (filters.sort === "match" && !ranked) filters.sort = "new";
-	const matched = applyFilters(open, filters, now);
-	const fit = new Map(
-		prof && filters.sort === "match" ? matched.map((l) => [l.id, match(l, prof)]) : [],
-	);
-	// Stable: equal scores stay newest first.
-	if (fit.size) matched.sort((a, b) => (fit.get(b.id)?.score ?? 0) - (fit.get(a.id)?.score ?? 0));
-	const facets = Object.fromEntries(
-		FACETS.map((f) => [f, facetCounts(open, filters, f, now)]),
-	) as FacetData;
-	const decorated: Item[] = matched.map((l) => ({
-		...l,
-		isNew: isNew(l, now),
-		...ages(l, now),
-		why: fit.get(l.id)?.why,
-	}));
-	const cards = groupPostings(decorated);
-	return {
-		items: cards.slice(0, filters.limit),
-		left: Math.max(cards.length - filters.limit, 0),
-		total: matched.length,
-		openCount: open.length,
-		companyCount: new Set(open.map((l) => l.company_slug)).size,
-		updated: ingested ? timeAgo(ingested, now) : null,
-		filters,
-		facets,
-		ranked,
-		browse: livePages(open),
-	};
+	const open: Item[] = listings
+		.filter((l) => l.status === "open")
+		.map((l) => ({ ...l, isNew: isNew(l, now), ...ages(l, now) }));
+	return { open, now, updated: at ? timeAgo(at, now) : null, browse: livePages(open) };
 }
+
+export const shouldRevalidate = unlessOnlySearchChanged;
 
 function SearchForm({ filters }: { filters: Filters }) {
 	return (
@@ -117,11 +71,13 @@ function SearchForm({ filters }: { filters: Filters }) {
 }
 
 export default function Listings({ loaderData }: Route.ComponentProps) {
-	const { items, left, total, openCount, companyCount, updated, filters, facets, ranked, browse } =
-		loaderData;
+	const { open, now, updated, browse } = loaderData;
+	const [params] = useSearchParams();
 	const navigation = useNavigation();
 	const me = useMe();
-	const sortable = ranked || me.ranked;
+	const { filters, facets, ranked, total, items, left } = listView(open, params, now, me.profile);
+	const openCount = open.length;
+	const companyCount = new Set(open.map((l) => l.company_slug)).size;
 	const live = useLive();
 	const pending = navigation.state === "loading";
 	return (
@@ -151,14 +107,14 @@ export default function Listings({ loaderData }: Route.ComponentProps) {
 				<section aria-label="Internships">
 					<div className="toolbar">
 						<SearchForm filters={filters} />
-						<FilterBar filters={filters} facets={facets} ranked={sortable} />
+						<FilterBar filters={filters} facets={facets} ranked={ranked} />
 					</div>
 					<div className="results-head">
 						<span aria-live="polite">
 							{plural(total, "internship")}
 							{hasFilters(filters) ? " match" : ""}
 						</span>
-						{sortable ? (
+						{ranked ? (
 							<nav className="segmented" aria-label="Order">
 								<Link
 									to={toSearch({ ...filters, sort: "new", limit: PAGE }) || "."}
