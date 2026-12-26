@@ -1,4 +1,4 @@
-/** Shared cache for pages that look the same to every signed-out visitor. It is what keeps a crawler or
+/** Shared cache for pages that look the same to every visitor. It is what keeps a crawler or
  *  a traffic spike away from rendering and from D1. Stored per Cloudflare location, per deployed version
  *  (old HTML points at old script files). */
 const FRESH_MS = 60_000;
@@ -41,11 +41,15 @@ export function movedList(url: URL): string | null {
 	return `${url.origin}/internships${url.search}`;
 }
 
+/** Signed-in visitors get the shared copy too: nothing personal is rendered into these pages. The one
+ *  exception is "For you", which is ordered by the student's own profile. */
 export function isShared(request: Request): boolean {
+	const url = new URL(request.url);
+	const forYou =
+		url.searchParams.get("sort") === "match" &&
+		request.headers.get("cookie")?.includes("better-auth");
 	return (
-		(request.method === "GET" || request.method === "HEAD") &&
-		PAGES.test(new URL(request.url).pathname) &&
-		!request.headers.get("cookie")?.includes("better-auth")
+		(request.method === "GET" || request.method === "HEAD") && PAGES.test(url.pathname) && !forYou
 	);
 }
 

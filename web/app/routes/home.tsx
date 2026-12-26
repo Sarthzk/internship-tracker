@@ -1,10 +1,9 @@
 import { Check, Minus } from "lucide-react";
 import { Link, useFetcher, useRouteLoaderData } from "react-router";
-import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { readPublished } from "~/.server/ingest";
-import { wantsPass } from "~/.server/pass";
 import { plural, timeAgo } from "~/lib/format";
+import { useMe } from "~/lib/me";
 import { livePages } from "~/lib/pages";
 import { SITE_NAME, SITE_URL, TELEGRAM_URL } from "~/lib/site";
 import type { Route } from "./+types/home";
@@ -23,13 +22,8 @@ export function meta(_: Route.MetaArgs) {
 	];
 }
 
-export async function loader({ request, context }: Route.LoaderArgs) {
-	const env = context.cloudflare.env;
-	const db = getDb(env.DB);
-	const [{ listings: all, at }, user] = await Promise.all([
-		readPublished(db),
-		getUser(request, env),
-	]);
+export async function loader({ context }: Route.LoaderArgs) {
+	const { listings: all, at } = await readPublished(getDb(context.cloudflare.env.DB));
 	const now = Date.now();
 	const open = all
 		.filter((l) => l.status === "open")
@@ -50,7 +44,6 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 			found: timeAgo(l.first_seen, now),
 		})),
 		browse: livePages(open).sort((a, b) => b.count - a.count),
-		asked: user ? await wantsPass(db, user.id) : null,
 	};
 }
 
@@ -258,7 +251,7 @@ function Interest({ asked }: { asked: boolean | null }) {
 	if (asked === null)
 		return (
 			<>
-				<Link className="btn btn-primary btn-lg" to="/login?next=/%23pass">
+				<Link className="btn btn-primary btn-lg signed-out" to="/login?next=/%23pass">
 					Tell me when it opens
 				</Link>
 				<p className="notice">You sign in first, so we know who to tell. Nothing to pay now.</p>
@@ -330,6 +323,7 @@ function Pass({ asked }: { asked: boolean | null }) {
 
 export default function Home({ loaderData: d }: Route.ComponentProps) {
 	const kit = useRouteLoaderData<{ kit?: boolean }>("root")?.kit;
+	const me = useMe();
 	return (
 		<main className="landing">
 			<div className="container">
@@ -339,7 +333,7 @@ export default function Home({ loaderData: d }: Route.ComponentProps) {
 			</div>
 			{kit ? <KitSample /> : null}
 			<div className="container">
-				<Pass asked={d.asked} />
+				<Pass asked={me.user ? me.askedPass : null} />
 				<section className="band closing">
 					<h2>New tech roles, posted to Telegram as we find them</h2>
 					<a className="btn btn-lg" href={TELEGRAM_URL} rel="noopener noreferrer">

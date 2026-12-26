@@ -3,7 +3,7 @@ import { Form, Link, useNavigation } from "react-router";
 import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { readPublished } from "~/.server/ingest";
-import { getProfile, listBookmarks } from "~/.server/personal";
+import { getProfile } from "~/.server/personal";
 import { BrowseLinks, RoastifyNote } from "~/components/BrowseLinks";
 import { type FacetData, FilterBar } from "~/components/FilterBar";
 import { type Item, ListingCard } from "~/components/ListingCard";
@@ -21,6 +21,7 @@ import {
 import { ages, plural, timeAgo } from "~/lib/format";
 import { groupPostings } from "~/lib/group";
 import { canMatch, match } from "~/lib/match";
+import { useMe } from "~/lib/me";
 import { livePages } from "~/lib/pages";
 import { SITE_NAME, SITE_URL } from "~/lib/site";
 import { useLive } from "~/lib/use-live";
@@ -40,13 +41,13 @@ export function meta(_: Route.MetaArgs) {
 
 export async function loader({ request, context }: Route.LoaderArgs) {
 	const db = getDb(context.cloudflare.env.DB);
-	const user = await getUser(request, context.cloudflare.env);
-	const [{ listings: all, at: ingested }, marks, prof] = await Promise.all([
+	// Only "For you" is personal; every other view is one copy shared by all (workers/page-cache.ts).
+	const forYou = new URL(request.url).searchParams.get("sort") === "match";
+	const user = forYou ? await getUser(request, context.cloudflare.env) : null;
+	const [{ listings: all, at: ingested }, prof] = await Promise.all([
 		readPublished(db),
-		user ? listBookmarks(db, user.id) : Promise.resolve(null),
-		user ? getProfile(db, user.id) : Promise.resolve(null),
+		user ? getProfile(db, user.id) : null,
 	]);
-	const marked = new Set(marks?.map((b) => b.listingId));
 	const now = Date.now();
 	const open = all.filter((l) => l.status === "open");
 	const known = {
@@ -68,7 +69,6 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		...l,
 		isNew: isNew(l, now),
 		...ages(l, now),
-		saved: user ? marked.has(l.id) : null,
 		why: fit.get(l.id)?.why,
 	}));
 	const cards = groupPostings(decorated);
@@ -120,6 +120,8 @@ export default function Listings({ loaderData }: Route.ComponentProps) {
 	const { items, left, total, openCount, companyCount, updated, filters, facets, ranked, browse } =
 		loaderData;
 	const navigation = useNavigation();
+	const me = useMe();
+	const sortable = ranked || me.ranked;
 	const live = useLive();
 	const pending = navigation.state === "loading";
 	return (
@@ -149,14 +151,14 @@ export default function Listings({ loaderData }: Route.ComponentProps) {
 				<section aria-label="Internships">
 					<div className="toolbar">
 						<SearchForm filters={filters} />
-						<FilterBar filters={filters} facets={facets} ranked={ranked} />
+						<FilterBar filters={filters} facets={facets} ranked={sortable} />
 					</div>
 					<div className="results-head">
 						<span aria-live="polite">
 							{plural(total, "internship")}
 							{hasFilters(filters) ? " match" : ""}
 						</span>
-						{ranked ? (
+						{sortable ? (
 							<nav className="segmented" aria-label="Order">
 								<Link
 									to={toSearch({ ...filters, sort: "new", limit: PAGE }) || "."}

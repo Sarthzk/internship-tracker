@@ -67,10 +67,10 @@ describe("listings loader", () => {
 });
 
 describe("landing page loader", () => {
-	it("shows the newest role of each company, never a closed one, and no one as signed in", async () => {
+	it("shows the newest role of each company, never a closed one, and nothing personal", async () => {
 		const d = (await call(home, "https://x.test/")) as Awaited<ReturnType<typeof home>>;
 		expect(d.newest.map((l) => l.title)).toEqual(["Intern 1", "Intern 2"]);
-		expect([d.openCount, d.companyCount, d.asked]).toEqual([4, 2, null]);
+		expect([d.openCount, d.companyCount]).toEqual([4, 2]);
 	});
 });
 

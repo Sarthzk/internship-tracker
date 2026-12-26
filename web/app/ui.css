@@ -787,6 +787,11 @@ dialog.confirm::backdrop {
 	}
 }
 
+/* A signed-in student's page arrives as the shared copy; hide the sign-in prompts until their name does. */
+[data-member] .signed-out {
+	visibility: hidden;
+}
+
 /* Says the tap worked while the next page is on its way. The delay keeps preloaded pages from flashing it. */
 .loading-bar {
 	position: fixed;

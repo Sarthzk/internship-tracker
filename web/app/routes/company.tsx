@@ -1,8 +1,6 @@
 import { data, Link } from "react-router";
-import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { readHistory, readListings } from "~/.server/ingest";
-import { listBookmarks } from "~/.server/personal";
 import { type Item, ListingCard } from "~/components/ListingCard";
 import { isNew } from "~/lib/filters";
 import { ages, monthName, plural } from "~/lib/format";
@@ -21,21 +19,16 @@ export function meta({ data }: Route.MetaArgs) {
 	];
 }
 
-export async function loader({ request, params, context }: Route.LoaderArgs) {
+export async function loader({ params, context }: Route.LoaderArgs) {
 	const db = getDb(context.cloudflare.env.DB);
 	const all = (await readListings(db)).filter((l) => l.company_slug === params.slug);
 	if (all.length === 0) throw data("Company not found", { status: 404 });
-	const [user, history] = await Promise.all([
-		getUser(request, context.cloudflare.env),
-		readHistory(db, params.slug),
-	]);
-	const marked = new Set(user ? (await listBookmarks(db, user.id)).map((b) => b.listingId) : []);
+	const history = await readHistory(db, params.slug);
 	const now = Date.now();
 	const decorate = (l: (typeof all)[number]): Item => ({
 		...l,
 		isNew: isNew(l, now),
 		...ages(l, now),
-		saved: user ? marked.has(l.id) : null,
 	});
 	return {
 		history,

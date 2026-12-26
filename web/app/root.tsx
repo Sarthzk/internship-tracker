@@ -12,11 +12,12 @@ import { getUser } from "./.server/auth";
 import type { Route } from "./+types/root";
 import { Footer, Header } from "./components/Header";
 import "./app.css";
+import { useLoadMe, useMe } from "./lib/me";
 import { useSafariPrefetch } from "./lib/preload";
 import { SITE_NAME, SITE_URL } from "./lib/site";
 
 // Runs before first paint so there is no flash of the wrong theme.
-const THEME_SCRIPT = `try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}`;
+const THEME_SCRIPT = `try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}if(/(?:^|; )zy_member=1/.test(document.cookie))document.documentElement.dataset.member="";`;
 
 export async function loader({ request, context }: Route.LoaderArgs) {
 	const env = context.cloudflare.env;
@@ -24,7 +25,9 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 }
 
 export function Layout({ children }: { children: React.ReactNode }) {
-	const user = useRouteLoaderData<typeof loader>("root")?.user;
+	const root = useRouteLoaderData<typeof loader>("root");
+	const { user } = useMe();
+	useLoadMe();
 	const busy = useNavigation().state !== "idle";
 	useSafariPrefetch();
 	return (
@@ -46,7 +49,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
 			</head>
 			<body>
 				{busy ? <div className="loading-bar" aria-hidden="true" /> : null}
-				<Header user={user} />
+				<Header user={root ? user : undefined} />
 				{children}
 				<Footer />
 				<ScrollRestoration />

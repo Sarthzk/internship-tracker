@@ -1,7 +1,7 @@
 type Posting = { company_slug: string; title: string; cities: string[]; url: string };
 
 /** Companies often post one role several times. One card, with every official link kept. */
-export function groupPostings<T extends Posting & { saved?: boolean | null }>(items: T[]) {
+export function groupPostings<T extends Posting & { id: string }>(items: T[]) {
 	const groups = new Map<string, T[]>();
 	for (const item of items) {
 		const key = JSON.stringify([
@@ -13,9 +13,9 @@ export function groupPostings<T extends Posting & { saved?: boolean | null }>(it
 		if (same) same.push(item);
 		else groups.set(key, [item]);
 	}
-	return [...groups.values()].map((same) => {
-		// A saved posting leads, so its bookmark shows as saved and can be removed.
-		const lead = same.find((i) => i.saved) ?? same[0];
-		return { ...lead, others: same.filter((i) => i !== lead).map((i) => i.url) };
-	});
+	return [...groups.values()].map((same) => ({
+		...same[0],
+		ids: same.map((i) => i.id),
+		others: same.slice(1).map((i) => i.url),
+	}));
 }

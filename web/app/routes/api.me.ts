@@ -4,8 +4,10 @@ import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { canEmail, setEmail } from "~/.server/digest";
 import { saveResume } from "~/.server/kit";
-import { askForPass } from "~/.server/pass";
+import { askForPass, wantsPass } from "~/.server/pass";
 import {
+	getProfile,
+	listBookmarks,
 	profileSchema,
 	removeApplication,
 	saveProfile,
@@ -14,6 +16,7 @@ import {
 	updateApplication,
 } from "~/.server/personal";
 import { canonicalCity } from "~/lib/cities";
+import { canMatch } from "~/lib/match";
 import { safeNext } from "~/lib/safe-next";
 import type { Route } from "./+types/api.me";
 
@@ -28,6 +31,28 @@ const intent = z.discriminatedUnion("intent", [
 	}),
 	z.object({ intent: z.literal("remove"), id: z.string().max(100) }),
 ]);
+
+/** What a shared page cannot show: who this is and what they saved. */
+export async function loader({ request, context }: Route.LoaderArgs) {
+	const env = context.cloudflare.env;
+	const user = await getUser(request, env);
+	if (!user) return { user: null, saved: [], ranked: false, askedPass: false };
+	const db = getDb(env.DB);
+	const [marks, prof, askedPass] = await Promise.all([
+		listBookmarks(db, user.id),
+		getProfile(db, user.id),
+		wantsPass(db, user.id),
+	]);
+	return {
+		user: { name: user.name, role: user.role },
+		saved: marks.map((b) => b.listingId),
+		ranked: Boolean(prof && canMatch(prof)),
+		askedPass,
+	};
+}
+
+/** Asked again only after the student changes something, not on every page or filter. */
+export const shouldRevalidate = ({ formMethod }: { formMethod?: string }) => Boolean(formMethod);
 
 /** All personal writes. The user comes from the session, never from the form. */
 export async function action({ request, context }: Route.ActionArgs) {

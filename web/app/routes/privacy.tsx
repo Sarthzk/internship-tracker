@@ -43,7 +43,8 @@ export default function Privacy() {
 				</p>
 				<h2>Cookies and analytics</h2>
 				<p>
-					We use one session cookie while you are signed in. Visitor counts, if any, come from
+					While you are signed in we use a session cookie, and a second small cookie that only says
+					someone is signed in, so your name can be shown quickly. Visitor counts, if any, come from
 					cookie-free analytics.
 				</p>
 				<h2>Spam protection</h2>

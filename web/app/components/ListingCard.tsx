@@ -2,17 +2,18 @@ import { Bookmark } from "lucide-react";
 import { Link, useFetcher, useRouteLoaderData } from "react-router";
 import { CATEGORY_LABEL, TERM_LABEL } from "~/lib/filters";
 import type { Listing } from "~/lib/listing";
-import { usePrefetch } from "~/lib/preload";
+import { useMe } from "~/lib/me";
 
 export type Item = Listing & {
 	isNew: boolean;
 	posted: string;
 	companyDate: string | null;
-	saved?: boolean | null;
 	/** Why it fits the profile, in the "For you" order. */
 	why?: string[];
 	/** Official links of further postings of the same role. */
 	others?: string[];
+	/** The id of every posting on this card: any of them may be the saved one. */
+	ids?: string[];
 };
 
 function SaveButton({ id, title, saved }: { id: string; title: string; saved: boolean }) {
@@ -50,9 +51,10 @@ function facts(l: Listing): string[] {
 }
 
 export function ListingCard({ item, showCompany = true }: { item: Item; showCompany?: boolean }) {
-	const prefetch = usePrefetch();
 	const closed = item.status === "closed";
 	const others = item.others ?? [];
+	const me = useMe();
+	const savedId = item.ids?.find((id) => me.saved.has(id));
 	const kit = useRouteLoaderData<{ kit?: boolean }>("root")?.kit;
 	return (
 		<li className="listing" data-closed={closed}>
@@ -62,7 +64,7 @@ export function ListingCard({ item, showCompany = true }: { item: Item; showComp
 			<div className="listing-main">
 				<div className="listing-company">
 					{showCompany ? (
-						<Link to={`/c/${item.company_slug}`} prefetch={prefetch}>
+						<Link to={`/c/${item.company_slug}`} prefetch="intent">
 							{item.company}
 						</Link>
 					) : null}
@@ -107,12 +109,16 @@ export function ListingCard({ item, showCompany = true }: { item: Item; showComp
 					{item.companyDate ? <span className="posted">{item.companyDate}</span> : null}
 				</div>
 				<div className="listing-actions">
-					{item.saved === null || item.saved === undefined ? (
-						<Link className="btn btn-icon" to="/login" aria-label={`Sign in to save ${item.title}`}>
+					{me.user ? (
+						<SaveButton id={savedId ?? item.id} title={item.title} saved={Boolean(savedId)} />
+					) : (
+						<Link
+							className="btn btn-icon signed-out"
+							to="/login"
+							aria-label={`Sign in to save ${item.title}`}
+						>
 							<Bookmark size={18} aria-hidden="true" />
 						</Link>
-					) : (
-						<SaveButton id={item.id} title={item.title} saved={item.saved} />
 					)}
 					{kit && !closed ? <PrepareLink id={item.id} title={item.title} /> : null}
 					{closed ? null : (

@@ -1,12 +1,4 @@
 import { useEffect } from "react";
-import { useRouteLoaderData } from "react-router";
-import type { loader } from "~/root";
-
-/** Preload a link's page before the tap. Not when signed in: those pages are never kept by the browser,
- *  so preloading them would only use up the free daily requests. */
-export function usePrefetch(when: "intent" | "render" = "intent") {
-	return useRouteLoaderData<typeof loader>("root")?.user ? "none" : when;
-}
 
 /** Safari (so every iPhone) ignores `<link rel="prefetch">`, which is how React Router preloads page
  *  data. There we fetch those links ourselves, which fills the same browser cache. */
