@@ -49,9 +49,12 @@ export function isShared(request: Request): boolean {
 	);
 }
 
-function toVisitor(stored: Response, state: string): Response {
+/** Page data may be kept by the browser for a minute, so a page preloaded before the tap opens at once.
+ *  Vary: Cookie drops that copy the moment someone signs in. */
+function toVisitor(stored: Response, state: string, data: boolean): Response {
 	const out = new Response(stored.body, stored);
-	out.headers.set("Cache-Control", "public, max-age=0, must-revalidate");
+	out.headers.set("Cache-Control", `public, ${data ? "max-age=60" : "max-age=0, must-revalidate"}`);
+	if (data) out.headers.append("Vary", "Cookie");
 	out.headers.delete("x-stored-at");
 	out.headers.set("x-cache", state);
 	return out;
@@ -61,6 +64,7 @@ function toVisitor(stored: Response, state: string): Response {
 export async function sharedPage(request: Request, deps: Deps): Promise<Response | null> {
 	const { store, render, now = Date.now() } = deps;
 	const url = normalize(new URL(request.url));
+	const data = url.pathname.endsWith(".data");
 	const key = new Request(`${url}${url.search ? "&" : "?"}__v=${deps.version}`);
 	const stored = await store.match(key).catch(() => undefined);
 	const age = stored ? now - Number(stored.headers.get("x-stored-at")) : Number.POSITIVE_INFINITY;
@@ -80,18 +84,18 @@ export async function sharedPage(request: Request, deps: Deps): Promise<Response
 		return new Response(body, { headers });
 	};
 
-	if (stored && age < FRESH_MS) return toVisitor(stored, "hit");
+	if (stored && age < FRESH_MS) return toVisitor(stored, "hit", data);
 	if (stored && age < STALE_MS) {
 		deps.waitUntil(refresh().catch(() => {}));
-		return toVisitor(stored, "stale");
+		return toVisitor(stored, "stale", data);
 	}
-	if (await deps.limited()) return stored ? toVisitor(stored, "stale") : null;
+	if (await deps.limited()) return stored ? toVisitor(stored, "stale", data) : null;
 	try {
 		const res = await refresh();
-		if (stored && res.status >= 500) return toVisitor(stored, "stale-error");
-		return res.status === 200 ? toVisitor(res, "miss") : res;
+		if (stored && res.status >= 500) return toVisitor(stored, "stale-error", data);
+		return res.status === 200 ? toVisitor(res, "miss", data) : res;
 	} catch (error) {
-		if (stored) return toVisitor(stored, "stale-error");
+		if (stored) return toVisitor(stored, "stale-error", data);
 		throw error;
 	}
 }

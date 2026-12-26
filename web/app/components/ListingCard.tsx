@@ -2,6 +2,7 @@ import { Bookmark } from "lucide-react";
 import { Link, useFetcher, useRouteLoaderData } from "react-router";
 import { CATEGORY_LABEL, TERM_LABEL } from "~/lib/filters";
 import type { Listing } from "~/lib/listing";
+import { usePrefetch } from "~/lib/preload";
 
 export type Item = Listing & {
 	isNew: boolean;
@@ -49,6 +50,7 @@ function facts(l: Listing): string[] {
 }
 
 export function ListingCard({ item, showCompany = true }: { item: Item; showCompany?: boolean }) {
+	const prefetch = usePrefetch();
 	const closed = item.status === "closed";
 	const others = item.others ?? [];
 	const kit = useRouteLoaderData<{ kit?: boolean }>("root")?.kit;
@@ -59,7 +61,11 @@ export function ListingCard({ item, showCompany = true }: { item: Item; showComp
 			</span>
 			<div className="listing-main">
 				<div className="listing-company">
-					{showCompany ? <Link to={`/c/${item.company_slug}`}>{item.company}</Link> : null}
+					{showCompany ? (
+						<Link to={`/c/${item.company_slug}`} prefetch={prefetch}>
+							{item.company}
+						</Link>
+					) : null}
 					{item.isNew ? <span className="badge-new">New</span> : null}
 					{closed ? <span className="tag">Closed</span> : null}
 				</div>

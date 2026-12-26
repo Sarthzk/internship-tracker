@@ -787,6 +787,27 @@ dialog.confirm::backdrop {
 	}
 }
 
+/* Says the tap worked while the next page is on its way. The delay keeps preloaded pages from flashing it. */
+.loading-bar {
+	position: fixed;
+	opacity: 0;
+	inset: 0 0 auto;
+	z-index: 100;
+	height: 3px;
+	background: var(--color-accent);
+	transform-origin: left;
+	animation: loading 8s cubic-bezier(0.1, 0.7, 0.2, 1) 100ms both;
+}
+@keyframes loading {
+	from {
+		opacity: 1;
+		transform: scaleX(0.1);
+	}
+	to {
+		transform: scaleX(0.9);
+	}
+}
+
 .empty {
 	display: grid;
 	gap: var(--space-sm);

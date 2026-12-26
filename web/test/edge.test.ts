@@ -42,6 +42,16 @@ describe("page cache", () => {
 		expect(await (await get("/", 61_000, "v2"))?.text()).toBe("page 3"); // new deploy, new page
 	});
 
+	it("lets the browser keep page data for a minute, but not pages", async () => {
+		const { get } = setup(async () => new Response("x"));
+		const data = await get("/internships.data", 0);
+		expect(data?.headers.get("cache-control")).toBe("public, max-age=60");
+		expect(data?.headers.get("vary")).toBe("Cookie");
+		const page = await get("/internships", 0);
+		expect(page?.headers.get("cache-control")).toBe("public, max-age=0, must-revalidate");
+		expect(page?.headers.get("vary")).toBeNull();
+	});
+
 	it("serves the old copy when rendering breaks or the visitor is over the limit", async () => {
 		let broken = false;
 		const { get } = setup(async () => {
