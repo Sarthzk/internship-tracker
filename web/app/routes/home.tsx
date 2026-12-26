@@ -1,227 +1,350 @@
-import { Search } from "lucide-react";
-import { Form, Link, useNavigation } from "react-router";
+import { Check, Minus } from "lucide-react";
+import { Link, useFetcher, useRouteLoaderData } from "react-router";
 import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { readPublished } from "~/.server/ingest";
-import { getProfile, listBookmarks } from "~/.server/personal";
-import { BrowseLinks, RoastifyNote } from "~/components/BrowseLinks";
-import { type FacetData, FilterBar } from "~/components/FilterBar";
-import { type Item, ListingCard } from "~/components/ListingCard";
-import {
-	applyFilters,
-	FACETS,
-	type Filters,
-	facetCounts,
-	hasFilters,
-	isNew,
-	PAGE,
-	parseFilters,
-	toSearch,
-} from "~/lib/filters";
-import { ages, plural, timeAgo } from "~/lib/format";
-import { groupPostings } from "~/lib/group";
-import { canMatch, match } from "~/lib/match";
+import { wantsPass } from "~/.server/pass";
+import { plural, timeAgo } from "~/lib/format";
 import { livePages } from "~/lib/pages";
-import { SITE_NAME, TELEGRAM_URL } from "~/lib/site";
-import { useLive } from "~/lib/use-live";
+import { SITE_NAME, SITE_URL, TELEGRAM_URL } from "~/lib/site";
 import type { Route } from "./+types/home";
+
+const NEWEST = 5;
 
 export function meta(_: Route.MetaArgs) {
 	return [
-		{ title: `${SITE_NAME}: new tech internships in India` },
+		{ title: `${SITE_NAME}: tech internships in India from official company pages` },
 		{
 			name: "description",
 			content:
-				"Tech internships in India from official company career pages, checked every 15 minutes. Filter by role, city and term.",
+				"Tech internships in India from official company career pages, checked every 15 minutes. Free to browse, with tools to help you apply.",
 		},
+		{ tagName: "link", rel: "canonical", href: `${SITE_URL}/` },
 	];
 }
 
 export async function loader({ request, context }: Route.LoaderArgs) {
-	const db = getDb(context.cloudflare.env.DB);
-	const user = await getUser(request, context.cloudflare.env);
-	const [{ listings: all, at: ingested }, marks, prof] = await Promise.all([
+	const env = context.cloudflare.env;
+	const db = getDb(env.DB);
+	const [{ listings: all, at }, user] = await Promise.all([
 		readPublished(db),
-		user ? listBookmarks(db, user.id) : Promise.resolve(null),
-		user ? getProfile(db, user.id) : Promise.resolve(null),
+		getUser(request, env),
 	]);
-	const marked = new Set(marks?.map((b) => b.listingId));
 	const now = Date.now();
-	const open = all.filter((l) => l.status === "open");
-	const known = {
-		cities: [...new Set(open.flatMap((l) => l.cities))],
-	};
-	const filters = parseFilters(new URL(request.url).searchParams, known);
-	const ranked = Boolean(prof && canMatch(prof));
-	if (filters.sort === "match" && !ranked) filters.sort = "new";
-	const matched = applyFilters(open, filters, now);
-	const fit = new Map(
-		prof && filters.sort === "match" ? matched.map((l) => [l.id, match(l, prof)]) : [],
-	);
-	// Stable: equal scores stay newest first.
-	if (fit.size) matched.sort((a, b) => (fit.get(b.id)?.score ?? 0) - (fit.get(a.id)?.score ?? 0));
-	const facets = Object.fromEntries(
-		FACETS.map((f) => [f, facetCounts(open, filters, f, now)]),
-	) as FacetData;
-	const decorated: Item[] = matched.map((l) => ({
-		...l,
-		isNew: isNew(l, now),
-		...ages(l, now),
-		saved: user ? marked.has(l.id) : null,
-		why: fit.get(l.id)?.why,
-	}));
-	const cards = groupPostings(decorated);
+	const open = all
+		.filter((l) => l.status === "open")
+		.sort((a, b) => b.first_seen.localeCompare(a.first_seen) || a.id.localeCompare(b.id));
+	// One role per company, so a single company's batch does not fill the list.
+	const seen = new Set<string>();
+	const newest = open.filter((l) => !seen.has(l.company_slug) && seen.add(l.company_slug));
 	return {
-		items: cards.slice(0, filters.limit),
-		left: Math.max(cards.length - filters.limit, 0),
-		total: matched.length,
 		openCount: open.length,
-		companyCount: new Set(open.map((l) => l.company_slug)).size,
-		updated: ingested ? timeAgo(ingested, now) : null,
-		filters,
-		facets,
-		ranked,
-		browse: livePages(open),
+		companyCount: seen.size,
+		updated: at ? timeAgo(at, now) : null,
+		newest: newest.slice(0, NEWEST).map((l) => ({
+			id: l.id,
+			company: l.company,
+			title: l.title,
+			url: l.url,
+			place: l.cities.length ? l.cities.slice(0, 2).join(", ") : "India",
+			found: timeAgo(l.first_seen, now),
+		})),
+		browse: livePages(open).sort((a, b) => b.count - a.count),
+		asked: user ? await wantsPass(db, user.id) : null,
 	};
 }
 
-function SearchForm({ filters }: { filters: Filters }) {
-	return (
-		<Form method="get" className="searchrow" role="search">
-			{FACETS.flatMap((f) =>
-				filters[f].map((v) => <input key={`${f}-${v}`} type="hidden" name={f} value={v} />),
-			)}
-			{filters.posted ? <input type="hidden" name="posted" value={filters.posted} /> : null}
-			{filters.sort !== "new" ? <input type="hidden" name="sort" value={filters.sort} /> : null}
-			<div className="searchbox">
-				<Search size={18} aria-hidden="true" />
-				<label className="visually-hidden" htmlFor="q">
-					Search company or role
-				</label>
-				<input
-					id="q"
-					key={filters.q}
-					type="search"
-					name="q"
-					defaultValue={filters.q}
-					placeholder="Search company or role"
-					autoComplete="off"
-				/>
-			</div>
-			<button type="submit" className="btn btn-primary">
-				Search
-			</button>
-		</Form>
-	);
-}
+type Data = Route.ComponentProps["loaderData"];
 
-export default function Home({ loaderData }: Route.ComponentProps) {
-	const { items, left, total, openCount, companyCount, updated, filters, facets, ranked, browse } =
-		loaderData;
-	const navigation = useNavigation();
-	const live = useLive();
-	const pending = navigation.state === "loading";
+function Hero({ d }: { d: Data }) {
 	return (
-		<main className="container page">
-			<div className="page-head">
-				<h1>Tech internships in India</h1>
-				<p className="status-line">
-					<span>
-						<strong className="num">{openCount}</strong> open
-					</span>
-					<span>
-						<strong className="num">{companyCount}</strong>{" "}
-						{companyCount === 1 ? "company" : "companies"}
-					</span>
-					{updated ? <span>Updated {updated}</span> : null}
+		<section className="hero">
+			<div className="hero-text">
+				<h1>Zero years of experience? Start here.</h1>
+				<p className="lead">
+					Tech internships in India, straight from company career pages, checked every 15 minutes.
 				</p>
+				<div className="hero-actions">
+					<Link className="btn btn-primary btn-lg" to="/internships">
+						{d.openCount > 0
+							? `Browse ${plural(d.openCount, "open internship")}`
+							: "Browse internships"}
+					</Link>
+					<a className="btn btn-lg" href="#pass">
+						See the pass
+					</a>
+				</div>
 			</div>
-			{live.pending > 0 ? (
-				<div className="notice-bar" role="status">
-					<span>{plural(live.pending, "new internship")}</span>
-					<button type="button" className="btn btn-sm btn-primary" onClick={live.show}>
-						Show
-					</button>
+			{d.newest.length > 0 ? (
+				<div className="newest">
+					<div className="newest-head">
+						<h2>Newest roles</h2>
+						{d.updated ? <span>Updated {d.updated}</span> : null}
+					</div>
+					<ol>
+						{d.newest.map((l) => (
+							<li key={l.id}>
+								<a href={l.url} target="_blank" rel="noopener noreferrer">
+									<span className="newest-company">{l.company}</span>
+									<span className="newest-title">{l.title}</span>
+									<span className="newest-meta">
+										<span>{l.place}</span>
+										<span>{l.found}</span>
+									</span>
+									<span className="visually-hidden">, official page, opens in a new tab</span>
+								</a>
+							</li>
+						))}
+					</ol>
 				</div>
 			) : null}
-			<div className="layout">
-				<section aria-label="Internships">
-					<div className="toolbar">
-						<SearchForm filters={filters} />
-						<FilterBar filters={filters} facets={facets} ranked={ranked} />
-					</div>
-					<div className="results-head">
-						<span aria-live="polite">
-							{plural(total, "internship")}
-							{hasFilters(filters) ? " match" : ""}
-						</span>
-						{ranked ? (
-							<nav className="segmented" aria-label="Order">
-								<Link
-									to={toSearch({ ...filters, sort: "new", limit: PAGE }) || "."}
-									preventScrollReset
-									aria-current={filters.sort !== "match"}
-								>
-									All
-								</Link>
-								<Link
-									to={toSearch({ ...filters, sort: "match", limit: PAGE })}
-									preventScrollReset
-									aria-current={filters.sort === "match"}
-								>
-									For you
-								</Link>
-							</nav>
-						) : null}
-					</div>
-					{filters.sort === "match" ? (
-						<p className="notice">
-							Best matches for your profile first. <Link to="/account#profile">Change it</Link>
-						</p>
-					) : null}
-					{items.length === 0 ? (
-						<div className="empty">
-							<h2>
-								{hasFilters(filters)
-									? "No internships match these filters"
-									: "No open internships right now"}
-							</h2>
-							<p>
-								{hasFilters(filters)
-									? "Try removing a filter, or get a message the moment a new one opens."
-									: "New ones are checked every 15 minutes. Join the channel to hear first."}
-							</p>
-							<div className="searchrow">
-								{hasFilters(filters) ? (
-									<Link className="btn" to=".">
-										Clear filters
-									</Link>
-								) : null}
-								<Link className="btn btn-primary" to="/alerts">
-									Get personal alerts
-								</Link>
-							</div>
-						</div>
-					) : (
-						<ul className="list" data-pending={pending}>
-							{items.map((item) => (
-								<ListingCard key={item.id} item={item} />
-							))}
-						</ul>
-					)}
-					{left > 0 ? (
-						<div className="more">
-							<Link
-								className="btn"
-								to={toSearch({ ...filters, limit: filters.limit + PAGE })}
-								preventScrollReset
-							>
-								Show more ({left} left)
+		</section>
+	);
+}
+
+function Lanes({ pages, open }: { pages: Data["browse"]; open: number }) {
+	const roles = pages.filter((p) => p.facet === "category");
+	const cities = pages.filter((p) => p.facet === "city");
+	if (roles.length === 0) return null;
+	return (
+		<section className="band lanes" aria-labelledby="lanes">
+			<h2 id="lanes">Pick your kind of work</h2>
+			<ul className="lanes-roles">
+				{roles.map((p) => (
+					<li key={p.slug}>
+						<Link to={`/internships/${p.slug}`}>
+							<span>{p.label}</span>
+							<span className="num">{p.count} open</span>
+						</Link>
+					</li>
+				))}
+				{roles.length % 2 ? (
+					<li>
+						<Link to="/internships">
+							<span>All internships</span>
+							<span className="num">{open} open</span>
+						</Link>
+					</li>
+				) : null}
+			</ul>
+			{cities.length > 0 ? (
+				<ul className="lanes-cities" aria-label="By city">
+					{cities.map((p) => (
+						<li key={p.slug}>
+							<Link className="btn" to={`/internships/${p.slug}`}>
+								{p.label} <span className="num">{p.count}</span>
 							</Link>
-						</div>
-					) : null}
-					<BrowseLinks pages={browse} />
-					<RoastifyNote />
+						</li>
+					))}
+				</ul>
+			) : null}
+		</section>
+	);
+}
+
+const FREE = [
+	[
+		"Apply on the real page",
+		"Every role links to the company's own site. You never apply through us.",
+	],
+	[
+		"See what fits first",
+		"Add your batch, degree and cities, and the best matches move to the top.",
+	],
+	["Track every application", "Save a role, mark it applied, and keep notes up to the offer."],
+	["Know when companies open", "Company pages show the months they opened internships before."],
+] as const;
+
+function Free({ companies }: { companies: number }) {
+	return (
+		<section className="band split-head" aria-labelledby="free">
+			<div>
+				<h2 id="free">Finding an internship is free</h2>
+				<p className="lead">
+					{companies > 0
+						? `${plural(companies, "company has", "companies have")} open roles right now. `
+						: ""}
+					No fee to see a role, now or later.
+				</p>
+			</div>
+			<dl className="rows">
+				{FREE.map(([title, line]) => (
+					<div key={title}>
+						<dt>{title}</dt>
+						<dd>{line}</dd>
+					</div>
+				))}
+			</dl>
+		</section>
+	);
+}
+
+/** A made-up resume and role, in the shape a real kit has. */
+function KitSample() {
+	return (
+		<section className="bleed" aria-labelledby="kit">
+			<div className="container band kit-pitch">
+				<div className="kit-pitch-text">
+					<h2 id="kit">Your resume, rewritten for one role</h2>
+					<p className="lead">
+						Paste the job description. The kit shows what you match, sharpens your own lines and
+						drafts your answers. It leaves out numbers and skills your resume doesn't have.
+					</p>
+					<p>Every student gets two kits free.</p>
+					<div className="hero-actions">
+						<Link className="btn btn-lg" to="/internships">
+							Choose a role to prepare for
+						</Link>
+					</div>
+				</div>
+				<figure className="sample">
+					<div className="sample-line">
+						<p className="sample-label">Your line</p>
+						<p className="sample-old">
+							Made a website in Python and SQL where 200 students checked their results.
+						</p>
+						<p className="sample-label">For this role</p>
+						<p className="sample-new">
+							Built a results portal in Python and SQL, used by 200 students.
+						</p>
+					</div>
+					<ul className="sample-fit">
+						<li>
+							<Check size={18} aria-hidden="true" /> Python, in your resume
+						</li>
+						<li>
+							<Check size={18} aria-hidden="true" /> SQL, in your resume
+						</li>
+						<li data-missing>
+							<Minus size={18} aria-hidden="true" /> Docker, not in your resume
+						</li>
+					</ul>
+					<figcaption>Sample from a made-up resume and a backend role.</figcaption>
+				</figure>
+			</div>
+		</section>
+	);
+}
+
+/** true = included, false = not. */
+const PLANS: [string, string | null, string | boolean, string | boolean][] = [
+	["Every listing, filter and company page", null, true, true],
+	["Saved roles and application tracker", null, true, true],
+	["Application kits", null, "2 in total", "10 a day"],
+	["Form filler", "Chrome on a laptop. You check it and press submit.", false, true],
+	["Personal Telegram alerts", null, false, "20 a day"],
+	["Company watch", "A message when a company you chose opens a role.", false, "Up to 20"],
+	["Interview sheet", "Likely topics for the role you applied to.", false, true],
+];
+
+function Cell({ value }: { value: string | boolean }) {
+	if (typeof value === "string") return value;
+	return value ? (
+		<>
+			<Check size={18} aria-hidden="true" />
+			<span className="visually-hidden">Included</span>
+		</>
+	) : (
+		<>
+			<Minus size={18} aria-hidden="true" />
+			<span className="visually-hidden">Not included</span>
+		</>
+	);
+}
+
+/** `asked` is null for a signed-out visitor. */
+function Interest({ asked }: { asked: boolean | null }) {
+	const f = useFetcher<{ ok: boolean }>();
+	if (asked === null)
+		return (
+			<>
+				<Link className="btn btn-primary btn-lg" to="/login?next=/%23pass">
+					Tell me when it opens
+				</Link>
+				<p className="notice">You sign in first, so we know who to tell. Nothing to pay now.</p>
+			</>
+		);
+	if (asked || f.data?.ok)
+		return (
+			<p className="pass-done" role="status">
+				<Check size={20} aria-hidden="true" /> You're on the list. We'll tell you when the pass
+				opens.
+			</p>
+		);
+	return (
+		<f.Form method="post" action="/api/me">
+			<input type="hidden" name="intent" value="pass" />
+			<button type="submit" className="btn btn-primary btn-lg" disabled={f.state !== "idle"}>
+				Tell me when it opens
+			</button>
+			<p className="notice">Nothing to pay now.</p>
+		</f.Form>
+	);
+}
+
+function Pass({ asked }: { asked: boolean | null }) {
+	return (
+		<section id="pass" className="band pass" aria-labelledby="pass-title">
+			<div className="pass-offer">
+				<h2 id="pass-title">ZeroYOE Pass</h2>
+				<p className="pass-soon">Coming soon</p>
+				<p className="price">
+					<span className="price-now">₹99</span> for 30 days
+				</p>
+				<ul className="pass-terms">
+					<li>₹49 for the first 50 students</li>
+					<li>Cancel anytime</li>
+				</ul>
+				<Interest asked={asked} />
+				<p className="notice">Full refund if you ask within 3 days of paying.</p>
+			</div>
+			<table className="plans">
+				<caption className="visually-hidden">What is free and what the pass adds</caption>
+				<thead>
+					<tr>
+						<td />
+						<th scope="col">Free</th>
+						<th scope="col">Pass</th>
+					</tr>
+				</thead>
+				<tbody>
+					{PLANS.map(([name, note, free, pass]) => (
+						<tr key={name}>
+							<th scope="row">
+								{name}
+								{note ? <span className="notice">{note}</span> : null}
+							</th>
+							<td>
+								<Cell value={free} />
+							</td>
+							<td>
+								<Cell value={pass} />
+							</td>
+						</tr>
+					))}
+				</tbody>
+			</table>
+		</section>
+	);
+}
+
+export default function Home({ loaderData: d }: Route.ComponentProps) {
+	const kit = useRouteLoaderData<{ kit?: boolean }>("root")?.kit;
+	return (
+		<main className="landing">
+			<div className="container">
+				<Hero d={d} />
+				<Lanes pages={d.browse} open={d.openCount} />
+				<Free companies={d.companyCount} />
+			</div>
+			{kit ? <KitSample /> : null}
+			<div className="container">
+				<Pass asked={d.asked} />
+				<section className="band closing">
+					<h2>New roles, posted to Telegram as we find them</h2>
+					<a className="btn btn-lg" href={TELEGRAM_URL} rel="noopener noreferrer">
+						Join the free channel
+					</a>
 				</section>
 			</div>
 		</main>

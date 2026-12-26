@@ -1,6 +1,8 @@
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { adminOverview } from "~/.server/admin";
 import { getDb } from "~/.server/db";
 import { applyIngest } from "~/.server/ingest";
+import { askForPass, wantsPass } from "~/.server/pass";
 import {
 	getProfile,
 	listApplications,
@@ -32,6 +34,13 @@ beforeAll(async () => {
 afterAll(() => ctx.dispose());
 
 describe("personal data", () => {
+	it("counts a student who asks for the pass twice once, and only that student", async () => {
+		await askForPass(db, "A");
+		await askForPass(db, "A");
+		expect((await adminOverview(db)).wantPass).toBe(1);
+		expect([await wantsPass(db, "A"), await wantsPass(db, "B")]).toEqual([true, false]);
+	});
+
 	it("toggles bookmarks per user and ignores unknown listings", async () => {
 		expect(await toggleBookmark(db, "A", L(1).id)).toBe(true);
 		expect(await toggleBookmark(db, "A", "nope")).toBe(false);

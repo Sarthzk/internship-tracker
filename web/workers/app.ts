@@ -3,7 +3,7 @@ import { getDb } from "../app/.server/db";
 import { type DigestJob, sendDigest } from "../app/.server/digest";
 import { HUB_SHARDS, hubName } from "../app/lib/hub-shards";
 import { clientKey, guard, overLimit, tooMany } from "./guard";
-import { isShared, sharedPage } from "./page-cache";
+import { isShared, movedList, sharedPage } from "./page-cache";
 import { render, rendererName } from "./render";
 
 export { ListingsHub } from "./hub";
@@ -71,6 +71,8 @@ export default {
 		if (insecure || (REDIRECT_HOSTS.has(url.hostname) && !url.pathname.startsWith("/api/"))) {
 			return Response.redirect(`https://${CANONICAL}${url.pathname}${url.search}`, 301);
 		}
+		const moved = movedList(url);
+		if (moved) return Response.redirect(moved, 301);
 		try {
 			return withSecurityHeaders(await handle(request, env, ctx));
 		} catch (error) {

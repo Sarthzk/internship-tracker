@@ -10,6 +10,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 	const slugs = [...new Set(all.map((l) => l.company_slug))].sort();
 	const urls = [
 		origin + "/",
+		`${origin}/internships`,
 		`${origin}/companies`,
 		`${origin}/stats`,
 		`${origin}/alerts`,

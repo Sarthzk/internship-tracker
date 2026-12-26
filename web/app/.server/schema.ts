@@ -261,3 +261,11 @@ export const kit = sqliteTable(
 		index("kit_created").on(t.createdAt),
 	],
 );
+
+/** Students who asked to be told when the paid pass opens. */
+export const passInterest = sqliteTable("pass_interest", {
+	userId: text("user_id")
+		.primaryKey()
+		.references(() => user.id, { onDelete: "cascade" }),
+	createdAt: timestamp("created_at"),
+});

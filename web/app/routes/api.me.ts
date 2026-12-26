@@ -4,6 +4,7 @@ import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { canEmail, setEmail } from "~/.server/digest";
 import { saveResume } from "~/.server/kit";
+import { askForPass } from "~/.server/pass";
 import {
 	profileSchema,
 	removeApplication,
@@ -45,6 +46,11 @@ export async function action({ request, context }: Route.ActionArgs) {
 		const on = form.get("on") === "1";
 		const allowed = !on || (Boolean(env.RESEND_API_KEY) && canEmail(user));
 		return { ok: allowed && (await setEmail(db, user.id, on)) };
+	}
+
+	if (form.get("intent") === "pass") {
+		await askForPass(db, user.id);
+		return { ok: true };
 	}
 
 	if (form.get("intent") === "resume") {

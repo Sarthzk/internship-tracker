@@ -42,7 +42,7 @@ export function Header({ user }: { user?: User | null }) {
 				</Link>
 				{/* On a phone this same list is the bar at the bottom of the screen. */}
 				<nav className="mainnav" aria-label="Main">
-					<NavLink to="/" end>
+					<NavLink to="/internships">
 						<Briefcase {...icon} />
 						Internships
 					</NavLink>
@@ -107,6 +107,9 @@ export function Footer() {
 						<a href={ROASTIFY_URL} target="_blank" rel="noopener noreferrer">
 							Roastify
 						</a>
+					</li>
+					<li>
+						<Link to="/#pass">Pass</Link>
 					</li>
 					<li>
 						<Link to="/stats">Stats</Link>

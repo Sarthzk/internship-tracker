@@ -66,7 +66,7 @@ export function digestEmail(to: string, roles: Listing[], stop: string) {
 		from: FROM,
 		to: [to],
 		subject: `${count} for you`,
-		html: `<h2>${count} for you</h2>${rows}<p><a href="${SITE_URL}/?sort=match">See them on ${SITE_NAME}</a></p><p><small>You turned on the daily email. <a href="${esc(stop)}">Stop these emails</a>.</small></p>`,
+		html: `<h2>${count} for you</h2>${rows}<p><a href="${SITE_URL}/internships?sort=match">See them on ${SITE_NAME}</a></p><p><small>You turned on the daily email. <a href="${esc(stop)}">Stop these emails</a>.</small></p>`,
 		headers: {
 			"List-Unsubscribe": `<${stop}>`,
 			"List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
