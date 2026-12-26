@@ -3,6 +3,7 @@ import { getDb } from "../app/.server/db";
 import { type DigestJob, sendDigest } from "../app/.server/digest";
 import { HUB_SHARDS, hubName } from "../app/lib/hub-shards";
 import { clientKey, guard, overLimit, tooMany } from "./guard";
+import { syncMemberHint } from "./member";
 import { isShared, movedList, sharedPage } from "./page-cache";
 import { render, rendererName } from "./render";
 
@@ -55,12 +56,14 @@ async function handle(request: Request, env: Env, ctx: ExecutionContext): Promis
 			limited,
 		});
 		if (!page) return tooMany();
+		syncMemberHint(request, page);
 		return request.method === "HEAD" ? new Response(null, page) : page;
 	}
 	if (await limited()) return tooMany();
 	const res = await render(env.RENDERER, name, request);
 	const out = new Response(res.body, res);
 	out.headers.set("Cache-Control", "private, no-cache"); // may show who is signed in
+	if (request.method === "GET") syncMemberHint(request, out);
 	return out;
 }
 

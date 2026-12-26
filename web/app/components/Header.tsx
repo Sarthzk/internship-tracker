@@ -1,6 +1,5 @@
 import { Bell, Bookmark, Briefcase, Building2 } from "lucide-react";
 import { Link, NavLink, useLocation } from "react-router";
-import { usePrefetch } from "~/lib/preload";
 import { GITHUB_URL, ROASTIFY_URL, SITE_NAME, TELEGRAM_URL } from "~/lib/site";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -35,21 +34,19 @@ function UserMenu({ user }: { user: User }) {
 /** `user` is undefined when nothing loaded it (an unknown address), so neither state is claimed. */
 export function Header({ user }: { user?: User | null }) {
 	const icon = { size: 20, "aria-hidden": true } as const;
-	const early = usePrefetch("render"); // the two pages nearly everyone opens
-	const intent = usePrefetch();
 	return (
 		<header className="topbar">
 			<div className="container topbar-inner">
-				<Link to="/" className="wordmark" prefetch={intent}>
+				<Link to="/" className="wordmark" prefetch="intent">
 					{SITE_NAME}
 				</Link>
 				{/* On a phone this same list is the bar at the bottom of the screen. */}
 				<nav className="mainnav" aria-label="Main">
-					<NavLink to="/internships" prefetch={early}>
+					<NavLink to="/internships" prefetch="render">
 						<Briefcase {...icon} />
 						Internships
 					</NavLink>
-					<NavLink to="/companies" prefetch={early}>
+					<NavLink to="/companies" prefetch="render">
 						<Building2 {...icon} />
 						Companies
 					</NavLink>
@@ -77,7 +74,7 @@ export function Header({ user }: { user?: User | null }) {
 					{user ? (
 						<UserMenu user={user} />
 					) : user === null ? (
-						<Link className="btn btn-sm btn-primary" to="/login">
+						<Link className="btn btn-sm btn-primary signed-out" to="/login">
 							Sign in
 						</Link>
 					) : null}

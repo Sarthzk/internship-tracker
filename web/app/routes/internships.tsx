@@ -1,8 +1,6 @@
 import { data, Link, redirect } from "react-router";
-import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { readListings } from "~/.server/ingest";
-import { listBookmarks } from "~/.server/personal";
 import { BrowseLinks, RoastifyNote } from "~/components/BrowseLinks";
 import { type Item, ListingCard } from "~/components/ListingCard";
 import { isNew, parseFilters, toSearch } from "~/lib/filters";
@@ -24,7 +22,7 @@ export function meta({ data }: Route.MetaArgs) {
 	];
 }
 
-export async function loader({ request, params, context }: Route.LoaderArgs) {
+export async function loader({ params, context }: Route.LoaderArgs) {
 	const page = ROLE_PAGES.find((p) => p.slug === params.slug);
 	if (!page) throw data("Page not found", { status: 404 });
 	const db = getDb(context.cloudflare.env.DB);
@@ -36,8 +34,6 @@ export async function loader({ request, params, context }: Route.LoaderArgs) {
 	const pages = livePages(all);
 	// Too few roles today: show the same filter on the full list, and come back when there are more.
 	if (!pages.some((p) => p.slug === page.slug)) throw redirect(`/internships${filtered}`);
-	const user = await getUser(request, context.cloudflare.env);
-	const marked = new Set(user ? (await listBookmarks(db, user.id)).map((b) => b.listingId) : []);
 	const now = Date.now();
 	const matched = all
 		.filter((l) => inPage(l, page))
@@ -48,7 +44,6 @@ export async function loader({ request, params, context }: Route.LoaderArgs) {
 				...l,
 				isNew: isNew(l, now),
 				...ages(l, now),
-				saved: user ? marked.has(l.id) : null,
 			}),
 		),
 	);

@@ -1,10 +1,8 @@
 import { Link } from "react-router";
 import type { livePages } from "~/lib/pages";
-import { usePrefetch } from "~/lib/preload";
 import { ROASTIFY_URL } from "~/lib/site";
 
 export function BrowseLinks({ pages }: { pages: ReturnType<typeof livePages> }) {
-	const prefetch = usePrefetch();
 	if (pages.length === 0) return null;
 	return (
 		<nav className="browse" aria-label="Browse by role or city">
@@ -16,7 +14,7 @@ export function BrowseLinks({ pages }: { pages: ReturnType<typeof livePages> }) 
 							.filter((p) => p.facet === facet)
 							.map((p) => (
 								<li key={p.slug}>
-									<Link to={`/internships/${p.slug}`} prefetch={prefetch}>
+									<Link to={`/internships/${p.slug}`} prefetch="intent">
 										{p.label}
 									</Link>{" "}
 									<span className="posted">{p.count}</span>

@@ -1,6 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 import { clientKey, guard, overLimit } from "../workers/guard";
 import { isShared, movedList, normalize, sharedPage } from "../workers/page-cache";
+import { syncMemberHint } from "../workers/member";
 import { render, rendererName } from "../workers/render";
 
 const SITE = "https://zeroyoe.app";
@@ -77,11 +78,13 @@ describe("page cache", () => {
 		expect(cookie.spy).toHaveBeenCalledTimes(2);
 	});
 
-	it("keeps signed-in visitors, personal pages and writes out", () => {
+	it("shares public pages with everyone, never personal pages, For you or writes", () => {
 		expect(isShared(req("/"))).toBe(true);
 		expect(isShared(req("/c/google.data"))).toBe(true);
 		const cookie = "__Secure-better-auth.session_token=abc";
-		expect(isShared(req("/", { headers: { cookie } }))).toBe(false);
+		expect(isShared(req("/", { headers: { cookie } }))).toBe(true);
+		expect(isShared(req("/internships.data?sort=match", { headers: { cookie } }))).toBe(false);
+		expect(isShared(req("/internships?sort=match"))).toBe(true);
 		for (const p of ["/account", "/saved", "/admin", "/login", "/api/auth/get-session"])
 			expect(isShared(req(p))).toBe(false);
 		expect(isShared(req("/", { method: "POST" }))).toBe(false);
@@ -174,5 +177,21 @@ describe("guard", () => {
 		expect(k("2001:db8:1:2:aaaa::1")).toBe(k("2001:db8:1:2:bbbb:1:2:3"));
 		expect(k("2001:db8::1")).toBe("2001:db8:0:0::/64");
 		expect(k("1.2.3.4")).toBe("1.2.3.4");
+	});
+});
+
+describe("member hint", () => {
+	const hint = (cookie: string) => {
+		const res = new Response("x");
+		syncMemberHint(req("/", { headers: { cookie } }), res);
+		return res.headers.get("set-cookie");
+	};
+	it("follows the session, and says nothing when already right", () => {
+		const session = "__Secure-better-auth.session_token=abc";
+		expect(hint(session)).toContain("zy_member=1; Path=/; Max-Age=2592000");
+		expect(hint(`${session}; zy_member=1`)).toBeNull();
+		expect(hint("zy_member=1")).toContain("zy_member=; Path=/; Max-Age=0");
+		expect(hint("")).toBeNull();
+		expect(hint("better-auth.state=x")).toBeNull();
 	});
 });
