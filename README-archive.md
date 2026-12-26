@@ -2,7 +2,7 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**408 closed** · Last updated: 2026-12-27 (IST)
+**391 closed** · Last updated: 2026-12-27 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
@@ -113,7 +113,6 @@ Listings that are no longer on the company's career page. [Back to the open inte
 | Philips<br><sub>Industrial</sub> | AI Engineer Intern | Bangalore | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/AI-Engineer-Intern_592420) | 2026-12-14 | 2026-12-15 |
 | Wells Fargo<br><sub>Bank</sub> | 2027 CIB Commercial Real Estate Internship Program – Early Careers​<br><sub>🎓 Master's degree in accounting and finance</sub> | Bengaluru, India; Hyderabad, India | 2027 | 2028 | — | [Apply](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/XMLNAME-2026-CIB-Commercial-Real-Estate-Internship-Program---Early-Careers-_R-571924) | 2026-12-10 | 2026-12-15 |
 | Philips<br><sub>Industrial</sub> | Software Intern | Bangalore | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Software-Intern_596849) | 2026-12-15 | 2026-12-15 |
-| Stryker<br><sub>Industrial</sub> | Clinical Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578290) | 2026-12-03 | 2026-12-15 |
 | Ixigo<br><sub>Startup</sub> | Product Intern | Gurugram, , India | — | — | — | [Apply](https://jobs.smartrecruiters.com/ixigo/744000166162589) | 2026-12-09 | 2026-12-14 |
 | Microsoft<br><sub>Big Tech</sub> | Security Research INTERN<br><sub>🎓 Bachelor's Degree in Statistics, Mathematics, Computer Scie…</sub> | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557043380) | 2026-10-23 | 2026-12-14 |
 | Philips<br><sub>Industrial</sub> | Apprentice Software Developer Trainee | Bangalore | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Developer-Trainee_590165) | 2026-11-16 | 2026-12-14 |
@@ -132,11 +131,6 @@ Listings that are no longer on the company's career page. [Back to the open inte
 | Zebra Technologies<br><sub>Big Tech</sub> | Intern II<br><sub>🎓 degree-seeking post-secondary educational institution</sub> | Pune, India | — | — | — | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II_JR103894) | 2026-12-08 | 2026-12-11 |
 | Zebra Technologies<br><sub>Big Tech</sub> | 2027 (6 Month) Internship - (Bengaluru) Software Engineering | Bengaluru, India | 6 months 2027 | — | 6 mo | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104331) | 2026-12-08 | 2026-12-11 |
 | Analog Devices<br><sub>Semiconductor</sub> | Product Application Intern | India, Bangalore, Nova | — | — | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Product-Application-Intern_R269140) | 2026-12-08 | 2026-12-10 |
-| Stryker<br><sub>Industrial</sub> | Clinical Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578231) | 2026-12-03 | 2026-12-10 |
-| Stryker<br><sub>Industrial</sub> | Clinical Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578232) | 2026-12-03 | 2026-12-10 |
-| Stryker<br><sub>Industrial</sub> | Clinical Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578235) | 2026-12-03 | 2026-12-10 |
-| Stryker<br><sub>Industrial</sub> | Clinical Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578236) | 2026-12-03 | 2026-12-10 |
-| Stryker<br><sub>Industrial</sub> | Clinical Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578237) | 2026-12-03 | 2026-12-10 |
 | Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578241) | 2026-12-03 | 2026-12-10 |
 | Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578242) | 2026-12-03 | 2026-12-10 |
 | Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578243) | 2026-12-03 | 2026-12-10 |
@@ -174,11 +168,6 @@ Listings that are no longer on the company's career page. [Back to the open inte
 | Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578279) | 2026-12-03 | 2026-12-10 |
 | Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578280) | 2026-12-03 | 2026-12-10 |
 | Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578281) | 2026-12-03 | 2026-12-10 |
-| Stryker<br><sub>Industrial</sub> | Clinical Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578284) | 2026-12-03 | 2026-12-10 |
-| Stryker<br><sub>Industrial</sub> | Clinical Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578285) | 2026-12-03 | 2026-12-10 |
-| Stryker<br><sub>Industrial</sub> | Clinical Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578286) | 2026-12-03 | 2026-12-10 |
-| Stryker<br><sub>Industrial</sub> | Clinical Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578288) | 2026-12-03 | 2026-12-10 |
-| Stryker<br><sub>Industrial</sub> | Clinical Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578289) | 2026-12-03 | 2026-12-10 |
 | Paytm<br><sub>Fintech</sub> | Learning Experience Design Intern | Noida, Uttar Pradesh | — | — | — | [Apply](https://jobs.lever.co/paytm/c8886602-f1b7-4c08-b181-f4d36b2d0e80) | 2026-11-24 | 2026-12-10 |
 | Quadeye<br><sub>Quant</sub> | 2027 Intern - Systems Engineer | Gurgaon | 2027 | — | — | [Apply](https://quadeye.zohorecruit.in/jobs/Careers/11) | 2026-12-10 | 2026-12-10 |
 | Airbus<br><sub>Industrial</sub> | Internship- Structures | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship--Structures_JR10449142) | 2026-11-05 | 2026-12-10 |
@@ -190,11 +179,6 @@ Listings that are no longer on the company's career page. [Back to the open inte
 | American Express<br><sub>Fintech</sub> | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017107) | 2026-12-01 | 2026-12-09 |
 | American Express<br><sub>Fintech</sub> | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017219) | 2026-12-01 | 2026-12-09 |
 | Philips<br><sub>Industrial</sub> | Engineering Intern – Software Engineering | Bangalore | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Engineering-Intern---Software-Engineering_594338) | 2026-11-25 | 2026-12-08 |
-| Stryker<br><sub>Industrial</sub> | Clinical Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578233) | 2026-12-03 | 2026-12-08 |
-| Stryker<br><sub>Industrial</sub> | Clinical Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578234) | 2026-12-03 | 2026-12-08 |
-| Stryker<br><sub>Industrial</sub> | Clinical Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578282) | 2026-12-03 | 2026-12-08 |
-| Stryker<br><sub>Industrial</sub> | Clinical Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578283) | 2026-12-03 | 2026-12-08 |
-| Stryker<br><sub>Industrial</sub> | Clinical Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578287) | 2026-12-03 | 2026-12-08 |
 | Northern Trust<br><sub>Bank</sub> | Technology Apprentice<br><sub>🎓 Bachelor’s degree in computer science or equivalent</sub> | Pune, India | — | 2025, 2026 | — | [Apply](https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Pune-India/Apprentice_R165057) | 2026-12-02 | 2026-12-08 |
 | Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578263) | 2026-12-03 | 2026-12-08 |
 | Trimble<br><sub>SaaS</sub> | AI Automation Intern | India - Chennai | 6 months | — | 6 mo | [Apply](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/India---Chennai/AI-Automation-Intern_R58553) | 2026-12-07 | 2026-12-08 |
@@ -248,7 +232,6 @@ Listings that are no longer on the company's career page. [Back to the open inte
 | Caterpillar<br><sub>Industrial</sub> | Students & Graduates Intern | Chennai, Tamil Nadu; Bangalore, Karnataka; Thiruvallur, Tamil Nadu | — | — | — | [Apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Chennai-Tamil-Nadu/Students---Graduates-Intern_R0000400270) | 2026-11-30 | 2026-11-30 |
 | Deutsche Bank<br><sub>Bank</sub> | BITs Interns | Pune - Business Bay | 6 months | — | 6 mo | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns_R0455626) | 2026-11-30 | 2026-11-30 |
 | F5<br><sub>SaaS</sub> | Technical Intern<br><sub>🎓 Bachelor’s Degree in CSE/IT/ECE or a related technical disc…</sub> | Bangalore (Non-SEZ) | — | — | — | [Apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Bangalore-Non-SEZ/Technical-Intern_RP1039534) | 2026-11-30 | 2026-11-30 |
-| Zeta<br><sub>Fintech</sub> | Intern | Bangalore - DD | — | — | — | [Apply](https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2) | 2026-11-26 | 2026-11-30 |
 | Deutsche Bank<br><sub>Bank</sub> | BITs Interns Jan - June 2027<br><sub>🎓 Bachelor’s degree or equivalent qualification</sub> | Pune - Business Bay | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns-Jan---June-2027_R0456805) | 2026-11-27 | 2026-11-30 |
 | Deutsche Bank<br><sub>Bank</sub> | BITs Interns Jan -June 2027 | Pune - Business Bay | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns-Jan--June-2027_R0456670) | 2026-11-27 | 2026-11-30 |
 | Deutsche Bank<br><sub>Bank</sub> | BITS Interns Jan - June 2027<br><sub>🎓 bachelor degree</sub> | Pune - Business Bay | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITS-Interns-Jan---June-2027_R0455693) | 2026-11-27 | 2026-11-30 |

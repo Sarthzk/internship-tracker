@@ -1,5 +1,43 @@
 [
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Certa",
+    "company_slug": "certa",
+    "date_posted": "2026-10-28",
+    "enrichment": {
+      "category": "swe",
+      "degree": null,
+      "duration_months": 6,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:34:12.743406Z",
+      "model": "openai/gpt-oss-20b",
+      "skills": [
+        "React",
+        "Figma",
+        "JavaScript",
+        "TypeScript"
+      ],
+      "stipend": null,
+      "term": "six_month",
+      "version": 3
+    },
+    "external_id": "9f7caf0b-46ff-49ab-ae78-62deadec106e",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "ashby:certa:9f7caf0b-46ff-49ab-ae78-62deadec106e",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "ashby",
+    "status": "open",
+    "title": "Frontend Engineer - Internship",
+    "url": "https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e"
+  },
+  {
     "category": "other",
     "closed_at": "2026-11-27T12:10:47.792370Z",
     "company": "Sarvam AI",
@@ -60,6 +98,38 @@
     "url": "https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern"
   },
   {
+    "category": "finance",
+    "closed_at": null,
+    "company": "Amazon",
+    "company_slug": "amazon",
+    "date_posted": "2026-08-11",
+    "enrichment": {
+      "degree": "CA student",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:34:12.743406Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "10498382",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "custom:amazon:10498382",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "custom",
+    "status": "open",
+    "title": "Financial Analyst Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10498382/financial-analyst-intern"
+  },
+  {
     "category": "swe",
     "closed_at": null,
     "company": "Amazon",
@@ -92,6 +162,42 @@
     "status": "open",
     "title": "Data Center Security Intern, Data Center Security",
     "url": "https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Amazon",
+    "company_slug": "amazon",
+    "date_posted": "2026-12-14",
+    "enrichment": {
+      "category": "swe",
+      "degree": null,
+      "duration_months": 6,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:34:12.743406Z",
+      "model": "openai/gpt-oss-20b",
+      "skills": [
+        "AWS"
+      ],
+      "start_year": 2027,
+      "stipend": null,
+      "term": "six_month",
+      "version": 3
+    },
+    "external_id": "10627794",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "custom:amazon:10627794",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "custom",
+    "status": "open",
+    "title": "SDE I Intern, Amazon University Talent Acquisition",
+    "url": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition"
   },
   {
     "category": "data_ml",
@@ -295,7 +401,7 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/96299220855595718"
   },
   {
-    "category": "other",
+    "category": "business",
     "closed_at": null,
     "company": "Juspay",
     "company_slug": "juspay",
@@ -317,7 +423,7 @@
     "url": "https://joinus.juspay.in/?jobId=AA01"
   },
   {
-    "category": "other",
+    "category": "business",
     "closed_at": null,
     "company": "Juspay",
     "company_slug": "juspay",
@@ -381,6 +487,50 @@
     "status": "open",
     "title": "Software Development Engineer Backend Intern",
     "url": "https://joinus.juspay.in/?jobId=DEV-BE04"
+  },
+  {
+    "category": "hr",
+    "closed_at": null,
+    "company": "Juspay",
+    "company_slug": "juspay",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "H-I01",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "custom:juspay:H-I01",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Bangalore"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "custom",
+    "status": "open",
+    "title": "HR - Intern",
+    "url": "https://joinus.juspay.in/?jobId=H-I01"
+  },
+  {
+    "category": "business",
+    "closed_at": null,
+    "company": "Juspay",
+    "company_slug": "juspay",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "LI01",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "custom:juspay:LI01",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Bangalore"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "custom",
+    "status": "open",
+    "title": "Legal Intern",
+    "url": "https://joinus.juspay.in/?jobId=LI01"
   },
   {
     "category": "product",
@@ -447,6 +597,28 @@
     "status": "open",
     "title": "Quality Engineer Intern",
     "url": "https://joinus.juspay.in/?jobId=QE05"
+  },
+  {
+    "category": "business",
+    "closed_at": null,
+    "company": "Juspay",
+    "company_slug": "juspay",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "ROA02",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "custom:juspay:ROA02",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Bangalore"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "custom",
+    "status": "open",
+    "title": "Reconciliation Operations Analyst Intern",
+    "url": "https://joinus.juspay.in/?jobId=ROA02"
   },
   {
     "category": "swe",
@@ -772,6 +944,41 @@
     "url": "https://eaton.eightfold.ai/careers/job/687239705711"
   },
   {
+    "category": "hr",
+    "closed_at": null,
+    "company": "Eaton",
+    "company_slug": "eaton",
+    "date_posted": "2026-10-22",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:34:12.743406Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "skills": [
+        "Excel"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "687239798584",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "eightfold:eaton:687239798584",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Pune, Maharashtra, IND, 411013"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "eightfold",
+    "status": "open",
+    "title": "HR Apprentice",
+    "url": "https://eaton.eightfold.ai/careers/job/687239798584"
+  },
+  {
     "category": "core",
     "closed_at": "2026-11-10T07:31:05.201535Z",
     "company": "Eaton",
@@ -922,6 +1129,73 @@
     "status": "closed",
     "title": "Apprentice. IT. Development Program",
     "url": "https://eaton.eightfold.ai/careers/job/687240496622"
+  },
+  {
+    "category": "finance",
+    "closed_at": null,
+    "company": "Eaton",
+    "company_slug": "eaton",
+    "date_posted": "2026-11-30",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:34:12.743406Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "skills": [
+        "Excel"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "687240559094",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "eightfold:eaton:687240559094",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Pune, Maharashtra, IND, 411014"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "eightfold",
+    "status": "open",
+    "title": "Apprentice-Finance",
+    "url": "https://eaton.eightfold.ai/careers/job/687240559094"
+  },
+  {
+    "category": "finance",
+    "closed_at": null,
+    "company": "Eaton",
+    "company_slug": "eaton",
+    "date_posted": "2026-12-01",
+    "enrichment": {
+      "degree": "Accounting Degree (B com M com) MBA-Finance",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:34:12.743406Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "687240562403",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "eightfold:eaton:687240562403",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Pune, Maharashtra, IND, 411014"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "eightfold",
+    "status": "open",
+    "title": "Apprentice- Finance",
+    "url": "https://eaton.eightfold.ai/careers/job/687240562403"
   },
   {
     "category": "data_ml",
@@ -1408,6 +1682,59 @@
     "status": "open",
     "title": "Interim Engineering Intern_2027_SW",
     "url": "https://careers.qualcomm.com/careers/job/446719785836"
+  },
+  {
+    "category": "business",
+    "closed_at": null,
+    "company": "Qualcomm",
+    "company_slug": "qualcomm",
+    "date_posted": "2026-10-06",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:34:12.743406Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "446721413787",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "eightfold:qualcomm:446721413787",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Hyderabad, Telangāna, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "eightfold",
+    "status": "open",
+    "title": "Interim Patent Intern",
+    "url": "https://careers.qualcomm.com/careers/job/446721413787"
+  },
+  {
+    "category": "business",
+    "closed_at": null,
+    "company": "Zolve",
+    "company_slug": "zolve",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "pQDQeU2fuxyh",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "freshteam:zolve:pQDQeU2fuxyh",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "freshteam",
+    "status": "open",
+    "title": "Inside Sales - Internship",
+    "url": "https://zolve.freshteam.com/jobs/pQDQeU2fuxyh/inside-sales-internship"
   },
   {
     "category": "swe",
@@ -2049,6 +2376,173 @@
     "url": "https://www.tower-research.com/open-positions/?gh_jid=8143756"
   },
   {
+    "category": "hr",
+    "closed_at": null,
+    "company": "Tower Research Capital",
+    "company_slug": "tower-research-capital",
+    "date_posted": "2026-09-29",
+    "enrichment": {
+      "degree": "Master of Business Administration (MBA) in Human Resources",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:34:12.743406Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "skills": [
+        "FPGA",
+        "Machine learning"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "8239067",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "greenhouse:tower-research-capital:8239067",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Gurgaon"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "greenhouse",
+    "status": "open",
+    "title": "HR Intern",
+    "url": "https://www.tower-research.com/open-positions/?gh_jid=8239067"
+  },
+  {
+    "category": "marketing",
+    "closed_at": null,
+    "company": "EDMO",
+    "company_slug": "edmo",
+    "date_posted": "2026-12-04",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:34:12.743406Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "149206",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "keka:edmo:149206",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Noida, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "keka",
+    "status": "open",
+    "title": "Graphic Designer - Intern",
+    "url": "https://edmo.keka.com/careers/jobdetails/149206"
+  },
+  {
+    "category": "non_tech",
+    "closed_at": null,
+    "company": "Eka Care",
+    "company_slug": "eka-care",
+    "date_posted": "2026-02-11",
+    "enrichment": {
+      "category": "data_ml",
+      "degree": "MBBS",
+      "duration_months": 2,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:34:12.743406Z",
+      "model": "openai/gpt-oss-20b",
+      "skills": [
+        "LLMs"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "126828",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "keka:eka-care:126828",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "keka",
+    "status": "open",
+    "title": "Medical Intern – Health & Technology Internship",
+    "url": "https://ekacare.keka.com/careers/jobdetails/126828"
+  },
+  {
+    "category": "finance",
+    "closed_at": null,
+    "company": "Eka Care",
+    "company_slug": "eka-care",
+    "date_posted": "2026-09-07",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:34:12.743406Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": "As per industry standards",
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "145097",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "keka:eka-care:145097",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "keka",
+    "status": "open",
+    "title": "Corporate Finance Intern",
+    "url": "https://ekacare.keka.com/careers/jobdetails/145097"
+  },
+  {
+    "category": "hr",
+    "closed_at": null,
+    "company": "Eka Care",
+    "company_slug": "eka-care",
+    "date_posted": "2026-08-05",
+    "enrichment": {
+      "degree": "MBA in HR",
+      "duration_months": 2,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:34:12.743406Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "154949",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "keka:eka-care:154949",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "keka",
+    "status": "open",
+    "title": "HR Intern — Talent Acquisition",
+    "url": "https://ekacare.keka.com/careers/jobdetails/154949"
+  },
+  {
     "category": "swe",
     "closed_at": null,
     "company": "Enveu",
@@ -2129,6 +2623,74 @@
     "url": "https://enveu.keka.com/careers/jobdetails/170726"
   },
   {
+    "category": "finance",
+    "closed_at": null,
+    "company": "LambdaTest",
+    "company_slug": "lambdatest",
+    "date_posted": "2026-11-12",
+    "enrichment": {
+      "degree": null,
+      "duration_months": 6,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:34:12.743406Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": "₹25,000/month stipend",
+      "term": "six_month",
+      "version": 3
+    },
+    "external_id": "145638",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "keka:lambdatest:145638",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Noida, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "keka",
+    "status": "open",
+    "title": "Finance Intern",
+    "url": "https://lambdatest.keka.com/careers/jobdetails/145638"
+  },
+  {
+    "category": "non_tech",
+    "closed_at": null,
+    "company": "Loop Health",
+    "company_slug": "loop-health",
+    "date_posted": "2026-11-18",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:34:12.743406Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "skills": [
+        "Excel"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "170683",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "keka:loop-health:170683",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Mumbai, India",
+      "Pune, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "keka",
+    "status": "open",
+    "title": "Intern - Wellness & Events",
+    "url": "https://loop.keka.com/careers/jobdetails/170683"
+  },
+  {
     "category": "data_ml",
     "closed_at": null,
     "company": "Minfy",
@@ -2165,6 +2727,105 @@
     "status": "open",
     "title": "Associate Intern",
     "url": "https://minfy.keka.com/careers/jobdetails/157984"
+  },
+  {
+    "category": "hr",
+    "closed_at": null,
+    "company": "Minfy",
+    "company_slug": "minfy",
+    "date_posted": "2026-09-11",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:34:12.743406Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "skills": [
+        "Excel"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "160814",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "keka:minfy:160814",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Nanakramguda, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "keka",
+    "status": "open",
+    "title": "Junior Payroll & HR Operations Intern",
+    "url": "https://minfy.keka.com/careers/jobdetails/160814"
+  },
+  {
+    "category": "business",
+    "closed_at": null,
+    "company": "Minfy",
+    "company_slug": "minfy",
+    "date_posted": "2026-10-26",
+    "enrichment": {
+      "degree": "Law",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:34:12.743406Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "167813",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "keka:minfy:167813",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Hyderabad, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "keka",
+    "status": "open",
+    "title": "Legal Intern",
+    "url": "https://minfy.keka.com/careers/jobdetails/167813"
+  },
+  {
+    "category": "hr",
+    "closed_at": null,
+    "company": "FamPay",
+    "company_slug": "fampay",
+    "date_posted": "2026-10-27",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:34:12.743406Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "213870db-ddfd-4519-9a57-54691d89cca5",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "lever:fampay:213870db-ddfd-4519-9a57-54691d89cca5",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Bengaluru"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "lever",
+    "status": "open",
+    "title": "People Operations Intern",
+    "url": "https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5"
   },
   {
     "category": "swe",
@@ -2258,6 +2919,38 @@
     "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a"
   },
   {
+    "category": "hr",
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-11-25",
+    "enrichment": {
+      "degree": "Bachelor's or Master's degree (MBA/PGDM in HR preferred)",
+      "duration_months": 3,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:34:12.743406Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "088a2cf3-101d-4ce8-91a7-880551d9cfd1",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "lever:paytm:088a2cf3-101d-4ce8-91a7-880551d9cfd1",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Noida, Uttar Pradesh"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "lever",
+    "status": "open",
+    "title": "Talent Acquisition Intern- Product  hiring",
+    "url": "https://jobs.lever.co/paytm/088a2cf3-101d-4ce8-91a7-880551d9cfd1"
+  },
+  {
     "category": "swe",
     "closed_at": "2026-11-20T05:20:44.636590Z",
     "company": "Paytm",
@@ -2278,6 +2971,161 @@
     "status": "closed",
     "title": "Backend - Intern ( SEA & Europe)",
     "url": "https://jobs.lever.co/paytm/0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8"
+  },
+  {
+    "category": "hr",
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-09-09",
+    "enrichment": null,
+    "external_id": "36f0fe45-a771-4f97-aac1-0a9ca1d73f18",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "lever:paytm:36f0fe45-a771-4f97-aac1-0a9ca1d73f18",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Noida, Uttar Pradesh"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "lever",
+    "status": "open",
+    "title": "Talent Acquisition Intern - Noida",
+    "url": "https://jobs.lever.co/paytm/36f0fe45-a771-4f97-aac1-0a9ca1d73f18"
+  },
+  {
+    "category": "hr",
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-10-07",
+    "enrichment": null,
+    "external_id": "426a6834-1397-4e65-94af-69874c790805",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "lever:paytm:426a6834-1397-4e65-94af-69874c790805",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Gurugram, Haryana",
+      "Noida, Uttar Pradesh"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "lever",
+    "status": "open",
+    "title": "Intern - Talent Acquisition",
+    "url": "https://jobs.lever.co/paytm/426a6834-1397-4e65-94af-69874c790805"
+  },
+  {
+    "category": "hr",
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-12-16",
+    "enrichment": null,
+    "external_id": "572e7bf8-6a5b-4393-b550-f66fa409fb02",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "lever:paytm:572e7bf8-6a5b-4393-b550-f66fa409fb02",
+    "is_remote": true,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Bengaluru, Karnataka"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "lever",
+    "status": "open",
+    "title": "Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent)",
+    "url": "https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02"
+  },
+  {
+    "category": "hr",
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-10-19",
+    "enrichment": null,
+    "external_id": "6d7551f7-34c3-46a2-a4e4-18b29f15338c",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "lever:paytm:6d7551f7-34c3-46a2-a4e4-18b29f15338c",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Noida, Uttar Pradesh"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "lever",
+    "status": "open",
+    "title": "Talent Acquisition Intern",
+    "url": "https://jobs.lever.co/paytm/6d7551f7-34c3-46a2-a4e4-18b29f15338c"
+  },
+  {
+    "category": "hr",
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-12-01",
+    "enrichment": null,
+    "external_id": "7da888f0-9a71-4941-a0c9-db906eb89447",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "lever:paytm:7da888f0-9a71-4941-a0c9-db906eb89447",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Gurugram, Haryana"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "lever",
+    "status": "open",
+    "title": "Talent Acquisition Intern",
+    "url": "https://jobs.lever.co/paytm/7da888f0-9a71-4941-a0c9-db906eb89447"
+  },
+  {
+    "category": "hr",
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-09-08",
+    "enrichment": null,
+    "external_id": "88e8b698-8f03-4e09-9581-168f831fb3af",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "lever:paytm:88e8b698-8f03-4e09-9581-168f831fb3af",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Bangalore, Karnataka"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "lever",
+    "status": "open",
+    "title": "Talent Acquisition Intern - Bangalore",
+    "url": "https://jobs.lever.co/paytm/88e8b698-8f03-4e09-9581-168f831fb3af"
+  },
+  {
+    "category": "hr",
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-10-20",
+    "enrichment": null,
+    "external_id": "95eadc2b-27bf-40fe-b6e6-93aaeadd08f7",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "lever:paytm:95eadc2b-27bf-40fe-b6e6-93aaeadd08f7",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Noida, Uttar Pradesh"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "lever",
+    "status": "open",
+    "title": "Talent Acquisition Intern - IT Recruitment",
+    "url": "https://jobs.lever.co/paytm/95eadc2b-27bf-40fe-b6e6-93aaeadd08f7"
   },
   {
     "category": "other",
@@ -2366,7 +3214,7 @@
     "url": "https://jobs.lever.co/paytm/c8886602-f1b7-4c08-b181-f4d36b2d0e80"
   },
   {
-    "category": "other",
+    "category": "marketing",
     "closed_at": null,
     "company": "Paytm",
     "company_slug": "paytm",
@@ -2399,8 +3247,8 @@
     "url": "https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba"
   },
   {
-    "category": "other",
-    "closed_at": "2026-11-30T07:20:46.620283Z",
+    "category": "hr",
+    "closed_at": null,
     "company": "Zeta",
     "company_slug": "zeta",
     "date_posted": "2026-11-26",
@@ -2417,15 +3265,15 @@
     "first_seen": "2026-11-26T06:50:46.112363Z",
     "id": "lever:zeta:331526ff-cb2d-4b93-a812-ff37ebb7edc2",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-26",
     "locations": [
       "Bangalore - DD"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "lever",
-    "status": "closed",
-    "title": "Intern",
+    "status": "open",
+    "title": "Intern - People Partner",
     "url": "https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2"
   },
   {
@@ -4336,8 +5184,30 @@
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008818"
   },
   {
-    "category": "other",
-    "closed_at": "2026-12-23T19:31:04.121885Z",
+    "category": "marketing",
+    "closed_at": null,
+    "company": "Swiggy",
+    "company_slug": "swiggy",
+    "date_posted": "2026-11-13",
+    "enrichment": null,
+    "external_id": "6000000001576673",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "smartrecruiters:swiggy:6000000001576673",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Mumbai, MH, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "smartrecruiters",
+    "status": "open",
+    "title": "Social Media Intern",
+    "url": "https://jobs.smartrecruiters.com/swiggy/6000000001576673"
+  },
+  {
+    "category": "hr",
+    "closed_at": null,
     "company": "Lokal",
     "company_slug": "lokal",
     "date_posted": "2026-12-21",
@@ -4346,16 +5216,60 @@
     "first_seen": "2026-12-22T16:45:46.919168Z",
     "id": "workable:lokal:5BCB305DD1",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-26",
     "locations": [
       "Bengaluru, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workable",
-    "status": "closed",
+    "status": "open",
     "title": "Human Resource Business Patner-Intern",
     "url": "https://apply.workable.com/lokal-app/j/5BCB305DD1/"
+  },
+  {
+    "category": "hr",
+    "closed_at": null,
+    "company": "Proximity Works",
+    "company_slug": "proximity-works",
+    "date_posted": "2026-10-06",
+    "enrichment": null,
+    "external_id": "323A32117E",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "workable:proximity-works:323A32117E",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Mumbai, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workable",
+    "status": "open",
+    "title": "Talent Acquisition Intern",
+    "url": "https://apply.workable.com/prox-works/j/323A32117E/"
+  },
+  {
+    "category": "non_tech",
+    "closed_at": null,
+    "company": "Proximity Works",
+    "company_slug": "proximity-works",
+    "date_posted": "2026-11-29",
+    "enrichment": null,
+    "external_id": "D5B8E905E7",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "workable:proximity-works:D5B8E905E7",
+    "is_remote": true,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Mumbai, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workable",
+    "status": "open",
+    "title": "Unpaid Intern / Volunteer - Lead, Monitoring, Evaluation & Learning (MEL)",
+    "url": "https://apply.workable.com/prox-works/j/D5B8E905E7/"
   },
   {
     "category": "swe",
@@ -10822,7 +11736,7 @@
     "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/IND-Bangalore-TowerERMZ-Infin/AI-ML-Intern_R0123245"
   },
   {
-    "category": "other",
+    "category": "finance",
     "closed_at": null,
     "company": "LSEG",
     "company_slug": "lseg",
@@ -11039,6 +11953,28 @@
     "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257"
   },
   {
+    "category": "non_tech",
+    "closed_at": null,
+    "company": "Medtronic",
+    "company_slug": "medtronic",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R73575-1",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "workday:medtronic:R73575-1",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Gurgaon, Haryana, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Co-op/Apprentice (Non-Tech)",
+    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Gurgaon-Haryana-India/Co-op-Apprentice--Non-Tech-_R73575-1"
+  },
+  {
     "category": "other",
     "closed_at": "2026-12-17T07:45:41.940615Z",
     "company": "Micron",
@@ -11099,6 +12035,28 @@
     "status": "open",
     "title": "Automation Intern/Engineer",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412"
+  },
+  {
+    "category": "non_tech",
+    "closed_at": null,
+    "company": "Micron",
+    "company_slug": "micron",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "JR107694",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "workday:micron:JR107694",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Sanand - 303A - AT/SSD/MOD, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Technician Apprentice",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Technician-Apprentice_JR107694"
   },
   {
     "category": "other",
@@ -15573,6 +16531,28 @@
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/Intern_JR104436"
   },
   {
+    "category": "business",
+    "closed_at": null,
+    "company": "Clinikally",
+    "company_slug": "clinikally",
+    "date_posted": "2026-07-23",
+    "enrichment": null,
+    "external_id": "211453000000523001",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "zoho_recruit:clinikally:211453000000523001",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Gurugram, Gurugram, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "zoho_recruit",
+    "status": "open",
+    "title": "Catalogue Intern",
+    "url": "https://clinikally.zohorecruit.in/jobs/Careers/211453000000523001"
+  },
+  {
     "category": "other",
     "closed_at": null,
     "company": "GeeksforGeeks",
@@ -15615,5 +16595,27 @@
     "status": "open",
     "title": "Technical Content Engineer Intern (System Design)",
     "url": "https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010108144"
+  },
+  {
+    "category": "marketing",
+    "closed_at": null,
+    "company": "GeeksforGeeks",
+    "company_slug": "geeksforgeeks",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "61093000010129250",
+    "first_seen": "2026-12-26T20:31:02.410163Z",
+    "id": "zoho_recruit:geeksforgeeks:61093000010129250",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "Noida, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "zoho_recruit",
+    "status": "open",
+    "title": "Acquisition & Growth Intern",
+    "url": "https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010129250"
   }
 ]

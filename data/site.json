@@ -1,6 +1,34 @@
 [
   {
     "batches": [],
+    "category": "swe",
+    "cities": [
+      "India (multiple)"
+    ],
+    "closed_at": null,
+    "company": "Certa",
+    "company_slug": "certa",
+    "date_posted": "2026-10-28",
+    "degrees": [],
+    "duration_months": 6,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "ashby:certa:9f7caf0b-46ff-49ab-ae78-62deadec106e",
+    "is_remote": false,
+    "skills": [
+      "React",
+      "Figma",
+      "JavaScript",
+      "TypeScript"
+    ],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "six_month",
+    "title": "Frontend Engineer - Internship",
+    "url": "https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e"
+  },
+  {
+    "batches": [],
     "category": "other",
     "cities": [
       "Bengaluru"
@@ -47,6 +75,29 @@
   },
   {
     "batches": [],
+    "category": "finance",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Amazon",
+    "company_slug": "amazon",
+    "date_posted": "2026-08-11",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "custom:amazon:10498382",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Financial Analyst Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10498382/financial-analyst-intern"
+  },
+  {
+    "batches": [],
     "category": "swe",
     "cities": [
       "Mumbai"
@@ -69,6 +120,31 @@
     "term": "unknown",
     "title": "Data Center Security Intern, Data Center Security",
     "url": "https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security"
+  },
+  {
+    "batches": [],
+    "category": "swe",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Amazon",
+    "company_slug": "amazon",
+    "date_posted": "2026-12-14",
+    "degrees": [],
+    "duration_months": 6,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "custom:amazon:10627794",
+    "is_remote": false,
+    "skills": [
+      "AWS"
+    ],
+    "start_year": 2027,
+    "status": "open",
+    "stipend": null,
+    "term": "six_month",
+    "title": "SDE I Intern, Amazon University Talent Acquisition",
+    "url": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition"
   },
   {
     "batches": [],
@@ -167,7 +243,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "business",
     "cities": [
       "Bengaluru"
     ],
@@ -190,7 +266,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "business",
     "cities": [
       "Bengaluru"
     ],
@@ -256,6 +332,52 @@
     "term": "unknown",
     "title": "Software Development Engineer Backend Intern",
     "url": "https://joinus.juspay.in/?jobId=DEV-BE04"
+  },
+  {
+    "batches": [],
+    "category": "hr",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Juspay",
+    "company_slug": "juspay",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "custom:juspay:H-I01",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "HR - Intern",
+    "url": "https://joinus.juspay.in/?jobId=H-I01"
+  },
+  {
+    "batches": [],
+    "category": "business",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Juspay",
+    "company_slug": "juspay",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "custom:juspay:LI01",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Legal Intern",
+    "url": "https://joinus.juspay.in/?jobId=LI01"
   },
   {
     "batches": [],
@@ -325,6 +447,29 @@
     "term": "unknown",
     "title": "Quality Engineer Intern",
     "url": "https://joinus.juspay.in/?jobId=QE05"
+  },
+  {
+    "batches": [],
+    "category": "business",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Juspay",
+    "company_slug": "juspay",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "custom:juspay:ROA02",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Reconciliation Operations Analyst Intern",
+    "url": "https://joinus.juspay.in/?jobId=ROA02"
   },
   {
     "batches": [],
@@ -480,6 +625,31 @@
   },
   {
     "batches": [],
+    "category": "hr",
+    "cities": [
+      "Pune"
+    ],
+    "closed_at": null,
+    "company": "Eaton",
+    "company_slug": "eaton",
+    "date_posted": "2026-10-22",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "eightfold:eaton:687239798584",
+    "is_remote": false,
+    "skills": [
+      "Excel"
+    ],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "HR Apprentice",
+    "url": "https://eaton.eightfold.ai/careers/job/687239798584"
+  },
+  {
+    "batches": [],
     "category": "swe",
     "cities": [
       "Pune"
@@ -527,6 +697,56 @@
     "term": "unknown",
     "title": "Apprentice. IT. Development Program",
     "url": "https://eaton.eightfold.ai/careers/job/687240496622"
+  },
+  {
+    "batches": [],
+    "category": "finance",
+    "cities": [
+      "Pune"
+    ],
+    "closed_at": null,
+    "company": "Eaton",
+    "company_slug": "eaton",
+    "date_posted": "2026-11-30",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "eightfold:eaton:687240559094",
+    "is_remote": false,
+    "skills": [
+      "Excel"
+    ],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Apprentice-Finance",
+    "url": "https://eaton.eightfold.ai/careers/job/687240559094"
+  },
+  {
+    "batches": [],
+    "category": "finance",
+    "cities": [
+      "Pune"
+    ],
+    "closed_at": null,
+    "company": "Eaton",
+    "company_slug": "eaton",
+    "date_posted": "2026-12-01",
+    "degrees": [
+      "MBA"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "eightfold:eaton:687240562403",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Apprentice- Finance",
+    "url": "https://eaton.eightfold.ai/careers/job/687240562403"
   },
   {
     "batches": [],
@@ -626,6 +846,29 @@
     "term": "unknown",
     "title": "Security Research INTERN",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557043380"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "India (multiple)"
+    ],
+    "closed_at": null,
+    "company": "Microsoft",
+    "company_slug": "microsoft",
+    "date_posted": "2026-12-21",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-08T04:50:40.592227+00:00",
+    "id": "eightfold:microsoft:1970393557114754",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "AV Producer INTERN",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114754"
   },
   {
     "batches": [],
@@ -833,6 +1076,52 @@
     "term": "unknown",
     "title": "Interim Engineering Intern_2027_SW",
     "url": "https://careers.qualcomm.com/careers/job/446719785836"
+  },
+  {
+    "batches": [],
+    "category": "business",
+    "cities": [
+      "Hyderabad"
+    ],
+    "closed_at": null,
+    "company": "Qualcomm",
+    "company_slug": "qualcomm",
+    "date_posted": "2026-10-06",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "eightfold:qualcomm:446721413787",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Interim Patent Intern",
+    "url": "https://careers.qualcomm.com/careers/job/446721413787"
+  },
+  {
+    "batches": [],
+    "category": "business",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Zolve",
+    "company_slug": "zolve",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "freshteam:zolve:pQDQeU2fuxyh",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Inside Sales - Internship",
+    "url": "https://zolve.freshteam.com/jobs/pQDQeU2fuxyh/inside-sales-internship"
   },
   {
     "batches": [],
@@ -1169,6 +1458,130 @@
     "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004"
   },
   {
+    "batches": [],
+    "category": "hr",
+    "cities": [
+      "Gurugram"
+    ],
+    "closed_at": null,
+    "company": "Tower Research Capital",
+    "company_slug": "tower-research-capital",
+    "date_posted": "2026-09-29",
+    "degrees": [
+      "MBA"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "greenhouse:tower-research-capital:8239067",
+    "is_remote": false,
+    "skills": [
+      "FPGA",
+      "Machine learning"
+    ],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "HR Intern",
+    "url": "https://www.tower-research.com/open-positions/?gh_jid=8239067"
+  },
+  {
+    "batches": [],
+    "category": "marketing",
+    "cities": [
+      "Noida"
+    ],
+    "closed_at": null,
+    "company": "EDMO",
+    "company_slug": "edmo",
+    "date_posted": "2026-12-04",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "keka:edmo:149206",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Graphic Designer - Intern",
+    "url": "https://edmo.keka.com/careers/jobdetails/149206"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Eka Care",
+    "company_slug": "eka-care",
+    "date_posted": "2026-02-11",
+    "degrees": [],
+    "duration_months": 2,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "keka:eka-care:126828",
+    "is_remote": false,
+    "skills": [
+      "LLMs"
+    ],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Medical Intern – Health & Technology Internship",
+    "url": "https://ekacare.keka.com/careers/jobdetails/126828"
+  },
+  {
+    "batches": [],
+    "category": "finance",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Eka Care",
+    "company_slug": "eka-care",
+    "date_posted": "2026-09-07",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "keka:eka-care:145097",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Corporate Finance Intern",
+    "url": "https://ekacare.keka.com/careers/jobdetails/145097"
+  },
+  {
+    "batches": [],
+    "category": "hr",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Eka Care",
+    "company_slug": "eka-care",
+    "date_posted": "2026-08-05",
+    "degrees": [
+      "MBA"
+    ],
+    "duration_months": 2,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "keka:eka-care:154949",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "HR Intern — Talent Acquisition",
+    "url": "https://ekacare.keka.com/careers/jobdetails/154949"
+  },
+  {
     "batches": [
       2025,
       2026
@@ -1234,6 +1647,55 @@
   },
   {
     "batches": [],
+    "category": "finance",
+    "cities": [
+      "Noida"
+    ],
+    "closed_at": null,
+    "company": "LambdaTest",
+    "company_slug": "lambdatest",
+    "date_posted": "2026-11-12",
+    "degrees": [],
+    "duration_months": 6,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "keka:lambdatest:145638",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": "₹25,000/month stipend",
+    "term": "six_month",
+    "title": "Finance Intern",
+    "url": "https://lambdatest.keka.com/careers/jobdetails/145638"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Mumbai",
+      "Pune"
+    ],
+    "closed_at": null,
+    "company": "Loop Health",
+    "company_slug": "loop-health",
+    "date_posted": "2026-11-18",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "keka:loop-health:170683",
+    "is_remote": false,
+    "skills": [
+      "Excel"
+    ],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern - Wellness & Events",
+    "url": "https://loop.keka.com/careers/jobdetails/170683"
+  },
+  {
+    "batches": [],
     "category": "data_ml",
     "cities": [
       "Gurugram",
@@ -1259,6 +1721,77 @@
     "term": "unknown",
     "title": "Associate Intern",
     "url": "https://minfy.keka.com/careers/jobdetails/157984"
+  },
+  {
+    "batches": [],
+    "category": "hr",
+    "cities": [
+      "India (multiple)"
+    ],
+    "closed_at": null,
+    "company": "Minfy",
+    "company_slug": "minfy",
+    "date_posted": "2026-09-11",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "keka:minfy:160814",
+    "is_remote": false,
+    "skills": [
+      "Excel"
+    ],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Junior Payroll & HR Operations Intern",
+    "url": "https://minfy.keka.com/careers/jobdetails/160814"
+  },
+  {
+    "batches": [],
+    "category": "business",
+    "cities": [
+      "Hyderabad"
+    ],
+    "closed_at": null,
+    "company": "Minfy",
+    "company_slug": "minfy",
+    "date_posted": "2026-10-26",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "keka:minfy:167813",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Legal Intern",
+    "url": "https://minfy.keka.com/careers/jobdetails/167813"
+  },
+  {
+    "batches": [],
+    "category": "hr",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "FamPay",
+    "company_slug": "fampay",
+    "date_posted": "2026-10-27",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "lever:fampay:213870db-ddfd-4519-9a57-54691d89cca5",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "People Operations Intern",
+    "url": "https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5"
   },
   {
     "batches": [],
@@ -1310,6 +1843,221 @@
   },
   {
     "batches": [],
+    "category": "hr",
+    "cities": [
+      "Noida"
+    ],
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-11-25",
+    "degrees": [
+      "UG",
+      "PG",
+      "MBA"
+    ],
+    "duration_months": 3,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "lever:paytm:088a2cf3-101d-4ce8-91a7-880551d9cfd1",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Talent Acquisition Intern- Product  hiring",
+    "url": "https://jobs.lever.co/paytm/088a2cf3-101d-4ce8-91a7-880551d9cfd1"
+  },
+  {
+    "batches": [],
+    "category": "hr",
+    "cities": [
+      "Noida"
+    ],
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-09-09",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "lever:paytm:36f0fe45-a771-4f97-aac1-0a9ca1d73f18",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Talent Acquisition Intern - Noida",
+    "url": "https://jobs.lever.co/paytm/36f0fe45-a771-4f97-aac1-0a9ca1d73f18"
+  },
+  {
+    "batches": [],
+    "category": "hr",
+    "cities": [
+      "Gurugram",
+      "Noida"
+    ],
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-10-07",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "lever:paytm:426a6834-1397-4e65-94af-69874c790805",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern - Talent Acquisition",
+    "url": "https://jobs.lever.co/paytm/426a6834-1397-4e65-94af-69874c790805"
+  },
+  {
+    "batches": [],
+    "category": "hr",
+    "cities": [
+      "Bengaluru",
+      "Remote"
+    ],
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-12-16",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "lever:paytm:572e7bf8-6a5b-4393-b550-f66fa409fb02",
+    "is_remote": true,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent)",
+    "url": "https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02"
+  },
+  {
+    "batches": [],
+    "category": "hr",
+    "cities": [
+      "Noida"
+    ],
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-10-19",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "lever:paytm:6d7551f7-34c3-46a2-a4e4-18b29f15338c",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Talent Acquisition Intern",
+    "url": "https://jobs.lever.co/paytm/6d7551f7-34c3-46a2-a4e4-18b29f15338c"
+  },
+  {
+    "batches": [],
+    "category": "hr",
+    "cities": [
+      "Gurugram"
+    ],
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-12-01",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "lever:paytm:7da888f0-9a71-4941-a0c9-db906eb89447",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Talent Acquisition Intern",
+    "url": "https://jobs.lever.co/paytm/7da888f0-9a71-4941-a0c9-db906eb89447"
+  },
+  {
+    "batches": [],
+    "category": "hr",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-09-08",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "lever:paytm:88e8b698-8f03-4e09-9581-168f831fb3af",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Talent Acquisition Intern - Bangalore",
+    "url": "https://jobs.lever.co/paytm/88e8b698-8f03-4e09-9581-168f831fb3af"
+  },
+  {
+    "batches": [],
+    "category": "hr",
+    "cities": [
+      "Noida"
+    ],
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-10-20",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "lever:paytm:95eadc2b-27bf-40fe-b6e6-93aaeadd08f7",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Talent Acquisition Intern - IT Recruitment",
+    "url": "https://jobs.lever.co/paytm/95eadc2b-27bf-40fe-b6e6-93aaeadd08f7"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Noida"
+    ],
+    "closed_at": "2026-12-21T12:45:48.274817+00:00",
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-12-21",
+    "degrees": [
+      "PG"
+    ],
+    "duration_months": 6,
+    "first_seen": "2026-12-21T05:15:44.951478+00:00",
+    "id": "lever:paytm:b5603813-c0a1-443a-8905-580b81b74afc",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "closed",
+    "stipend": null,
+    "term": "six_month",
+    "title": "Intern - Admin team",
+    "url": "https://jobs.lever.co/paytm/b5603813-c0a1-443a-8905-580b81b74afc"
+  },
+  {
+    "batches": [],
     "category": "product",
     "cities": [
       "Noida"
@@ -1356,11 +2104,37 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "marketing",
+    "cities": [
+      "Mumbai",
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-12-18",
+    "degrees": [
+      "MBA"
+    ],
+    "duration_months": 2,
+    "first_seen": "2026-12-18T08:31:00.601913+00:00",
+    "id": "lever:paytm:e3c540e6-83f6-442e-a8ad-4943d0e49aba",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern - Business Growth(Broking) - Paytm Money",
+    "url": "https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba"
+  },
+  {
+    "batches": [],
+    "category": "hr",
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": "2026-11-30T07:20:46.620283+00:00",
+    "closed_at": null,
     "company": "Zeta",
     "company_slug": "zeta",
     "date_posted": "2026-11-26",
@@ -1371,10 +2145,10 @@
     "is_remote": false,
     "skills": [],
     "start_year": null,
-    "status": "closed",
+    "status": "open",
     "stipend": null,
     "term": "unknown",
-    "title": "Intern",
+    "title": "Intern - People Partner",
     "url": "https://jobs.lever.co/zeta/331526ff-cb2d-4b93-a812-ff37ebb7edc2"
   },
   {
@@ -1401,6 +2175,31 @@
     "term": "unknown",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016056"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Gurugram"
+    ],
+    "closed_at": "2026-12-21T19:15:53.141454+00:00",
+    "company": "American Express",
+    "company_slug": "american-express",
+    "date_posted": "2026-12-14",
+    "degrees": [
+      "UG"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-11-12T17:01:16.958272+00:00",
+    "id": "oracle_hcm:american-express:26016514",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "closed",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Apprentice",
+    "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016514"
   },
   {
     "batches": [],
@@ -1450,6 +2249,31 @@
   },
   {
     "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Gurugram"
+    ],
+    "closed_at": null,
+    "company": "American Express",
+    "company_slug": "american-express",
+    "date_posted": "2026-12-13",
+    "degrees": [
+      "UG"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-11-30T06:31:05.921387+00:00",
+    "id": "oracle_hcm:american-express:26017162",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Apprentice",
+    "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017162"
+  },
+  {
+    "batches": [],
     "category": "other",
     "cities": [
       "Gurugram"
@@ -1470,6 +2294,31 @@
     "term": "unknown",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017219"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Gurugram"
+    ],
+    "closed_at": "2026-12-22T19:10:47.103911+00:00",
+    "company": "American Express",
+    "company_slug": "american-express",
+    "date_posted": "2026-12-18",
+    "degrees": [
+      "PG"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-12-03T09:20:46.433725+00:00",
+    "id": "oracle_hcm:american-express:26017421",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "closed",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Apprentice",
+    "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017421"
   },
   {
     "batches": [],
@@ -1520,6 +2369,54 @@
     "term": "unknown",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017698"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Gurugram"
+    ],
+    "closed_at": null,
+    "company": "American Express",
+    "company_slug": "american-express",
+    "date_posted": "2026-12-23",
+    "degrees": [
+      "UG"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-12-23T09:31:05.545685+00:00",
+    "id": "oracle_hcm:american-express:26018265",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Apprentice",
+    "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26018265"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Pune"
+    ],
+    "closed_at": null,
+    "company": "Emerson",
+    "company_slug": "emerson",
+    "date_posted": "2026-12-08",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-22T10:31:04.514338+00:00",
+    "id": "oracle_hcm:emerson:26014729",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern or Co op",
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014729"
   },
   {
     "batches": [],
@@ -1666,6 +2563,33 @@
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163543"
   },
   {
+    "batches": [
+      2028
+    ],
+    "category": "non_tech",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Honeywell",
+    "company_slug": "honeywell",
+    "date_posted": "2026-12-17",
+    "degrees": [
+      "UG"
+    ],
+    "duration_months": 12,
+    "first_seen": "2026-12-16T11:56:29.690744+00:00",
+    "id": "oracle_hcm:honeywell:163545",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": "40 K monthly",
+    "term": "unknown",
+    "title": "Intern (Bachelor's)",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163545"
+  },
+  {
     "batches": [],
     "category": "other",
     "cities": [
@@ -1715,6 +2639,131 @@
   },
   {
     "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": "2026-12-21T11:15:48.953449+00:00",
+    "company": "Honeywell",
+    "company_slug": "honeywell",
+    "date_posted": "2026-12-20",
+    "degrees": [
+      "PG"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-12-20T10:45:43.468719+00:00",
+    "id": "oracle_hcm:honeywell:164220",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "closed",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern (Master's)-Business Dev",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164220"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": "2026-12-21T08:15:49.338085+00:00",
+    "company": "Honeywell",
+    "company_slug": "honeywell",
+    "date_posted": "2026-12-20",
+    "degrees": [
+      "PG"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-12-20T10:45:43.468719+00:00",
+    "id": "oracle_hcm:honeywell:164221",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "closed",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern (Master's)-Business Dev",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164221"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": "2026-12-21T09:01:13.947629+00:00",
+    "company": "Honeywell",
+    "company_slug": "honeywell",
+    "date_posted": "2026-12-20",
+    "degrees": [
+      "PG"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-12-20T10:45:43.468719+00:00",
+    "id": "oracle_hcm:honeywell:164222",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "closed",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern (Master's)-Business Dev",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164222"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": "2026-12-21T09:01:13.947629+00:00",
+    "company": "Honeywell",
+    "company_slug": "honeywell",
+    "date_posted": "2026-12-20",
+    "degrees": [
+      "UG"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-12-20T10:45:43.468719+00:00",
+    "id": "oracle_hcm:honeywell:164224",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "closed",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern (Bachelor's) Strat Plan",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164224"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": "2026-12-21T08:45:47.454736+00:00",
+    "company": "Honeywell",
+    "company_slug": "honeywell",
+    "date_posted": "2026-12-20",
+    "degrees": [
+      "UG"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-12-20T11:01:13.816484+00:00",
+    "id": "oracle_hcm:honeywell:164225",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "closed",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern (Bachelor's) Strat Plan",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164225"
+  },
+  {
+    "batches": [],
     "category": "other",
     "cities": [
       "Bengaluru"
@@ -1737,6 +2786,31 @@
     "term": "unknown",
     "title": "Intern (Bachelor's) Strat Plan",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164226"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": "2026-12-21T08:45:47.454736+00:00",
+    "company": "Honeywell",
+    "company_slug": "honeywell",
+    "date_posted": "2026-12-20",
+    "degrees": [
+      "UG"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-12-20T11:01:13.816484+00:00",
+    "id": "oracle_hcm:honeywell:164227",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "closed",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern (Bachelor's) Strat Plan",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164227"
   },
   {
     "batches": [
@@ -1767,6 +2841,31 @@
   },
   {
     "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": "2026-12-21T09:01:13.947629+00:00",
+    "company": "Honeywell",
+    "company_slug": "honeywell",
+    "date_posted": "2026-12-20",
+    "degrees": [
+      "PG"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-12-20T11:01:13.816484+00:00",
+    "id": "oracle_hcm:honeywell:164291",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "closed",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern (Master's)-Business Dev",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164291"
+  },
+  {
+    "batches": [],
     "category": "data_ml",
     "cities": [
       "Pune"
@@ -1787,6 +2886,31 @@
     "term": "unknown",
     "title": "Intern Bachelors AI",
     "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164588"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": "2026-12-24T08:01:11.276044+00:00",
+    "company": "Honeywell",
+    "company_slug": "honeywell",
+    "date_posted": "2026-12-24",
+    "degrees": [
+      "UG"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-12-24T07:01:14.621233+00:00",
+    "id": "oracle_hcm:honeywell:164629",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "closed",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern (Bachelor's) Strat Plan",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164629"
   },
   {
     "batches": [],
@@ -2479,6 +3603,122 @@
     "term": "unknown",
     "title": "Product Design Intern",
     "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": "2026-12-23T08:16:05.621199+00:00",
+    "company": "PhonePe",
+    "company_slug": "phonepe",
+    "date_posted": "2026-12-17",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-17T06:15:40.985643+00:00",
+    "id": "smartrecruiters:phonepe:1000000000008818",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "closed",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Visual Design Intern",
+    "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008818"
+  },
+  {
+    "batches": [],
+    "category": "marketing",
+    "cities": [
+      "Mumbai"
+    ],
+    "closed_at": null,
+    "company": "Swiggy",
+    "company_slug": "swiggy",
+    "date_posted": "2026-11-13",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "smartrecruiters:swiggy:6000000001576673",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Social Media Intern",
+    "url": "https://jobs.smartrecruiters.com/swiggy/6000000001576673"
+  },
+  {
+    "batches": [],
+    "category": "hr",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Lokal",
+    "company_slug": "lokal",
+    "date_posted": "2026-12-21",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-22T16:45:46.919168+00:00",
+    "id": "workable:lokal:5BCB305DD1",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Human Resource Business Patner-Intern",
+    "url": "https://apply.workable.com/lokal-app/j/5BCB305DD1/"
+  },
+  {
+    "batches": [],
+    "category": "hr",
+    "cities": [
+      "Mumbai"
+    ],
+    "closed_at": null,
+    "company": "Proximity Works",
+    "company_slug": "proximity-works",
+    "date_posted": "2026-10-06",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "workable:proximity-works:323A32117E",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Talent Acquisition Intern",
+    "url": "https://apply.workable.com/prox-works/j/323A32117E/"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Mumbai",
+      "Remote"
+    ],
+    "closed_at": null,
+    "company": "Proximity Works",
+    "company_slug": "proximity-works",
+    "date_posted": "2026-11-29",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "workable:proximity-works:D5B8E905E7",
+    "is_remote": true,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Unpaid Intern / Volunteer - Lead, Monitoring, Evaluation & Learning (MEL)",
+    "url": "https://apply.workable.com/prox-works/j/D5B8E905E7/"
   },
   {
     "batches": [],
@@ -4109,6 +5349,54 @@
   },
   {
     "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": "2026-12-22T17:15:47.878373+00:00",
+    "company": "HP",
+    "company_slug": "hp",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-22T11:31:03.897407+00:00",
+    "id": "workday:hp:UNI4390-1",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "closed",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Application Service Delivery Management Intern",
+    "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karntaka-India/Application-Service-Delivery-Management-Intern_UNI4390-1"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "HP",
+    "company_slug": "hp",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-23T08:01:14.047496+00:00",
+    "id": "workday:hp:UNI4993-1",
+    "is_remote": false,
+    "skills": [
+      "Excel"
+    ],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "College Intern",
+    "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1"
+  },
+  {
+    "batches": [],
     "category": "data_ml",
     "cities": [
       "Bengaluru"
@@ -4214,6 +5502,29 @@
     "term": "unknown",
     "title": "External Intern",
     "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1214673-2"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": "2026-12-22T19:10:47.103911+00:00",
+    "company": "Hewlett Packard Enterprise",
+    "company_slug": "hpe",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-11-05T10:31:00.799496+00:00",
+    "id": "workday:hpe:1215487-1",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "closed",
+    "stipend": null,
+    "term": "unknown",
+    "title": "External Intern",
+    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215487-1"
   },
   {
     "batches": [],
@@ -4974,6 +6285,29 @@
   },
   {
     "batches": [],
+    "category": "finance",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "LSEG",
+    "company_slug": "lseg",
+    "date_posted": "2026-12-21",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-11-19T07:31:01.063123+00:00",
+    "id": "workday:lseg:R0125102",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern, Accounts Receivables",
+    "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/Colombo-Sri-Lanka/Intern--Accounts-Receivables_R0125102"
+  },
+  {
+    "batches": [],
     "category": "data_ml",
     "cities": [
       "Hyderabad"
@@ -5115,6 +6449,29 @@
   },
   {
     "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Gurugram"
+    ],
+    "closed_at": null,
+    "company": "Medtronic",
+    "company_slug": "medtronic",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "workday:medtronic:R73575-1",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Co-op/Apprentice (Non-Tech)",
+    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Gurgaon-Haryana-India/Co-op-Apprentice--Non-Tech-_R73575-1"
+  },
+  {
+    "batches": [],
     "category": "other",
     "cities": [
       "India (multiple)"
@@ -5162,6 +6519,29 @@
     "term": "unknown",
     "title": "Automation Intern/Engineer",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412"
+  },
+  {
+    "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "India (multiple)"
+    ],
+    "closed_at": null,
+    "company": "Micron",
+    "company_slug": "micron",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "workday:micron:JR107694",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Technician Apprentice",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Technician-Apprentice_JR107694"
   },
   {
     "batches": [],
@@ -5628,6 +7008,29 @@
   },
   {
     "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Chennai"
+    ],
+    "closed_at": "2026-12-22T19:01:16.795162+00:00",
+    "company": "Philips",
+    "company_slug": "philips",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-22T07:01:40.724595+00:00",
+    "id": "workday:philips:591082",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "closed",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern Opex",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern-Opex_591082"
+  },
+  {
+    "batches": [],
     "category": "data_ml",
     "cities": [
       "Bengaluru"
@@ -6058,6 +7461,33 @@
   },
   {
     "batches": [],
+    "category": "business",
+    "cities": [
+      "Ahmedabad"
+    ],
+    "closed_at": null,
+    "company": "S&P Global",
+    "company_slug": "sp-global",
+    "date_posted": null,
+    "degrees": [
+      "UG"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-11-17T18:40:47.574810+00:00",
+    "id": "workday:sp-global:332883-1",
+    "is_remote": false,
+    "skills": [
+      "Excel"
+    ],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Apprentice, Insurance Client Services",
+    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Ahmedabad-Gujarat/Apprentice--Insurance-Client-Services_332883-1"
+  },
+  {
+    "batches": [],
     "category": "other",
     "cities": [
       "Gurugram"
@@ -6125,6 +7555,34 @@
     "term": "unknown",
     "title": "Apprentice",
     "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice_333657-1"
+  },
+  {
+    "batches": [
+      2026,
+      2027
+    ],
+    "category": "non_tech",
+    "cities": [
+      "Ahmedabad"
+    ],
+    "closed_at": null,
+    "company": "S&P Global",
+    "company_slug": "sp-global",
+    "date_posted": null,
+    "degrees": [
+      "MBA"
+    ],
+    "duration_months": 12,
+    "first_seen": "2026-12-24T08:31:05.545578+00:00",
+    "id": "workday:sp-global:333898-2",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Apprentice, Data Research",
+    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Ahmedabad-Gujarat/Apprentice--Data-Research_333898-2"
   },
   {
     "batches": [],
@@ -6220,7 +7678,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "non_tech",
     "cities": [
       "Gurugram"
     ],
@@ -6243,7 +7701,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "non_tech",
     "cities": [
       "Gurugram"
     ],
@@ -6266,7 +7724,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "non_tech",
     "cities": [
       "Gurugram"
     ],
@@ -6289,7 +7747,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "non_tech",
     "cities": [
       "Gurugram"
     ],
@@ -6312,7 +7770,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "non_tech",
     "cities": [
       "Gurugram"
     ],
@@ -6335,7 +7793,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "non_tech",
     "cities": [
       "Gurugram"
     ],
@@ -6358,7 +7816,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "non_tech",
     "cities": [
       "Gurugram"
     ],
@@ -7324,7 +8782,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "non_tech",
     "cities": [
       "Gurugram"
     ],
@@ -7347,7 +8805,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "non_tech",
     "cities": [
       "Gurugram"
     ],
@@ -7370,7 +8828,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "non_tech",
     "cities": [
       "Gurugram"
     ],
@@ -7393,7 +8851,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "non_tech",
     "cities": [
       "Gurugram"
     ],
@@ -7416,7 +8874,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "non_tech",
     "cities": [
       "Gurugram"
     ],
@@ -7439,7 +8897,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "non_tech",
     "cities": [
       "Gurugram"
     ],
@@ -7462,7 +8920,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "non_tech",
     "cities": [
       "Gurugram"
     ],
@@ -7485,7 +8943,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "non_tech",
     "cities": [
       "Gurugram"
     ],
@@ -7508,7 +8966,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "non_tech",
     "cities": [
       "Gurugram"
     ],
@@ -7816,6 +9274,52 @@
   },
   {
     "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": "2026-12-26T19:01:13.068469+00:00",
+    "company": "Zebra Technologies",
+    "company_slug": "zebra-technologies",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-23T18:45:45.861507+00:00",
+    "id": "workday:zebra-technologies:JR104436",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "closed",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern",
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/Intern_JR104436"
+  },
+  {
+    "batches": [],
+    "category": "business",
+    "cities": [
+      "Gurugram"
+    ],
+    "closed_at": null,
+    "company": "Clinikally",
+    "company_slug": "clinikally",
+    "date_posted": "2026-07-23",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "zoho_recruit:clinikally:211453000000523001",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Catalogue Intern",
+    "url": "https://clinikally.zohorecruit.in/jobs/Careers/211453000000523001"
+  },
+  {
+    "batches": [],
     "category": "other",
     "cities": [
       "Noida"
@@ -7859,5 +9363,28 @@
     "term": "unknown",
     "title": "Technical Content Engineer Intern (System Design)",
     "url": "https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010108144"
+  },
+  {
+    "batches": [],
+    "category": "marketing",
+    "cities": [
+      "Noida"
+    ],
+    "closed_at": null,
+    "company": "GeeksforGeeks",
+    "company_slug": "geeksforgeeks",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:31:02.410163+00:00",
+    "id": "zoho_recruit:geeksforgeeks:61093000010129250",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Acquisition & Growth Intern",
+    "url": "https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010129250"
   }
 ]
