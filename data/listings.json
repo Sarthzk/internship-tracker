@@ -2978,7 +2978,17 @@
     "company": "Paytm",
     "company_slug": "paytm",
     "date_posted": "2026-09-09",
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:48:41.032047Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "36f0fe45-a771-4f97-aac1-0a9ca1d73f18",
     "first_seen": "2026-12-26T20:31:02.410163Z",
     "id": "lever:paytm:36f0fe45-a771-4f97-aac1-0a9ca1d73f18",
@@ -3000,7 +3010,17 @@
     "company": "Paytm",
     "company_slug": "paytm",
     "date_posted": "2026-10-07",
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:48:41.032047Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "426a6834-1397-4e65-94af-69874c790805",
     "first_seen": "2026-12-26T20:31:02.410163Z",
     "id": "lever:paytm:426a6834-1397-4e65-94af-69874c790805",
@@ -3023,7 +3043,20 @@
     "company": "Paytm",
     "company_slug": "paytm",
     "date_posted": "2026-12-16",
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": 3,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:48:41.032047Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "skills": [
+        "Excel"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "572e7bf8-6a5b-4393-b550-f66fa409fb02",
     "first_seen": "2026-12-26T20:31:02.410163Z",
     "id": "lever:paytm:572e7bf8-6a5b-4393-b550-f66fa409fb02",
@@ -3045,7 +3078,20 @@
     "company": "Paytm",
     "company_slug": "paytm",
     "date_posted": "2026-10-19",
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": 3,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:48:41.032047Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "skills": [
+        "Excel"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "6d7551f7-34c3-46a2-a4e4-18b29f15338c",
     "first_seen": "2026-12-26T20:31:02.410163Z",
     "id": "lever:paytm:6d7551f7-34c3-46a2-a4e4-18b29f15338c",
@@ -3067,7 +3113,17 @@
     "company": "Paytm",
     "company_slug": "paytm",
     "date_posted": "2026-12-01",
-    "enrichment": null,
+    "enrichment": {
+      "degree": "MBA/PGDM in HR",
+      "duration_months": 3,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:48:41.032047Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "7da888f0-9a71-4941-a0c9-db906eb89447",
     "first_seen": "2026-12-26T20:31:02.410163Z",
     "id": "lever:paytm:7da888f0-9a71-4941-a0c9-db906eb89447",
@@ -3089,7 +3145,19 @@
     "company": "Paytm",
     "company_slug": "paytm",
     "date_posted": "2026-09-08",
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:48:41.032047Z",
+      "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Excel"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "88e8b698-8f03-4e09-9581-168f831fb3af",
     "first_seen": "2026-12-26T20:31:02.410163Z",
     "id": "lever:paytm:88e8b698-8f03-4e09-9581-168f831fb3af",
@@ -3111,7 +3179,20 @@
     "company": "Paytm",
     "company_slug": "paytm",
     "date_posted": "2026-10-20",
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": 6,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:48:41.032047Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "skills": [
+        "Excel"
+      ],
+      "stipend": null,
+      "term": "six_month",
+      "version": 3
+    },
     "external_id": "95eadc2b-27bf-40fe-b6e6-93aaeadd08f7",
     "first_seen": "2026-12-26T20:31:02.410163Z",
     "id": "lever:paytm:95eadc2b-27bf-40fe-b6e6-93aaeadd08f7",
@@ -3256,10 +3337,12 @@
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-26T06:54:05.649796Z",
+      "enriched_at": "2026-12-26T20:48:41.032047Z",
       "model": "openai/gpt-oss-20b",
+      "non_tech": true,
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 3
     },
     "external_id": "331526ff-cb2d-4b93-a812-ff37ebb7edc2",
     "first_seen": "2026-11-26T06:50:46.112363Z",
@@ -5189,7 +5272,17 @@
     "company": "Swiggy",
     "company_slug": "swiggy",
     "date_posted": "2026-11-13",
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:48:41.032047Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "6000000001576673",
     "first_seen": "2026-12-26T20:31:02.410163Z",
     "id": "smartrecruiters:swiggy:6000000001576673",
@@ -10281,6 +10374,60 @@
     "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Interns_JR10040440"
   },
   {
+    "category": "hr",
+    "closed_at": null,
+    "company": "Guidewire",
+    "company_slug": "guidewire",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "15361",
+    "first_seen": "2026-12-26T20:45:45.770356Z",
+    "id": "workday:guidewire:15361",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "India - Bangalore"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Talent Branding Intern",
+    "url": "https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Talent-Attraction-Intern_JR_15361"
+  },
+  {
+    "category": "business",
+    "closed_at": null,
+    "company": "Guidewire",
+    "company_slug": "guidewire",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "Degree",
+      "duration_months": 6,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:48:41.032047Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "six_month",
+      "version": 3
+    },
+    "external_id": "15564",
+    "first_seen": "2026-12-26T20:45:45.770356Z",
+    "id": "workday:guidewire:15564",
+    "is_remote": false,
+    "last_seen": "2026-12-26",
+    "locations": [
+      "India - Bangalore"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Release Compliance Intern",
+    "url": "https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Release-Compliance-Intern_JR_15564"
+  },
+  {
     "category": "swe",
     "closed_at": null,
     "company": "Guidewire",
@@ -12042,7 +12189,19 @@
     "company": "Micron",
     "company_slug": "micron",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "category": "hardware",
+      "degree": "Diploma",
+      "duration_months": 12,
+      "eligible_batches": [
+        2026
+      ],
+      "enriched_at": "2026-12-26T20:48:41.032047Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": "₹18,000 per month",
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "JR107694",
     "first_seen": "2026-12-26T20:31:02.410163Z",
     "id": "workday:micron:JR107694",
@@ -16536,7 +16695,19 @@
     "company": "Clinikally",
     "company_slug": "clinikally",
     "date_posted": "2026-07-23",
-    "enrichment": null,
+    "enrichment": {
+      "degree": "Diploma or Bachelors (D. Pharma or B. Pharma) degree",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-26T20:48:41.032047Z",
+      "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Excel"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "211453000000523001",
     "first_seen": "2026-12-26T20:31:02.410163Z",
     "id": "zoho_recruit:clinikally:211453000000523001",

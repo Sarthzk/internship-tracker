@@ -1927,11 +1927,13 @@
     "company_slug": "paytm",
     "date_posted": "2026-12-16",
     "degrees": [],
-    "duration_months": null,
+    "duration_months": 3,
     "first_seen": "2026-12-26T20:31:02.410163+00:00",
     "id": "lever:paytm:572e7bf8-6a5b-4393-b550-f66fa409fb02",
     "is_remote": true,
-    "skills": [],
+    "skills": [
+      "Excel"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,
@@ -1950,11 +1952,13 @@
     "company_slug": "paytm",
     "date_posted": "2026-10-19",
     "degrees": [],
-    "duration_months": null,
+    "duration_months": 3,
     "first_seen": "2026-12-26T20:31:02.410163+00:00",
     "id": "lever:paytm:6d7551f7-34c3-46a2-a4e4-18b29f15338c",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "Excel"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,
@@ -1972,8 +1976,10 @@
     "company": "Paytm",
     "company_slug": "paytm",
     "date_posted": "2026-12-01",
-    "degrees": [],
-    "duration_months": null,
+    "degrees": [
+      "MBA"
+    ],
+    "duration_months": 3,
     "first_seen": "2026-12-26T20:31:02.410163+00:00",
     "id": "lever:paytm:7da888f0-9a71-4941-a0c9-db906eb89447",
     "is_remote": false,
@@ -2000,7 +2006,9 @@
     "first_seen": "2026-12-26T20:31:02.410163+00:00",
     "id": "lever:paytm:88e8b698-8f03-4e09-9581-168f831fb3af",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "Excel"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,
@@ -2019,15 +2027,17 @@
     "company_slug": "paytm",
     "date_posted": "2026-10-20",
     "degrees": [],
-    "duration_months": null,
+    "duration_months": 6,
     "first_seen": "2026-12-26T20:31:02.410163+00:00",
     "id": "lever:paytm:95eadc2b-27bf-40fe-b6e6-93aaeadd08f7",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "Excel"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,
-    "term": "unknown",
+    "term": "six_month",
     "title": "Talent Acquisition Intern - IT Recruitment",
     "url": "https://jobs.lever.co/paytm/95eadc2b-27bf-40fe-b6e6-93aaeadd08f7"
   },
@@ -5300,6 +5310,52 @@
   },
   {
     "batches": [],
+    "category": "hr",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Guidewire",
+    "company_slug": "guidewire",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-26T20:45:45.770356+00:00",
+    "id": "workday:guidewire:15361",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Talent Branding Intern",
+    "url": "https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Talent-Attraction-Intern_JR_15361"
+  },
+  {
+    "batches": [],
+    "category": "business",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Guidewire",
+    "company_slug": "guidewire",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": 6,
+    "first_seen": "2026-12-26T20:45:45.770356+00:00",
+    "id": "workday:guidewire:15564",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "six_month",
+    "title": "Release Compliance Intern",
+    "url": "https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Release-Compliance-Intern_JR_15564"
+  },
+  {
+    "batches": [],
     "category": "swe",
     "cities": [
       "Bengaluru"
@@ -6521,7 +6577,9 @@
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412"
   },
   {
-    "batches": [],
+    "batches": [
+      2026
+    ],
     "category": "non_tech",
     "cities": [
       "India (multiple)"
@@ -6531,14 +6589,14 @@
     "company_slug": "micron",
     "date_posted": null,
     "degrees": [],
-    "duration_months": null,
+    "duration_months": 12,
     "first_seen": "2026-12-26T20:31:02.410163+00:00",
     "id": "workday:micron:JR107694",
     "is_remote": false,
     "skills": [],
     "start_year": null,
     "status": "open",
-    "stipend": null,
+    "stipend": "₹18,000 per month",
     "term": "unknown",
     "title": "Technician Apprentice",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Technician-Apprentice_JR107694"
@@ -9305,12 +9363,16 @@
     "company": "Clinikally",
     "company_slug": "clinikally",
     "date_posted": "2026-07-23",
-    "degrees": [],
+    "degrees": [
+      "UG"
+    ],
     "duration_months": null,
     "first_seen": "2026-12-26T20:31:02.410163+00:00",
     "id": "zoho_recruit:clinikally:211453000000523001",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "Excel"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,
