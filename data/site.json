@@ -4213,11 +4213,11 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "core",
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": "2026-12-16T18:51:58.214854+00:00",
+    "closed_at": null,
     "company": "Hewlett Packard Enterprise",
     "company_slug": "hpe",
     "date_posted": null,
@@ -4226,9 +4226,13 @@
     "first_seen": "2026-11-19T10:10:45.769931+00:00",
     "id": "workday:hpe:1215608-1",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "Python",
+      "Java",
+      "C++"
+    ],
     "start_year": null,
-    "status": "closed",
+    "status": "open",
     "stipend": null,
     "term": "unknown",
     "title": "External Intern",

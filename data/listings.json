@@ -9703,31 +9703,38 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-16T18:51:58.214854Z",
+    "closed_at": null,
     "company": "Hewlett Packard Enterprise",
     "company_slug": "hpe",
     "date_posted": null,
     "enrichment": {
+      "category": "core",
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-19T10:14:04.276587Z",
+      "enriched_at": "2026-12-26T16:19:33.689275Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Python",
+        "Java",
+        "C++"
+      ],
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 3
     },
     "external_id": "1215608-1",
     "first_seen": "2026-11-19T10:10:45.769931Z",
     "id": "workday:hpe:1215608-1",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-26",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "External Intern",
     "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215608-1"
   },
