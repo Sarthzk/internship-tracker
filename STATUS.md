@@ -2,15 +2,15 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**228 companies tracked** · 223 OK · 4 failing · 1 blocked by site protection · 27 not tracked · Last updated: 2026-12-26 (IST)
+**228 companies tracked** · 223 OK · 3 failing · 2 blocked by site protection · 27 not tracked · Last updated: 2026-12-26 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 855 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 225 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-24 | 0 |
-| Uber | oracle_hcm | ⚠️ failing for 1 run: FetchError: HTTP 503 from iaziqy.fa.ocs.oraclecloud.com | 2026-12-26 | 0 |
-| Coursera | greenhouse | ⚠️ failing for 260 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
+| AMD | custom | ⚠️ failing for 856 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 226 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-24 | 0 |
+| Coursera | greenhouse | ⚠️ failing for 261 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 0 |
+| PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-26 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-26 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-26 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-26 | 1 |
@@ -48,6 +48,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Texas Instruments | oracle_hcm | ✅ OK | 2026-12-26 | 0 |
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-26 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-26 | 0 |
+| Uber | oracle_hcm | ✅ OK | 2026-12-26 | 0 |
 | Visa | workday | ✅ OK | 2026-12-26 | 0 |
 | Wells Fargo | workday | ✅ OK | 2026-12-26 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-26 | 0 |
@@ -172,7 +173,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Pocket FM | lever | ✅ OK | 2026-12-26 | 0 |
 | Postman | workday | ✅ OK | 2026-12-26 | 0 |
 | Proximity Works | workable | ✅ OK | 2026-12-26 | 0 |
-| PTC | workday | ✅ OK | 2026-12-26 | 0 |
 | PubMatic | greenhouse | ✅ OK | 2026-12-26 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2026-12-26 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-26 | 0 |
