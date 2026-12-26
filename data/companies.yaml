@@ -2341,3 +2341,12 @@ companies:
     careers_url: https://apply.workable.com/prox-works/
     enabled: true
     notes: 'Added 2026-12-22; Workable board found by web search.'
+  - name: Certa
+    slug: certa
+    tier: 2
+    tag: SaaS
+    ats: ashby
+    ats_config: {site: certa}
+    careers_url: https://jobs.ashbyhq.com/certa
+    enabled: true
+    notes: 'Added 2026-12-27; Ashby board, 12 jobs incl. a frontend internship in India. Lead noticed on Wellfound, checked on the company board.'
