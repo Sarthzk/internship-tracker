@@ -22,7 +22,8 @@ type Deps = {
 /** The address without anything that cannot change the page (utm_*, random cache-busters), in one order. */
 export function normalize(url: URL): URL {
 	const out = new URL(url.pathname, url.origin);
-	const list = url.pathname === "/internships" || url.pathname === "/internships.data";
+	// The list page is rendered filtered; its data is every open role, whatever the filters say.
+	const list = url.pathname === "/internships";
 	const allowed = [
 		...(list ? LIST_PARAMS : []),
 		...(url.pathname.endsWith(".data") ? ["_routes"] : []),
@@ -41,15 +42,11 @@ export function movedList(url: URL): string | null {
 	return `${url.origin}/internships${url.search}`;
 }
 
-/** Signed-in visitors get the shared copy too: nothing personal is rendered into these pages. The one
- *  exception is "For you", which is ordered by the student's own profile. */
+/** Signed-in visitors get the shared copy too: nothing personal is rendered into these pages. */
 export function isShared(request: Request): boolean {
-	const url = new URL(request.url);
-	const forYou =
-		url.searchParams.get("sort") === "match" &&
-		request.headers.get("cookie")?.includes("better-auth");
 	return (
-		(request.method === "GET" || request.method === "HEAD") && PAGES.test(url.pathname) && !forYou
+		(request.method === "GET" || request.method === "HEAD") &&
+		PAGES.test(new URL(request.url).pathname)
 	);
 }
 

@@ -11,7 +11,7 @@ export function useMe() {
 	return {
 		user: data ? data.user : (root ?? null),
 		saved: new Set(data?.saved),
-		ranked: data?.ranked ?? false,
+		profile: data?.profile ?? null,
 		askedPass: data?.askedPass ?? false,
 	};
 }

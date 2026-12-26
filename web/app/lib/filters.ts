@@ -69,7 +69,7 @@ export function parseFilters(params: URLSearchParams, known: { cities: string[] 
 		city: pick(params.getAll("city"), known.cities),
 		term: pick(params.getAll("term"), TERMS),
 		posted: posted === "24h" || posted === "7d" || posted === "30d" ? posted : null,
-		// "match" needs a profile: the loader ranks it, or drops it when there is none.
+		// "match" needs a profile: list-view.ts ranks it, or drops it when there is none.
 		sort: (["company", "match"] as const).find((s) => s === params.get("sort")) ?? "new",
 		limit: Number.isFinite(limit) ? Math.min(Math.max(limit, PAGE), MAX_LIMIT) : PAGE,
 	};
@@ -121,7 +121,7 @@ function matches(l: Listing, f: Filters, now: number, skip?: Facet): boolean {
 	return FACETS.every((facet) => facet === skip || matchesFacet(l, f, facet));
 }
 
-export function applyFilters(all: Listing[], f: Filters, now: number): Listing[] {
+export function applyFilters<T extends Listing>(all: T[], f: Filters, now: number): T[] {
 	const out = all.filter((l) => matches(l, f, now));
 	return f.sort === "company"
 		? out.sort((a, b) => a.company.localeCompare(b.company) || a.title.localeCompare(b.title))

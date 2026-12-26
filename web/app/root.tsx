@@ -14,7 +14,10 @@ import { Footer, Header } from "./components/Header";
 import "./app.css";
 import { useLoadMe, useMe } from "./lib/me";
 import { useSafariPrefetch } from "./lib/preload";
+import { unlessOnlySearchChanged } from "./lib/revalidate";
 import { SITE_NAME, SITE_URL } from "./lib/site";
+
+export const shouldRevalidate = unlessOnlySearchChanged;
 
 // Runs before first paint so there is no flash of the wrong theme.
 const THEME_SCRIPT = `try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}if(/(?:^|; )zy_member=1/.test(document.cookie))document.documentElement.dataset.member="";`;

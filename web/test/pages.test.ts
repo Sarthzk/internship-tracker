@@ -1,6 +1,7 @@
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { getDb } from "~/.server/db";
 import { applyIngest } from "~/.server/ingest";
+import { listView } from "~/lib/list-view";
 import type { Listing } from "~/lib/listing";
 import { loader as company } from "~/routes/company";
 import { loader as home } from "~/routes/home";
@@ -47,9 +48,13 @@ beforeAll(async () => {
 });
 afterAll(() => ctx.dispose());
 
-describe("listings loader", () => {
-	it("lists open internships newest first with facet counts and a freshness label", async () => {
+describe("internships list", () => {
+	const view = async (query: string, profile: Parameters<typeof listView>[3] = null) => {
 		const d = (await call(listings, "https://x.test/internships")) as Awaited<ReturnType<typeof listings>>;
+		return { ...d, ...listView(d.open, new URLSearchParams(query), d.now, profile) };
+	};
+	it("lists open internships newest first with facet counts and a freshness label", async () => {
+		const d = await view("");
 		expect(d.total).toBe(4);
 		expect(d.items.map((i) => i.id)).toEqual([1, 2, 3, 4].map((n) => `greenhouse:acme:${n}`));
 		expect(d.items[0].isNew).toBe(true);
@@ -57,12 +62,17 @@ describe("listings loader", () => {
 		expect(d.facets.city.map((c) => [c.value, c.count])).toEqual([["Bengaluru", 2], ["Pune", 2]]);
 	});
 	it("filters from the URL and drops unknown values", async () => {
-		const d = (await call(listings, "https://x.test/internships?city=Pune&category=swe&city=Nowhere")) as Awaited<ReturnType<typeof listings>>;
+		const d = await view("city=Pune&category=swe&city=Nowhere");
 		expect(d.filters.city).toEqual(["Pune"]);
 		expect(d.total).toBe(0);
-		const all = (await call(listings, "https://x.test/internships")) as Awaited<ReturnType<typeof listings>>;
-		const old = (await call(listings, "https://x.test/internships?batch=2027")) as Awaited<ReturnType<typeof listings>>;
-		expect(old.total).toBe(all.total); // the removed batch filter is ignored
+		expect((await view("batch=2027")).total).toBe(4); // the removed batch filter is ignored
+	});
+	it("puts the best fit first for a profile, and ignores For you without one", async () => {
+		const pune = { gradYear: null, degree: null, cities: ["Pune"], categories: [] };
+		const d = await view("sort=match", pune);
+		expect(d.items[0].cities).toEqual(["Pune"]);
+		expect(d.items[0].why).toEqual(["Your city"]);
+		expect((await view("sort=match")).filters.sort).toBe("new");
 	});
 });
 
