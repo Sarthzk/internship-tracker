@@ -4696,7 +4696,10 @@
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Jaipur/Job-Posting-Title-Apprentice-Hiring-for-2027--2028_R0456062"
   },
   {
-    "batches": [],
+    "batches": [
+      2027,
+      2028
+    ],
     "category": "non_tech",
     "cities": [
       "Jaipur"

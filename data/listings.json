@@ -8963,7 +8963,19 @@
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": [
+        2027,
+        2028
+      ],
+      "enriched_at": "2026-12-26T22:35:30.610907Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "R0456164-1",
     "first_seen": "2026-12-26T21:15:44.292522Z",
     "id": "workday:deutsche-bank:R0456164-1",
