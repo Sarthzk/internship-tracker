@@ -5871,7 +5871,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-27T22:15:45.530921+00:00",
     "company": "GE Vernova",
     "company_slug": "ge-vernova",
     "date_posted": null,
@@ -5884,7 +5884,7 @@
     "is_remote": false,
     "skills": [],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Research Intern - Electrical Systems",
