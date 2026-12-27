@@ -59,9 +59,16 @@ To switch it off, delete the secret.
 
 ## Application kit
 
-For one role, resume fit and words to apply with; code in `app/.server/kit.ts`, limits in `plan.ts`.
-Off, and hidden everywhere, until `npx wrangler secret put GROQ_API_KEY` is run. To switch it off,
-delete the secret. Model: `KIT_MODEL`. Keep it a Groq production model: preview models are outside its data agreement.
-It shares the model's limit with anything else on the same Groq account.
-Free plan: about one kit a minute (8,000 tokens a minute) and 80 a day (`KITS_PER_DAY`).
-Failures log `kit_failed` with the status only.
+For one role, resume fit and words to apply with; code in `app/.server/kit.ts`, limits in `plan.ts`,
+AI requests in `app/.server/ai.ts`. Off, and hidden everywhere, until a provider in use has its key:
+`npx wrangler secret put GROQ_API_KEY`. To switch it off, delete the secret.
+
+Providers are the list in `ai.ts`. Settings, changed with `npx wrangler secret put NAME` (no deploy):
+- `AI_ORDER`, default `groq`. To add Cerebras: save `CEREBRAS_API_KEY`, then set `groq,cerebras`.
+  Before that, read its current terms and 10 sample kits from it. Students are asked to agree again.
+- `AI_CAPS`, e.g. `groq=80,cerebras=40`: requests a day for each. A quarter is kept for pass holders
+  unless `PASS_MODE` is off.
+One account per company. Groq's free plan: about one kit a minute (8,000 tokens a minute); keep it a
+production model, preview models are outside its data agreement. Cerebras' free access is a trial
+credit that runs out, so check its limits page.
+Failures log `ai_failed` with the provider and status only.

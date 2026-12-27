@@ -7,6 +7,7 @@ import {
 	searchListings,
 	setHidden,
 } from "~/.server/admin";
+import { aiUsage } from "~/.server/ai";
 import { getDb } from "~/.server/db";
 import { endPass, givePass, passAccounts } from "~/.server/pass";
 import type { Route } from "./+types/admin";
@@ -29,11 +30,12 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 	const db = getDb(context.cloudflare.env.DB);
 	const q = new URL(request.url).searchParams.get("q")?.slice(0, 80) ?? "";
 	const a = new URL(request.url).searchParams.get("a")?.slice(0, 80) ?? "";
-	const [overview, found, accounts, wanting] = await Promise.all([
+	const [overview, found, accounts, wanting, ai] = await Promise.all([
 		adminOverview(db),
 		searchListings(db, q),
 		passAccounts(db, a),
 		passWaiting(db),
+		aiUsage(db, context.cloudflare.env),
 	]);
 	const now = Date.now();
 	return {
@@ -42,6 +44,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		found,
 		a,
 		wanting,
+		ai,
 		accounts: accounts.map(({ endsAt, ...u }) => ({
 			...u,
 			until: endsAt && endsAt.getTime() > now ? endsAt.toISOString().slice(0, 10) : null,
@@ -123,6 +126,11 @@ export default function Admin({ loaderData: d }: Route.ComponentProps) {
 						{d.kits} kits by {d.kitStudents} students
 					</span>
 					<span>{d.wantPass} asked for the pass</span>
+					{d.ai.map((p) => (
+						<span key={p.name}>
+							{p.name}: {p.used} of {p.cap} AI requests today
+						</span>
+					))}
 				</p>
 			</div>
 			<section aria-label="Tracker health">

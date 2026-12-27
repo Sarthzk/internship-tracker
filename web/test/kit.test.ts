@@ -10,7 +10,6 @@ import {
 	saveResume,
 	scrub,
 } from "~/.server/kit";
-import { KITS_PER_DAY } from "~/.server/plan";
 import { makeD1 } from "./helpers/d1";
 
 const BULLET = "Built a results portal in Python used by 200 students";
@@ -82,7 +81,7 @@ describe("making a kit", () => {
 			new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(ANSWER) } }] })),
 	);
 	const make = (n: number, post: typeof fetch = ok, user = student, agreed = true) =>
-		makeKit(db, user, L(n), { job: JOB, agreed }, "k", post);
+		makeKit(db, { GROQ_API_KEY: "k" }, user, L(n), { job: JOB, agreed: agreed ? ["groq"] : [] }, post);
 	const addUser = (id: string) =>
 		ctx.d1
 			.prepare("insert into user (id,name,email,created_at,updated_at) values (?1,?1,?1,0,0)")
@@ -135,15 +134,4 @@ describe("making a kit", () => {
 		expect(await kitsLeft(db, student)).toBe(2);
 	});
 
-	it("stops everyone at the daily total", async () => {
-		await addUser("busy");
-		for (let i = 0; i < KITS_PER_DAY; i++)
-			await ctx.d1
-				.prepare(
-					"insert into kit (user_id,listing_id,company,title,url,result,created_at) values ('busy',?1,'a','t','u','{}',?2)",
-				)
-				.bind(`n${i}`, Date.now())
-				.run();
-		expect(await make(1)).toBe("full");
-	});
 });

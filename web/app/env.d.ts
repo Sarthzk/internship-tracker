@@ -3,7 +3,13 @@ interface Env {
 	INGEST_SECRET: string;
 	RESEND_API_KEY?: string; // unset: the daily email is off
 	BETTER_AUTH_SECRET: string;
-	GROQ_API_KEY?: string; // unset: the application kit is off
+	// AI providers (app/.server/ai.ts). With none in use the application kit is off.
+	GROQ_API_KEY?: string;
+	CEREBRAS_API_KEY?: string;
+	/** Which to use, first first, e.g. "groq,cerebras". Unset: "groq". */
+	AI_ORDER?: string;
+	/** Requests a day for each, e.g. "groq=80,cerebras=40". Unset: the defaults in ai.ts. */
+	AI_CAPS?: string;
 	GOOGLE_CLIENT_ID?: string;
 	GOOGLE_CLIENT_SECRET?: string;
 	GITHUB_CLIENT_ID?: string;

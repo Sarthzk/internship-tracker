@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { aiReady } from "~/.server/ai";
 import { setAlerts } from "~/.server/alerts";
 import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
@@ -91,7 +92,7 @@ export async function action({ request, context }: Route.ActionArgs) {
 	}
 
 	if (form.get("intent") === "resume") {
-		if (!env.GROQ_API_KEY) return new Response("Not found", { status: 404 });
+		if (!aiReady(env)) return new Response("Not found", { status: 404 });
 		return { ok: await saveResume(db, user.id, String(form.get("text") ?? "")) };
 	}
 

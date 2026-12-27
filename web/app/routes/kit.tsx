@@ -2,11 +2,20 @@ import { and, eq } from "drizzle-orm";
 import { Check, Minus } from "lucide-react";
 import { useState } from "react";
 import { data, Form, Link, redirect, useNavigation } from "react-router";
+import { aiNames, aiProviders, aiReady } from "~/.server/ai";
 import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { fromRow } from "~/.server/ingest";
 import type { Kit as KitResult } from "~/.server/kit";
-import { getKit, getResume, JOB_MAX, kitsLeft, type MakeError, makeKit } from "~/.server/kit";
+import {
+	agreedTo,
+	getKit,
+	getResume,
+	JOB_MAX,
+	kitsLeft,
+	type MakeError,
+	makeKit,
+} from "~/.server/kit";
 import { getProfile } from "~/.server/personal";
 import { hasPass } from "~/.server/plan";
 import { listings } from "~/.server/schema";
@@ -19,13 +28,12 @@ export function meta() {
 }
 
 async function signedIn(request: Request, env: Env) {
-	const key = env.GROQ_API_KEY;
 	const role = new URL(request.url).searchParams.get("role") ?? "";
-	if (!key || !role || role.length > 300) throw data("Not found", { status: 404 });
+	if (!aiReady(env) || !role || role.length > 300) throw data("Not found", { status: 404 });
 	const user = await getUser(request, env);
 	if (!user)
 		throw redirect(`/login?next=${encodeURIComponent(`/kit?role=${encodeURIComponent(role)}`)}`);
-	return { key, role, user, db: getDb(env.DB) };
+	return { role, user, db: getDb(env.DB) };
 }
 
 async function openRole(db: ReturnType<typeof getDb>, id: string) {
@@ -56,14 +64,21 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		["Your degree", "Your degree matches."],
 	] as const)
 		if (yours.includes(reason)) eligibility.push(note);
+	const providers = aiProviders(context.cloudflare.env);
+	const yes = mine ? agreedTo(mine) : [];
 	return {
+		ai: {
+			ids: providers.map((p) => p.id).join(","),
+			names: aiNames(providers),
+			many: providers.length > 1,
+		},
 		title: about.title,
 		company: about.company,
 		url: about.url,
 		kit: made?.result ?? null,
 		eligibility,
 		hasResume: Boolean(mine),
-		consented: Boolean(mine?.consentAt),
+		consented: providers.every((p) => yes.includes(p.id)),
 		left: await kitsLeft(db, user),
 		onPass: await hasPass(db, user),
 		jobMax: JOB_MAX,
@@ -83,17 +98,15 @@ const PROBLEM: Record<MakeError, string> = {
 const PASS_LIMIT = "You have used today's kits. More open up 24 hours after each one.";
 
 export async function action({ request, context }: Route.ActionArgs) {
-	const { key, role, user, db } = await signedIn(request, context.cloudflare.env);
+	const env = context.cloudflare.env;
+	const { role, user, db } = await signedIn(request, env);
 	const listing = await openRole(db, role);
 	if (!listing) throw data("This role is no longer open", { status: 404 });
 	const form = await request.formData();
-	const error = await makeKit(
-		db,
-		user,
-		listing,
-		{ job: String(form.get("job") ?? ""), agreed: form.get("agree") === "on" },
-		key,
-	);
+	const error = await makeKit(db, env, user, listing, {
+		job: String(form.get("job") ?? ""),
+		agreed: form.get("agree") === "on" ? String(form.get("ai") ?? "").split(",") : [],
+	});
 	if (error === "limit" && (await hasPass(db, user))) return { error: PASS_LIMIT };
 	if (error) return { error: PROBLEM[error] };
 	return redirect(`/kit?role=${encodeURIComponent(role)}`);
@@ -215,7 +228,7 @@ function Result({ kit, company }: { kit: KitResult; company: string }) {
 }
 
 export default function Kit({ loaderData, actionData }: Route.ComponentProps) {
-	const { kit, title, company, url, eligibility, hasResume, consented, left, onPass, jobMax } =
+	const { kit, title, company, url, eligibility, hasResume, consented, left, onPass, jobMax, ai } =
 		loaderData;
 	const busy = useNavigation().state === "submitting";
 	return (
@@ -250,9 +263,10 @@ export default function Kit({ loaderData, actionData }: Route.ComponentProps) {
 					{consented ? null : (
 						<label className="tick">
 							<input type="checkbox" name="agree" required />
+							<input type="hidden" name="ai" value={ai.ids} />
 							<span>
-								Send my resume text, degree, graduation year and this description to Groq, an AI
-								service, to write the kit.
+								Send my resume text, degree, graduation year and this description to {ai.names},{" "}
+								{ai.many ? "AI services" : "an AI service"}, to write the kit.
 							</span>
 						</label>
 					)}
