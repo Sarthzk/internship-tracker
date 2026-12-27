@@ -1,1 +1,0 @@
-ALTER TABLE `listings` ADD `skills` text DEFAULT '[]' NOT NULL;

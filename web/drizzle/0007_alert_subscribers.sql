@@ -1,1 +1,0 @@
-CREATE INDEX `profile_alerts` ON `profile` (`alerts_on`,`user_id`);
