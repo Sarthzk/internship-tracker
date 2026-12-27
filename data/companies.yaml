@@ -2473,3 +2473,43 @@ companies:
     non_tech_titles: [*no_tech_word]
     enabled: true
     notes: 'Added 2026-12-27 (non-tech employers).'
+  - name: Deloitte India
+    slug: deloitte-india
+    tier: 2
+    tag: Consulting
+    ats: successfactors
+    ats_config: {host: southasiacareers.deloitte.com}
+    careers_url: https://southasiacareers.deloitte.com/search/
+    non_tech_titles: [*no_tech_word]
+    enabled: true
+    notes: 'Added 2026-12-27; SuccessFactors. Deloitte South Asia. Deloitte USI (usijobs.deloitte.com) did not answer.'
+  - name: EY
+    slug: ey
+    tier: 2
+    tag: Consulting
+    ats: successfactors
+    ats_config: {host: careers.ey.com, path: /ey}
+    careers_url: https://careers.ey.com/ey/search/
+    non_tech_titles: [*no_tech_word]
+    enabled: true
+    notes: 'Added 2026-12-27; SuccessFactors. Includes EY GDS.'
+  - name: Nomura
+    slug: nomura
+    tier: 2
+    tag: Bank
+    ats: successfactors
+    ats_config: {host: careers.nomura.com, path: /Nomura}
+    careers_url: https://careers.nomura.com/Nomura/go/Career-Opportunities-India/9050900/
+    non_tech_titles: [*no_tech_word]
+    enabled: true
+    notes: 'Added 2026-12-27; SuccessFactors. Mumbai roles.'
+  - name: Reckitt
+    slug: reckitt
+    tier: 2
+    tag: Consumer
+    ats: successfactors
+    ats_config: {host: careers.reckitt.com}
+    careers_url: https://careers.reckitt.com/search/
+    non_tech_titles: [*no_tech_word]
+    enabled: true
+    notes: 'Added 2026-12-27; SuccessFactors. No India internship that day.'
