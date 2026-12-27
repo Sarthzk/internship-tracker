@@ -84,7 +84,7 @@ describe("page cache", () => {
 		const cookie = "__Secure-better-auth.session_token=abc";
 		expect(isShared(req("/", { headers: { cookie } }))).toBe(true);
 		expect(isShared(req("/internships?sort=match", { headers: { cookie } }))).toBe(true);
-		for (const p of ["/account", "/saved", "/admin", "/login", "/api/auth/get-session"])
+		for (const p of ["/account", "/saved", "/admin", "/login", "/kit", "/api/me", "/api/auth/get-session"])
 			expect(isShared(req(p))).toBe(false);
 		expect(isShared(req("/", { method: "POST" }))).toBe(false);
 		expect(isShared(req("/", { method: "HEAD" }))).toBe(true);

@@ -1,23 +1,58 @@
 import { Form, useFetcher } from "react-router";
+import { z } from "zod";
 import { adminOverview, requireAdmin, searchListings, setHidden } from "~/.server/admin";
 import { getDb } from "~/.server/db";
+import { endPass, givePass, passAccounts } from "~/.server/pass";
 import type { Route } from "./+types/admin";
 
 export function meta() {
 	return [{ title: "Admin | ZeroYOE" }, { name: "robots", content: "noindex" }];
 }
 
+const passIntent = z.discriminatedUnion("intent", [
+	z.object({
+		intent: z.literal("pass-give"),
+		userId: z.string().min(1).max(100),
+		days: z.coerce.number().int().min(1).max(366),
+	}),
+	z.object({ intent: z.literal("pass-end"), userId: z.string().min(1).max(100) }),
+]);
+
 export async function loader({ request, context }: Route.LoaderArgs) {
 	await requireAdmin(request, context.cloudflare.env);
 	const db = getDb(context.cloudflare.env.DB);
 	const q = new URL(request.url).searchParams.get("q")?.slice(0, 80) ?? "";
-	const [overview, found] = await Promise.all([adminOverview(db), searchListings(db, q)]);
-	return { ...overview, q, found };
+	const a = new URL(request.url).searchParams.get("a")?.slice(0, 80) ?? "";
+	const [overview, found, accounts] = await Promise.all([
+		adminOverview(db),
+		searchListings(db, q),
+		passAccounts(db, a),
+	]);
+	const now = Date.now();
+	return {
+		...overview,
+		q,
+		found,
+		a,
+		accounts: accounts.map(({ endsAt, ...u }) => ({
+			...u,
+			until: endsAt && endsAt.getTime() > now ? endsAt.toISOString().slice(0, 10) : null,
+		})),
+	};
 }
 
 export async function action({ request, context }: Route.ActionArgs) {
 	await requireAdmin(request, context.cloudflare.env);
 	const form = await request.formData();
+	if (String(form.get("intent") ?? "").startsWith("pass-")) {
+		const parsed = passIntent.safeParse(Object.fromEntries(form));
+		if (!parsed.success) return new Response("bad request", { status: 400 });
+		const db = getDb(context.cloudflare.env.DB);
+		if (parsed.data.intent === "pass-give")
+			await givePass(db, parsed.data.userId, parsed.data.days);
+		else await endPass(db, parsed.data.userId);
+		return { ok: true };
+	}
 	const id = String(form.get("id") ?? "");
 	if (!id || id.length > 300) return new Response("bad request", { status: 400 });
 	await setHidden(getDb(context.cloudflare.env.DB), id, form.get("hidden") === "1");
@@ -33,6 +68,34 @@ function HideButton({ id, hidden }: { id: string; hidden: boolean }) {
 			<button type="submit" className="btn btn-sm">
 				{hidden ? "Unhide" : "Hide"}
 			</button>
+		</f.Form>
+	);
+}
+
+function PassButtons({ userId, until, paid }: { userId: string; until: boolean; paid: boolean }) {
+	const f = useFetcher();
+	if (until && paid) return null;
+	return (
+		<f.Form method="post" className="save-row">
+			<input type="hidden" name="userId" value={userId} />
+			<input
+				className="field"
+				type="number"
+				name="days"
+				min={1}
+				max={366}
+				defaultValue={30}
+				aria-label="Days"
+				style={{ width: "6rem" }}
+			/>
+			<button type="submit" className="btn btn-sm" name="intent" value="pass-give">
+				Give pass
+			</button>
+			{until ? (
+				<button type="submit" className="btn btn-sm" name="intent" value="pass-end">
+					End pass
+				</button>
+			) : null}
 		</f.Form>
 	);
 }
@@ -88,6 +151,46 @@ export default function Admin({ loaderData: d }: Route.ComponentProps) {
 						</li>
 					))}
 				</ul>
+			</section>
+			<section aria-label="Passes" style={{ marginTop: "var(--space-lg)" }}>
+				<h2>Passes</h2>
+				<Form method="get" className="searchrow" role="search">
+					<label className="visually-hidden" htmlFor="aa">
+						Search accounts
+					</label>
+					<input
+						id="aa"
+						className="field"
+						name="a"
+						defaultValue={d.a}
+						placeholder="Name or email"
+					/>
+					<button type="submit" className="btn">
+						Search
+					</button>
+				</Form>
+				{d.accounts.length === 0 ? (
+					<p className="notice">{d.a ? "No account matches." : "Nobody has a pass."}</p>
+				) : (
+					<ul className="list">
+						{d.accounts.map((u) => (
+							<li className="listing" key={u.id}>
+								<div className="listing-main">
+									<h3 className="listing-title">{u.name}</h3>
+									<span className="notice">
+										{u.email}.{" "}
+										{u.until
+											? `${u.source === "gift" ? "Gift" : "Paid"} pass until ${u.until}`
+											: "No pass"}
+									</span>
+								</div>
+								<div className="listing-side">
+									<PassButtons userId={u.id} until={Boolean(u.until)} paid={u.source !== "gift"} />
+								</div>
+							</li>
+						))}
+					</ul>
+				)}
 			</section>
 			<section aria-label="Listings" style={{ marginTop: "var(--space-lg)" }}>
 				<h2>Listings</h2>

@@ -4,7 +4,7 @@ import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { canEmail, setEmail } from "~/.server/digest";
 import { saveResume } from "~/.server/kit";
-import { askForPass, wantsPass } from "~/.server/pass";
+import { askForPass, getPass, wantsPass } from "~/.server/pass";
 import {
 	getProfile,
 	listBookmarks,
@@ -15,6 +15,7 @@ import {
 	trackListing,
 	updateApplication,
 } from "~/.server/personal";
+import { hasPass } from "~/.server/plan";
 import { canonicalCity } from "~/lib/cities";
 import { safeNext } from "~/lib/safe-next";
 import type { Route } from "./+types/api.me";
@@ -35,12 +36,14 @@ const intent = z.discriminatedUnion("intent", [
 export async function loader({ request, context }: Route.LoaderArgs) {
 	const env = context.cloudflare.env;
 	const user = await getUser(request, env);
-	if (!user) return { user: null, saved: [], profile: null, askedPass: false };
+	if (!user) return { user: null, saved: [], profile: null, askedPass: false, pass: null };
 	const db = getDb(env.DB);
-	const [marks, prof, askedPass] = await Promise.all([
+	const [marks, prof, askedPass, held, row] = await Promise.all([
 		listBookmarks(db, user.id),
 		getProfile(db, user.id),
 		wantsPass(db, user.id),
+		hasPass(db, user),
+		getPass(db, user.id),
 	]);
 	return {
 		user: { name: user.name, role: user.role },
@@ -53,6 +56,10 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 			categories: prof.categories,
 		},
 		askedPass,
+		// endsAt is null for an admin with no pass of their own.
+		pass: held
+			? { endsAt: row && row.endsAt.getTime() > Date.now() ? row.endsAt.getTime() : null }
+			: null,
 	};
 }
 

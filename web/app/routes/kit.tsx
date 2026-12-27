@@ -8,6 +8,7 @@ import { fromRow } from "~/.server/ingest";
 import type { Kit as KitResult } from "~/.server/kit";
 import { getKit, getResume, JOB_MAX, kitsLeft, type MakeError, makeKit } from "~/.server/kit";
 import { getProfile } from "~/.server/personal";
+import { hasPass } from "~/.server/plan";
 import { listings } from "~/.server/schema";
 import { match } from "~/lib/match";
 import { ROASTIFY_URL, SITE_NAME } from "~/lib/site";
@@ -64,6 +65,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		hasResume: Boolean(mine),
 		consented: Boolean(mine?.consentAt),
 		left: await kitsLeft(db, user),
+		onPass: await hasPass(db, user),
 		jobMax: JOB_MAX,
 	};
 }
@@ -78,6 +80,8 @@ const PROBLEM: Record<MakeError, string> = {
 	failed: "That did not work, and no kit was used. Please try again.",
 };
 
+const PASS_LIMIT = "You have used today's kits. More open up 24 hours after each one.";
+
 export async function action({ request, context }: Route.ActionArgs) {
 	const { key, role, user, db } = await signedIn(request, context.cloudflare.env);
 	const listing = await openRole(db, role);
@@ -90,6 +94,7 @@ export async function action({ request, context }: Route.ActionArgs) {
 		{ job: String(form.get("job") ?? ""), agreed: form.get("agree") === "on" },
 		key,
 	);
+	if (error === "limit" && (await hasPass(db, user))) return { error: PASS_LIMIT };
 	if (error) return { error: PROBLEM[error] };
 	return redirect(`/kit?role=${encodeURIComponent(role)}`);
 }
@@ -210,7 +215,8 @@ function Result({ kit, company }: { kit: KitResult; company: string }) {
 }
 
 export default function Kit({ loaderData, actionData }: Route.ComponentProps) {
-	const { kit, title, company, url, eligibility, hasResume, consented, left, jobMax } = loaderData;
+	const { kit, title, company, url, eligibility, hasResume, consented, left, onPass, jobMax } =
+		loaderData;
 	const busy = useNavigation().state === "submitting";
 	return (
 		<main className="container page narrow">
@@ -233,7 +239,7 @@ export default function Kit({ loaderData, actionData }: Route.ComponentProps) {
 					</Link>
 				</p>
 			) : left === 0 ? (
-				<p role="status">You have used all your kits.</p>
+				<p role="status">{onPass ? PASS_LIMIT : "You have used all your kits."}</p>
 			) : (
 				<Form method="post" className="stack form">
 					<label>
@@ -254,7 +260,9 @@ export default function Kit({ loaderData, actionData }: Route.ComponentProps) {
 						<button type="submit" className="btn btn-primary" disabled={busy}>
 							{busy ? "Preparing…" : "Prepare my application"}
 						</button>
-						<span className="notice">{left} left</span>
+						<span className="notice">
+							{left} left{onPass ? " today" : ""}
+						</span>
 					</div>
 					{actionData?.error ? (
 						<p role="alert" style={{ color: "var(--color-error)" }}>

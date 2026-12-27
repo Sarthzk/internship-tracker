@@ -12,4 +12,6 @@ interface Env {
 	TELEGRAM_LOGIN_BOT_TOKEN?: string;
 	/** Secret half of the waitlist form's Turnstile widget. */
 	TURNSTILE_SECRET?: string;
+	/** Launch switch for the paid pass: "off" (also when unset), "admin" or "on". */
+	PASS_MODE?: string;
 }
