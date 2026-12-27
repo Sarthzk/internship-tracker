@@ -43,6 +43,7 @@ Source = Literal[
     "zoho_recruit",
     "freshteam",
     "workable",
+    "successfactors",
     "custom",
     "community",
 ]
@@ -63,6 +64,7 @@ REQUIRED_ATS_CONFIG: dict[str, tuple[str, ...]] = {
     "zoho_recruit": ("host",),
     "freshteam": ("host",),
     "workable": ("account",),
+    "successfactors": ("host",),
 }
 
 
@@ -79,6 +81,7 @@ class AtsType(StrEnum):
     zoho_recruit = "zoho_recruit"
     freshteam = "freshteam"
     workable = "workable"
+    successfactors = "successfactors"
     custom = "custom"
     unknown = "unknown"
 
