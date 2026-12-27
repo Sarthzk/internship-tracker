@@ -9582,6 +9582,80 @@
     "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Bangalore-Non-SEZ/Technical-Intern_RP1039534"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "F5",
+    "company_slug": "f5",
+    "date_posted": null,
+    "enrichment": {
+      "category": "core",
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-27T04:49:15.423612Z",
+      "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Linux",
+        "Docker",
+        "Kubernetes"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "RP1039732",
+    "first_seen": "2026-12-27T04:45:47.004157Z",
+    "id": "workday:f5:RP1039732",
+    "is_remote": false,
+    "last_seen": "2026-12-27",
+    "locations": [
+      "Hyderabad"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Security Support Engineer Apprentice",
+    "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "F5",
+    "company_slug": "f5",
+    "date_posted": null,
+    "enrichment": {
+      "category": "core",
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-27T04:49:15.423612Z",
+      "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Linux",
+        "Docker",
+        "Kubernetes"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "RP1039840",
+    "first_seen": "2026-12-27T04:45:47.004157Z",
+    "id": "workday:f5:RP1039840",
+    "is_remote": false,
+    "last_seen": "2026-12-27",
+    "locations": [
+      "Bangalore (Non-SEZ)"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Security Support Engineer Apprentice",
+    "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Bangalore-Non-SEZ/Security-Support-Engineer-Apprentice_RP1039840"
+  },
+  {
     "category": "other",
     "closed_at": "2026-11-16T21:31:02.038137Z",
     "company": "GE HealthCare",

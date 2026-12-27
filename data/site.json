@@ -5162,6 +5162,60 @@
   },
   {
     "batches": [],
+    "category": "swe",
+    "cities": [
+      "Hyderabad"
+    ],
+    "closed_at": null,
+    "company": "F5",
+    "company_slug": "f5",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-27T04:45:47.004157+00:00",
+    "id": "workday:f5:RP1039732",
+    "is_remote": false,
+    "skills": [
+      "Linux",
+      "Docker",
+      "Kubernetes"
+    ],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Security Support Engineer Apprentice",
+    "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732"
+  },
+  {
+    "batches": [],
+    "category": "swe",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "F5",
+    "company_slug": "f5",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-27T04:45:47.004157+00:00",
+    "id": "workday:f5:RP1039840",
+    "is_remote": false,
+    "skills": [
+      "Linux",
+      "Docker",
+      "Kubernetes"
+    ],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Security Support Engineer Apprentice",
+    "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Bangalore-Non-SEZ/Security-Support-Engineer-Apprentice_RP1039840"
+  },
+  {
+    "batches": [],
     "category": "data_ml",
     "cities": [
       "Bengaluru"
