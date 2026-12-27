@@ -2017,6 +2017,175 @@
     "url": "https://job-boards.greenhouse.io/glance/jobs/7916115"
   },
   {
+    "category": "non_tech",
+    "closed_at": null,
+    "company": "Landor",
+    "company_slug": "landor",
+    "date_posted": "2026-11-04",
+    "enrichment": {
+      "degree": "Bachelor's or Master's degree in Design",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-27T08:46:49.449717Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "skills": [
+        "Figma"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "8349400",
+    "first_seen": "2026-12-27T08:42:40.378679Z",
+    "id": "greenhouse:landor:8349400",
+    "is_remote": false,
+    "last_seen": "2026-12-27",
+    "locations": [
+      "Mumbai"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "greenhouse",
+    "status": "open",
+    "title": "Springboard Internship - Creative 2D",
+    "url": "https://job-boards.greenhouse.io/landor/jobs/8349400"
+  },
+  {
+    "category": "non_tech",
+    "closed_at": null,
+    "company": "Landor",
+    "company_slug": "landor",
+    "date_posted": "2026-11-04",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-27T08:46:49.449717Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "8349420",
+    "first_seen": "2026-12-27T08:42:40.378679Z",
+    "id": "greenhouse:landor:8349420",
+    "is_remote": false,
+    "last_seen": "2026-12-27",
+    "locations": [
+      "Mumbai"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "greenhouse",
+    "status": "open",
+    "title": "Springboard Internship - Strategy",
+    "url": "https://job-boards.greenhouse.io/landor/jobs/8349420"
+  },
+  {
+    "category": "non_tech",
+    "closed_at": null,
+    "company": "Landor",
+    "company_slug": "landor",
+    "date_posted": "2026-11-17",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-27T08:46:49.449717Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "skills": [
+        "AutoCAD"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "8354827",
+    "first_seen": "2026-12-27T08:42:40.378679Z",
+    "id": "greenhouse:landor:8354827",
+    "is_remote": false,
+    "last_seen": "2026-12-27",
+    "locations": [
+      "Mumbai"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "greenhouse",
+    "status": "open",
+    "title": "Springboard Internship - Architecture",
+    "url": "https://job-boards.greenhouse.io/landor/jobs/8354827"
+  },
+  {
+    "category": "business",
+    "closed_at": null,
+    "company": "Landor",
+    "company_slug": "landor",
+    "date_posted": "2026-11-17",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-27T08:46:49.449717Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "8354831",
+    "first_seen": "2026-12-27T08:42:40.378679Z",
+    "id": "greenhouse:landor:8354831",
+    "is_remote": false,
+    "last_seen": "2026-12-27",
+    "locations": [
+      "Delhi"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "greenhouse",
+    "status": "open",
+    "title": "Springboard Internship - Client Services",
+    "url": "https://job-boards.greenhouse.io/landor/jobs/8354831"
+  },
+  {
+    "category": "non_tech",
+    "closed_at": null,
+    "company": "Landor",
+    "company_slug": "landor",
+    "date_posted": "2026-11-19",
+    "enrichment": {
+      "degree": "Bachelor's or Master's degree in Design",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-27T08:46:49.449717Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "skills": [
+        "Figma"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "8398450",
+    "first_seen": "2026-12-27T08:42:40.378679Z",
+    "id": "greenhouse:landor:8398450",
+    "is_remote": false,
+    "last_seen": "2026-12-27",
+    "locations": [
+      "Delhi"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "greenhouse",
+    "status": "open",
+    "title": "Springboard Internship - Creative 2D",
+    "url": "https://job-boards.greenhouse.io/landor/jobs/8398450"
+  },
+  {
     "category": "other",
     "closed_at": "2026-12-01T05:31:02.312043Z",
     "company": "Rubrik",
@@ -2623,6 +2792,70 @@
     "url": "https://enveu.keka.com/careers/jobdetails/170726"
   },
   {
+    "category": "non_tech",
+    "closed_at": null,
+    "company": "Kuku FM",
+    "company_slug": "kuku-fm",
+    "date_posted": "2026-04-22",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-27T08:46:49.449717Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "67664",
+    "first_seen": "2026-12-27T08:42:40.378679Z",
+    "id": "keka:kuku-fm:67664",
+    "is_remote": false,
+    "last_seen": "2026-12-27",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "keka",
+    "status": "open",
+    "title": "Promo Writing Intern - Non Fiction",
+    "url": "https://kukufm.keka.com/careers/jobdetails/67664"
+  },
+  {
+    "category": "non_tech",
+    "closed_at": null,
+    "company": "Kuku FM",
+    "company_slug": "kuku-fm",
+    "date_posted": "2026-04-29",
+    "enrichment": {
+      "degree": "Graduate / pursuing graduation in any field",
+      "duration_months": 6,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-27T08:46:49.449717Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "six_month",
+      "version": 3
+    },
+    "external_id": "68530",
+    "first_seen": "2026-12-27T08:42:40.378679Z",
+    "id": "keka:kuku-fm:68530",
+    "is_remote": false,
+    "last_seen": "2026-12-27",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "keka",
+    "status": "open",
+    "title": "Admin Intern",
+    "url": "https://kukufm.keka.com/careers/jobdetails/68530"
+  },
+  {
     "category": "finance",
     "closed_at": null,
     "company": "LambdaTest",
@@ -2794,6 +3027,70 @@
     "status": "open",
     "title": "Legal Intern",
     "url": "https://minfy.keka.com/careers/jobdetails/167813"
+  },
+  {
+    "category": "non_tech",
+    "closed_at": null,
+    "company": "Snitch",
+    "company_slug": "snitch",
+    "date_posted": "2026-12-17",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-27T08:46:49.449717Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "100904",
+    "first_seen": "2026-12-27T08:42:40.378679Z",
+    "id": "keka:snitch:100904",
+    "is_remote": false,
+    "last_seen": "2026-12-27",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "keka",
+    "status": "open",
+    "title": "Category Intern – Long Tail",
+    "url": "https://snitch.keka.com/careers/jobdetails/100904"
+  },
+  {
+    "category": "business",
+    "closed_at": null,
+    "company": "Snitch",
+    "company_slug": "snitch",
+    "date_posted": "2026-11-30",
+    "enrichment": {
+      "degree": "Graduate",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-27T08:46:49.449717Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "98406",
+    "first_seen": "2026-12-27T08:42:40.378679Z",
+    "id": "keka:snitch:98406",
+    "is_remote": false,
+    "last_seen": "2026-12-27",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "keka",
+    "status": "open",
+    "title": "B2B Logistics Operations Intern",
+    "url": "https://snitch.keka.com/careers/jobdetails/98406"
   },
   {
     "category": "hr",
@@ -4863,6 +5160,29 @@
     "status": "closed",
     "title": "Technology Analyst Trainee (Apprentice)",
     "url": "https://careers.fiserv.com/us/en/job/R-10408771"
+  },
+  {
+    "category": "non_tech",
+    "closed_at": null,
+    "company": "Marsh McLennan",
+    "company_slug": "marsh-mclennan",
+    "date_posted": "2026-01-12",
+    "enrichment": null,
+    "external_id": "R_303261",
+    "first_seen": "2026-12-27T08:42:40.378679Z",
+    "id": "phenom:marsh-mclennan:R_303261",
+    "is_remote": false,
+    "last_seen": "2026-12-27",
+    "locations": [
+      "One Horizon Center, Golf Course Road, DLF Phase V, Gurugram- 122002, India",
+      "43 Field Marshal Cariappa Rd, Galaxy Theater, Bengaluru- 560025, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "phenom",
+    "status": "open",
+    "title": "Oliver Wyman – Actuarial Intern – Life",
+    "url": "https://careers.marsh.com/us/en/job/R_303261"
   },
   {
     "category": "other",

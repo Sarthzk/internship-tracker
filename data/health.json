@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 951,
+    "consecutive_failures": 952,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -252,6 +252,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "bcg",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 0,
+    "last_error": null,
+    "last_success": "2026-12-27",
+    "zero_since": null
+  },
+  {
     "company_slug": "bharatpe",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -334,10 +343,10 @@
   },
   {
     "company_slug": "broadridge",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 7,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-27",
     "zero_since": null
   },
@@ -352,10 +361,10 @@
   },
   {
     "company_slug": "cadence",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 29,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-27",
     "zero_since": null
   },
@@ -882,6 +891,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "guidepoint",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 110,
+    "last_error": null,
+    "last_success": "2026-12-27",
+    "zero_since": null
+  },
+  {
     "company_slug": "guidewire",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -982,10 +1000,10 @@
   },
   {
     "company_slug": "invesco",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 47,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-27",
     "zero_since": null
   },
@@ -1071,6 +1089,24 @@
     "zero_since": null
   },
   {
+    "company_slug": "kpmg-india",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 149,
+    "last_error": null,
+    "last_success": "2026-12-27",
+    "zero_since": null
+  },
+  {
+    "company_slug": "kuku-fm",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 25,
+    "last_error": null,
+    "last_success": "2026-12-27",
+    "zero_since": null
+  },
+  {
     "company_slug": "lam-research",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -1084,6 +1120,15 @@
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 18,
+    "last_error": null,
+    "last_success": "2026-12-27",
+    "zero_since": null
+  },
+  {
+    "company_slug": "landor",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 63,
     "last_error": null,
     "last_success": "2026-12-27",
     "zero_since": null
@@ -1134,6 +1179,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "marsh-mclennan",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 3,
+    "last_error": null,
+    "last_success": "2026-12-27",
+    "zero_since": null
+  },
+  {
     "company_slug": "marvell",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -1144,10 +1198,10 @@
   },
   {
     "company_slug": "mastercard",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 31,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-27",
     "zero_since": null
   },
@@ -1219,6 +1273,15 @@
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 441,
+    "last_error": null,
+    "last_success": "2026-12-27",
+    "zero_since": null
+  },
+  {
+    "company_slug": "monks",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 306,
     "last_error": null,
     "last_success": "2026-12-27",
     "zero_since": null
@@ -1540,7 +1603,7 @@
   },
   {
     "company_slug": "rippling",
-    "consecutive_failures": 921,
+    "consecutive_failures": 922,
     "failure_alerted": true,
     "last_count": 9,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1701,6 +1764,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "snitch",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 38,
+    "last_error": null,
+    "last_success": "2026-12-27",
+    "zero_since": null
+  },
+  {
     "company_slug": "snowflake",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -1720,10 +1792,10 @@
   },
   {
     "company_slug": "sprinklr",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 6,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-27",
     "zero_since": null
   },
@@ -1849,6 +1921,15 @@
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 7,
+    "last_error": null,
+    "last_success": "2026-12-27",
+    "zero_since": null
+  },
+  {
+    "company_slug": "third-bridge",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 139,
     "last_error": null,
     "last_success": "2026-12-27",
     "zero_since": null
@@ -1989,6 +2070,15 @@
     "zero_since": null
   },
   {
+    "company_slug": "vaynermedia",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 79,
+    "last_error": null,
+    "last_success": "2026-12-27",
+    "zero_since": null
+  },
+  {
     "company_slug": "vedantu",
     "consecutive_failures": 0,
     "failure_alerted": false,
@@ -2083,6 +2173,24 @@
     "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 95,
+    "last_error": null,
+    "last_success": "2026-12-27",
+    "zero_since": null
+  },
+  {
+    "company_slug": "wpp",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 192,
+    "last_error": null,
+    "last_success": "2026-12-27",
+    "zero_since": null
+  },
+  {
+    "company_slug": "wpp-media",
+    "consecutive_failures": 0,
+    "failure_alerted": false,
+    "last_count": 899,
     "last_error": null,
     "last_success": "2026-12-27",
     "zero_since": null
