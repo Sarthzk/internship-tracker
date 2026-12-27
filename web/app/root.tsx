@@ -40,7 +40,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
 				<meta name="color-scheme" content="light dark" />
 				<script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+				<link rel="icon" href="/favicon.ico" sizes="32x32" />
 				<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+				<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+				<link rel="manifest" href="/site.webmanifest" />
 				<meta property="og:site_name" content={SITE_NAME} />
 				<meta property="og:type" content="website" />
 				<meta property="og:image" content={`${SITE_URL}/og.png`} />

@@ -58,6 +58,7 @@
 	--color-accent-soft: #f2e7e2;
 	--color-accent-ink: #ffffff;
 	--color-focus: #8c4a32;
+	--color-mark: #d98a6c; /* the logo ring, the same in both themes */
 	--font-display: "Newsreader Variable", Georgia, serif;
 	--font-mono: "Spline Sans Mono", ui-monospace, monospace;
 	--font-body: "Instrument Sans Variable", ui-sans-serif, sans-serif;

@@ -31,6 +31,16 @@ function UserMenu({ user }: { user: User }) {
 	);
 }
 
+/** The logo: a ring open at the top right and an arrow leaving through it. Same shape as the icons in public/. */
+function Mark() {
+	return (
+		<svg className="mark" viewBox="72 72 368 368" fill="none" aria-hidden="true">
+			<path className="mark-ring" d="M386.7 158.4A163 163 0 1 1 352.3 124.6" />
+			<path d="M185 327 379 133M307 134h64q8 0 8 8v64" strokeLinejoin="round" />
+		</svg>
+	);
+}
+
 /** `user` is undefined when nothing loaded it (an unknown address), so neither state is claimed. */
 export function Header({ user }: { user?: User | null }) {
 	const icon = { size: 20, "aria-hidden": true } as const;
@@ -38,6 +48,7 @@ export function Header({ user }: { user?: User | null }) {
 		<header className="topbar">
 			<div className="container topbar-inner">
 				<Link to="/" className="wordmark" prefetch="intent">
+					<Mark />
 					{SITE_NAME}
 				</Link>
 				{/* On a phone this same list is the bar at the bottom of the screen. */}
