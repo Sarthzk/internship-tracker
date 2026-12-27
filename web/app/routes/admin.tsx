@@ -1,6 +1,12 @@
 import { Form, useFetcher } from "react-router";
 import { z } from "zod";
-import { adminOverview, requireAdmin, searchListings, setHidden } from "~/.server/admin";
+import {
+	adminOverview,
+	passWaiting,
+	requireAdmin,
+	searchListings,
+	setHidden,
+} from "~/.server/admin";
 import { getDb } from "~/.server/db";
 import { endPass, givePass, passAccounts } from "~/.server/pass";
 import type { Route } from "./+types/admin";
@@ -23,10 +29,11 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 	const db = getDb(context.cloudflare.env.DB);
 	const q = new URL(request.url).searchParams.get("q")?.slice(0, 80) ?? "";
 	const a = new URL(request.url).searchParams.get("a")?.slice(0, 80) ?? "";
-	const [overview, found, accounts] = await Promise.all([
+	const [overview, found, accounts, wanting] = await Promise.all([
 		adminOverview(db),
 		searchListings(db, q),
 		passAccounts(db, a),
+		passWaiting(db),
 	]);
 	const now = Date.now();
 	return {
@@ -34,6 +41,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		q,
 		found,
 		a,
+		wanting,
 		accounts: accounts.map(({ endsAt, ...u }) => ({
 			...u,
 			until: endsAt && endsAt.getTime() > now ? endsAt.toISOString().slice(0, 10) : null,
@@ -151,6 +159,25 @@ export default function Admin({ loaderData: d }: Route.ComponentProps) {
 						</li>
 					))}
 				</ul>
+			</section>
+			<section aria-label="Waiting for the pass" style={{ marginTop: "var(--space-lg)" }}>
+				<h2>Waiting for the pass ({d.wantPass})</h2>
+				{d.wanting.length === 0 ? (
+					<p className="notice">Nobody has asked yet.</p>
+				) : (
+					<ul className="list">
+						{d.wanting.map((u) => (
+							<li className="listing" key={u.id}>
+								<div className="listing-main">
+									<h3 className="listing-title">{u.name}</h3>
+									<span className="notice">
+										{u.reach}. Asked {u.date}
+									</span>
+								</div>
+							</li>
+						))}
+					</ul>
+				)}
 			</section>
 			<section aria-label="Passes" style={{ marginTop: "var(--space-lg)" }}>
 				<h2>Passes</h2>
