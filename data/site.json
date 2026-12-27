@@ -29,29 +29,6 @@
   },
   {
     "batches": [],
-    "category": "other",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-11-27T12:10:47.792370+00:00",
-    "company": "Sarvam AI",
-    "company_slug": "sarvam-ai",
-    "date_posted": "2026-11-20",
-    "degrees": [],
-    "duration_months": 6,
-    "first_seen": "2026-11-20T07:01:15.728963+00:00",
-    "id": "ashby:sarvam-ai:0a5bf81d-3370-47e6-88f4-14aa5102ba72",
-    "is_remote": false,
-    "skills": [],
-    "start_year": null,
-    "status": "closed",
-    "stipend": null,
-    "term": "six_month",
-    "title": "Product User Research, Intern",
-    "url": "https://jobs.ashbyhq.com/sarvam/0a5bf81d-3370-47e6-88f4-14aa5102ba72"
-  },
-  {
-    "batches": [],
     "category": "data_ml",
     "cities": [
       "Chennai"
