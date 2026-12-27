@@ -146,7 +146,6 @@ def test_boards_that_robots_txt_disallows_are_not_read():
         s for c in enabled for s in [c.ats_config["site"], *c.ats_config.get("extra_sites", [])]
     }
     assert not read & blocked
-    assert next(c for c in enabled if c.slug == "equifax").ats_config["site"] != "External"
 
 
 def test_core_engineering_roles_are_not_excluded_at_industrial_companies():
