@@ -1,3 +1,4 @@
+import { rememberFreeKits, restoreFreeKits } from "~/.server/free-kits";
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { getDb } from "~/.server/db";
 import {
@@ -69,6 +70,26 @@ describe("checks", () => {
 		expect(k.rewrites).toHaveLength(1);
 		expect(k.why_you).toBe("");
 		expect(k.why_company).toBe(ANSWER.why_company);
+	});
+});
+
+describe("free kits after a deleted account", () => {
+	it("follows the proven address to another way of signing in", async () => {
+		const ctx = await makeD1();
+		const db = getDb(ctx.d1);
+		const add = (id: string, provider: string) =>
+			ctx.d1.batch([
+				ctx.d1.prepare("insert into user (id,name,email,email_verified,created_at,updated_at) values (?1,?1,'A@x.test',1,0,0)").bind(id),
+				ctx.d1.prepare("insert into account (id,account_id,provider_id,user_id,created_at,updated_at) values (?1,?1,?2,?1,0,0)").bind(id, provider),
+			]);
+		await add("old", "google");
+		await ctx.d1.prepare("insert into kit (user_id,listing_id,company,title,url,created_at) values ('old','l','c','t','u',0)").run();
+		await rememberFreeKits(db, "secret", "old");
+		await ctx.d1.prepare("delete from user where id = 'old'").run();
+		await add("new", "github");
+		await restoreFreeKits(db, "secret", "new");
+		expect(await kitsLeft(db, { id: "new", role: "user" })).toBe(1);
+		await ctx.dispose();
 	});
 });
 

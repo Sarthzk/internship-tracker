@@ -79,6 +79,8 @@ export const user = sqliteTable("user", {
 	emailVerified: integer("email_verified", { mode: "boolean" }).notNull().default(false),
 	image: text("image"),
 	role: text("role").notNull().default("user"), // "user" | "admin"
+	// Free application kits used on an account since deleted (free-kits.ts).
+	freeKitsBefore: integer("free_kits_before").notNull().default(0),
 	createdAt: timestamp("created_at"),
 	updatedAt: timestamp("updated_at"),
 });
@@ -279,6 +281,13 @@ export const passInterest = sqliteTable("pass_interest", {
 		.primaryKey()
 		.references(() => user.id, { onDelete: "cascade" }),
 	createdAt: timestamp("created_at"),
+});
+
+/** What a deleted account leaves behind, so a new one does not get the free kits again. Not tied to
+ *  any user row on purpose. `identity` is a keyed hash of one way of signing in (free-kits.ts). */
+export const freeKitUse = sqliteTable("free_kit_use", {
+	identity: text("identity").primaryKey(),
+	used: integer("used").notNull(),
 });
 
 /** The paid pass, one per user. Active while `endsAt` is in the future. */

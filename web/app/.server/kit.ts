@@ -155,7 +155,11 @@ export async function saveResume(db: Db, userId: string, text: string): Promise<
 const used = (userId: string, onPass: boolean, now: number) => {
 	const { kitHours } = limits(onPass);
 	const since = kitHours ? now - kitHours * 3600_000 : 0;
-	return sql`select count(*) as n from kit
+	// Free kits used on an account since deleted count too (free-kits.ts).
+	const before = onPass
+		? sql`0`
+		: sql`coalesce((select free_kits_before from user where id = ${userId}), 0)`;
+	return sql`select count(*) + ${before} as n from kit
 		where user_id = ${userId} and on_pass = ${onPass} and created_at >= ${since}`;
 };
 

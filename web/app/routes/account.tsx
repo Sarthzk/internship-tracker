@@ -287,7 +287,10 @@ function DeleteAccount() {
 			</button>
 			<dialog ref={dialog} className="confirm" aria-labelledby="delete-h">
 				<h2 id="delete-h">Delete your account?</h2>
-				<p>Your profile, saved internships and applications are removed. This cannot be undone.</p>
+				<p>
+					Your profile, saved internships and applications are removed. This cannot be undone. Free
+					application kits you have used stay used.
+				</p>
 				{state === "failed" ? (
 					<p className="notice" role="alert" style={{ color: "var(--color-error)" }}>
 						That did not work. Sign out, sign in again and retry.

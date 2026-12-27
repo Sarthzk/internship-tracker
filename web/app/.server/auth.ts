@@ -1,6 +1,7 @@
 import { betterAuth } from "better-auth";
 import { drizzleAdapter } from "better-auth/adapters/drizzle";
 import { getDb } from "./db";
+import { rememberFreeKits, restoreFreeKits } from "./free-kits";
 import * as schema from "./schema";
 import { telegramLogin } from "./telegram-login";
 
@@ -52,7 +53,17 @@ export function getAuth(env: Env, baseURL: string) {
 		plugins: on.telegram ? [telegramLogin(env.TELEGRAM_LOGIN_BOT_TOKEN as string)] : [],
 		user: {
 			additionalFields: { role: { type: "string", defaultValue: "user", input: false } },
-			deleteUser: { enabled: true },
+			deleteUser: {
+				enabled: true,
+				beforeDelete: (u) => rememberFreeKits(getDb(env.DB), env.BETTER_AUTH_SECRET, u.id),
+			},
+		},
+		databaseHooks: {
+			account: {
+				create: {
+					after: (a) => restoreFreeKits(getDb(env.DB), env.BETTER_AUTH_SECRET, a.userId),
+				},
+			},
 		},
 		account: {
 			accountLinking: {
