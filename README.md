@@ -1,5 +1,7 @@
 # India Tech Internships Tracker
 
+**Browse and filter every open internship on [zeroyoe.app](https://zeroyoe.app).**
+
 An automatically updated list of **tech internships in India** (and remote-India) from the career
 pages of 190+ companies that Indian students want to intern at, from big tech and banks to
 startups: Google, Microsoft, Apple, Amazon, Nvidia, Goldman Sachs, Citi, Bosch, Quadeye, Juspay and
@@ -10,7 +12,7 @@ more. A small label under each company name shows what kind of company it is.
 A GitHub Actions job checks each company's official career page on a schedule, keeps only
 internships located in India for tech roles, and compares them with what it saw last time.
 New postings are saved to [`data/listings.json`](data/listings.json) and this page is regenerated.
-There is no server and no database: this repository is the database.
+The tracker has no server and no database: this repository is the database.
 
 **Get alerts on Telegram:** the only official channel is [t.me/tech_internships](https://t.me/tech_internships).
 Any other channel using this name is not ours.
