@@ -14,7 +14,20 @@
 	gap: var(--space-md);
 	min-height: 56px;
 }
+.mark {
+	flex: none;
+	width: 26px;
+	height: 26px;
+	stroke: currentColor;
+	stroke-width: 28;
+}
+.mark-ring {
+	stroke: var(--color-mark);
+}
 .wordmark {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-xs);
 	font-family: var(--font-display);
 	font-weight: var(--display-weight);
 	font-size: var(--text-lg);
