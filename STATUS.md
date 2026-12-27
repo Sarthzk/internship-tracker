@@ -6,16 +6,16 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 993 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 19 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-27 | 0 |
+| AMD | custom | ⚠️ failing for 994 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 20 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-27 | 0 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
+| Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
-| F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 2 |
 | Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
@@ -66,7 +66,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Uber | oracle_hcm | ✅ OK | 2026-12-27 | 0 |
 | Wells Fargo | workday | ✅ OK | 2026-12-27 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-27 | 0 |
-| Abbott | workday | ✅ OK | 2026-12-27 | 0 |
 | Accenture | workday | ✅ OK | 2026-12-27 | 0 |
 | Adyen | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Agnikul Cosmos | zoho_recruit | ✅ OK | 2026-12-27 | 0 |
@@ -118,6 +117,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | EXL | oracle_hcm | ✅ OK | 2026-12-27 | 0 |
 | Extreme Networks | lever | ✅ OK | 2026-12-27 | 0 |
 | EY | successfactors | ✅ OK | 2026-12-27 | 0 |
+| F5 | workday | ✅ OK | 2026-12-27 | 2 |
 | FamPay | lever | ✅ OK | 2026-12-27 | 0 |
 | Fastly | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Figma | greenhouse | ✅ OK | 2026-12-27 | 0 |
