@@ -17,8 +17,10 @@ import {
 	makeKit,
 } from "~/.server/kit";
 import { getProfile } from "~/.server/personal";
-import { hasPass } from "~/.server/plan";
+import { hasPass, passFeatures } from "~/.server/plan";
 import { listings } from "~/.server/schema";
+import { getSheet } from "~/.server/sheet";
+import { AiConsent } from "~/components/AiConsent";
 import { match } from "~/lib/match";
 import { ROASTIFY_URL, SITE_NAME } from "~/lib/site";
 import type { Route } from "./+types/kit";
@@ -81,6 +83,10 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		consented: providers.every((p) => yes.includes(p.id)),
 		left: await kitsLeft(db, user),
 		onPass: await hasPass(db, user),
+		sheet:
+			(await passFeatures(context.cloudflare.env, db, user)) || (await getSheet(db, user.id, role))
+				? `/sheet?role=${encodeURIComponent(role)}`
+				: null,
 		jobMax: JOB_MAX,
 	};
 }
@@ -230,6 +236,7 @@ function Result({ kit, company }: { kit: KitResult; company: string }) {
 export default function Kit({ loaderData, actionData }: Route.ComponentProps) {
 	const { kit, title, company, url, eligibility, hasResume, consented, left, onPass, jobMax, ai } =
 		loaderData;
+	const { sheet } = loaderData;
 	const busy = useNavigation().state === "submitting";
 	return (
 		<main className="container page narrow">
@@ -240,6 +247,12 @@ export default function Kit({ loaderData, actionData }: Route.ComponentProps) {
 					<a href={url} target="_blank" rel="noopener noreferrer">
 						Open the official page
 					</a>
+					{sheet ? (
+						<>
+							{" · "}
+							<Link to={sheet}>Interview topics</Link>
+						</>
+					) : null}
 				</p>
 			</div>
 			{eligibility.length ? <p className="kit-facts">{eligibility.join(" ")}</p> : null}
@@ -260,16 +273,7 @@ export default function Kit({ loaderData, actionData }: Route.ComponentProps) {
 						<textarea className="box" name="job" rows={10} maxLength={jobMax * 2} required />
 					</label>
 					<p className="notice">We use it once and do not keep it.</p>
-					{consented ? null : (
-						<label className="tick">
-							<input type="checkbox" name="agree" required />
-							<input type="hidden" name="ai" value={ai.ids} />
-							<span>
-								Send my resume text, degree, graduation year and this description to {ai.names},{" "}
-								{ai.many ? "AI services" : "an AI service"}, to write the kit.
-							</span>
-						</label>
-					)}
+					{consented ? null : <AiConsent ai={ai} what="the kit" />}
 					<div className="save-row">
 						<button type="submit" className="btn btn-primary" disabled={busy}>
 							{busy ? "Preparing…" : "Prepare my application"}

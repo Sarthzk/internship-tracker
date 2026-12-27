@@ -324,3 +324,18 @@ export const watch = sqliteTable(
 	},
 	(t) => [uniqueIndex("watch_unique").on(t.userId, t.companySlug)],
 );
+
+/** An interview sheet, one per user and role. An empty result is one being written. */
+export const sheet = sqliteTable(
+	"sheet",
+	{
+		userId: owner(),
+		listingId: text("listing_id").notNull(),
+		company: text("company").notNull(),
+		title: text("title").notNull(),
+		url: text("url").notNull(),
+		result: text("result"),
+		createdAt: timestamp("created_at"),
+	},
+	(t) => [uniqueIndex("sheet_unique").on(t.userId, t.listingId)],
+);

@@ -1,9 +1,12 @@
 import { useEffect, useRef } from "react";
 import { Link, redirect, useFetcher, useRouteLoaderData, useSearchParams } from "react-router";
+import { aiReady } from "~/.server/ai";
 import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { listApplications, listBookmarks } from "~/.server/personal";
+import { passFeatures } from "~/.server/plan";
 import { APPLICATION_STATUSES } from "~/.server/schema";
+import { sheetIds } from "~/.server/sheet";
 import { PrepareLink } from "~/components/ListingCard";
 import type { Route } from "./+types/saved";
 
@@ -23,10 +26,13 @@ const LABEL: Record<string, string> = {
 export async function loader({ request, context }: Route.LoaderArgs) {
 	const user = await getUser(request, context.cloudflare.env);
 	if (!user) throw redirect("/login?next=/saved");
-	const db = getDb(context.cloudflare.env.DB);
-	const [bookmarks, applications] = await Promise.all([
+	const env = context.cloudflare.env;
+	const db = getDb(env.DB);
+	const [bookmarks, applications, holder, made] = await Promise.all([
 		listBookmarks(db, user.id),
 		listApplications(db, user.id),
+		passFeatures(env, db, user),
+		sheetIds(db, user.id),
 	]);
 	const tracked = new Set(applications.map((a) => a.listingId));
 	return {
@@ -43,6 +49,8 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 			notes: a.notes,
 		})),
 		statuses: [...APPLICATION_STATUSES],
+		// Interview sheets: holders may make one for any role here; a finished one stays linked.
+		sheets: aiReady(env) ? { all: holder, made } : { all: false, made: [] },
 	};
 }
 
@@ -55,6 +63,17 @@ function Post({ fields, children }: { fields: Record<string, string>; children: 
 			))}
 			{children}
 		</f.Form>
+	);
+}
+
+function SheetLink({ id, title, main }: { id: string; title: string; main?: boolean }) {
+	return (
+		<Link
+			className={main ? "btn btn-sm btn-primary" : "btn btn-sm"}
+			to={`/sheet?role=${encodeURIComponent(id)}`}
+		>
+			Interview topics<span className="visually-hidden"> for {title}</span>
+		</Link>
 	);
 }
 
@@ -103,7 +122,8 @@ function Notes({ id, title, notes }: { id: string; title: string; notes: string 
 }
 
 export default function Saved({ loaderData }: Route.ComponentProps) {
-	const { bookmarks, applications, statuses } = loaderData;
+	const { bookmarks, applications, statuses, sheets } = loaderData;
+	const hasSheet = (id: string) => sheets.all || sheets.made.includes(id);
 	const [params] = useSearchParams();
 	const kit = useRouteLoaderData<{ kit?: boolean }>("root")?.kit;
 	const asked = params.get("stage");
@@ -155,6 +175,7 @@ export default function Saved({ loaderData }: Route.ComponentProps) {
 							</div>
 							<div className="listing-actions">
 								{kit ? <PrepareLink id={b.listingId} title={b.title} /> : null}
+								{hasSheet(b.listingId) ? <SheetLink id={b.listingId} title={b.title} /> : null}
 								<Post fields={{ intent: "track", listingId: b.listingId }}>
 									<button type="submit" className="btn btn-sm btn-primary">
 										Track application
@@ -180,6 +201,13 @@ export default function Saved({ loaderData }: Route.ComponentProps) {
 								<Notes id={a.id} title={a.title} notes={a.notes} />
 							</div>
 							<div className="listing-actions">
+								{hasSheet(a.listingId) ? (
+									<SheetLink
+										id={a.listingId}
+										title={a.title}
+										main={a.status === "oa" || a.status === "interview"}
+									/>
+								) : null}
 								{kit ? <PrepareLink id={a.listingId} title={a.title} /> : null}
 								<Post fields={{ intent: "update", id: a.id }}>
 									<label className="visually-hidden" htmlFor={`s-${a.id}`}>

@@ -5,7 +5,7 @@ import { getDb } from "~/.server/db";
 import { emailOn } from "~/.server/digest";
 import { getPass } from "~/.server/pass";
 import { getProfile, listApplications, listBookmarks } from "~/.server/personal";
-import { account, kit, passInterest, resume, session } from "~/.server/schema";
+import { account, kit, passInterest, resume, session, sheet } from "~/.server/schema";
 import { listWatches } from "~/.server/watch";
 import type { Route } from "./+types/account.export";
 
@@ -40,6 +40,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 				profile,
 				resume: (await db.select().from(resume).where(eq(resume.userId, user.id)))[0] ?? null,
 				applicationKits: await db.select().from(kit).where(eq(kit.userId, user.id)),
+				interviewSheets: await db.select().from(sheet).where(eq(sheet.userId, user.id)),
 				askedForPass:
 					(await db.select().from(passInterest).where(eq(passInterest.userId, user.id)))[0]
 						?.createdAt ?? null,

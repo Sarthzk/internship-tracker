@@ -1424,3 +1424,25 @@ dialog.confirm::backdrop {
 #watch .notice a {
 	text-decoration: underline;
 }
+
+/* Interview sheets print on white, whatever the theme. */
+@media print {
+	:root,
+	:root[data-theme="dark"],
+	:root:not([data-theme="light"]) {
+		--color-paper: #fff;
+		--color-paper-2: #fff;
+		--color-ink: #000;
+		--color-ink-2: #222;
+		--color-muted: #444;
+		--color-rule: #ccc;
+	}
+	.topbar,
+	.footer,
+	.no-print {
+		display: none;
+	}
+	.kit-cards li {
+		break-inside: avoid;
+	}
+}
