@@ -1,4 +1,11 @@
-import { index, integer, sqliteTable, text, uniqueIndex } from "drizzle-orm/sqlite-core";
+import {
+	index,
+	integer,
+	primaryKey,
+	sqliteTable,
+	text,
+	uniqueIndex,
+} from "drizzle-orm/sqlite-core";
 
 /** Read copy of data/site.json. The git repo stays the source of truth. */
 export const listings = sqliteTable(
@@ -239,7 +246,9 @@ export const resume = sqliteTable("resume", {
 		.primaryKey()
 		.references(() => user.id, { onDelete: "cascade" }),
 	text: text("text").notNull(),
-	consentAt: integer("consent_at", { mode: "timestamp_ms" }), // agreed to send it to the AI service
+	consentAt: integer("consent_at", { mode: "timestamp_ms" }), // agreed to send it to an AI service
+	// Which ones, as ids with commas. Null with a consentAt: agreed when Groq was the only one.
+	agreedTo: text("agreed_to"),
 	updatedAt: timestamp("updated_at"),
 });
 
@@ -283,3 +292,14 @@ export const pass = sqliteTable("pass", {
 	createdAt: timestamp("created_at"),
 	updatedAt: timestamp("updated_at"),
 });
+
+/** AI requests taken today, per provider, against its daily cap. */
+export const aiUse = sqliteTable(
+	"ai_use",
+	{
+		provider: text("provider").notNull(),
+		day: text("day").notNull(), // UTC, YYYY-MM-DD
+		n: integer("n").notNull(),
+	},
+	(t) => [primaryKey({ columns: [t.provider, t.day] })],
+);

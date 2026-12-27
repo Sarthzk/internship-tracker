@@ -37,10 +37,10 @@ const ok = async () =>
 const make = (n: number, post: typeof fetch = ok, user = student) =>
 	makeKit(
 		db,
+		{ GROQ_API_KEY: "k" },
 		user,
 		{ id: `x:acme:${n}`, company: "Acme", title: `Intern ${n}`, url: "https://example.com" },
-		{ job: JOB, agreed: true },
-		"k",
+		{ job: JOB, agreed: ["groq"] },
 		post,
 	);
 const addUser = (id: string) =>

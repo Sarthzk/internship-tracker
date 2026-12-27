@@ -8,6 +8,7 @@ import {
 	useNavigation,
 	useRouteLoaderData,
 } from "react-router";
+import { aiReady } from "./.server/ai";
 import { getUser } from "./.server/auth";
 import type { Route } from "./+types/root";
 import { Footer, Header } from "./components/Header";
@@ -24,7 +25,7 @@ const THEME_SCRIPT = `try{var t=localStorage.getItem("theme");if(t!=="light"&&t!
 
 export async function loader({ request, context }: Route.LoaderArgs) {
 	const env = context.cloudflare.env;
-	return { user: await getUser(request, env), kit: Boolean(env.GROQ_API_KEY) };
+	return { user: await getUser(request, env), kit: aiReady(env) };
 }
 
 export function Layout({ children }: { children: React.ReactNode }) {

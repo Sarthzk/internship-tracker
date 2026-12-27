@@ -25,6 +25,3 @@ export function limits(withPass: boolean) {
 		? { kits: 10, kitHours: 24, sheets: 5, watches: 20, alerts: 20 }
 		: { kits: 2, kitHours: null, sheets: 0, watches: 0, alerts: 0 };
 }
-
-/** All students together, per day: the AI service's free plan allows about 100 requests. */
-export const KITS_PER_DAY = 80;

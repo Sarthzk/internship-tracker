@@ -1,6 +1,7 @@
 import { eq } from "drizzle-orm";
 import { useRef, useState } from "react";
 import { Form, redirect, useFetcher } from "react-router";
+import { aiReady } from "~/.server/ai";
 import { alertsOn, DAILY_LIMIT, hasTelegram } from "~/.server/alerts";
 import { providers as enabledProviders, getUser, telegramBotId } from "~/.server/auth";
 import { getDb } from "~/.server/db";
@@ -33,7 +34,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		getProfile(db, user.id),
 		hasTelegram(db, user.id),
 		alertsOn(db, user.id),
-		env.GROQ_API_KEY ? getResume(db, user.id) : null,
+		aiReady(env) ? getResume(db, user.id) : null,
 		env.RESEND_API_KEY ? emailOn(db, user.id) : null,
 	]);
 	return {
@@ -43,7 +44,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		telegram,
 		alertsOn: alerts,
 		dailyLimit: DAILY_LIMIT,
-		resume: env.GROQ_API_KEY ? { text: resume?.text ?? "", max: RESUME_MAX } : null,
+		resume: aiReady(env) ? { text: resume?.text ?? "", max: RESUME_MAX } : null,
 		// null hides the daily email until it can actually be sent.
 		email: env.RESEND_API_KEY ? { can: canEmail(user), on: Boolean(email) } : null,
 		on: enabledProviders(env),

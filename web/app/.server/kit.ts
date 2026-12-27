@@ -1,16 +1,15 @@
 import { and, eq, sql } from "drizzle-orm";
 import { z } from "zod";
+import { type AiEnv, aiProviders, ask, type Message } from "./ai";
 import type { Db } from "./db";
 import { getProfile } from "./personal";
-import { hasPass, KITS_PER_DAY, limits } from "./plan";
+import { hasPass, limits } from "./plan";
 import { kit, resume } from "./schema";
 import { skillsIn } from "./skills";
 
 /* The application kit: for one role, how a resume fits it and words to apply with. The job description
  * is pasted by the student, sent once and never stored or logged. */
 
-// A production model: Groq's data agreement does not cover its preview models.
-export const KIT_MODEL = "openai/gpt-oss-120b";
 // Together with the answer this stays under the free plan's 8,000 tokens a minute.
 export const RESUME_MAX = 8000;
 export const JOB_MAX = 7000;
@@ -108,50 +107,28 @@ Reply with JSON only:
  "referral": "a short message asking a senior for a referral"}
 At most 8 fit items and 5 rewrites.`;
 
-export type Generated = Kit | "busy" | "failed";
+type Input = { resume: string; job: string; role: string; student: string };
 
-export async function generate(
-	apiKey: string,
-	input: { resume: string; job: string; role: string; student: string },
-	post: typeof fetch = fetch,
-): Promise<Generated> {
-	try {
-		const res = await post("https://api.groq.com/openai/v1/chat/completions", {
-			method: "POST",
-			headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
-			body: JSON.stringify({
-				model: KIT_MODEL,
-				messages: [
-					{ role: "system", content: SYSTEM },
-					{
-						role: "user",
-						content: `ROLE: ${input.role}\n\nSTUDENT: ${input.student || "not given"}\n\nRESUME:\n${input.resume}\n\nJOB:\n${input.job}`,
-					},
-				],
-				response_format: { type: "json_object" },
-				reasoning_effort: "low",
-				include_reasoning: false,
-				temperature: 0.4,
-				max_completion_tokens: 2800, // reasoning uses part of it
-			}),
-			signal: AbortSignal.timeout(40_000),
-		});
-		if (!res.ok) {
-			// The status only: an error body can repeat the resume.
-			console.error(JSON.stringify({ event: "kit_failed", status: res.status }));
-			await res.body?.cancel();
-			return res.status === 429 ? "busy" : "failed";
-		}
-		const body = (await res.json()) as { choices?: { message?: { content?: string } }[] };
-		const parsed = answerSchema.safeParse(JSON.parse(body.choices?.[0]?.message?.content ?? ""));
-		if (!parsed.success) return "failed";
+/** What is asked, and which replies are good enough to keep. */
+const request = (input: Input) => ({
+	messages: [
+		{ role: "system", content: SYSTEM },
+		{
+			role: "user",
+			content: `ROLE: ${input.role}\n\nSTUDENT: ${input.student || "not given"}\n\nRESUME:\n${input.resume}\n\nJOB:\n${input.job}`,
+		},
+	] satisfies Message[],
+	check: (reply: unknown): Kit | null => {
+		const parsed = answerSchema.safeParse(reply);
+		if (!parsed.success) return null;
 		const result = checked(parsed.data, input.resume, input.role, input.student);
-		return useful(result) ? result : "failed";
-	} catch {
-		console.error(JSON.stringify({ event: "kit_failed" }));
-		return "failed";
-	}
-}
+		return useful(result) ? result : null;
+	},
+});
+
+/** The AI services this student has agreed to. */
+export const agreedTo = (r: { agreedTo: string | null; consentAt: Date | null }): string[] =>
+	r.agreedTo?.split(",") ?? (r.consentAt ? ["groq"] : []);
 
 export async function getResume(db: Db, userId: string) {
 	const [r] = await db.select().from(resume).where(eq(resume.userId, userId));
@@ -204,19 +181,27 @@ export type MakeError = "consent" | "resume" | "job" | "limit" | "full" | "busy"
  *  A kit that fails gives its place back. Returns null when the kit is ready. */
 export async function makeKit(
 	db: Db,
+	env: AiEnv,
 	user: { id: string; role: string },
 	listing: Listing,
-	{ job, agreed }: { job: string; agreed: boolean },
-	apiKey: string,
+	// `agreed`: the AI services named beside the box the student has just ticked.
+	{ job, agreed }: { job: string; agreed: string[] },
 	post: typeof fetch = fetch,
 ): Promise<MakeError | null> {
 	const mine = await getResume(db, user.id);
 	if (!mine) return "resume";
-	if (!mine.consentAt && !agreed) return "consent";
+	// A resume goes only where the student has said it may.
+	const providers = aiProviders(env);
+	const yes = new Set(agreedTo(mine));
+	const unasked = providers.filter((p) => !yes.has(p.id));
+	if (unasked.some((p) => !agreed.includes(p.id))) return "consent";
 	const jobText = scrub(job).slice(0, JOB_MAX);
 	if (jobText.length < 100) return "job";
-	if (!mine.consentAt)
-		await db.update(resume).set({ consentAt: new Date() }).where(eq(resume.userId, user.id));
+	if (unasked.length)
+		await db
+			.update(resume)
+			.set({ consentAt: new Date(), agreedTo: [...yes, ...unasked.map((p) => p.id)].join(",") })
+			.where(eq(resume.userId, user.id));
 
 	const now = Date.now();
 	const onPass = await hasPass(db, user, now);
@@ -229,26 +214,28 @@ export async function makeKit(
 		select ${user.id}, ${listing.id}, ${listing.company}, ${listing.title}, ${listing.url}, ${onPass}, ${now}
 		where (${used(user.id, onPass, now)}) < ${limits(onPass).kits}
 			and ${onPass && user.role !== "admin" ? stillHeld : sql`1`}
-			and (select count(*) from kit where created_at >= ${now - 24 * 3600_000}) < ${KITS_PER_DAY}
 		on conflict do nothing
 		returning listing_id`);
 	if (!taken.length) {
-		// Already made or being made: show it. Otherwise one of the two limits.
+		// Already made or being made: show it. Otherwise the student's limit is reached.
 		const [row] = await db
 			.select({ done: kit.result })
 			.from(kit)
 			.where(and(eq(kit.userId, user.id), eq(kit.listingId, listing.id)));
 		if (row) return row.done ? null : "busy";
-		return (await kitsLeft(db, user, now)) ? "full" : "limit";
+		return "limit";
 	}
 	const mineRow = and(eq(kit.userId, user.id), eq(kit.listingId, listing.id));
 	const profile = await getProfile(db, user.id);
 	const student = [profile?.degree, profile?.gradYear && `graduating ${profile.gradYear}`]
 		.filter(Boolean)
 		.join(", ");
-	const result = await generate(
-		apiKey,
-		{ resume: mine.text, job: jobText, role: `${listing.title} at ${listing.company}`, student },
+	const role = `${listing.title} at ${listing.company}`;
+	const result = await ask(
+		db,
+		env,
+		providers,
+		{ ...request({ resume: mine.text, job: jobText, role, student }), onPass },
 		post,
 	);
 	if (typeof result === "string") {

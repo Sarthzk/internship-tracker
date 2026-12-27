@@ -1,8 +1,18 @@
+import { aiNames, aiProviders, PROVIDERS } from "~/.server/ai";
+import type { Route } from "./+types/privacy";
+
+export function loader({ context }: Route.LoaderArgs) {
+	const inUse = aiProviders(context.cloudflare.env);
+	// Kit off: name the one it would use.
+	const providers = inUse.length ? inUse : [PROVIDERS[0]];
+	return { ai: aiNames(providers), many: providers.length > 1 };
+}
+
 export function meta() {
 	return [{ title: "Privacy | ZeroYOE" }];
 }
 
-export default function Privacy() {
+export default function Privacy({ loaderData: { ai, many } }: Route.ComponentProps) {
 	return (
 		<main className="container page narrow">
 			<div className="page-head">
@@ -37,8 +47,9 @@ export default function Privacy() {
 				<p>
 					If you add a resume we store its text, without email addresses, phone numbers or links,
 					and the kits you make. The PDF stays on your device. When you ask for a kit, your resume
-					text, degree, graduation year and the job description you paste go to Groq, an AI service,
-					which writes it. We do not keep the description.
+					text, degree, graduation year and the job description you paste go to {ai},{" "}
+					{many ? "AI services, one of which writes it" : "an AI service, which writes it"}. We ask
+					you before a new service gets your resume. We do not keep the description.
 				</p>
 				<h2>Your control</h2>
 				<p>
