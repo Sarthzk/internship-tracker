@@ -2,7 +2,7 @@ import { and, eq, sql } from "drizzle-orm";
 import { z } from "zod";
 import type { Db } from "./db";
 import { getProfile } from "./personal";
-import { KITS_PER_DAY, limits } from "./plan";
+import { hasPass, KITS_PER_DAY, limits } from "./plan";
 import { kit, resume } from "./schema";
 import { skillsIn } from "./skills";
 
@@ -174,13 +174,18 @@ export async function saveResume(db: Db, userId: string, text: string): Promise<
 	return true;
 }
 
-const since = (hours: number | null, now: number) => (hours ? now - hours * 3600_000 : 0);
+/** This user's kits that count against the free allowance, or against the pass's. */
+const used = (userId: string, onPass: boolean, now: number) => {
+	const { kitHours } = limits(onPass);
+	const since = kitHours ? now - kitHours * 3600_000 : 0;
+	return sql`select count(*) as n from kit
+		where user_id = ${userId} and on_pass = ${onPass} and created_at >= ${since}`;
+};
 
 export async function kitsLeft(db: Db, user: { id: string; role: string }, now = Date.now()) {
-	const { kits, windowHours } = limits(user);
-	const used = await db.get<{ n: number }>(sql`select count(*) as n from kit
-		where user_id = ${user.id} and created_at >= ${since(windowHours, now)}`);
-	return Math.max(0, kits - (used?.n ?? 0));
+	const onPass = await hasPass(db, user, now);
+	const row = await db.get<{ n: number }>(used(user.id, onPass, now));
+	return Math.max(0, limits(onPass).kits - (row?.n ?? 0));
 }
 
 export async function getKit(db: Db, userId: string, listingId: string) {
@@ -214,14 +219,16 @@ export async function makeKit(
 		await db.update(resume).set({ consentAt: new Date() }).where(eq(resume.userId, user.id));
 
 	const now = Date.now();
-	const { kits, windowHours } = limits(user);
+	const onPass = await hasPass(db, user, now);
+	// The pass is checked again in the statement that takes the place, in case it just ended.
+	const stillHeld = sql`exists (select 1 from pass where user_id = ${user.id} and ends_at > ${now})`;
 	// A Worker that died mid-way leaves an empty row; free its place.
 	await db.run(sql`delete from kit where result is null and created_at < ${now - PENDING_MS}`);
 	const taken = await db.all(sql`
-		insert into kit (user_id, listing_id, company, title, url, created_at)
-		select ${user.id}, ${listing.id}, ${listing.company}, ${listing.title}, ${listing.url}, ${now}
-		where (select count(*) from kit where user_id = ${user.id}
-				and created_at >= ${since(windowHours, now)}) < ${kits}
+		insert into kit (user_id, listing_id, company, title, url, on_pass, created_at)
+		select ${user.id}, ${listing.id}, ${listing.company}, ${listing.title}, ${listing.url}, ${onPass}, ${now}
+		where (${used(user.id, onPass, now)}) < ${limits(onPass).kits}
+			and ${onPass && user.role !== "admin" ? stillHeld : sql`1`}
 			and (select count(*) from kit where created_at >= ${now - 24 * 3600_000}) < ${KITS_PER_DAY}
 		on conflict do nothing
 		returning listing_id`);

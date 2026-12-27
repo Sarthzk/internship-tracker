@@ -254,6 +254,8 @@ export const kit = sqliteTable(
 		title: text("title").notNull(),
 		url: text("url").notNull(),
 		result: text("result"), // JSON
+		// Made with a pass: such a kit never uses up the free ones.
+		onPass: integer("on_pass", { mode: "boolean" }).notNull().default(false),
 		createdAt: timestamp("created_at"),
 	},
 	(t) => [
@@ -268,4 +270,16 @@ export const passInterest = sqliteTable("pass_interest", {
 		.primaryKey()
 		.references(() => user.id, { onDelete: "cascade" }),
 	createdAt: timestamp("created_at"),
+});
+
+/** The paid pass, one per user. Active while `endsAt` is in the future. */
+export const pass = sqliteTable("pass", {
+	userId: text("user_id")
+		.primaryKey()
+		.references(() => user.id, { onDelete: "cascade" }),
+	endsAt: integer("ends_at", { mode: "timestamp_ms" }).notNull(),
+	source: text("source", { enum: ["razorpay", "gift"] }).notNull(),
+	founder: integer("founder", { mode: "boolean" }).notNull().default(false),
+	createdAt: timestamp("created_at"),
+	updatedAt: timestamp("updated_at"),
 });

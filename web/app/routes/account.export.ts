@@ -3,6 +3,7 @@ import { alertsOn } from "~/.server/alerts";
 import { getUser } from "~/.server/auth";
 import { getDb } from "~/.server/db";
 import { emailOn } from "~/.server/digest";
+import { getPass } from "~/.server/pass";
 import { getProfile, listApplications, listBookmarks } from "~/.server/personal";
 import { account, kit, passInterest, resume, session } from "~/.server/schema";
 import type { Route } from "./+types/account.export";
@@ -41,6 +42,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 				askedForPass:
 					(await db.select().from(passInterest).where(eq(passInterest.userId, user.id)))[0]
 						?.createdAt ?? null,
+				pass: await getPass(db, user.id),
 				settings: {
 					telegramAlerts: await alertsOn(db, user.id),
 					dailyEmail: await emailOn(db, user.id),

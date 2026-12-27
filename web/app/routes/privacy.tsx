@@ -19,6 +19,10 @@ export default function Privacy() {
 					picture link. If you use features that need it later, such as saved internships or asking
 					to hear when the pass opens, we store those too.
 				</p>
+				<p>
+					If you have a ZeroYOE pass, we store when it ends and how you got it, and we mark which
+					application kits were made with it.
+				</p>
 				<h2>What we do not do</h2>
 				<p>
 					We do not sell data, show ads, or share your details with companies. Sign-in passwords
