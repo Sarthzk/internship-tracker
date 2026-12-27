@@ -18,6 +18,17 @@ export async function hasPass(db: Db, user: { id: string; role: string }, now = 
 	return rows.length > 0;
 }
 
+/** Whether what the pass adds is shown to this user and works for them: anyone with a pass of their
+ *  own, and admins once the switch is "admin" or "on". */
+export async function passFeatures(
+	env: { PASS_MODE?: string },
+	db: Db,
+	user: { id: string; role: string },
+) {
+	if (user.role === "admin" && passMode(env) !== "off") return true;
+	return hasPass(db, { id: user.id, role: "user" });
+}
+
 /** What each account may use. Every limit lives here. */
 export function limits(withPass: boolean) {
 	// kitHours null: free kits are counted for the life of the account, pass kits in a rolling window.

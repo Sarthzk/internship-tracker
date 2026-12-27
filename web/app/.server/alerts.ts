@@ -1,8 +1,9 @@
-import { and, asc, eq, gt, gte, type SQL, sql } from "drizzle-orm";
+import { and, asc, eq, gt, gte, isNotNull, or, type SQL, sql } from "drizzle-orm";
+import type { SQLiteColumn } from "drizzle-orm/sqlite-core";
 import type { Listing } from "~/lib/listing";
 import type { Db } from "./db";
 import { chunk, fromRow } from "./ingest";
-import { account, listings, notification, profile } from "./schema";
+import { account, listings, notification, pass, profile, user, watch } from "./schema";
 
 /* Alerts run on Cloudflare Queues. Ingest queues one "match" message per 100 new listings. Each match
  * message handles one page of subscribers, queues "send" messages for them, then queues the next page.
@@ -15,7 +16,10 @@ const LISTINGS_PER_MATCH = 100;
 const SEND_BATCH = 25; // sendBatch takes 256 KB
 const MAX_DELAY_S = 24 * 3600; // Queues limit
 
-export type Alert = { userId: string; chatId: string; listingId: string };
+/** `watch`: the company is watched; "only" when the profile alone would not have sent it. */
+export type Alert = { userId: string; chatId: string; listingId: string; watch?: "also" | "only" };
+/** The pass launch switch (`passMode`). Once "on", alerts go to pass holders only. */
+export type Mode = "off" | "admin" | "on";
 export type AlertJob =
 	{ kind: "match"; ids: string[]; after: string } | { kind: "send"; alerts: Alert[] };
 type AlertQueue = {
@@ -44,7 +48,8 @@ export function matches(l: Listing, s: Subscriber): boolean {
 	return true;
 }
 
-async function subscribers(db: Db, after: string): Promise<Subscriber[]> {
+/** `holder`: has a pass (admins once the switch is not "off"), so watched companies count. */
+async function subscribers(db: Db, after: string, mode: Mode) {
 	const rows = await db
 		.select({
 			userId: profile.userId,
@@ -52,21 +57,32 @@ async function subscribers(db: Db, after: string): Promise<Subscriber[]> {
 			gradYear: profile.gradYear,
 			cities: profile.cities,
 			categories: profile.categories,
+			role: user.role,
+			passUser: pass.userId,
 		})
 		.from(profile)
 		.innerJoin(account, and(eq(account.userId, profile.userId), eq(account.providerId, "telegram")))
-		.where(and(eq(profile.alertsOn, true), gt(profile.userId, after)))
+		.innerJoin(user, eq(user.id, profile.userId))
+		.leftJoin(pass, and(eq(pass.userId, profile.userId), gt(pass.endsAt, new Date())))
+		.where(
+			and(
+				eq(profile.alertsOn, true),
+				gt(profile.userId, after),
+				mode === "on" ? or(eq(user.role, "admin"), isNotNull(pass.userId)) : undefined,
+			),
+		)
 		.orderBy(asc(profile.userId))
 		.limit(SUBSCRIBERS_PER_PAGE);
-	return rows.map((r) => ({
+	return rows.map(({ role, passUser, ...r }) => ({
 		...r,
-		cities: JSON.parse(r.cities),
-		categories: JSON.parse(r.categories),
+		cities: JSON.parse(r.cities) as string[],
+		categories: JSON.parse(r.categories) as string[],
+		holder: passUser !== null || (role === "admin" && mode !== "off"),
 	}));
 }
 
 /** `column in (values)` with one bound parameter: D1 allows only 100 per query. */
-const among = (column: SQL | typeof listings.id | typeof notification.userId, values: string[]) =>
+const among = (column: SQL | SQLiteColumn, values: string[]) =>
 	sql`${column} in (select value from json_each(${JSON.stringify(values)}))`;
 
 /** Read from the table, not the cached public copy, which can be a minute old and miss new listings. */
@@ -80,9 +96,10 @@ async function openListings(db: Db, ids: string[]): Promise<Listing[]> {
 
 const esc = (t: string) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-export function formatAlert(l: Listing): string {
+export function formatAlert(l: Listing, watched = false): string {
 	const where = l.cities.length ? l.cities.join(", ") : "India";
-	return `<b>${esc(l.title)}</b>\n${esc(l.company)} · ${esc(where)}\n${l.url}`;
+	const why = watched ? `You watch ${esc(l.company)}\n` : "";
+	return `${why}<b>${esc(l.title)}</b>\n${esc(l.company)} · ${esc(where)}\n${l.url}`;
 }
 
 /** "failed" is worth retrying, "rejected" is not. */
@@ -126,9 +143,9 @@ export async function enqueueAlerts(queue: AlertQueue, newIds: string[]): Promis
 	}
 }
 
-async function matchPage(db: Db, queue: AlertQueue, ids: string[], after: string) {
+async function matchPage(db: Db, queue: AlertQueue, ids: string[], after: string, mode: Mode) {
 	const fresh = await openListings(db, ids);
-	const subs = fresh.length ? await subscribers(db, after) : [];
+	const subs = fresh.length ? await subscribers(db, after, mode) : [];
 	const last = subs.at(-1);
 	if (!last) return;
 	const already = await db
@@ -144,11 +161,38 @@ async function matchPage(db: Db, queue: AlertQueue, ids: string[], after: string
 			),
 		);
 	const done = new Set(already.map((r) => `${r.userId} ${r.listingId}`));
+	const holders = subs.filter((s) => s.holder).map((s) => s.userId);
+	const watches = holders.length
+		? await db
+				.select({ userId: watch.userId, slug: watch.companySlug })
+				.from(watch)
+				.where(
+					and(
+						among(watch.userId, holders),
+						among(
+							watch.companySlug,
+							fresh.map((l) => l.company_slug),
+						),
+					),
+				)
+		: [];
+	const watched = new Set(watches.map((w) => `${w.userId} ${w.slug}`));
 	const alerts = subs.flatMap((s) =>
 		fresh
-			.filter((l) => matches(l, s) && !done.has(`${s.userId} ${l.id}`))
-			.slice(0, DAILY_LIMIT)
-			.map((l): Alert => ({ userId: s.userId, chatId: s.chatId, listingId: l.id })),
+			.flatMap((l): Alert[] => {
+				if (done.has(`${s.userId} ${l.id}`)) return [];
+				const fits = matches(l, s);
+				// A watched company ignores cities and role types, but never a stated batch.
+				const wanted =
+					watched.has(`${s.userId} ${l.company_slug}`) &&
+					matches(l, { ...s, cities: [], categories: [] });
+				if (!fits && !wanted) return [];
+				const a: Alert = { userId: s.userId, chatId: s.chatId, listingId: l.id };
+				return [wanted ? { ...a, watch: fits ? "also" : "only" } : a];
+			})
+			// Watched roles first, for when the day's limit runs short.
+			.sort((a, b) => Number(Boolean(b.watch)) - Number(Boolean(a.watch)))
+			.slice(0, DAILY_LIMIT),
 	);
 	const messages = chunk(alerts, PER_MESSAGE).map((a) => ({
 		body: { kind: "send" as const, alerts: a },
@@ -162,7 +206,13 @@ async function matchPage(db: Db, queue: AlertQueue, ids: string[], after: string
 
 /** Take the unique (user, listing) row before sending. One statement checks everything, so a duplicate
  *  delivery, a user over the daily limit and a user who turned alerts off all get nothing. */
-async function claim(db: Db, a: Alert, now: Date): Promise<boolean> {
+async function claim(db: Db, a: Alert, now: Date, mode: Mode): Promise<boolean> {
+	const holder = sql`(exists (select 1 from pass where user_id = ${a.userId} and ends_at > ${now.getTime()})
+		or exists (select 1 from user where id = ${a.userId} and role = 'admin' and ${mode !== "off"}))`;
+	const watching = sql`exists (select 1 from watch join listings using (company_slug)
+		where watch.user_id = ${a.userId} and listings.id = ${a.listingId})`;
+	const allowed =
+		a.watch === "only" ? sql`${holder} and ${watching}` : mode === "on" ? holder : sql`1`;
 	const since = new Date(now.getTime() - 24 * 3600 * 1000).toISOString();
 	const today = db
 		.select({ n: sql`count(*)` })
@@ -172,6 +222,7 @@ async function claim(db: Db, a: Alert, now: Date): Promise<boolean> {
 		insert into notification (user_id, listing_id, sent_at)
 		select ${a.userId}, ${a.listingId}, ${now.toISOString()}
 		where exists (select 1 from profile where user_id = ${a.userId} and alerts_on = 1)
+			and ${allowed}
 			and (${today}) < ${DAILY_LIMIT}
 		on conflict do nothing
 		returning listing_id`);
@@ -184,7 +235,12 @@ const release = (db: Db, a: Alert) =>
 		.where(and(eq(notification.userId, a.userId), eq(notification.listingId, a.listingId)));
 
 /** Returns null when finished, or what to wait before trying the rest again. */
-async function sendPage(db: Db, alerts: Alert[], send: Send): Promise<SendResult | null> {
+async function sendPage(
+	db: Db,
+	alerts: Alert[],
+	send: Send,
+	mode: Mode,
+): Promise<SendResult | null> {
 	const open = await openListings(
 		db,
 		alerts.map((a) => a.listingId),
@@ -193,10 +249,10 @@ async function sendPage(db: Db, alerts: Alert[], send: Send): Promise<SendResult
 	let again: SendResult | null = null;
 	for (const a of alerts) {
 		const listing = byId.get(a.listingId);
-		if (!listing || !(await claim(db, a, new Date()))) continue;
+		if (!listing || !(await claim(db, a, new Date(), mode))) continue;
 		// If the Worker dies between claim and release, this one alert is lost. The other order would
 		// repeat it on every retry while D1 refuses writes.
-		const result = await send(a.chatId, formatAlert(listing));
+		const result = await send(a.chatId, formatAlert(listing, Boolean(a.watch)));
 		if (result === "ok") continue;
 		await release(db, a);
 		// The user stopped the bot: turn their alerts off instead of failing every time.
@@ -212,14 +268,14 @@ async function sendPage(db: Db, alerts: Alert[], send: Send): Promise<SendResult
  *  go to the dead-letter queue. */
 export async function consumeAlerts(
 	messages: readonly Pick<Message<AlertJob>, "body" | "attempts" | "ack" | "retry">[],
-	{ db, queue, send }: { db: Db; queue: AlertQueue; send: Send },
+	{ db, queue, send, mode = "off" }: { db: Db; queue: AlertQueue; send: Send; mode?: Mode },
 ): Promise<void> {
 	for (const m of messages) {
 		let again: SendResult | null = null;
 		let error: string | undefined;
 		try {
-			if (m.body.kind === "match") await matchPage(db, queue, m.body.ids, m.body.after);
-			else again = await sendPage(db, m.body.alerts, send);
+			if (m.body.kind === "match") await matchPage(db, queue, m.body.ids, m.body.after, mode);
+			else again = await sendPage(db, m.body.alerts, send, mode);
 		} catch (e) {
 			again = "failed";
 			error = String((e as Error).cause ?? e); // Drizzle's own message holds the user ids

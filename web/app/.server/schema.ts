@@ -303,3 +303,15 @@ export const aiUse = sqliteTable(
 	},
 	(t) => [primaryKey({ columns: [t.provider, t.day] })],
 );
+
+/** Companies a pass holder watches. The name is kept, like a bookmark's, in case its roles leave D1. */
+export const watch = sqliteTable(
+	"watch",
+	{
+		userId: owner(),
+		companySlug: text("company_slug").notNull(),
+		company: text("company").notNull(),
+		createdAt: timestamp("created_at"),
+	},
+	(t) => [uniqueIndex("watch_unique").on(t.userId, t.companySlug)],
+);
