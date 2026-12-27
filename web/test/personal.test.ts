@@ -1,5 +1,5 @@
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { adminOverview } from "~/.server/admin";
+import { adminOverview, passWaiting } from "~/.server/admin";
 import { getDb } from "~/.server/db";
 import { applyIngest } from "~/.server/ingest";
 import { askForPass, wantsPass } from "~/.server/pass";
@@ -38,6 +38,13 @@ describe("personal data", () => {
 		await askForPass(db, "A");
 		await askForPass(db, "A");
 		expect((await adminOverview(db)).wantPass).toBe(1);
+		// Unverified address and no Telegram: listed, but not as reachable.
+		expect(await passWaiting(db)).toMatchObject([{ name: "A", reach: "No way to reach them" }]);
+		await ctx.d1
+			.prepare("insert into account (id,account_id,provider_id,user_id,created_at,updated_at) values ('t','1','telegram','A',0,0)")
+			.run();
+		await ctx.d1.prepare("update user set email_verified = 1 where id = 'A'").run();
+		expect((await passWaiting(db))[0]?.reach).toBe("A@x.test, Telegram");
 		expect([await wantsPass(db, "A"), await wantsPass(db, "B")]).toEqual([true, false]);
 	});
 
