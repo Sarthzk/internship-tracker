@@ -6,7 +6,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 973 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 974 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
@@ -16,6 +16,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 2 |
 | Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
+| GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
@@ -23,7 +24,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
-| Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 2 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
@@ -128,7 +128,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freecharge | smartrecruiters | ✅ OK | 2026-12-27 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-27 | 0 |
 | Gainsight | ashby | ✅ OK | 2026-12-27 | 0 |
-| GE HealthCare | workday | ✅ OK | 2026-12-27 | 0 |
 | GE Vernova | workday | ✅ OK | 2026-12-27 | 3 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2026-12-27 | 2 |
 | GitLab | greenhouse | ✅ OK | 2026-12-27 | 0 |
@@ -212,6 +211,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Snitch | keka | ✅ OK | 2026-12-27 | 0 |
 | Sprinklr | workday | ✅ OK | 2026-12-27 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-27 | 0 |
+| Stryker | workday | ✅ OK | 2026-12-27 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-27 | 0 |
 | Tekion | ashby | ✅ OK | 2026-12-27 | 0 |
