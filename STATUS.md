@@ -2,12 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 220 OK · 2 failing · 21 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
+**243 companies tracked** · 218 OK · 2 failing · 23 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 994 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 20 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-27 | 0 |
+| AMD | custom | ⚠️ failing for 995 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 21 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-27 | 0 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
@@ -20,13 +20,15 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
 | HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
+| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 2 |
-| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
+| Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
+| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Zebra Technologies | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-27 | 1 |
@@ -145,7 +147,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-27 | 0 |
 | JFrog | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | John Deere | eightfold | ✅ OK | 2026-12-27 | 0 |
-| Johnson Controls | workday | ✅ OK | 2026-12-27 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Jungleworks | zoho_recruit | ✅ OK | 2026-12-27 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-27 | 5 |
@@ -219,9 +220,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thermo Fisher Scientific | phenom | ✅ OK | 2026-12-27 | 0 |
 | Think41 | keka | ✅ OK | 2026-12-27 | 0 |
 | Third Bridge | greenhouse | ✅ OK | 2026-12-27 | 0 |
-| Thomson Reuters | workday | ✅ OK | 2026-12-27 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-27 | 0 |
-| TransUnion | workday | ✅ OK | 2026-12-27 | 0 |
+| Trimble | workday | ✅ OK | 2026-12-27 | 0 |
 | Truemeds | keka | ✅ OK | 2026-12-27 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-27 | 0 |
