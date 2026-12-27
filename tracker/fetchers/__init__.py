@@ -28,7 +28,6 @@ from tracker.fetchers.custom import (  # noqa: F401  (registers fetchers)
     google,
     juspay,
     quadeye,
-    rippling,
 )
 
 __all__ = ["FetchError", "get_fetcher"]
