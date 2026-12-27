@@ -1,6 +1,6 @@
 import { and, eq, sql } from "drizzle-orm";
 import { z } from "zod";
-import { type AiEnv, aiProviders, ask, type Message } from "./ai";
+import { type AiEnv, aiProviders, ask, type Message, type Provider } from "./ai";
 import type { Db } from "./db";
 import { getProfile } from "./personal";
 import { hasPass, limits } from "./plan";
@@ -63,11 +63,14 @@ export function invented(text: string, source: string): boolean {
 	);
 }
 
+/** Is this line really in the resume? */
+export const quotes = (resumeText: string, text: string) =>
+	flat(resumeText).includes(flat(text).replace(/^[\s•*-]+/, ""));
+
 /** Keep only what can be traced to the resume. Never trust the model to have obeyed. */
 export function checked(answer: Kit, resumeText: string, role: string, student = ""): Kit {
 	const about = `${resumeText}\n${student}`;
-	const source = flat(resumeText);
-	const quoted = (text: string) => source.includes(flat(text).replace(/^[\s•*-]+/, ""));
+	const quoted = (text: string) => quotes(resumeText, text);
 	// Drop the sentence that claims too much, not the whole answer.
 	const said = (text: string) =>
 		text
@@ -129,6 +132,32 @@ const request = (input: Input) => ({
 /** The AI services this student has agreed to. */
 export const agreedTo = (r: { agreedTo: string | null; consentAt: Date | null }): string[] =>
 	r.agreedTo?.split(",") ?? (r.consentAt ? ["groq"] : []);
+
+/** A resume goes only where the student has said it may. `agreed`: the AI services named beside the box
+ *  just ticked. False when one in use was neither agreed to before nor now. */
+export async function agree(
+	db: Db,
+	mine: { userId: string; agreedTo: string | null; consentAt: Date | null },
+	providers: Provider[],
+	agreed: string[],
+) {
+	const yes = new Set(agreedTo(mine));
+	const unasked = providers.filter((p) => !yes.has(p.id));
+	if (unasked.some((p) => !agreed.includes(p.id))) return false;
+	if (unasked.length)
+		await db
+			.update(resume)
+			.set({ consentAt: new Date(), agreedTo: [...yes, ...unasked.map((p) => p.id)].join(",") })
+			.where(eq(resume.userId, mine.userId));
+	return true;
+}
+
+export async function studentLine(db: Db, userId: string) {
+	const profile = await getProfile(db, userId);
+	return [profile?.degree, profile?.gradYear && `graduating ${profile.gradYear}`]
+		.filter(Boolean)
+		.join(", ");
+}
 
 export async function getResume(db: Db, userId: string) {
 	const [r] = await db.select().from(resume).where(eq(resume.userId, userId));
@@ -194,18 +223,10 @@ export async function makeKit(
 ): Promise<MakeError | null> {
 	const mine = await getResume(db, user.id);
 	if (!mine) return "resume";
-	// A resume goes only where the student has said it may.
-	const providers = aiProviders(env);
-	const yes = new Set(agreedTo(mine));
-	const unasked = providers.filter((p) => !yes.has(p.id));
-	if (unasked.some((p) => !agreed.includes(p.id))) return "consent";
 	const jobText = scrub(job).slice(0, JOB_MAX);
 	if (jobText.length < 100) return "job";
-	if (unasked.length)
-		await db
-			.update(resume)
-			.set({ consentAt: new Date(), agreedTo: [...yes, ...unasked.map((p) => p.id)].join(",") })
-			.where(eq(resume.userId, user.id));
+	const providers = aiProviders(env);
+	if (!(await agree(db, mine, providers, agreed))) return "consent";
 
 	const now = Date.now();
 	const onPass = await hasPass(db, user, now);
@@ -230,10 +251,7 @@ export async function makeKit(
 		return "limit";
 	}
 	const mineRow = and(eq(kit.userId, user.id), eq(kit.listingId, listing.id));
-	const profile = await getProfile(db, user.id);
-	const student = [profile?.degree, profile?.gradYear && `graduating ${profile.gradYear}`]
-		.filter(Boolean)
-		.join(", ");
+	const student = await studentLine(db, user.id);
 	const role = `${listing.title} at ${listing.company}`;
 	const result = await ask(
 		db,

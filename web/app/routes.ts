@@ -11,6 +11,7 @@ export default [
 	route("admin", "routes/admin.tsx"),
 	route("saved", "routes/saved.tsx"),
 	route("kit", "routes/kit.tsx"),
+	route("sheet", "routes/sheet.tsx"),
 	route("api/me", "routes/api.me.ts"),
 	route("login", "routes/login.tsx"),
 	route("account", "routes/account.tsx"),

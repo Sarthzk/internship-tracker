@@ -49,7 +49,9 @@ export default function Privacy({ loaderData: { ai, many } }: Route.ComponentPro
 					and the kits you make. The PDF stays on your device. When you ask for a kit, your resume
 					text, degree, graduation year and the job description you paste go to {ai},{" "}
 					{many ? "AI services, one of which writes it" : "an AI service, which writes it"}. We ask
-					you before a new service gets your resume. We do not keep the description.
+					you before a new service gets your resume. We do not keep the description. An interview
+					sheet, part of the pass, sends the same things with the role's listed skills, and we store
+					the sheet.
 				</p>
 				<h2>Your control</h2>
 				<p>
