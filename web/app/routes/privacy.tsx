@@ -54,7 +54,9 @@ export default function Privacy({ loaderData: { ai, many } }: Route.ComponentPro
 				<h2>Your control</h2>
 				<p>
 					On your account page you can download everything we hold about you, or delete your
-					account. Deleting removes your data from our database.
+					account. Deleting removes your data from our database, with one exception: if you used a
+					free application kit, we keep how many you used under a scrambled code made from your
+					sign-in, so a new account does not get them again. It holds no name, email or resume.
 				</p>
 				<h2>Cookies and analytics</h2>
 				<p>

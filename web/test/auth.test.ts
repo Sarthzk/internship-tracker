@@ -1,5 +1,7 @@
 import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from "vitest";
 import { getAuth } from "~/.server/auth";
+import { getDb } from "~/.server/db";
+import { kitsLeft } from "~/.server/kit";
 import { verifyTelegram } from "~/.server/telegram-login";
 import { safeNext } from "~/lib/safe-next";
 import { makeD1 } from "./helpers/d1";
@@ -168,5 +170,33 @@ describe("connecting a second way to sign in", () => {
 		const taken = await google("/link-social", "g1", cookie);
 		expect(taken.headers.get("location")).toContain("error=account_already_linked_to_different_user");
 		expect((await accounts()).filter((r) => r.k !== "google:g3")).toEqual(before);
+	});
+
+	it("does not hand out the free kits again after the account is deleted", async () => {
+		const signIn = async () => cookies(await call("/sign-in/telegram", "", await telegram(77)));
+		const who = () =>
+			ctx.d1
+				.prepare("select user_id id, free_kits_before before from account join user on user.id = user_id where account_id = '77'")
+				.first<{ id: string; before: number }>();
+
+		const cookie = await signIn();
+		const first = await who();
+		await ctx.d1.batch(
+			["l1", "l2"].map((l) =>
+				ctx.d1.prepare("insert into kit (user_id,listing_id,company,title,url,created_at) values (?,?,'c','t','u',0)").bind(first?.id, l),
+			),
+		);
+		expect((await call("/delete-user", cookie, {})).status).toBe(200);
+		expect(await who()).toBeNull();
+
+		const again = await signIn();
+		const second = await who();
+		expect(second?.id).not.toBe(first?.id);
+		expect(second?.before).toBe(2);
+		expect(await kitsLeft(getDb(ctx.d1), { id: second?.id ?? "", role: "user" })).toBe(0);
+		// Deleting a second time must not wipe the record.
+		await call("/delete-user", again, {});
+		await signIn();
+		expect((await who())?.before).toBe(2);
 	});
 });
