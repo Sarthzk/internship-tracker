@@ -13,6 +13,7 @@ from tracker.fetchers import (  # noqa: F401  (registers fetchers)
     oracle_hcm,
     phenom,
     smartrecruiters,
+    successfactors,
     workable,
     workday,
     zoho_recruit,
