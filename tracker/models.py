@@ -136,6 +136,8 @@ CompanyTag = Literal[
     "Finance",
     "Industrial",
     "Consumer",
+    "Consulting",
+    "Media",
 ]
 
 

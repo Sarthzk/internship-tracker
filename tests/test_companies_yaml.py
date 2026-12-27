@@ -2,7 +2,8 @@ import re
 from pathlib import Path
 
 from tracker.fetchers import get_fetcher
-from tracker.models import load_companies
+from tracker.filters import keep
+from tracker.models import RawPosting, load_companies
 
 COMPANIES_YAML = Path(__file__).resolve().parent.parent / "data" / "companies.yaml"
 
@@ -187,3 +188,23 @@ def test_yaml_merge_keys_still_load(tmp_path):
         encoding="utf-8",
     )
     assert [c.slug for c in load_companies(path)] == ["acme"]
+
+
+def test_non_tech_employers_keep_keywordless_titles_out_of_tech():
+    company = {c.slug: c for c in load_companies(COMPANIES_YAML)}["snitch"]
+
+    def category(title: str) -> str:
+        posting = RawPosting(
+            company_slug=company.slug,
+            source="keka",
+            external_id="1",
+            title=title,
+            locations=["Bengaluru, India"],
+            url="https://snitch.keka.com/careers/jobdetails/1",
+        )
+        non_tech = any(re.search(p, title, re.IGNORECASE) for p in company.non_tech_titles)
+        return keep(posting, non_tech=non_tech).value
+
+    assert category("Category Intern - Long Tail") == "non_tech"
+    assert category("Software Engineer Intern") == "swe"
+    assert category("Data Science Intern") == "data_ml"
