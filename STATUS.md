@@ -6,8 +6,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 996 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 22 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-27 | 0 |
+| AMD | custom | ⚠️ failing for 997 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 23 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-27 | 0 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
@@ -18,6 +18,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 3 |
 | HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
+| Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
@@ -25,7 +26,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
-| Zebra Technologies | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-27 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-27 | 2 |
@@ -140,7 +140,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | IMC Trading | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Impact Analytics | keka | ✅ OK | 2026-12-27 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-27 | 0 |
-| Invesco | workday | ✅ OK | 2026-12-27 | 0 |
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-27 | 0 |
 | JFrog | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | John Deere | eightfold | ✅ OK | 2026-12-27 | 0 |
@@ -241,6 +240,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | WPP | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | WPP Media | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Zapier | ashby | ✅ OK | 2026-12-27 | 0 |
+| Zebra Technologies | workday | ✅ OK | 2026-12-27 | 0 |
 | Zenoti | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Zeta | lever | ✅ OK | 2026-12-27 | 0 |
 | Zeta Global | greenhouse | ✅ OK | 2026-12-27 | 0 |
