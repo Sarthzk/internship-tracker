@@ -2,18 +2,17 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 230 OK · 1 failing · 12 blocked by site protection · 27 not tracked · Last updated: 2026-12-27 (IST)
+**243 companies tracked** · 231 OK · 1 failing · 11 blocked by site protection · 27 not tracked · Last updated: 2026-12-27 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 953 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 954 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
-| Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
-| GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 3 |
+| Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
@@ -86,6 +85,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cerebras | ashby | ✅ OK | 2026-12-27 | 0 |
 | Certa | ashby | ✅ OK | 2026-12-27 | 1 |
 | Ciena | workday | ✅ OK | 2026-12-27 | 0 |
+| Cigna | workday | ✅ OK | 2026-12-27 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-27 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2026-12-27 | 0 |
 | CloudSEK | greenhouse | ✅ OK | 2026-12-27 | 4 |
@@ -113,7 +113,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | F5 | workday | ✅ OK | 2026-12-27 | 2 |
 | FamPay | lever | ✅ OK | 2026-12-27 | 0 |
 | Fastly | greenhouse | ✅ OK | 2026-12-27 | 0 |
-| Fidelity Investments | workday | ✅ OK | 2026-12-27 | 0 |
 | Figma | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Fiserv | phenom | ✅ OK | 2026-12-27 | 0 |
 | Fivetran | greenhouse | ✅ OK | 2026-12-27 | 0 |
@@ -121,6 +120,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-27 | 0 |
 | Gainsight | ashby | ✅ OK | 2026-12-27 | 0 |
 | GE HealthCare | workday | ✅ OK | 2026-12-27 | 0 |
+| GE Vernova | workday | ✅ OK | 2026-12-27 | 3 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2026-12-27 | 2 |
 | GitLab | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Glance | greenhouse | ✅ OK | 2026-12-27 | 0 |
