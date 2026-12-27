@@ -13,6 +13,7 @@ export function useMe() {
 		saved: new Set(data?.saved),
 		profile: data?.profile ?? null,
 		askedPass: data?.askedPass ?? false,
+		watch: data?.watch ?? null,
 	};
 }
 

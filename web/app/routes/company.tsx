@@ -2,6 +2,7 @@ import { data, Link } from "react-router";
 import { getDb } from "~/.server/db";
 import { readHistory, readListings } from "~/.server/ingest";
 import { type Item, ListingCard } from "~/components/ListingCard";
+import { WatchButton } from "~/components/WatchButton";
 import { isNew } from "~/lib/filters";
 import { ages, monthName, plural } from "~/lib/format";
 import { groupPostings } from "~/lib/group";
@@ -31,6 +32,7 @@ export async function loader({ params, context }: Route.LoaderArgs) {
 		...ages(l, now),
 	});
 	return {
+		slug: params.slug,
 		history,
 		company: all[0].company,
 		openCount: all.filter((l) => l.status === "open").length,
@@ -40,7 +42,7 @@ export async function loader({ params, context }: Route.LoaderArgs) {
 }
 
 export default function Company({ loaderData }: Route.ComponentProps) {
-	const { company, open, openCount, closed, history } = loaderData;
+	const { slug, company, open, openCount, closed, history } = loaderData;
 	const seen = history.reduce((sum, [, n]) => sum + n, 0);
 	return (
 		<main className="container page">
@@ -54,6 +56,7 @@ export default function Company({ loaderData }: Route.ComponentProps) {
 						<strong className="num">{openCount}</strong> open in India
 					</span>
 				</p>
+				<WatchButton slug={slug} company={company} />
 			</div>
 			{open.length ? (
 				<ul className="list">

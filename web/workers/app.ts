@@ -1,6 +1,7 @@
 import { type AlertJob, consumeAlerts, telegramSender } from "../app/.server/alerts";
 import { getDb } from "../app/.server/db";
 import { type DigestJob, sendDigest } from "../app/.server/digest";
+import { passMode } from "../app/.server/plan";
 import { HUB_SHARDS, hubName } from "../app/lib/hub-shards";
 import { clientKey, guard, overLimit, tooMany } from "./guard";
 import { syncMemberHint } from "./member";
@@ -117,6 +118,11 @@ export default {
 		if (!alerts.length) return;
 		const token = env.TELEGRAM_LOGIN_BOT_TOKEN;
 		if (!token) throw new Error("TELEGRAM_LOGIN_BOT_TOKEN is not set"); // retried, then dead-lettered
-		await consumeAlerts(alerts, { db, queue: env.ALERTS, send: telegramSender(token) });
+		await consumeAlerts(alerts, {
+			db,
+			queue: env.ALERTS,
+			send: telegramSender(token),
+			mode: passMode(env),
+		});
 	},
 } satisfies ExportedHandler<Env, AlertJob | DigestJob>;

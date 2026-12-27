@@ -31,7 +31,7 @@ export default function Privacy({ loaderData: { ai, many } }: Route.ComponentPro
 				</p>
 				<p>
 					If you have a ZeroYOE pass, we store when it ends and how you got it, and we mark which
-					application kits were made with it.
+					application kits were made with it, and which companies you watch.
 				</p>
 				<h2>What we do not do</h2>
 				<p>

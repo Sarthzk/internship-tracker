@@ -10,6 +10,7 @@ import {
 } from "react-router";
 import { aiReady } from "./.server/ai";
 import { getUser } from "./.server/auth";
+import { passMode } from "./.server/plan";
 import type { Route } from "./+types/root";
 import { Footer, Header } from "./components/Header";
 import "./app.css";
@@ -25,7 +26,7 @@ const THEME_SCRIPT = `try{var t=localStorage.getItem("theme");if(t!=="light"&&t!
 
 export async function loader({ request, context }: Route.LoaderArgs) {
 	const env = context.cloudflare.env;
-	return { user: await getUser(request, env), kit: aiReady(env) };
+	return { user: await getUser(request, env), kit: aiReady(env), passOpen: passMode(env) === "on" };
 }
 
 export function Layout({ children }: { children: React.ReactNode }) {

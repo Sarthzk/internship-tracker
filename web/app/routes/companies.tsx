@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router";
 import { getDb } from "~/.server/db";
 import { readListings } from "~/.server/ingest";
+import { WatchButton } from "~/components/WatchButton";
 import { listCompanies } from "~/lib/companies";
 import { SITE_NAME } from "~/lib/site";
 import type { Route } from "./+types/companies";
@@ -58,6 +59,7 @@ export default function Companies({ loaderData }: Route.ComponentProps) {
 								<span>{c.name}</span>
 								<span className="posted">{c.open ? `${c.open} open` : "none now"}</span>
 							</Link>
+							<WatchButton slug={c.slug} company={c.name} />
 						</li>
 					))}
 				</ul>
