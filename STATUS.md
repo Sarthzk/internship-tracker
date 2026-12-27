@@ -2,19 +2,22 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 230 OK · 2 failing · 11 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
+**243 companies tracked** · 227 OK · 4 failing · 12 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1002 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 28 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-27 | 0 |
+| AMD | custom | ⚠️ failing for 1003 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 29 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-27 | 0 |
+| EY | successfactors | ⚠️ failing for 1 run: ConnectTimeout: | 2026-12-27 | 0 |
+| Reckitt | successfactors | ⚠️ failing for 1 run: ConnectTimeout: | 2026-12-27 | 0 |
+| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
-| Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
+| Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 2 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
@@ -23,7 +26,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-27 | 2 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-27 | 0 |
-| Analog Devices | workday | ✅ OK | 2026-12-27 | 0 |
 | Apple | custom | ✅ OK | 2026-12-27 | 0 |
 | Applied Materials | workday | ✅ OK | 2026-12-27 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-27 | 0 |
@@ -58,6 +60,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Uber | oracle_hcm | ✅ OK | 2026-12-27 | 0 |
 | Wells Fargo | workday | ✅ OK | 2026-12-27 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-27 | 0 |
+| Abbott | workday | ✅ OK | 2026-12-27 | 0 |
 | Accenture | workday | ✅ OK | 2026-12-27 | 0 |
 | Adyen | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Agnikul Cosmos | zoho_recruit | ✅ OK | 2026-12-27 | 0 |
@@ -110,7 +113,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ericsson | eightfold | ✅ OK | 2026-12-27 | 0 |
 | EXL | oracle_hcm | ✅ OK | 2026-12-27 | 0 |
 | Extreme Networks | lever | ✅ OK | 2026-12-27 | 0 |
-| EY | successfactors | ✅ OK | 2026-12-27 | 0 |
 | F5 | workday | ✅ OK | 2026-12-27 | 2 |
 | FamPay | lever | ✅ OK | 2026-12-27 | 0 |
 | Fastly | greenhouse | ✅ OK | 2026-12-27 | 0 |
@@ -163,7 +165,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mixpanel | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Monks | greenhouse | ✅ OK | 2026-12-27 | 0 |
-| Motorola Solutions | workday | ✅ OK | 2026-12-27 | 1 |
 | Nasdaq | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Navan | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Netomi | lever | ✅ OK | 2026-12-27 | 0 |
@@ -189,7 +190,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | PubMatic | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-27 | 0 |
-| Reckitt | successfactors | ✅ OK | 2026-12-27 | 0 |
 | Richpanel | workable | ✅ OK | 2026-12-27 | 1 |
 | Roblox | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Rockwell Automation | workday | ✅ OK | 2026-12-27 | 0 |
