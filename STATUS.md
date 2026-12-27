@@ -2,11 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 226 OK · 1 failing · 16 blocked by site protection · 27 not tracked · Last updated: 2026-12-27 (IST)
+**243 companies tracked** · 228 OK · 1 failing · 14 blocked by site protection · 27 not tracked · Last updated: 2026-12-27 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 959 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 960 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
@@ -15,10 +15,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
-| Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
-| Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 2 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
@@ -167,6 +165,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mixpanel | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Monks | greenhouse | ✅ OK | 2026-12-27 | 0 |
+| Motorola Solutions | workday | ✅ OK | 2026-12-27 | 1 |
 | Nasdaq | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Navan | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Netomi | lever | ✅ OK | 2026-12-27 | 0 |
@@ -207,6 +206,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Signzy | keka | ✅ OK | 2026-12-27 | 0 |
 | Skyroot Aerospace | zoho_recruit | ✅ OK | 2026-12-27 | 0 |
 | Snitch | keka | ✅ OK | 2026-12-27 | 0 |
+| Sprinklr | workday | ✅ OK | 2026-12-27 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | State Street | workday | ✅ OK | 2026-12-27 | 0 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-27 | 0 |
