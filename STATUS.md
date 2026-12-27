@@ -2,18 +2,17 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 220 OK · 2 failing · 21 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
+**243 companies tracked** · 222 OK · 2 failing · 19 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 999 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 25 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-27 | 0 |
+| AMD | custom | ⚠️ failing for 1000 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 26 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-27 | 0 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
 | Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
-| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 2 |
@@ -24,7 +23,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
-| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 2 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
@@ -80,6 +78,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-27 | 0 |
+| Baxter | workday | ✅ OK | 2026-12-27 | 0 |
 | BharatPe | freshteam | ✅ OK | 2026-12-27 | 0 |
 | Binance | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | BiteSpeed | keka | ✅ OK | 2026-12-27 | 0 |
@@ -213,6 +212,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Stryker | workday | ✅ OK | 2026-12-27 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-27 | 0 |
+| Target | workday | ✅ OK | 2026-12-27 | 2 |
 | Tekion | ashby | ✅ OK | 2026-12-27 | 0 |
 | Temporal | ashby | ✅ OK | 2026-12-27 | 0 |
 | Tenstorrent | greenhouse | ✅ OK | 2026-12-27 | 0 |
