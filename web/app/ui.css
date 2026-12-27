@@ -124,10 +124,17 @@
 	.menu {
 		top: 46px;
 	}
-	/* A blurred top bar would trap the fixed bottom bar inside itself. */
+	/* On a phone the top bar scrolls away with the page. Stuck, it covered the top of pages in in-app
+	   browsers (seen in the Google app on iPhone). The bottom bar is what stays.
+	   A blurred top bar would also trap the fixed bottom bar inside itself. */
 	.topbar {
+		position: relative;
 		backdrop-filter: none;
 		background: var(--color-paper);
+	}
+	/* Nothing is stuck at the top, so a jump to a section needs only a little air. */
+	html {
+		scroll-padding-top: var(--space-sm);
 	}
 	body {
 		padding-bottom: calc(var(--bottom-bar) + env(safe-area-inset-bottom));
@@ -1254,6 +1261,13 @@ dialog.confirm::backdrop {
 	.btn-sm {
 		min-height: 36px;
 		padding: 0 var(--space-sm);
+	}
+	/* The top bar is not stuck on a phone, so these need no room for it. */
+	.notice-bar {
+		top: var(--space-xs);
+	}
+	.kit section {
+		scroll-margin-top: 0;
 	}
 	.topbar .btn-sm {
 		min-height: 32px;
