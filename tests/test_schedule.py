@@ -86,3 +86,40 @@ async def test_a_company_that_is_not_due_is_left_untouched(tmp_path):
     assert "acme" not in summary.ok and "acme" not in summary.failed
     assert "acme" not in load_health(tmp_path / "health.json")
     assert load_listings(tmp_path / "listings.json") == []
+
+
+def workday(slug: str = "acme") -> Company:
+    return Company(
+        name=slug.title(),
+        slug=slug,
+        tier=1,
+        ats="workday",
+        ats_config={"host": "a.wd1.myworkdayjobs.com", "tenant": "a", "site": "b"},
+        enabled=True,
+    )
+
+
+def test_workday_is_read_every_30_minutes_or_every_2_hours_if_it_never_posted():
+    assert sum(slots(workday())) == 48
+    quiet = [
+        is_due(workday(), DAY + timedelta(minutes=15 * n), has_listings=False) for n in range(96)
+    ]
+    assert sum(quiet) == 12
+
+
+async def test_workday_is_left_alone_after_repeated_blocks():
+    from tracker import main
+    from tracker.fetchers.base import BlockedError
+
+    async def refuse(company, client):
+        raise BlockedError("blocked")
+
+    original, main.fetchers.get_fetcher = main.fetchers.get_fetcher, lambda c: refuse
+    try:
+        blocked: list[str] = []
+        outcomes = [
+            await main.fetch_company(workday(f"c{n}"), None, blocked=blocked) for n in range(5)
+        ]
+    finally:
+        main.fetchers.get_fetcher = original
+    assert [o.skipped for o in outcomes] == [False, False, False, True, True]

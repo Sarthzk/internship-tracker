@@ -8,6 +8,7 @@ import contextlib
 import logging
 import os
 import re
+import zlib
 from collections import Counter
 from collections.abc import Mapping, Sequence
 from dataclasses import dataclass, field
@@ -21,6 +22,7 @@ from tracker import fetchers, publish, quality, readme, site_export
 from tracker.derive import is_non_tech
 from tracker.descriptions import can_fetch, fetch_description, to_text
 from tracker.diff import MergeResult, merge, prune_closed
+from tracker.fetchers.base import BlockedError
 from tracker.filters import keep
 from tracker.guards import find_id_churn
 from tracker.health import (
@@ -94,6 +96,7 @@ class FetchOutcome:
     company: Company
     postings: list[RawPosting] | None = None
     error: str | None = None
+    skipped: bool = False  # not asked: the platform had blocked us too often this run
 
 
 @dataclass
@@ -110,6 +113,10 @@ class RunSummary:
         return sum(1 for li in self.merge.listings if li.status == "open")
 
 
+# After this many Workday blocks in one run, leave Workday alone until the next run.
+WORKDAY_BLOCK_LIMIT = 3
+
+
 def make_gates() -> dict[AtsType, asyncio.Semaphore]:
     return {ats: asyncio.Semaphore(n) for ats, n in PLATFORM_CONCURRENCY.items()}
 
@@ -119,6 +126,7 @@ async def fetch_company(
     client: httpx.AsyncClient,
     timeout: float = FETCH_TIMEOUT,
     gate: asyncio.Semaphore | None = None,
+    blocked: list[str] | None = None,
 ) -> FetchOutcome:
     """Never raises: one company failing must not crash the run.
 
@@ -129,11 +137,15 @@ async def fetch_company(
         return FetchOutcome(company, error=f"no fetcher for ats={company.ats}")
     try:
         async with gate or contextlib.nullcontext():
+            if blocked is not None and len(blocked) >= WORKDAY_BLOCK_LIMIT:
+                return FetchOutcome(company, skipped=True)
             postings = await asyncio.wait_for(fetch(company, client), timeout)
         return FetchOutcome(company, postings=postings)
     except TimeoutError:
         return FetchOutcome(company, error=f"TimeoutError: no answer within {timeout:.0f}s")
     except Exception as exc:  # noqa: BLE001 - deliberately broad, see docstring
+        if blocked is not None and isinstance(exc, BlockedError):
+            blocked.append(company.slug)
         # Message only: httpx errors can embed request URLs.
         return FetchOutcome(company, error=f"{type(exc).__name__}: {exc}"[:300])
 
@@ -201,12 +213,31 @@ async def run(
 ) -> RunSummary:
     now = now or datetime.now(UTC)
     enabled = [c for c in companies if c.enabled]
-    due = [c for c in enabled if is_due(c, now)]  # the others are left untouched this run
-    gates = make_gates()
-    outcomes = await asyncio.gather(*(fetch_company(c, client, gate=gates.get(c.ats)) for c in due))
-
     listings_path, health_path = data_dir / "listings.json", data_dir / "health.json"
     existing = load_listings(listings_path)
+    posted = {li.company_slug for li in existing}
+    # The others are left untouched this run.
+    due = [c for c in enabled if is_due(c, now, has_listings=c.slug in posted)]
+    # A different order each run, so an early stop does not always skip the same companies.
+    due.sort(key=lambda c: zlib.crc32(f"{c.slug}{now:%d%H%M}".encode()))
+    gates = make_gates()
+    blocked: list[str] = []  # Workday companies blocked in this run
+    outcomes = await asyncio.gather(
+        *(
+            fetch_company(
+                c,
+                client,
+                gate=gates.get(c.ats),
+                blocked=blocked if c.ats == AtsType.workday else None,
+            )
+            for c in due
+        )
+    )
+    skipped = [o for o in outcomes if o.skipped]
+    if skipped:
+        log.warning("workday: %d blocked, %d left for the next run", len(blocked), len(skipped))
+    outcomes = [o for o in outcomes if not o.skipped]  # as if not due: nothing is recorded
+
     health = load_health(health_path)
     summary = RunSummary()
     fetched: dict[str, list[Listing]] = {}

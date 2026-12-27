@@ -13,8 +13,8 @@
 # non_tech_titles: the same, but kept for the website as non-tech (not in the channel or README)
 # link_hosts:  optional extra hostnames posting links may use (the company's own careers site);
 #              links on any other host are held for the owner's review (tracker/linkcheck.py)
-# check_every_minutes: optional, a multiple of 15 (the run interval, default 15). All companies use
-#              the default; leave it out.
+# check_every_minutes: optional, a multiple of 15 (the run interval, default 15). Leave it out:
+#              tracker/schedule.py already reads Workday less often.
 
 companies:
   - name: Google
