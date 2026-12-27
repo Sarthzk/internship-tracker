@@ -2,25 +2,27 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 232 OK · 1 failing · 10 blocked by site protection · 27 not tracked · Last updated: 2026-12-27 (IST)
+**243 companies tracked** · 231 OK · 1 failing · 11 blocked by site protection · 27 not tracked · Last updated: 2026-12-27 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 955 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
+| AMD | custom | ⚠️ failing for 956 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
+| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
+| Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-27 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-27 | 2 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-27 | 0 |
+| Analog Devices | workday | ✅ OK | 2026-12-27 | 0 |
 | Apple | custom | ✅ OK | 2026-12-27 | 0 |
 | Applied Materials | workday | ✅ OK | 2026-12-27 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-27 | 0 |
@@ -155,7 +157,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lowe's | phenom | ✅ OK | 2026-12-27 | 0 |
 | LSEG | workday | ✅ OK | 2026-12-27 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2026-12-27 | 0 |
-| Medtronic | workday | ✅ OK | 2026-12-27 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-27 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-27 | 0 |
 | Minfy | keka | ✅ OK | 2026-12-27 | 1 |
@@ -193,7 +194,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Rockwell Automation | workday | ✅ OK | 2026-12-27 | 0 |
 | RTX | phenom | ✅ OK | 2026-12-27 | 0 |
 | S&P Global | workday | ✅ OK | 2026-12-27 | 1 |
-| Sabre | workday | ✅ OK | 2026-12-27 | 0 |
 | SambaNova | greenhouse | ✅ OK | 2026-12-27 | 1 |
 | Samsara | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-12-27 | 0 |

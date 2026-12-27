@@ -8,10 +8,13 @@ import { getDb } from "~/.server/db";
 import { canEmail, emailOn } from "~/.server/digest";
 import { getResume, RESUME_MAX } from "~/.server/kit";
 import { getProfile } from "~/.server/personal";
+import { passFeatures, passMode } from "~/.server/plan";
 import { account } from "~/.server/schema";
+import { listWatches } from "~/.server/watch";
 import { ConnectAccounts, PROVIDER_NAMES } from "~/components/ConnectAccounts";
 import { Picks } from "~/components/Picks";
 import { ResumeCard } from "~/components/ResumeCard";
+import { WatchCard } from "~/components/WatchCard";
 import { authClient } from "~/lib/auth-client";
 import { CITY_NAMES, canonicalCity } from "~/lib/cities";
 import { CATEGORY_LABEL } from "~/lib/filters";
@@ -29,14 +32,17 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 	const env = context.cloudflare.env;
 	const db = getDb(env.DB);
 	// All at once: one after another, each read was a wait of its own.
-	const [rows, profile, telegram, alerts, resume, email] = await Promise.all([
+	const [rows, profile, telegram, alerts, resume, email, watches, pass] = await Promise.all([
 		db.select({ providerId: account.providerId }).from(account).where(eq(account.userId, user.id)),
 		getProfile(db, user.id),
 		hasTelegram(db, user.id),
 		alertsOn(db, user.id),
 		aiReady(env) ? getResume(db, user.id) : null,
 		env.RESEND_API_KEY ? emailOn(db, user.id) : null,
+		listWatches(db, user.id),
+		passFeatures(env, db, user),
 	]);
+	const bot = env.TELEGRAM_LOGIN_BOT_USERNAME;
 	return {
 		user,
 		providers: [...new Set(rows.map((r) => r.providerId))],
@@ -44,6 +50,17 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		telegram,
 		alertsOn: alerts,
 		dailyLimit: DAILY_LIMIT,
+		// Once the pass is on, alerts are part of it.
+		alertsPaused: passMode(env) === "on" && !pass,
+		watch:
+			pass || watches.length
+				? {
+						companies: watches,
+						active: pass,
+						reachable: telegram && alerts,
+						botUrl: bot ? `https://t.me/${bot.replace(/^@/, "")}` : null,
+					}
+				: null,
 		resume: aiReady(env) ? { text: resume?.text ?? "", max: RESUME_MAX } : null,
 		// null hides the daily email until it can actually be sent.
 		email: env.RESEND_API_KEY ? { can: canEmail(user), on: Boolean(email) } : null,
@@ -91,6 +108,7 @@ export default function Account({ loaderData }: Route.ComponentProps) {
 					<a href="#profile">Profile</a>
 					{loaderData.resume ? <a href="#resume">Resume</a> : null}
 					<a href="#alerts">Alerts</a>
+					{loaderData.watch ? <a href="#watch">Company watch</a> : null}
 					<a href="#sign-in">Sign-in methods</a>
 					<a href="#data">Your data</a>
 				</nav>
@@ -193,11 +211,13 @@ export default function Account({ loaderData }: Route.ComponentProps) {
 							</toggle.Form>
 						) : null}
 						<p className="notice">
-							{!telegram
-								? "Connect Telegram under Sign-in methods to get alerts there."
-								: !profile
-									? "Save your profile above first, then switch alerts on."
-									: alertSummary(profile, loaderData.dailyLimit)}
+							{loaderData.alertsPaused
+								? "Paused: personal Telegram alerts are part of the pass."
+								: !telegram
+									? "Connect Telegram under Sign-in methods to get alerts there."
+									: !profile
+										? "Save your profile above first, then switch alerts on."
+										: alertSummary(profile, loaderData.dailyLimit)}
 						</p>
 						{email?.can && profile ? (
 							<mail.Form method="post" action="/api/me">
@@ -226,6 +246,8 @@ export default function Account({ loaderData }: Route.ComponentProps) {
 							</p>
 						) : null}
 					</section>
+
+					{loaderData.watch ? <WatchCard {...loaderData.watch} /> : null}
 
 					<ConnectAccounts
 						connected={providers}

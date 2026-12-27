@@ -216,6 +216,88 @@ describe("alert queue", () => {
 		expect(await deliver(match, ok)).toBe(30);
 	});
 
+	/* Company watch. Users want Pune; the watched roles are in Delhi. */
+	const addPass = (id: string, endsAt = Date.now() + 3600_000) =>
+		ctx.d1.prepare("insert into pass values (?1,?2,'gift',0,0,0)").bind(id, endsAt).run();
+	const addWatch = (id: string) =>
+		ctx.d1.prepare("insert into watch values (?1,'acme','Acme',0)").bind(id).run();
+	async function run(mode: "off" | "admin" | "on", between?: () => Promise<unknown>) {
+		for (let job = q.jobs.shift(); job; job = q.jobs.shift()) {
+			if (job.body.kind === "send") await between?.();
+			await consumeAlerts(
+				[{ ...job, ack: () => {}, retry: () => {} }],
+				{ db, queue: q.queue, send: async (c, h) => (sent.push(`${c}|${h}`), "ok"), mode },
+			);
+		}
+	}
+	const titles = () => sent.map((s) => s.match(/^\d+\|(You watch[^\n]*\n)?<b>(.*?)<\/b>/)?.slice(1));
+
+	it("tells a pass holder about a watched company outside their cities, once, and says why", async () => {
+		await addUser("A", "111");
+		await addUser("B", "222"); // watches, but the pass has ended
+		await addPass("A");
+		await addPass("B", 1);
+		await addWatch("A");
+		await addWatch("B");
+		const away = await addListings(1, 1, { cities: ["Delhi"] });
+		const both = await addListings(2, 1);
+		await enqueueAlerts(q.queue, [...away, ...both]);
+		await run("off");
+		expect(sent.filter((s) => s.startsWith("111|"))).toHaveLength(2);
+		expect(sent.filter((s) => s.startsWith("111|You watch Acme &lt;Co&gt;\n"))).toHaveLength(2);
+		// Without a running pass: only what the profile asks for, as before.
+		expect(sent.filter((s) => s.startsWith("222|"))).toEqual([expect.stringContaining("Intern 2")]);
+		expect(sent.find((s) => s.startsWith("222|"))).not.toContain("You watch");
+		expect(await rows()).toBe(3);
+	});
+
+	it("never watches past a stated batch", async () => {
+		await addUser("A", "111");
+		await ctx.d1.prepare("update profile set grad_year=2027").run();
+		await addPass("A");
+		await addWatch("A");
+		await enqueueAlerts(q.queue, await addListings(1, 1, { cities: ["Delhi"], batches: [2028] }));
+		await run("off");
+		expect(sent).toEqual([]);
+	});
+
+	it("puts watched roles first when the day's limit runs short", async () => {
+		await addUser("A", "111");
+		await addPass("A");
+		await addWatch("A");
+		const plain = await addListings(1, DAILY_LIMIT, { company_slug: "other" });
+		const mine = await addListings(100, 1, { cities: ["Delhi"] });
+		await enqueueAlerts(q.queue, [...plain, ...mine]);
+		await run("off");
+		expect(sent).toHaveLength(DAILY_LIMIT);
+		expect(titles()[0]?.[1]).toBe("Intern 100");
+	});
+
+	it("sends to pass holders and admins only once the pass is on", async () => {
+		await addUser("A", "111");
+		await addUser("B", "222");
+		await addUser("C", "333");
+		await addPass("A");
+		await ctx.d1.prepare("update user set role='admin' where id='C'").run();
+		await enqueueAlerts(q.queue, await addListings(1, 1));
+		await run("on");
+		expect(sent.map((s) => s.slice(0, 3)).sort()).toEqual(["111", "333"]);
+	});
+
+	it("checks the pass and the watch again just before sending", async () => {
+		await addUser("A", "111");
+		await addPass("A");
+		await addWatch("A");
+		await enqueueAlerts(q.queue, await addListings(1, 1));
+		await run("on", () => ctx.d1.prepare("update pass set ends_at=1").run());
+		expect(sent).toEqual([]);
+		await ctx.d1.prepare("update pass set ends_at=?").bind(Date.now() + 3600_000).run();
+		await enqueueAlerts(q.queue, await addListings(2, 1, { cities: ["Delhi"] }));
+		await run("off", () => ctx.d1.prepare("delete from watch").run());
+		expect(sent).toEqual([]);
+		expect(await rows()).toBe(0);
+	});
+
 	it("finds subscribers through the index", async () => {
 		const plan = await ctx.d1.prepare("explain query plan select user_id from profile where alerts_on=1 and user_id>'' order by user_id limit 100").all<{ detail: string }>();
 		expect(plan.results.map((r) => r.detail).join()).toContain("profile_alerts");

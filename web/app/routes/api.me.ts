@@ -16,7 +16,8 @@ import {
 	trackListing,
 	updateApplication,
 } from "~/.server/personal";
-import { hasPass } from "~/.server/plan";
+import { hasPass, passFeatures } from "~/.server/plan";
+import { addWatch, listWatches, removeWatch, sendTest } from "~/.server/watch";
 import { canonicalCity } from "~/lib/cities";
 import { safeNext } from "~/lib/safe-next";
 import type { Route } from "./+types/api.me";
@@ -37,14 +38,17 @@ const intent = z.discriminatedUnion("intent", [
 export async function loader({ request, context }: Route.LoaderArgs) {
 	const env = context.cloudflare.env;
 	const user = await getUser(request, env);
-	if (!user) return { user: null, saved: [], profile: null, askedPass: false, pass: null };
+	if (!user)
+		return { user: null, saved: [], profile: null, askedPass: false, pass: null, watch: null };
 	const db = getDb(env.DB);
-	const [marks, prof, askedPass, held, row] = await Promise.all([
+	const [marks, prof, askedPass, held, row, watches, features] = await Promise.all([
 		listBookmarks(db, user.id),
 		getProfile(db, user.id),
 		wantsPass(db, user.id),
 		hasPass(db, user),
 		getPass(db, user.id),
+		listWatches(db, user.id),
+		passFeatures(env, db, user),
 	]);
 	return {
 		user: { name: user.name, role: user.role },
@@ -61,6 +65,8 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		pass: held
 			? { endsAt: row && row.endsAt.getTime() > Date.now() ? row.endsAt.getTime() : null }
 			: null,
+		// null hides the Watch buttons.
+		watch: features ? watches.map((w) => w.slug) : null,
 	};
 }
 
@@ -84,6 +90,24 @@ export async function action({ request, context }: Route.ActionArgs) {
 		const on = form.get("on") === "1";
 		const allowed = !on || (Boolean(env.RESEND_API_KEY) && canEmail(user));
 		return { ok: allowed && (await setEmail(db, user.id, on)) };
+	}
+
+	if (form.get("intent") === "watch") {
+		const slug = String(form.get("slug") ?? "").slice(0, 80);
+		// Removing is always allowed: it is the student's own list.
+		if (form.get("on") !== "1") {
+			await removeWatch(db, user.id, slug);
+			return { ok: true };
+		}
+		if (!(await passFeatures(env, db, user))) return new Response("Not found", { status: 404 });
+		return { ok: await addWatch(db, user, slug) };
+	}
+
+	if (form.get("intent") === "test") {
+		const token = env.TELEGRAM_LOGIN_BOT_TOKEN;
+		if (!token || !(await passFeatures(env, db, user)))
+			return new Response("Not found", { status: 404 });
+		return { test: await sendTest(db, user.id, token) };
 	}
 
 	if (form.get("intent") === "pass") {

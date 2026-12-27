@@ -6,7 +6,7 @@ import { endPass, getPass, givePass, passAccounts } from "~/.server/pass";
 import { hasPass, passMode } from "~/.server/plan";
 import { loader as exportData } from "~/routes/account.export";
 import { action as adminAction, loader as adminLoader } from "~/routes/admin";
-import { loader as me } from "~/routes/api.me";
+import { loader as me, action as meAction } from "~/routes/api.me";
 import { makeD1 } from "./helpers/d1";
 
 const HOUR = 3600_000;
@@ -236,6 +236,15 @@ describe("pages", () => {
 		expect(await hasPass(db, student)).toBe(false);
 		const bad = { intent: "pass-give", userId: "asha", days: "9999" };
 		expect(await adminAction(args("/admin", cookie, bad))).toMatchObject({ status: 400 });
+	});
+
+	it("keeps watching and test messages to pass holders", async () => {
+		const { cookie, id } = await signIn("user");
+		for (const form of [{ intent: "watch", slug: "acme", on: "1" }, { intent: "test" }])
+			expect(await meAction(args("/api/me", cookie, form))).toMatchObject({ status: 404 });
+		expect((await me(args("/api/me", cookie))).watch).toBeNull();
+		await givePass(db, id, 1);
+		expect((await me(args("/api/me", cookie))).watch).toEqual([]);
 	});
 
 	it("tells the student about their pass, exports it and deletes it with the account", async () => {

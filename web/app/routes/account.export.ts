@@ -6,6 +6,7 @@ import { emailOn } from "~/.server/digest";
 import { getPass } from "~/.server/pass";
 import { getProfile, listApplications, listBookmarks } from "~/.server/personal";
 import { account, kit, passInterest, resume, session } from "~/.server/schema";
+import { listWatches } from "~/.server/watch";
 import type { Route } from "./+types/account.export";
 
 /** Everything we hold about the signed-in user (DPDP access right). Tokens and secrets are left out.
@@ -43,6 +44,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 					(await db.select().from(passInterest).where(eq(passInterest.userId, user.id)))[0]
 						?.createdAt ?? null,
 				pass: await getPass(db, user.id),
+				watchedCompanies: await listWatches(db, user.id),
 				settings: {
 					telegramAlerts: await alertsOn(db, user.id),
 					dailyEmail: await emailOn(db, user.id),
