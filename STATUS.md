@@ -6,7 +6,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 970 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 971 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
@@ -24,7 +24,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 1 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 2 |
-| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
+| Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-27 | 1 |
@@ -219,8 +219,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thermo Fisher Scientific | phenom | ✅ OK | 2026-12-27 | 0 |
 | Think41 | keka | ✅ OK | 2026-12-27 | 0 |
 | Third Bridge | greenhouse | ✅ OK | 2026-12-27 | 0 |
-| Thomson Reuters | workday | ✅ OK | 2026-12-27 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-27 | 0 |
+| TransUnion | workday | ✅ OK | 2026-12-27 | 0 |
 | Truemeds | keka | ✅ OK | 2026-12-27 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-27 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-27 | 0 |
