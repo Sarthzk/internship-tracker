@@ -5050,7 +5050,7 @@
     "cities": [
       "Hyderabad"
     ],
-    "closed_at": "2026-12-24T19:45:48.383809+00:00",
+    "closed_at": null,
     "company": "Cigna",
     "company_slug": "cigna",
     "date_posted": null,
@@ -5059,9 +5059,14 @@
     "first_seen": "2026-12-24T08:31:05.545578+00:00",
     "id": "workday:cigna:26015537-1",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "Machine learning",
+      "Python",
+      "Java",
+      "React"
+    ],
     "start_year": 2027,
-    "status": "closed",
+    "status": "open",
     "stipend": null,
     "term": "unknown",
     "title": "HIH - Co-Op/Intern (Non-US Only)",

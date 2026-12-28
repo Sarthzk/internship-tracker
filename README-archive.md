@@ -2,7 +2,7 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**395 closed** · Last updated: 2026-12-28 (IST)
+**394 closed** · Last updated: 2026-12-28 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
@@ -13,7 +13,6 @@ Listings that are no longer on the company's career page. [Back to the open inte
 | GE Vernova<br><sub>Industrial</sub> | Research Intern - Electrical Systems<br><sub>🎓 Masters/PhD in Electrical Engineering</sub> | Bengaluru | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Intern---Electrical-Systems_R5053913-1) | 2026-12-21 | 2026-12-28 |
 | Hewlett Packard Enterprise<br><sub>Big Tech</sub> | External Intern | Bengaluru, Karnātaka, India | — | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215491-3) | 2026-11-18 | 2026-12-26 |
 | Cigna<br><sub>Consumer</sub> | HIH - Co-Op/Intern (Non-US Only)<br><sub>🎓 B.E./B.Tech</sub> | Hyderabad, India | — | 2027 | — | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015536) | 2026-12-24 | 2026-12-25 |
-| Cigna<br><sub>Consumer</sub> | HIH - Co-Op/Intern (Non-US Only) | Hyderabad, India | — | 2027 | — | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015537-1) | 2026-12-24 | 2026-12-25 |
 | Motorola Solutions<br><sub>Big Tech</sub> | AI Native Experience Design Intern<br><sub>🎓 Bachelor's or Master's degree in design, HCI, or a related…</sub> | Bangalore, India (ZIN114) | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679) | 2026-12-21 | 2026-12-25 |
 | Johnson Controls<br><sub>Industrial</sub> | IT Intern | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286370) | 2026-11-30 | 2026-12-24 |
 | Stryker<br><sub>Industrial</sub> | Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Intern_R578197) | 2026-11-18 | 2026-12-24 |

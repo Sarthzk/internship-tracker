@@ -9250,7 +9250,7 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-24T19:45:48.383809Z",
+    "closed_at": null,
     "company": "Cigna",
     "company_slug": "cigna",
     "date_posted": null,
@@ -9263,23 +9263,29 @@
       ],
       "enriched_at": "2026-12-24T08:34:03.101275Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Machine learning",
+        "Python",
+        "Java",
+        "React"
+      ],
       "start_year": 2027,
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "26015537-1",
     "first_seen": "2026-12-24T08:31:05.545578Z",
     "id": "workday:cigna:26015537-1",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-28",
     "locations": [
       "Hyderabad, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "HIH - Co-Op/Intern (Non-US Only)",
     "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015537-1"
   },
@@ -9665,7 +9671,7 @@
     "locations": [
       "Jaipur"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
