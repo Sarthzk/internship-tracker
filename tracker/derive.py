@@ -166,7 +166,14 @@ def degree_levels(listing: Listing) -> list[str]:
     return found + ["MBA"] if rest != text else found
 
 
+# The site and the channel already say this is the stipend.
+_STIPEND_WORD = re.compile(r"\bstipend\b\s*(?:of\b|is\b|[:\-–])?", re.IGNORECASE)
+
+
 def paid(listing: Listing) -> str | None:
     """The stipend, only when it says an amount: "competitive stipend" tells a student nothing."""
     text = (listing.enrichment.stipend if listing.enrichment else None) or ""
+    if "[" in text:  # an unfilled template, such as "€[Min]–€[Max pay zone 2]"
+        return None
+    text = " ".join(_STIPEND_WORD.sub(" ", text).split()).strip(" .,;:-–")
     return text if len(text) <= 80 and any(ch.isdigit() for ch in text) else None

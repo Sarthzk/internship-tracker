@@ -10,7 +10,7 @@ from tests.test_enrich import NOW, FakeCompleter, listing, reply
 from tests.test_enrich_pipeline import JOB, go
 from tests.test_main import GH, LV, T0, FakeSender, gh_jobs, old_health
 from tracker import quality, site_export
-from tracker.derive import canonical_cities, effective_category, title_hints
+from tracker.derive import canonical_cities, effective_category, paid, title_hints
 from tracker.enrich import (
     Extraction,
     enrich_new,
@@ -18,7 +18,15 @@ from tracker.enrich import (
     needs_enrichment,
     validate,
 )
-from tracker.models import ENRICHMENT_VERSION, Category, Enrichment, Status, Term
+from tracker.models import (
+    ENRICHMENT_VERSION,
+    Category,
+    Enrichment,
+    Listing,
+    RawPosting,
+    Status,
+    Term,
+)
 from tracker.storage import load_listings
 
 CITY_CASES = [
@@ -233,3 +241,41 @@ def test_degree_levels_and_stipend_shown_on_the_site():
     assert record(stipend="40 K monthly")["stipend"] == "40 K monthly"
     assert record(stipend="Competitive internship stipend")["stipend"] is None
     assert site_export.to_record(listing(2))["degrees"] == []
+
+
+@pytest.mark.parametrize(
+    ("raw", "clean"),
+    [
+        ("Job Posting Title Apprentice Hiring for 2027- 2028", "Apprentice Hiring for 2027-2028"),
+        ("Job Title: Software  Intern\u200b", "Software Intern"),
+        ("Job Titles Research Intern", "Job Titles Research Intern"),
+        ("Posting Title", "Posting Title"),
+    ],
+)
+def test_titles_are_cleaned_when_fetched_and_when_loaded(raw, clean):
+    stored = listing(1).model_dump(mode="json") | {"title": raw}
+    assert Listing.model_validate(stored).title == clean
+    assert (
+        RawPosting(
+            company_slug="a", source="greenhouse", external_id="1", title=raw, locations=[], url="u"
+        ).title
+        == clean
+    )
+
+
+@pytest.mark.parametrize(
+    ("raw", "shown"),
+    [
+        ("₹25,000/month stipend", "₹25,000/month"),
+        ("Stipend of INR 50,000 per month.", "INR 50,000 per month"),
+        ("25,000 per month for 6 months", "25,000 per month for 6 months"),
+        ("€[Min]–€[Max pay zone 2 / check local guidelines]", None),
+        ("Competitive internship stipend", None),
+    ],
+)
+def test_stipend_does_not_repeat_its_own_label(raw, shown):
+    li = listing(1)
+    li.enrichment = Enrichment(
+        stipend=raw, term="unknown", model="m", enriched_at="2026-12-01T00:00:00+00:00"
+    )
+    assert paid(li) == shown
