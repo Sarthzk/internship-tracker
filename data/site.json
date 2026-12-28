@@ -6257,6 +6257,36 @@
   },
   {
     "batches": [],
+    "category": "core",
+    "cities": [
+      "Bengaluru",
+      "Noida",
+      "Hyderabad"
+    ],
+    "closed_at": null,
+    "company": "GE Vernova",
+    "company_slug": "ge-vernova",
+    "date_posted": "2026-12-28",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-28T13:15:46.006641+00:00",
+    "id": "workday:ge-vernova:R5060897-2",
+    "is_remote": false,
+    "skills": [
+      "MATLAB",
+      "Python",
+      "C++",
+      "C#"
+    ],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Gas Power PRACTICUM Intern",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Gas-Power-PRACTICUM-Intern_R5060897-2"
+  },
+  {
+    "batches": [],
     "category": "swe",
     "cities": [
       "Chennai"

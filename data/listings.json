@@ -11376,6 +11376,46 @@
     "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Hyderabad/Grid-Automation-Intern_R5058927-1"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "GE Vernova",
+    "company_slug": "ge-vernova",
+    "date_posted": "2026-12-28",
+    "enrichment": {
+      "category": "core",
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-28T13:18:07.337137Z",
+      "model": "openai/gpt-oss-20b",
+      "skills": [
+        "MATLAB",
+        "Python",
+        "C++",
+        "C#"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "R5060897-2",
+    "first_seen": "2026-12-28T13:15:46.006641Z",
+    "id": "workday:ge-vernova:R5060897-2",
+    "is_remote": false,
+    "last_seen": "2026-12-28",
+    "locations": [
+      "Bengaluru",
+      "Noida",
+      "Hyderabad"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Gas Power PRACTICUM Intern",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Gas-Power-PRACTICUM-Intern_R5060897-2"
+  },
+  {
     "category": "swe",
     "closed_at": "2026-12-21T19:15:53.141454Z",
     "company": "GE Vernova",
