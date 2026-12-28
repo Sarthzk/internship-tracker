@@ -2,16 +2,18 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 234 OK · 2 failing · 7 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
+**243 companies tracked** · 232 OK · 2 failing · 9 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1075 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 38 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| AMD | custom | ⚠️ failing for 1076 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 39 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
+| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
+| HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 1 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
@@ -70,7 +72,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-28 | 0 |
-| Baxter | workday | ✅ OK | 2026-12-28 | 0 |
 | BharatPe | freshteam | ✅ OK | 2026-12-28 | 0 |
 | Binance | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | BiteSpeed | keka | ✅ OK | 2026-12-28 | 0 |
@@ -131,7 +132,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-28 | 4 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-28 | 1 |
-| HP | workday | ✅ OK | 2026-12-28 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Impact Analytics | keka | ✅ OK | 2026-12-28 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-28 | 0 |
