@@ -29,15 +29,13 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**75 open internships** across 37 companies · Last updated: 2026-12-28 (IST)
+**73 open internships** across 36 companies · Last updated: 2026-12-28 (IST)
 
-### Software Engineering (35)
+### Software Engineering (33)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
 | Amazon<br><sub>Big Tech</sub> | Technical Infrastructure Program Manager Intern | Mumbai, Maharashtra, India | — | — | — | [Apply](https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern) | 0d |
-| Johnson Controls<br><sub>Industrial</sub> | Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30288910) | 0d |
-| Johnson Controls<br><sub>Industrial</sub> | Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30288911) | 0d |
 | Cigna<br><sub>Consumer</sub> | HIH - Co-Op/Intern (Non-US Only) | Hyderabad, India | — | 2027 | — | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015537-1) | 4d |
 | GeeksforGeeks<br><sub>Consumer</sub> | Technical Content Engineer Intern (System Design) | Noida, India | — | — | — | [Apply](https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010108144) | 6d |
 | PayPal<br><sub>Fintech</sub> | Cyber Security Engineer – Intern | Bangalore, Karnataka, India | — | 2028 | 3 mo | [Apply](https://paypal.eightfold.ai/careers/job/274924182109) | 6d |

@@ -7203,7 +7203,7 @@
     "cities": [
       "Pune"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-28T14:31:06.037332+00:00",
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -7218,7 +7218,7 @@
       "Python"
     ],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Intern",
@@ -7230,7 +7230,7 @@
     "cities": [
       "Pune"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-28T14:31:06.037332+00:00",
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -7245,7 +7245,7 @@
       "Python"
     ],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Intern",

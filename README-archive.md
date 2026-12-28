@@ -2,10 +2,12 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**396 closed** · Last updated: 2026-12-28 (IST)
+**398 closed** · Last updated: 2026-12-28 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Johnson Controls<br><sub>Industrial</sub> | Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30288910) | 2026-12-28 | 2026-12-28 |
+| Johnson Controls<br><sub>Industrial</sub> | Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30288911) | 2026-12-28 | 2026-12-28 |
 | F5<br><sub>SaaS</sub> | Technical intern<br><sub>🎓 Bachelor’s Degree in CSE/IT/ECE or a related technical disc…</sub> | Hyderabad | — | — | — | [Apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/Technical-intern_RP1039533) | 2026-12-28 | 2026-12-28 |
 | Micron<br><sub>Semiconductor</sub> | Intern | Hyderabad - Phoenix Aquila, India; Bengaluru, India | — | — | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Intern_JR108596) | 2026-12-28 | 2026-12-28 |
 | Mindtickle<br><sub>SaaS</sub> | Software Development Engineer -Intern<br><sub>🎓 Computer Science</sub> | Pune, Maharashtra | — | 2027 | — | [Apply](https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb) | 2026-12-20 | 2026-12-28 |
