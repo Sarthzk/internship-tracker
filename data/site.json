@@ -7169,6 +7169,52 @@
   },
   {
     "batches": [],
+    "category": "other",
+    "cities": [
+      "Pune"
+    ],
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-28T12:01:19.266706+00:00",
+    "id": "workday:johnson-controls:WD30288910",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30288910"
+  },
+  {
+    "batches": [],
+    "category": "other",
+    "cities": [
+      "Pune"
+    ],
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-28T12:01:19.266706+00:00",
+    "id": "workday:johnson-controls:WD30288911",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30288911"
+  },
+  {
+    "batches": [],
     "category": "finance",
     "cities": [
       "Bengaluru"
