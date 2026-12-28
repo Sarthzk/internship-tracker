@@ -2,16 +2,18 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 235 OK · 2 failing · 6 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 233 OK · 2 failing · 8 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1100 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 63 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| AMD | custom | ⚠️ failing for 1101 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 64 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 1 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
+| HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
+| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 1 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 1 |
 | Adobe | phenom | ✅ OK | 2026-12-28 | 1 |
@@ -130,7 +132,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-28 | 4 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-28 | 1 |
-| HP | workday | ✅ OK | 2026-12-28 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Impact Analytics | keka | ✅ OK | 2026-12-28 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-28 | 0 |
@@ -138,7 +139,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-28 | 1 |
 | JFrog | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | John Deere | eightfold | ✅ OK | 2026-12-28 | 0 |
-| Johnson Controls | workday | ✅ OK | 2026-12-28 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Jungleworks | zoho_recruit | ✅ OK | 2026-12-28 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-28 | 5 |
