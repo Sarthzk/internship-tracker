@@ -2,16 +2,13 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 237 OK · 2 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
+**243 companies tracked** · 240 OK · 2 failing · 1 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1024 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 50 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-27 | 0 |
+| AMD | custom | ⚠️ failing for 1025 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 51 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-27 | 0 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
-| GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
-| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
-| Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 1 |
 | Adobe | phenom | ✅ OK | 2026-12-28 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-28 | 2 |
@@ -117,6 +114,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freecharge | smartrecruiters | ✅ OK | 2026-12-28 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-28 | 0 |
 | Gainsight | ashby | ✅ OK | 2026-12-28 | 0 |
+| GE HealthCare | workday | ✅ OK | 2026-12-28 | 0 |
 | GE Vernova | workday | ✅ OK | 2026-12-28 | 2 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2026-12-28 | 2 |
 | GitLab | greenhouse | ✅ OK | 2026-12-28 | 0 |
@@ -127,7 +125,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Guidewire | workday | ✅ OK | 2026-12-28 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-28 | 0 |
-| Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-28 | 3 |
+| Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-28 | 4 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-28 | 1 |
 | HP | workday | ✅ OK | 2026-12-28 | 0 |
@@ -154,12 +152,14 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lowe's | phenom | ✅ OK | 2026-12-28 | 0 |
 | LSEG | workday | ✅ OK | 2026-12-28 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2026-12-28 | 0 |
+| Medtronic | workday | ✅ OK | 2026-12-28 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-28 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-28 | 0 |
 | Minfy | keka | ✅ OK | 2026-12-28 | 1 |
 | Mixpanel | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Monks | greenhouse | ✅ OK | 2026-12-28 | 0 |
+| Motorola Solutions | workday | ✅ OK | 2026-12-28 | 1 |
 | Nasdaq | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Navan | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Netomi | lever | ✅ OK | 2026-12-28 | 0 |

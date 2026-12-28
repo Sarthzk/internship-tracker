@@ -6372,7 +6372,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": "2026-12-27T21:45:43.795343+00:00",
+    "closed_at": null,
     "company": "Hewlett Packard Enterprise",
     "company_slug": "hpe",
     "date_posted": null,
@@ -6387,7 +6387,7 @@
       "C++"
     ],
     "start_year": null,
-    "status": "closed",
+    "status": "open",
     "stipend": null,
     "term": "unknown",
     "title": "External Intern",
