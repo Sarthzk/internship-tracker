@@ -4005,6 +4005,29 @@
   },
   {
     "batches": [],
+    "category": "finance",
+    "cities": [
+      "Mumbai"
+    ],
+    "closed_at": null,
+    "company": "Deloitte India",
+    "company_slug": "deloitte-india",
+    "date_posted": "2026-11-28",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-28T07:31:01.614067+00:00",
+    "id": "successfactors:deloitte-india:61920644",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern | Income Tax Laws | Mumbai | Business Tax",
+    "url": "https://southasiacareers.deloitte.com/job/Mumbai-Intern-Income-Tax-Laws-Mumbai-Business-Tax/61920644/"
+  },
+  {
+    "batches": [],
     "category": "hr",
     "cities": [
       "Delhi"

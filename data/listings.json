@@ -5768,6 +5768,28 @@
     "url": "https://southasiacareers.deloitte.com/job/Bengaluru-Intern-Income-Tax-Laws-Bengaluru-Business-Tax/61205644/"
   },
   {
+    "category": "finance",
+    "closed_at": null,
+    "company": "Deloitte India",
+    "company_slug": "deloitte-india",
+    "date_posted": "2026-11-28",
+    "enrichment": null,
+    "external_id": "61920644",
+    "first_seen": "2026-12-28T07:31:01.614067Z",
+    "id": "successfactors:deloitte-india:61920644",
+    "is_remote": false,
+    "last_seen": "2026-12-28",
+    "locations": [
+      "Mumbai, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "successfactors",
+    "status": "open",
+    "title": "Intern | Income Tax Laws | Mumbai | Business Tax",
+    "url": "https://southasiacareers.deloitte.com/job/Mumbai-Intern-Income-Tax-Laws-Mumbai-Business-Tax/61920644/"
+  },
+  {
     "category": "hr",
     "closed_at": null,
     "company": "Deloitte India",
