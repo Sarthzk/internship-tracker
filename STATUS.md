@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 232 OK · 2 failing · 9 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
+**243 companies tracked** · 231 OK · 2 failing · 10 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 2 |
 | Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
+| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-28 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-28 | 0 |
@@ -220,7 +221,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thomson Reuters | workday | ✅ OK | 2026-12-27 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | TransUnion | workday | ✅ OK | 2026-12-28 | 0 |
-| Trimble | workday | ✅ OK | 2026-12-28 | 0 |
 | Truemeds | keka | ✅ OK | 2026-12-28 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-28 | 0 |
