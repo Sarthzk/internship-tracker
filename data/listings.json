@@ -4275,7 +4275,7 @@
     "locations": [
       "NOIDA, UTTAR PRADESH, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "oracle_hcm",
     "status": "open",
@@ -5693,7 +5693,7 @@
   },
   {
     "category": "marketing",
-    "closed_at": null,
+    "closed_at": "2026-12-28T06:15:48.106521Z",
     "company": "Swiggy",
     "company_slug": "swiggy",
     "date_posted": "2026-11-13",
@@ -5716,10 +5716,10 @@
     "locations": [
       "Mumbai, MH, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "smartrecruiters",
-    "status": "open",
+    "status": "closed",
     "title": "Social Media Intern",
     "url": "https://jobs.smartrecruiters.com/swiggy/6000000001576673"
   },
@@ -10272,7 +10272,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-28T06:15:48.106521Z",
     "company": "F5",
     "company_slug": "f5",
     "date_posted": null,
@@ -10300,16 +10300,16 @@
     "locations": [
       "Hyderabad"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Security Support Engineer Apprentice",
     "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732"
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-28T06:15:48.106521Z",
     "company": "F5",
     "company_slug": "f5",
     "date_posted": null,
@@ -10337,10 +10337,10 @@
     "locations": [
       "Bangalore (Non-SEZ)"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Security Support Engineer Apprentice",
     "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Bangalore-Non-SEZ/Security-Support-Engineer-Apprentice_RP1039840"
   },

@@ -2,10 +2,12 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**392 closed** · Last updated: 2026-12-28 (IST)
+**394 closed** · Last updated: 2026-12-28 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| F5<br><sub>SaaS</sub> | Security Support Engineer Apprentice | Hyderabad | — | — | — | [Apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732) | 2026-12-27 | 2026-12-28 |
+| F5<br><sub>SaaS</sub> | Security Support Engineer Apprentice | Bangalore (Non-SEZ) | — | — | — | [Apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Bangalore-Non-SEZ/Security-Support-Engineer-Apprentice_RP1039840) | 2026-12-27 | 2026-12-28 |
 | Emerson<br><sub>Industrial</sub> | Intern-Renewables | NOIDA, UTTAR PRADESH, India | — | — | — | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016128) | 2026-12-28 | 2026-12-28 |
 | GE Vernova<br><sub>Industrial</sub> | Research Intern - Electrical Systems<br><sub>🎓 Masters/PhD in Electrical Engineering</sub> | Bengaluru | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Research-Intern---Electrical-Systems_R5053913-1) | 2026-12-21 | 2026-12-28 |
 | Hewlett Packard Enterprise<br><sub>Big Tech</sub> | External Intern | Bengaluru, Karnātaka, India | — | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215491-3) | 2026-11-18 | 2026-12-26 |
