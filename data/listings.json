@@ -68,6 +68,43 @@
     "url": "https://jobs.ashbyhq.com/sarvam/0a5bf81d-3370-47e6-88f4-14aa5102ba72"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Sarvam AI",
+    "company_slug": "sarvam-ai",
+    "date_posted": "2026-12-28",
+    "enrichment": {
+      "degree": "engineering or computer science",
+      "duration_months": 3,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-28T09:47:57.794196Z",
+      "model": "openai/gpt-oss-20b",
+      "skills": [
+        "LLMs",
+        "Python",
+        "SQL",
+        "JavaScript"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "9b015b98-4dc8-4e28-9ea8-15152157a87e",
+    "first_seen": "2026-12-28T09:45:49.807378Z",
+    "id": "ashby:sarvam-ai:9b015b98-4dc8-4e28-9ea8-15152157a87e",
+    "is_remote": false,
+    "last_seen": "2026-12-28",
+    "locations": [
+      "Bengaluru"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "ashby",
+    "status": "open",
+    "title": "Customer Experience Intern",
+    "url": "https://jobs.ashbyhq.com/sarvam/9b015b98-4dc8-4e28-9ea8-15152157a87e"
+  },
+  {
     "category": "data_ml",
     "closed_at": "2026-12-02T06:40:45.131908Z",
     "company": "Amazon",
@@ -3217,7 +3254,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-28T09:45:49.807378Z",
     "company": "Mindtickle",
     "company_slug": "mindtickle",
     "date_posted": "2026-12-20",
@@ -3249,10 +3286,10 @@
     "locations": [
       "Pune, Maharashtra"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "lever",
-    "status": "open",
+    "status": "closed",
     "title": "Software Development Engineer -Intern",
     "url": "https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb"
   },
@@ -13348,7 +13385,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-28T09:45:49.807378Z",
     "company": "Micron",
     "company_slug": "micron",
     "date_posted": "2026-12-28",
@@ -13371,10 +13408,10 @@
       "Hyderabad - Phoenix Aquila, India",
       "Bengaluru, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern",
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Intern_JR108596"
   },

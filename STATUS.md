@@ -2,13 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 236 OK · 2 failing · 5 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
+**243 companies tracked** · 237 OK · 2 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1052 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 15 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
-| Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 1 |
+| AMD | custom | ⚠️ failing for 1053 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 16 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
 | HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 2 |
@@ -35,7 +34,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-28 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-28 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-28 | 0 |
-| Micron | workday | ✅ OK | 2026-12-28 | 2 |
+| Micron | workday | ✅ OK | 2026-12-28 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-28 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-28 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-28 | 1 |
@@ -127,6 +126,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Groww | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Guidepoint | greenhouse | ✅ OK | 2026-12-28 | 0 |
+| Guidewire | workday | ✅ OK | 2026-12-28 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-28 | 0 |
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-28 | 4 |
@@ -157,7 +157,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Marsh McLennan | phenom | ✅ OK | 2026-12-28 | 0 |
 | Medtronic | workday | ✅ OK | 2026-12-28 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-28 | 0 |
-| Mindtickle | lever | ✅ OK | 2026-12-28 | 1 |
+| Mindtickle | lever | ✅ OK | 2026-12-28 | 0 |
 | Minfy | keka | ✅ OK | 2026-12-28 | 1 |
 | Mixpanel | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2026-12-28 | 0 |
@@ -197,7 +197,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Sabre | workday | ✅ OK | 2026-12-28 | 0 |
 | SambaNova | greenhouse | ✅ OK | 2026-12-28 | 1 |
 | Samsara | greenhouse | ✅ OK | 2026-12-28 | 0 |
-| Sarvam AI | ashby | ✅ OK | 2026-12-28 | 0 |
+| Sarvam AI | ashby | ✅ OK | 2026-12-28 | 1 |
 | Scale AI | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Shell | workday | ✅ OK | 2026-12-28 | 0 |
 | Sigmoid | greenhouse | ✅ OK | 2026-12-28 | 0 |
