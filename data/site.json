@@ -7169,7 +7169,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "swe",
     "cities": [
       "Pune"
     ],
@@ -7182,7 +7182,11 @@
     "first_seen": "2026-12-28T12:01:19.266706+00:00",
     "id": "workday:johnson-controls:WD30288910",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "Java",
+      "C#",
+      "Python"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,
@@ -7192,7 +7196,7 @@
   },
   {
     "batches": [],
-    "category": "other",
+    "category": "swe",
     "cities": [
       "Pune"
     ],
@@ -7205,7 +7209,11 @@
     "first_seen": "2026-12-28T12:01:19.266706+00:00",
     "id": "workday:johnson-controls:WD30288911",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "Java",
+      "C#",
+      "Python"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,

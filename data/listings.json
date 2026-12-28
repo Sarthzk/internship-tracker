@@ -10407,7 +10407,7 @@
     "locations": [
       "Hyderabad"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -13024,7 +13024,22 @@
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "category": "swe",
+      "degree": "Computer Science, Information Technology, or a related field",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-28T12:18:17.051256Z",
+      "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Java",
+        "C#",
+        "Python"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "WD30288910",
     "first_seen": "2026-12-28T12:01:19.266706Z",
     "id": "workday:johnson-controls:WD30288910",
@@ -13046,7 +13061,22 @@
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "category": "swe",
+      "degree": "Computer Science, Information Technology, or a related field",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-28T12:18:17.051256Z",
+      "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Java",
+        "C#",
+        "Python"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "WD30288911",
     "first_seen": "2026-12-28T12:01:19.266706Z",
     "id": "workday:johnson-controls:WD30288911",
