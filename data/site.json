@@ -2651,6 +2651,52 @@
     "batches": [],
     "category": "core",
     "cities": [
+      "Noida"
+    ],
+    "closed_at": null,
+    "company": "Emerson",
+    "company_slug": "emerson",
+    "date_posted": "2026-12-28",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-28T05:01:18.727262+00:00",
+    "id": "oracle_hcm:emerson:26016128",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern-Renewables",
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016128"
+  },
+  {
+    "batches": [],
+    "category": "core",
+    "cities": [
+      "Noida"
+    ],
+    "closed_at": null,
+    "company": "Emerson",
+    "company_slug": "emerson",
+    "date_posted": "2026-12-28",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-28T05:01:18.727262+00:00",
+    "id": "oracle_hcm:emerson:26016129",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern-Renewables",
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016129"
+  },
+  {
+    "batches": [],
+    "category": "core",
+    "cities": [
       "Bengaluru"
     ],
     "closed_at": null,

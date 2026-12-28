@@ -2,15 +2,16 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 233 OK · 1 failing · 9 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
+**243 companies tracked** · 232 OK · 1 failing · 10 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1033 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
+| AMD | custom | ⚠️ failing for 1034 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 4 |
+| HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
+| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 1 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
@@ -73,6 +74,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-28 | 0 |
+| Baxter | workday | ✅ OK | 2026-12-28 | 0 |
 | BharatPe | freshteam | ✅ OK | 2026-12-28 | 0 |
 | Binance | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | BiteSpeed | keka | ✅ OK | 2026-12-28 | 0 |
@@ -104,7 +106,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | EDMO | keka | ✅ OK | 2026-12-28 | 0 |
 | Eka Care | keka | ✅ OK | 2026-12-28 | 0 |
 | Elastic | greenhouse | ✅ OK | 2026-12-28 | 0 |
-| Emerson | oracle_hcm | ✅ OK | 2026-12-28 | 1 |
+| Emerson | oracle_hcm | ✅ OK | 2026-12-28 | 3 |
 | Enterpret | greenhouse | ✅ OK | 2026-12-28 | 2 |
 | Enveu | keka | ✅ OK | 2026-12-28 | 2 |
 | Ericsson | eightfold | ✅ OK | 2026-12-28 | 0 |
@@ -133,7 +135,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hevo Data | lever | ✅ OK | 2026-12-28 | 0 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-28 | 1 |
-| HP | workday | ✅ OK | 2026-12-28 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Impact Analytics | keka | ✅ OK | 2026-12-28 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-28 | 0 |
@@ -141,7 +142,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-28 | 0 |
 | JFrog | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | John Deere | eightfold | ✅ OK | 2026-12-28 | 0 |
-| Johnson Controls | workday | ✅ OK | 2026-12-28 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Jungleworks | zoho_recruit | ✅ OK | 2026-12-28 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-28 | 5 |
