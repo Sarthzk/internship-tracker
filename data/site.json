@@ -8312,6 +8312,33 @@
   },
   {
     "batches": [],
+    "category": "data_ml",
+    "cities": [
+      "Hyderabad"
+    ],
+    "closed_at": null,
+    "company": "S&P Global",
+    "company_slug": "sp-global",
+    "date_posted": null,
+    "degrees": [
+      "PG"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-12-28T08:01:12.504983+00:00",
+    "id": "workday:sp-global:333911-1",
+    "is_remote": false,
+    "skills": [
+      "SQL"
+    ],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Apprentice",
+    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Hyderabad-Telangana/Apprentice_333911-1"
+  },
+  {
+    "batches": [],
     "category": "other",
     "cities": [
       "Bengaluru"

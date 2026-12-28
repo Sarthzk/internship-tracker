@@ -14969,6 +14969,41 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "S&P Global",
+    "company_slug": "sp-global",
+    "date_posted": null,
+    "enrichment": {
+      "category": "data_ml",
+      "degree": "Master’s degree in finance, economics, data science, or related fields",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-28T08:02:30.753568Z",
+      "model": "openai/gpt-oss-20b",
+      "skills": [
+        "SQL"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "333911-1",
+    "first_seen": "2026-12-28T08:01:12.504983Z",
+    "id": "workday:sp-global:333911-1",
+    "is_remote": false,
+    "last_seen": "2026-12-28",
+    "locations": [
+      "Hyderabad, Telangana"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Apprentice",
+    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Hyderabad-Telangana/Apprentice_333911-1"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-12-17T19:01:18.712239Z",
     "company": "State Street",
     "company_slug": "state-street",
