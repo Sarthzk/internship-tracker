@@ -2,12 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 230 OK · 2 failing · 11 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
+**243 companies tracked** · 226 OK · 2 failing · 15 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1077 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 40 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| AMD | custom | ⚠️ failing for 1078 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 41 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 1 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
@@ -17,8 +17,12 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 3 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 4 |
 | HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
+| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
+| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 1 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
+| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
+| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-28 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-28 | 3 |
@@ -138,7 +142,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-28 | 1 |
 | JFrog | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | John Deere | eightfold | ✅ OK | 2026-12-28 | 0 |
-| Johnson Controls | workday | ✅ OK | 2026-12-28 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Jungleworks | zoho_recruit | ✅ OK | 2026-12-28 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-28 | 5 |
@@ -170,7 +173,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Newton School | smartrecruiters | ✅ OK | 2026-12-28 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2026-12-28 | 0 |
 | Nomura | successfactors | ✅ OK | 2026-12-28 | 0 |
-| Northern Trust | workday | ✅ OK | 2026-12-28 | 0 |
 | Notion | ashby | ✅ OK | 2026-12-28 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Okta | greenhouse | ✅ OK | 2026-12-28 | 0 |
@@ -218,8 +220,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Think41 | keka | ✅ OK | 2026-12-28 | 0 |
 | Third Bridge | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-28 | 0 |
-| TransUnion | workday | ✅ OK | 2026-12-28 | 0 |
-| Trimble | workday | ✅ OK | 2026-12-28 | 0 |
 | Truemeds | keka | ✅ OK | 2026-12-28 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-28 | 0 |
