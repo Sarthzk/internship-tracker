@@ -6,8 +6,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1017 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 43 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-27 | 0 |
+| AMD | custom | ⚠️ failing for 1018 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 44 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-27 | 0 |
 | Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
@@ -181,7 +181,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | PhonePe | smartrecruiters | ✅ OK | 2026-12-28 | 0 |
 | Plane | ashby | ✅ OK | 2026-12-28 | 0 |
 | Pocket FM | lever | ✅ OK | 2026-12-28 | 0 |
-| Postman | workday | ✅ OK | 2026-12-27 | 0 |
+| Postman | workday | ✅ OK | 2026-12-28 | 0 |
 | Proximity Works | workable | ✅ OK | 2026-12-28 | 0 |
 | PTC | workday | ✅ OK | 2026-12-27 | 0 |
 | PubMatic | greenhouse | ✅ OK | 2026-12-28 | 0 |
@@ -226,7 +226,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Turing | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-28 | 0 |
 | Unbox Robotics | keka | ✅ OK | 2026-12-28 | 0 |
-| Unisys | workday | ✅ OK | 2026-12-27 | 0 |
+| Unisys | workday | ✅ OK | 2026-12-28 | 0 |
 | upGrad | freshteam | ✅ OK | 2026-12-28 | 0 |
 | VaynerMedia | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Vedantu | zoho_recruit | ✅ OK | 2026-12-28 | 0 |
