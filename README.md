@@ -29,12 +29,13 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**71 open internships** across 36 companies · Last updated: 2026-12-28 (IST)
+**73 open internships** across 37 companies · Last updated: 2026-12-28 (IST)
 
-### Software Engineering (33)
+### Software Engineering (34)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
+| Amazon<br><sub>Big Tech</sub> | Technical Infrastructure Program Manager Intern | Mumbai, Maharashtra, India | — | — | — | [Apply](https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern) | 0d |
 | F5<br><sub>SaaS</sub> | Technical intern<br><sub>🎓 Bachelor’s Degree in CSE/IT/ECE or a related technical disc…</sub> | Hyderabad | — | — | — | [Apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/Technical-intern_RP1039533) | 0d |
 | Cigna<br><sub>Consumer</sub> | HIH - Co-Op/Intern (Non-US Only) | Hyderabad, India | — | 2027 | — | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015537-1) | 4d |
 | GeeksforGeeks<br><sub>Consumer</sub> | Technical Content Engineer Intern (System Design) | Noida, India | — | — | — | [Apply](https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010108144) | 6d |
@@ -106,10 +107,11 @@ Term, Batch and Duration show "—" unless the posting states them.
 | Qualcomm<br><sub>Semiconductor</sub> | Interim Engineering Intern\_2027\_HW<br><sub>🎓 Masters, Bachelors: Electrical Engineering , VLSI , Embedde…</sub> | Bangalore, India; Hyderabad, Telangāna, India | 2027 | — | — | [Apply](https://careers.qualcomm.com/careers/job/446719784824) | 110d |
 | Google<br><sub>Big Tech</sub> | Silicon Engineering Intern, PhD, Summer 2027 | Bengaluru, Karnataka, India; Hyderabad, Telangana, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/109375266236572358) | 112d |
 
-### Product (5)
+### Product (6)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
+| Ixigo<br><sub>Startup</sub> | Product Analyst - Intern<br><sub>🎓 Bachelor's degree in Computer Science, Engineering or relat…</sub> | Gurugram, HARYANA, India | — | — | — | [Apply](https://jobs.smartrecruiters.com/ixigo/744000169097389) | 0d |
 | Rubrik<br><sub>Big Tech</sub> | Product Management Intern<br><sub>🎓 MBA</sub> | Bangalore | 6 months | — | 6 mo | [Apply](https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024) | 4d |
 | CloudSEK<br><sub>SaaS</sub> | Product Specialist - Intern<br><sub>🎓 Bachelors degree in Technology (B.Tech) or any other gradua…</sub> | Bengaluru, Karnataka, India | 6 months | — | 6 mo | [Apply](https://job-boards.greenhouse.io/cloudsek/jobs/6272361004) | 31d |
 | Rubrik<br><sub>Big Tech</sub> | Product Management Intern<br><sub>🎓 MBA/management program</sub> | Bangalore | — | 2027 | 2 mo | [Apply](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) | 54d |

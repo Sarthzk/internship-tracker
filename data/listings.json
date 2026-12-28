@@ -171,6 +171,40 @@
     "closed_at": null,
     "company": "Amazon",
     "company_slug": "amazon",
+    "date_posted": "2026-12-28",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-28T10:17:20.508921Z",
+      "model": "openai/gpt-oss-20b",
+      "skills": [
+        "AWS"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "10563243",
+    "first_seen": "2026-12-28T10:15:58.616076Z",
+    "id": "custom:amazon:10563243",
+    "is_remote": false,
+    "last_seen": "2026-12-28",
+    "locations": [
+      "Mumbai, Maharashtra, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "custom",
+    "status": "open",
+    "title": "Technical Infrastructure Program Manager Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Amazon",
+    "company_slug": "amazon",
     "date_posted": "2026-12-14",
     "enrichment": {
       "degree": null,
@@ -5663,6 +5697,42 @@
     "status": "closed",
     "title": "Product Intern",
     "url": "https://jobs.smartrecruiters.com/ixigo/744000166162589"
+  },
+  {
+    "category": "product",
+    "closed_at": null,
+    "company": "Ixigo",
+    "company_slug": "ixigo",
+    "date_posted": "2026-12-28",
+    "enrichment": {
+      "category": "product",
+      "degree": "Bachelor's degree in Computer Science, Engineering or related field",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-28T10:17:20.508921Z",
+      "model": "openai/gpt-oss-20b",
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "744000169097389",
+    "first_seen": "2026-12-28T10:15:58.616076Z",
+    "id": "smartrecruiters:ixigo:744000169097389",
+    "is_remote": false,
+    "last_seen": "2026-12-28",
+    "locations": [
+      "Gurugram, HARYANA, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "smartrecruiters",
+    "status": "open",
+    "title": "Product Analyst - Intern",
+    "url": "https://jobs.smartrecruiters.com/ixigo/744000169097389"
   },
   {
     "category": "product",

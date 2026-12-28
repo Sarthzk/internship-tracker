@@ -110,6 +110,31 @@
     "closed_at": null,
     "company": "Amazon",
     "company_slug": "amazon",
+    "date_posted": "2026-12-28",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-28T10:15:58.616076+00:00",
+    "id": "custom:amazon:10563243",
+    "is_remote": false,
+    "skills": [
+      "AWS"
+    ],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Technical Infrastructure Program Manager Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern"
+  },
+  {
+    "batches": [],
+    "category": "swe",
+    "cities": [
+      "Mumbai"
+    ],
+    "closed_at": null,
+    "company": "Amazon",
+    "company_slug": "amazon",
     "date_posted": "2026-12-14",
     "degrees": [],
     "duration_months": null,
@@ -3915,6 +3940,34 @@
     "term": "unknown",
     "title": "Product Intern",
     "url": "https://jobs.smartrecruiters.com/ixigo/744000166162589"
+  },
+  {
+    "batches": [],
+    "category": "product",
+    "cities": [
+      "Gurugram"
+    ],
+    "closed_at": null,
+    "company": "Ixigo",
+    "company_slug": "ixigo",
+    "date_posted": "2026-12-28",
+    "degrees": [
+      "UG"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-12-28T10:15:58.616076+00:00",
+    "id": "smartrecruiters:ixigo:744000169097389",
+    "is_remote": false,
+    "skills": [
+      "SQL",
+      "Python"
+    ],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Product Analyst - Intern",
+    "url": "https://jobs.smartrecruiters.com/ixigo/744000169097389"
   },
   {
     "batches": [],
