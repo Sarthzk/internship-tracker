@@ -3249,7 +3249,7 @@
     "locations": [
       "Pune, Maharashtra"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "lever",
     "status": "open",
@@ -9664,7 +9664,7 @@
   },
   {
     "category": "non_tech",
-    "closed_at": null,
+    "closed_at": "2026-12-28T09:15:49.995861Z",
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": null,
@@ -9693,10 +9693,10 @@
     "locations": [
       "Jaipur"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice Hiring for 2026- 2027",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Jaipur/Job-Posting-Title-Apprentice-Hiring-for-2027--2028_R0456062"
   },
@@ -10267,6 +10267,45 @@
     "status": "open",
     "title": "Apprentice Hiring for 2027- 2028",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Apprentice-Hiring-for-2027--2028_R0460341"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "F5",
+    "company_slug": "f5",
+    "date_posted": null,
+    "enrichment": {
+      "category": "swe",
+      "degree": "Bachelor’s Degree in CSE/IT/ECE or a related technical discipline",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-28T09:18:05.675934Z",
+      "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Data structures",
+        "Algorithms",
+        "Go",
+        "Python",
+        "Java"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "RP1039533",
+    "first_seen": "2026-12-28T09:15:49.995861Z",
+    "id": "workday:f5:RP1039533",
+    "is_remote": false,
+    "last_seen": "2026-12-28",
+    "locations": [
+      "Hyderabad"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Technical intern",
+    "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/Technical-intern_RP1039533"
   },
   {
     "category": "swe",
@@ -13332,7 +13371,7 @@
       "Hyderabad - Phoenix Aquila, India",
       "Bengaluru, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
