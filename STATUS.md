@@ -6,8 +6,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1019 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 45 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-27 | 0 |
+| AMD | custom | ⚠️ failing for 1020 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 46 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-27 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-28 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-28 | 0 |
@@ -182,7 +182,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Pocket FM | lever | ✅ OK | 2026-12-28 | 0 |
 | Postman | workday | ✅ OK | 2026-12-28 | 0 |
 | Proximity Works | workable | ✅ OK | 2026-12-28 | 0 |
-| PTC | workday | ✅ OK | 2026-12-27 | 0 |
+| PTC | workday | ✅ OK | 2026-12-28 | 0 |
 | PubMatic | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-28 | 0 |
@@ -217,7 +217,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thermo Fisher Scientific | phenom | ✅ OK | 2026-12-28 | 0 |
 | Think41 | keka | ✅ OK | 2026-12-28 | 0 |
 | Third Bridge | greenhouse | ✅ OK | 2026-12-28 | 0 |
-| Thomson Reuters | workday | ✅ OK | 2026-12-27 | 0 |
+| Thomson Reuters | workday | ✅ OK | 2026-12-28 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | TransUnion | workday | ✅ OK | 2026-12-28 | 0 |
 | Trimble | workday | ✅ OK | 2026-12-28 | 0 |
