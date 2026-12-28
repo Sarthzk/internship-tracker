@@ -4220,7 +4220,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-28T06:00:33.341382Z",
     "company": "Emerson",
     "company_slug": "emerson",
     "date_posted": "2026-12-28",
@@ -4243,10 +4243,10 @@
     "locations": [
       "NOIDA, UTTAR PRADESH, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Intern-Renewables",
     "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016128"
   },
@@ -5716,7 +5716,7 @@
     "locations": [
       "Mumbai, MH, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "smartrecruiters",
     "status": "open",

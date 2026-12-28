@@ -2684,7 +2684,7 @@
     "cities": [
       "Noida"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-28T06:00:33.341382+00:00",
     "company": "Emerson",
     "company_slug": "emerson",
     "date_posted": "2026-12-28",
@@ -2695,7 +2695,7 @@
     "is_remote": false,
     "skills": [],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Intern-Renewables",
