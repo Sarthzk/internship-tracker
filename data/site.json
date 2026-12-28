@@ -8484,7 +8484,7 @@
       "Gurugram",
       "Ahmedabad"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-28T19:31:05.646575+00:00",
     "company": "S&P Global",
     "company_slug": "sp-global",
     "date_posted": "2026-12-22",
@@ -8495,7 +8495,7 @@
     "is_remote": false,
     "skills": [],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Apprentice",

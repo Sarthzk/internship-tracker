@@ -29,7 +29,7 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**74 open internships** across 37 companies · Last updated: 2026-12-29 (IST)
+**73 open internships** across 37 companies · Last updated: 2026-12-29 (IST)
 
 ### Software Engineering (33)
 
@@ -117,12 +117,11 @@ Term, Batch and Duration show "—" unless the posting states them.
 | Juspay<br><sub>Fintech</sub> | Product Designer Intern | Bangalore | — | — | — | [Apply](https://joinus.juspay.in/?jobId=PDE01) | 61d |
 | Microsoft<br><sub>Big Tech</sub> | Product Management INTERN<br><sub>🎓 Master of Business Administration (MBA)</sub> | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556978896) | 126d |
 
-### Core Engineering (7)
+### Core Engineering (6)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
 | GE Vernova<br><sub>Industrial</sub> | Gas Power PRACTICUM Intern | Bengaluru; Noida; Hyderabad | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Gas-Power-PRACTICUM-Intern_R5060897-2) | 1d |
-| S&P Global<br><sub>Finance</sub> | Apprentice | Gurugram, Haryana; IN - AHMEDABAD | — | — | — | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice_333657-1) | 7d |
 | CloudSEK<br><sub>SaaS</sub> | Customer Threat Advisor - Intern (Offensive) | Bengaluru, Karnataka, India | — | — | — | [Apply](https://job-boards.greenhouse.io/cloudsek/jobs/6272366004) | 32d |
 | Hewlett Packard Enterprise<br><sub>Big Tech</sub> | External Intern | Bengaluru, Karnātaka, India | — | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215608-1) | 40d |
 | Thales<br><sub>Industrial</sub> | Mechanical Intern | Bangalore, 560027 | — | — | — | [Apply](https://careers.thalesgroup.com/global/en/job/R0347954) | 49d |

@@ -2,14 +2,13 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 239 OK · 2 failing · 2 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 240 OK · 2 failing · 1 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1092 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 55 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| AMD | custom | ⚠️ failing for 1093 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 56 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
-| Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-28 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-28 | 3 |
@@ -191,7 +190,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Richpanel | workable | ✅ OK | 2026-12-28 | 1 |
 | Roblox | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | RTX | phenom | ✅ OK | 2026-12-28 | 0 |
-| S&P Global | workday | ✅ OK | 2026-12-28 | 2 |
+| S&P Global | workday | ✅ OK | 2026-12-28 | 1 |
 | Sabre | workday | ✅ OK | 2026-12-28 | 0 |
 | SambaNova | greenhouse | ✅ OK | 2026-12-28 | 1 |
 | Samsara | greenhouse | ✅ OK | 2026-12-28 | 0 |
@@ -217,6 +216,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thermo Fisher Scientific | phenom | ✅ OK | 2026-12-28 | 0 |
 | Think41 | keka | ✅ OK | 2026-12-28 | 0 |
 | Third Bridge | greenhouse | ✅ OK | 2026-12-28 | 0 |
+| Thomson Reuters | workday | ✅ OK | 2026-12-28 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | TransUnion | workday | ✅ OK | 2026-12-28 | 0 |
 | Trimble | workday | ✅ OK | 2026-12-28 | 0 |
