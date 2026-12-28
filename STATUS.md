@@ -2,14 +2,15 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 236 OK · 2 failing · 5 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 235 OK · 2 failing · 6 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1107 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 70 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| AMD | custom | ⚠️ failing for 1108 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 71 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 5 |
-| Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
+| Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 1 |
 | HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
@@ -25,7 +26,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | BlackRock | workday | ✅ OK | 2026-12-28 | 0 |
 | Cadence | workday | ✅ OK | 2026-12-28 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-28 | 0 |
-| Cisco | workday | ✅ OK | 2026-12-28 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-28 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-28 | 0 |
@@ -33,6 +33,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Intel | workday | ✅ OK | 2026-12-28 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-28 | 0 |
+| Mastercard | workday | ✅ OK | 2026-12-28 | 0 |
 | Micron | workday | ✅ OK | 2026-12-28 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-28 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-28 | 0 |
@@ -83,7 +84,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cerebras | ashby | ✅ OK | 2026-12-28 | 0 |
 | Certa | ashby | ✅ OK | 2026-12-28 | 1 |
 | Ciena | workday | ✅ OK | 2026-12-28 | 0 |
-| Cigna | workday | ✅ OK | 2026-12-28 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-28 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2026-12-28 | 0 |
 | CloudSEK | greenhouse | ✅ OK | 2026-12-28 | 4 |
