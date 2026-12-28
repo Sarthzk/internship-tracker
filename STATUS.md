@@ -2,21 +2,21 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 232 OK · 2 failing · 9 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
+**243 companies tracked** · 232 OK · 2 failing · 9 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1088 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 51 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| AMD | custom | ⚠️ failing for 1089 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 52 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
+| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 1 |
 | Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
+| Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
-| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
-| Zebra Technologies | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-28 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-28 | 3 |
@@ -26,7 +26,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Applied Materials | workday | ✅ OK | 2026-12-28 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-28 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-28 | 0 |
-| Cadence | workday | ✅ OK | 2026-12-28 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-28 | 0 |
 | Cisco | workday | ✅ OK | 2026-12-28 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-28 | 0 |
@@ -193,7 +192,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Reckitt | successfactors | ✅ OK | 2026-12-28 | 0 |
 | Richpanel | workable | ✅ OK | 2026-12-28 | 1 |
 | Roblox | greenhouse | ✅ OK | 2026-12-28 | 0 |
-| Rockwell Automation | workday | ✅ OK | 2026-12-28 | 0 |
 | RTX | phenom | ✅ OK | 2026-12-28 | 0 |
 | S&P Global | workday | ✅ OK | 2026-12-28 | 2 |
 | Sabre | workday | ✅ OK | 2026-12-28 | 0 |
@@ -221,6 +219,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Think41 | keka | ✅ OK | 2026-12-28 | 0 |
 | Third Bridge | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-28 | 0 |
+| TransUnion | workday | ✅ OK | 2026-12-28 | 0 |
 | Trimble | workday | ✅ OK | 2026-12-28 | 0 |
 | Truemeds | keka | ✅ OK | 2026-12-28 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-28 | 0 |
@@ -241,6 +240,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | WPP | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | WPP Media | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Zapier | ashby | ✅ OK | 2026-12-28 | 0 |
+| Zebra Technologies | workday | ✅ OK | 2026-12-28 | 0 |
 | Zenoti | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Zeta | lever | ✅ OK | 2026-12-28 | 0 |
 | Zeta Global | greenhouse | ✅ OK | 2026-12-28 | 0 |
