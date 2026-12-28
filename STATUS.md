@@ -2,14 +2,17 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 239 OK · 2 failing · 2 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 236 OK · 2 failing · 5 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1106 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 69 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| AMD | custom | ⚠️ failing for 1107 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 70 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 5 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 1 |
+| HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
+| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-28 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-28 | 3 |
@@ -30,7 +33,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Intel | workday | ✅ OK | 2026-12-28 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-28 | 0 |
-| Marvell | workday | ✅ OK | 2026-12-28 | 5 |
 | Micron | workday | ✅ OK | 2026-12-28 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-28 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-28 | 0 |
@@ -128,7 +130,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-28 | 4 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-28 | 1 |
-| HP | workday | ✅ OK | 2026-12-28 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Impact Analytics | keka | ✅ OK | 2026-12-28 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-28 | 0 |
@@ -168,7 +169,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Newton School | smartrecruiters | ✅ OK | 2026-12-28 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2026-12-28 | 0 |
 | Nomura | successfactors | ✅ OK | 2026-12-28 | 0 |
-| Northern Trust | workday | ✅ OK | 2026-12-28 | 0 |
 | Notion | ashby | ✅ OK | 2026-12-28 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Okta | greenhouse | ✅ OK | 2026-12-28 | 0 |
