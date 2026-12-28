@@ -2,7 +2,7 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 235 OK · 2 failing · 6 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
+**243 companies tracked** · 237 OK · 2 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
@@ -10,10 +10,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Enterpret | greenhouse | ⚠️ failing for 1 run: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 1 |
+| HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
-| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
-| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
-| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-28 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-28 | 2 |
@@ -132,7 +130,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-28 | 4 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-28 | 1 |
-| HP | workday | ✅ OK | 2026-12-28 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Impact Analytics | keka | ✅ OK | 2026-12-28 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-28 | 0 |
