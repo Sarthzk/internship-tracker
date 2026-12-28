@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+import unicodedata
 from datetime import UTC, date, datetime
 from enum import StrEnum
 from pathlib import Path
@@ -27,6 +28,23 @@ def _to_utc(value: datetime) -> datetime:
 
 UtcDatetime = Annotated[AwareDatetime, AfterValidator(_to_utc)]
 """A timezone-aware datetime, normalized to UTC. Naive datetimes are rejected."""
+
+# A form's field label that ended up inside the title ("Job Posting Title Apprentice Hiring").
+_FORM_LABEL = re.compile(
+    r"^(?:job\s+posting\s+title|posting\s+title|job\s+title)\b[\s:|–—-]*", re.IGNORECASE
+)
+_YEARS = re.compile(r"\b(20\d\d)\s*([-–])\s*(20\d\d)\b")
+
+
+def clean_title(title: str) -> str:
+    """Tidy a posting's title. Runs on every posting and every stored listing."""
+    visible = "".join(ch for ch in title if unicodedata.category(ch) != "Cf")
+    text = " ".join(visible.split())
+    text = _FORM_LABEL.sub("", text) or text  # a title that is only a label stays as it is
+    return _YEARS.sub(r"\1\2\3", text)
+
+
+Title = Annotated[str, AfterValidator(clean_title)]
 
 BatchYear = Annotated[int, Field(ge=2000, le=2100)]
 
@@ -195,7 +213,7 @@ class RawPosting(_Model):
     company_slug: str
     source: Source
     external_id: str
-    title: str
+    title: Title
     locations: list[str]
     is_remote: bool = False
     url: str
@@ -247,7 +265,7 @@ class Listing(_Model):
     id: str
     company: str
     company_slug: str
-    title: str
+    title: Title
     category: Category
     locations: list[str]
     is_remote: bool

@@ -17,6 +17,7 @@ from typing import Protocol
 
 import httpx
 
+from tracker.derive import paid
 from tracker.models import Listing
 from tracker.readme import IST
 
@@ -144,8 +145,8 @@ def details(listing: Listing) -> str:
         parts.append("Batch " + ", ".join(str(y) for y in info.eligible_batches))
     if info.duration_months:
         parts.append(f"{info.duration_months} months")
-    if info.stipend:
-        parts.append(info.stipend)
+    if stipend := paid(listing):
+        parts.append(stipend)
     return " · ".join(parts)
 
 
