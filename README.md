@@ -29,7 +29,7 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**69 open internships** across 35 companies · Last updated: 2026-12-28 (IST)
+**70 open internships** across 35 companies · Last updated: 2026-12-28 (IST)
 
 ### Software Engineering (33)
 
@@ -126,10 +126,11 @@ Term, Batch and Duration show "—" unless the posting states them.
 | Hewlett Packard Enterprise<br><sub>Big Tech</sub> | College Intern | Bengaluru, Karnātaka, India | — | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/College-Intern_1211843-2) | 53d |
 | Honeywell<br><sub>Industrial</sub> | Intern Bachelors Chemical Eng<br><sub>🎓 Chemical Engineering program</sub> | Bengaluru, Karnataka, India | — | — | — | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161162) | 60d |
 
-### Other (4)
+### Other (5)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
+| Micron<br><sub>Semiconductor</sub> | Intern | Hyderabad - Phoenix Aquila, India; Bengaluru, India | — | — | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Intern_JR108596) | 0d |
 | Emerson<br><sub>Industrial</sub> | Apprentice | PUNE, MAHARASHTRA, India | — | — | — | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015998) | 6d |
 | GeeksforGeeks<br><sub>Consumer</sub> | DSA Problem Setter Intern | Noida, India | — | — | — | [Apply](https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010108029) | 6d |
 | Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578272) | 25d |

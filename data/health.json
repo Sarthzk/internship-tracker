@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 1044,
+    "consecutive_failures": 1045,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -298,10 +298,10 @@
   },
   {
     "company_slug": "blackrock",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 20,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-28",
     "zero_since": null
   },
@@ -640,7 +640,7 @@
   },
   {
     "company_slug": "enterpret",
-    "consecutive_failures": 7,
+    "consecutive_failures": 8,
     "failure_alerted": false,
     "last_count": 16,
     "last_error": "FetchError: HTTP 404 from boards-api.greenhouse.io",
@@ -703,10 +703,10 @@
   },
   {
     "company_slug": "f5",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 15,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-28",
     "zero_since": null
   },
@@ -1828,10 +1828,10 @@
   },
   {
     "company_slug": "state-street",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 113,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-28",
     "zero_since": null
   },
@@ -1846,10 +1846,10 @@
   },
   {
     "company_slug": "stryker",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 38,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-28",
     "zero_since": null
   },
