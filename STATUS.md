@@ -2,16 +2,18 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 235 OK · 1 failing · 7 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
+**243 companies tracked** · 233 OK · 1 failing · 9 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1032 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1033 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 4 |
+| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 1 |
+| State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 2 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-28 | 1 |
@@ -155,7 +157,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lowe's | phenom | ✅ OK | 2026-12-28 | 0 |
 | LSEG | workday | ✅ OK | 2026-12-28 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2026-12-28 | 0 |
-| Medtronic | workday | ✅ OK | 2026-12-28 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-28 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-28 | 0 |
 | Minfy | keka | ✅ OK | 2026-12-28 | 1 |
@@ -206,7 +207,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Snitch | keka | ✅ OK | 2026-12-28 | 0 |
 | Sprinklr | workday | ✅ OK | 2026-12-28 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-28 | 0 |
-| State Street | workday | ✅ OK | 2026-12-28 | 0 |
 | Stryker | workday | ✅ OK | 2026-12-28 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-28 | 0 |
