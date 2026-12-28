@@ -2038,6 +2038,37 @@
     "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a"
   },
   {
+    "batches": [
+      2027
+    ],
+    "category": "swe",
+    "cities": [
+      "Pune"
+    ],
+    "closed_at": null,
+    "company": "Mindtickle",
+    "company_slug": "mindtickle",
+    "date_posted": "2026-12-20",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-28T05:31:06.044379+00:00",
+    "id": "lever:mindtickle:6a259094-d468-4a1c-8102-f62dba03adfb",
+    "is_remote": false,
+    "skills": [
+      "Data structures",
+      "Algorithms",
+      "Git",
+      "SQL",
+      "AWS"
+    ],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Software Development Engineer -Intern",
+    "url": "https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb"
+  },
+  {
     "batches": [],
     "category": "hr",
     "cities": [

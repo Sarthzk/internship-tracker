@@ -29,9 +29,9 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**71 open internships** across 34 companies · Last updated: 2026-12-28 (IST)
+**72 open internships** across 35 companies · Last updated: 2026-12-28 (IST)
 
-### Software Engineering (33)
+### Software Engineering (34)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
@@ -41,6 +41,7 @@ Term, Batch and Duration show "—" unless the posting states them.
 | PayPal<br><sub>Fintech</sub> | Cyber Security Engineer – Intern | Bangalore, Karnataka, India | — | 2028 | 3 mo | [Apply](https://paypal.eightfold.ai/careers/job/274924182109) | 6d |
 | CloudSEK<br><sub>SaaS</sub> | Security Researcher - Intern | Bengaluru, Karnataka, India | — | — | — | [Apply](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) | 7d |
 | Micron<br><sub>Semiconductor</sub> | Automation Intern/Engineer<br><sub>🎓 B.E./ B. Tech</sub> | Sanand - 303A - AT/SSD/MOD, India | — | — | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412) | 7d |
+| Mindtickle<br><sub>SaaS</sub> | Software Development Engineer -Intern<br><sub>🎓 Computer Science</sub> | Pune, Maharashtra | — | 2027 | — | [Apply](https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb) | 8d |
 | Guidewire<br><sub>SaaS</sub> | Marketplace and Technology Alliance Operations Intern | India - Bangalore | 6 months | — | 6 mo | [Apply](https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569) | 13d |
 | Amazon<br><sub>Big Tech</sub> | Data Center Security Intern, Data Center Security | Mumbai, Maharashtra, India | — | — | — | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) | 14d |
 | Amazon<br><sub>Big Tech</sub> | SDE I Intern, Amazon University Talent Acquisition | Bengaluru, Karnataka, India | 6 months | — | 6 mo | [Apply](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) | 14d |

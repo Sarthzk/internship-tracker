@@ -3216,6 +3216,47 @@
     "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Mindtickle",
+    "company_slug": "mindtickle",
+    "date_posted": "2026-12-20",
+    "enrichment": {
+      "category": "swe",
+      "degree": "Computer Science",
+      "duration_months": null,
+      "eligible_batches": [
+        2027
+      ],
+      "enriched_at": "2026-12-28T05:32:25.689759Z",
+      "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Data structures",
+        "Algorithms",
+        "Git",
+        "SQL",
+        "AWS"
+      ],
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "6a259094-d468-4a1c-8102-f62dba03adfb",
+    "first_seen": "2026-12-28T05:31:06.044379Z",
+    "id": "lever:mindtickle:6a259094-d468-4a1c-8102-f62dba03adfb",
+    "is_remote": false,
+    "last_seen": "2026-12-28",
+    "locations": [
+      "Pune, Maharashtra"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "lever",
+    "status": "open",
+    "title": "Software Development Engineer -Intern",
+    "url": "https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb"
+  },
+  {
     "category": "hr",
     "closed_at": null,
     "company": "Paytm",
@@ -4202,7 +4243,7 @@
     "locations": [
       "NOIDA, UTTAR PRADESH, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "oracle_hcm",
     "status": "open",
