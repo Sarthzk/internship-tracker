@@ -2,18 +2,22 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 233 OK · 2 failing · 8 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
+**243 companies tracked** · 229 OK · 2 failing · 12 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1040 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 3 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| AMD | custom | ⚠️ failing for 1041 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 4 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 1 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 1 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
+| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
+| Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
+| State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 1 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-28 | 1 |
@@ -25,7 +29,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Applied Materials | workday | ✅ OK | 2026-12-28 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-28 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-28 | 0 |
-| BlackRock | workday | ✅ OK | 2026-12-28 | 0 |
 | Cadence | workday | ✅ OK | 2026-12-28 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-28 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-28 | 0 |
@@ -103,7 +106,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | EDMO | keka | ✅ OK | 2026-12-28 | 0 |
 | Eka Care | keka | ✅ OK | 2026-12-28 | 0 |
 | Elastic | greenhouse | ✅ OK | 2026-12-28 | 0 |
-| Emerson | oracle_hcm | ✅ OK | 2026-12-28 | 2 |
+| Emerson | oracle_hcm | ✅ OK | 2026-12-28 | 1 |
 | Enveu | keka | ✅ OK | 2026-12-28 | 2 |
 | Ericsson | eightfold | ✅ OK | 2026-12-28 | 0 |
 | EXL | oracle_hcm | ✅ OK | 2026-12-28 | 0 |
@@ -155,7 +158,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lowe's | phenom | ✅ OK | 2026-12-28 | 0 |
 | LSEG | workday | ✅ OK | 2026-12-28 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2026-12-28 | 0 |
-| Medtronic | workday | ✅ OK | 2026-12-28 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-28 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-28 | 1 |
 | Minfy | keka | ✅ OK | 2026-12-28 | 1 |
@@ -204,9 +206,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Signzy | keka | ✅ OK | 2026-12-28 | 0 |
 | Skyroot Aerospace | zoho_recruit | ✅ OK | 2026-12-28 | 0 |
 | Snitch | keka | ✅ OK | 2026-12-28 | 0 |
-| Sprinklr | workday | ✅ OK | 2026-12-28 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-28 | 0 |
-| State Street | workday | ✅ OK | 2026-12-28 | 0 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-28 | 0 |
 | Target | workday | ✅ OK | 2026-12-28 | 2 |
