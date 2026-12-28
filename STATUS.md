@@ -2,14 +2,13 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 239 OK · 2 failing · 2 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 240 OK · 2 failing · 1 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1103 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 66 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| AMD | custom | ⚠️ failing for 1104 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 67 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
-| Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-28 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-28 | 3 |
@@ -74,6 +73,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Bosch | smartrecruiters | ✅ OK | 2026-12-28 | 0 |
 | Boston Consulting Group | phenom | ✅ OK | 2026-12-28 | 0 |
 | Boston Scientific | eightfold | ✅ OK | 2026-12-28 | 0 |
+| Broadcom | workday | ✅ OK | 2026-12-28 | 0 |
 | Broadridge | workday | ✅ OK | 2026-12-28 | 0 |
 | BrowserStack | workday | ✅ OK | 2026-12-28 | 0 |
 | Cars24 | smartrecruiters | ✅ OK | 2026-12-28 | 0 |
