@@ -6,8 +6,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1094 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 57 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| AMD | custom | ⚠️ failing for 1095 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 58 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-28 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-28 | 0 |
@@ -73,7 +73,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | BitGo | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-28 | 0 |
 | Boston Consulting Group | phenom | ✅ OK | 2026-12-28 | 0 |
-| Boston Scientific | eightfold | 🔍 verifying a drop in postings | 2026-12-28 | 0 |
+| Boston Scientific | eightfold | ✅ OK | 2026-12-28 | 0 |
 | Broadcom | workday | ✅ OK | 2026-12-28 | 0 |
 | Broadridge | workday | ✅ OK | 2026-12-28 | 0 |
 | BrowserStack | workday | ✅ OK | 2026-12-28 | 0 |
