@@ -2,14 +2,13 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 237 OK · 2 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
+**243 companies tracked** · 238 OK · 2 failing · 3 blocked by site protection · 27 not tracked · Last updated: 2026-12-28 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1016 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 42 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-27 | 0 |
+| AMD | custom | ⚠️ failing for 1017 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 43 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-27 | 0 |
 | Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
-| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 3 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-28 | 1 |
@@ -128,6 +127,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Guidewire | workday | ✅ OK | 2026-12-28 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-28 | 0 |
+| Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-28 | 3 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-28 | 1 |
 | HP | workday | ✅ OK | 2026-12-28 | 0 |
@@ -198,13 +198,13 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Samsara | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-12-28 | 0 |
 | Scale AI | greenhouse | ✅ OK | 2026-12-28 | 0 |
-| Shell | workday | ✅ OK | 2026-12-27 | 0 |
+| Shell | workday | ✅ OK | 2026-12-28 | 0 |
 | Sigmoid | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | SigNoz | ashby | ✅ OK | 2026-12-28 | 0 |
 | Signzy | keka | ✅ OK | 2026-12-28 | 0 |
 | Skyroot Aerospace | zoho_recruit | ✅ OK | 2026-12-28 | 0 |
 | Snitch | keka | ✅ OK | 2026-12-28 | 0 |
-| Sprinklr | workday | ✅ OK | 2026-12-27 | 0 |
+| Sprinklr | workday | ✅ OK | 2026-12-28 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | State Street | workday | ✅ OK | 2026-12-28 | 0 |
 | Stryker | workday | ✅ OK | 2026-12-28 | 1 |
@@ -235,7 +235,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Waymo | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Western Digital | smartrecruiters | ✅ OK | 2026-12-28 | 0 |
 | Wise | smartrecruiters | ✅ OK | 2026-12-28 | 0 |
-| Wolters Kluwer | workday | ✅ OK | 2026-12-27 | 0 |
+| Wolters Kluwer | workday | ✅ OK | 2026-12-28 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | WPP | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | WPP Media | greenhouse | ✅ OK | 2026-12-28 | 0 |
