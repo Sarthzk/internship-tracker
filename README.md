@@ -29,14 +29,13 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**75 open internships** across 38 companies · Last updated: 2026-12-28 (IST)
+**74 open internships** across 37 companies · Last updated: 2026-12-28 (IST)
 
-### Software Engineering (36)
+### Software Engineering (35)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
 | Amazon<br><sub>Big Tech</sub> | Technical Infrastructure Program Manager Intern | Mumbai, Maharashtra, India | — | — | — | [Apply](https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern) | 0d |
-| F5<br><sub>SaaS</sub> | Technical intern<br><sub>🎓 Bachelor’s Degree in CSE/IT/ECE or a related technical disc…</sub> | Hyderabad | — | — | — | [Apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/Technical-intern_RP1039533) | 0d |
 | Johnson Controls<br><sub>Industrial</sub> | Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30288910) | 0d |
 | Johnson Controls<br><sub>Industrial</sub> | Intern<br><sub>🎓 Computer Science, Information Technology, or a related field</sub> | Pune-Maharashtra-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/Intern_WD30288911) | 0d |
 | Cigna<br><sub>Consumer</sub> | HIH - Co-Op/Intern (Non-US Only) | Hyderabad, India | — | 2027 | — | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015537-1) | 4d |

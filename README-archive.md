@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**395 closed** · Last updated: 2026-12-28 (IST)
+**396 closed** · Last updated: 2026-12-28 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| F5<br><sub>SaaS</sub> | Technical intern<br><sub>🎓 Bachelor’s Degree in CSE/IT/ECE or a related technical disc…</sub> | Hyderabad | — | — | — | [Apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/Technical-intern_RP1039533) | 2026-12-28 | 2026-12-28 |
 | Micron<br><sub>Semiconductor</sub> | Intern | Hyderabad - Phoenix Aquila, India; Bengaluru, India | — | — | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Intern_JR108596) | 2026-12-28 | 2026-12-28 |
 | Mindtickle<br><sub>SaaS</sub> | Software Development Engineer -Intern<br><sub>🎓 Computer Science</sub> | Pune, Maharashtra | — | 2027 | — | [Apply](https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb) | 2026-12-20 | 2026-12-28 |
 | Emerson<br><sub>Industrial</sub> | Intern-Renewables | NOIDA, UTTAR PRADESH, India | — | — | — | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016129) | 2026-12-28 | 2026-12-28 |

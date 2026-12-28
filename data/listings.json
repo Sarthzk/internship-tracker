@@ -10377,7 +10377,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-28T12:45:45.122665Z",
     "company": "F5",
     "company_slug": "f5",
     "date_posted": null,
@@ -10407,10 +10407,10 @@
     "locations": [
       "Hyderabad"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Technical intern",
     "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/Technical-intern_RP1039533"
   },
