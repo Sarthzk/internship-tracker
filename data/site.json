@@ -5154,7 +5154,7 @@
     "cities": [
       "Hyderabad"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-28T19:45:48.297380+00:00",
     "company": "Cigna",
     "company_slug": "cigna",
     "date_posted": null,
@@ -5170,7 +5170,7 @@
       "React"
     ],
     "start_year": 2027,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "HIH - Co-Op/Intern (Non-US Only)",
@@ -6263,7 +6263,7 @@
       "Noida",
       "Hyderabad"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-28T19:45:48.297380+00:00",
     "company": "GE Vernova",
     "company_slug": "ge-vernova",
     "date_posted": "2026-12-28",
@@ -6279,7 +6279,7 @@
       "C#"
     ],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Gas Power PRACTICUM Intern",

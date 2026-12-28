@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 1093,
+    "consecutive_failures": 1094,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -325,7 +325,7 @@
   },
   {
     "company_slug": "boston-scientific",
-    "consecutive_failures": 4,
+    "consecutive_failures": 5,
     "failure_alerted": false,
     "last_count": 1,
     "last_error": "returned 0 postings (previously 1)",
@@ -640,7 +640,7 @@
   },
   {
     "company_slug": "enterpret",
-    "consecutive_failures": 56,
+    "consecutive_failures": 57,
     "failure_alerted": false,
     "last_count": 16,
     "last_error": "FetchError: HTTP 404 from boards-api.greenhouse.io",

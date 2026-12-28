@@ -6,8 +6,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1093 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 56 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| AMD | custom | ⚠️ failing for 1094 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 57 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-28 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-28 | 0 |
@@ -81,7 +81,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cerebras | ashby | ✅ OK | 2026-12-28 | 0 |
 | Certa | ashby | ✅ OK | 2026-12-28 | 1 |
 | Ciena | workday | ✅ OK | 2026-12-28 | 0 |
-| Cigna | workday | ✅ OK | 2026-12-28 | 1 |
+| Cigna | workday | ✅ OK | 2026-12-28 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-28 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2026-12-28 | 0 |
 | CloudSEK | greenhouse | ✅ OK | 2026-12-28 | 4 |
@@ -116,7 +116,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-28 | 0 |
 | Gainsight | ashby | ✅ OK | 2026-12-28 | 0 |
 | GE HealthCare | workday | ✅ OK | 2026-12-28 | 0 |
-| GE Vernova | workday | ✅ OK | 2026-12-28 | 3 |
+| GE Vernova | workday | ✅ OK | 2026-12-28 | 2 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2026-12-28 | 2 |
 | GitLab | greenhouse | ✅ OK | 2026-12-28 | 0 |
 | Glance | greenhouse | ✅ OK | 2026-12-28 | 0 |
