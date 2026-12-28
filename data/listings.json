@@ -4243,7 +4243,7 @@
     "locations": [
       "NOIDA, UTTAR PRADESH, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "oracle_hcm",
     "status": "open",
@@ -5716,7 +5716,7 @@
     "locations": [
       "Mumbai, MH, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "smartrecruiters",
     "status": "open",
@@ -10300,7 +10300,7 @@
     "locations": [
       "Hyderabad"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -10337,7 +10337,7 @@
     "locations": [
       "Bangalore (Non-SEZ)"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
