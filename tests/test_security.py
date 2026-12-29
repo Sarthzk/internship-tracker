@@ -282,6 +282,11 @@ def test_silent_notified_marks_do_not_use_up_the_channel_cap():
     for listing in hr:
         listing.category = "hr"
     assert alerts_sent_since(real + hr, since, set()) == 2
+    # Old postings are marked without an alert too.
+    stale = [li("acme", n, now - timedelta(hours=1)) for n in range(9, 13)]
+    for listing in stale:
+        listing.date_posted = (now - timedelta(days=200)).date()
+    assert alerts_sent_since(real + stale, since, set()) == 2
     # This run's silent marks are excluded even when there are only a few of them.
     small = [li("tiny", 1, now), li("tiny", 2, now)]
     assert alerts_sent_since(real + small, since, {"greenhouse:tiny:1", "greenhouse:tiny:2"}) == 2

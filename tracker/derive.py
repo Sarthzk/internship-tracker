@@ -9,6 +9,7 @@ import re
 import unicodedata
 from collections.abc import Mapping
 from dataclasses import dataclass
+from datetime import date
 
 from tracker.filters import INDIA, _words, is_tech, non_tech_category
 from tracker.models import NON_TECH_CATEGORIES, Category, Company, Listing, Status, Term
@@ -102,6 +103,17 @@ def effective_category(listing: Listing) -> Category:
     if listing.category == Category.other and listing.enrichment and listing.enrichment.category:
         return listing.enrichment.category
     return listing.category
+
+
+STALE_AFTER_DAYS = 90
+
+
+def is_stale(listing: Listing, today: date) -> bool:
+    """Posted by the company more than STALE_AFTER_DAYS ago: no alert, flagged in the README.
+
+    An unknown date is not stale. Some sites bump the date on a re-post, so this misses those."""
+    posted = listing.date_posted
+    return posted is not None and (today - posted).days > STALE_AFTER_DAYS
 
 
 def is_non_tech(listing: Listing) -> bool:

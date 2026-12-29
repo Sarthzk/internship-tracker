@@ -25,7 +25,7 @@ health of every company being watched is in [STATUS.md](STATUS.md).
 
 ## Open internships
 
-Sorted newest first. **Age** is days since the company posted it (or since we first saw it).
+Sorted newest first. **Age** is days since the company posted it (or since we first saw it). ⚠️ means posted more than 90 days ago: it may no longer be hiring, and it is not sent to Telegram.
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
