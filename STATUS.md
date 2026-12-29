@@ -2,18 +2,19 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 234 OK · 2 failing · 7 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 233 OK · 2 failing · 8 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1134 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 97 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| AMD | custom | ⚠️ failing for 1135 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 98 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 5 |
+| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -35,7 +36,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Intel | workday | ✅ OK | 2026-12-29 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | Mastercard | workday | ✅ OK | 2026-12-29 | 0 |
-| Micron | workday | ✅ OK | 2026-12-29 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-29 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-29 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-29 | 1 |
@@ -61,7 +61,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Agoda | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Airbus | workday | ✅ OK | 2026-12-29 | 2 |
-| Ameriprise Financial | workday | ✅ OK | 2026-12-29 | 0 |
 | Amplitude | ashby | ✅ OK | 2026-12-29 | 0 |
 | Anaplan | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Anthropic | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -84,7 +83,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cerebras | ashby | ✅ OK | 2026-12-29 | 0 |
 | Certa | ashby | ✅ OK | 2026-12-29 | 1 |
 | Ciena | workday | ✅ OK | 2026-12-29 | 0 |
-| Cigna | workday | ✅ OK | 2026-12-29 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-29 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2026-12-29 | 0 |
 | CloudSEK | greenhouse | ✅ OK | 2026-12-29 | 4 |
@@ -108,6 +106,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | EXL | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | Extreme Networks | lever | ✅ OK | 2026-12-29 | 0 |
 | EY | successfactors | ✅ OK | 2026-12-29 | 0 |
+| F5 | workday | ✅ OK | 2026-12-29 | 0 |
 | FamPay | lever | ✅ OK | 2026-12-29 | 0 |
 | Fastly | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Fidelity Investments | workday | ✅ OK | 2026-12-29 | 0 |
@@ -161,6 +160,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mixpanel | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Monks | greenhouse | ✅ OK | 2026-12-29 | 0 |
+| Motorola Solutions | workday | ✅ OK | 2026-12-29 | 1 |
 | Nasdaq | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Navan | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Netomi | lever | ✅ OK | 2026-12-29 | 0 |
