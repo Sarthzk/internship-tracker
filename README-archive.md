@@ -2,7 +2,7 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**404 closed** · Last updated: 2026-12-29 (IST)
+**403 closed** · Last updated: 2026-12-29 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
@@ -247,7 +247,6 @@ Listings that are no longer on the company's career page. [Back to the open inte
 | Rubrik<br><sub>Big Tech</sub> | ENG Project/ Program - Intern | Bangalore | — | 2027 | — | [Apply](https://www.rubrik.com/company/careers/departments/job.8166514?gh_jid=8166514) | 2026-09-06 | 2026-12-01 |
 | Caterpillar<br><sub>Industrial</sub> | Students & Graduates Intern | Chennai, Tamil Nadu; Bangalore, Karnataka; Thiruvallur, Tamil Nadu | — | — | — | [Apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Chennai-Tamil-Nadu/Students---Graduates-Intern_R0000400270) | 2026-11-30 | 2026-11-30 |
 | Deutsche Bank<br><sub>Bank</sub> | BITs Interns | Pune - Business Bay | 6 months | — | 6 mo | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns_R0455626) | 2026-11-30 | 2026-11-30 |
-| F5<br><sub>SaaS</sub> | Technical Intern<br><sub>🎓 Bachelor’s Degree in CSE/IT/ECE or a related technical disc…</sub> | Bangalore (Non-SEZ) | — | — | — | [Apply](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Bangalore-Non-SEZ/Technical-Intern_RP1039534) | 2026-11-30 | 2026-11-30 |
 | Deutsche Bank<br><sub>Bank</sub> | BITs Interns Jan - June 2027<br><sub>🎓 Bachelor’s degree or equivalent qualification</sub> | Pune - Business Bay | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns-Jan---June-2027_R0456805) | 2026-11-27 | 2026-11-30 |
 | Deutsche Bank<br><sub>Bank</sub> | BITs Interns Jan -June 2027 | Pune - Business Bay | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns-Jan--June-2027_R0456670) | 2026-11-27 | 2026-11-30 |
 | Deutsche Bank<br><sub>Bank</sub> | BITS Interns Jan - June 2027<br><sub>🎓 bachelor degree</sub> | Pune - Business Bay | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITS-Interns-Jan---June-2027_R0455693) | 2026-11-27 | 2026-11-30 |
