@@ -2,13 +2,16 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 239 OK · 1 failing · 3 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
+**243 companies tracked** · 236 OK · 1 failing · 6 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1186 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1187 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
+| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -82,7 +85,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cerebras | ashby | ✅ OK | 2026-12-29 | 0 |
 | Certa | ashby | ✅ OK | 2026-12-29 | 0 |
 | Ciena | workday | ✅ OK | 2026-12-29 | 0 |
-| Cigna | workday | ✅ OK | 2026-12-29 | 1 |
 | Citi | eightfold | ✅ OK | 2026-12-29 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2026-12-29 | 0 |
 | CloudSEK | greenhouse | ✅ OK | 2026-12-29 | 4 |
@@ -155,7 +157,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lowe's | phenom | ✅ OK | 2026-12-29 | 0 |
 | LSEG | workday | ✅ OK | 2026-12-29 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2026-12-29 | 0 |
-| Medtronic | workday | ✅ OK | 2026-12-29 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-29 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-29 | 0 |
 | Minfy | keka | ✅ OK | 2026-12-29 | 1 |
@@ -203,7 +204,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Signzy | keka | ✅ OK | 2026-12-29 | 0 |
 | Skyroot Aerospace | zoho_recruit | ✅ OK | 2026-12-29 | 0 |
 | Snitch | keka | ✅ OK | 2026-12-29 | 0 |
-| Sprinklr | workday | ✅ OK | 2026-12-29 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | State Street | workday | ✅ OK | 2026-12-29 | 0 |
 | Stryker | workday | ✅ OK | 2026-12-29 | 1 |
