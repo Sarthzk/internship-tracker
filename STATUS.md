@@ -2,12 +2,16 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 240 OK · 2 failing · 1 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 236 OK · 2 failing · 5 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1123 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 86 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| AMD | custom | ⚠️ failing for 1124 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 87 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -129,7 +133,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-29 | 4 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-29 | 1 |
-| HP | workday | ✅ OK | 2026-12-29 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Impact Analytics | keka | ✅ OK | 2026-12-29 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -137,7 +140,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-29 | 1 |
 | JFrog | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | John Deere | eightfold | ✅ OK | 2026-12-29 | 0 |
-| Johnson Controls | workday | ✅ OK | 2026-12-29 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Jungleworks | zoho_recruit | ✅ OK | 2026-12-29 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-29 | 5 |
@@ -219,8 +221,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Third Bridge | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Thomson Reuters | workday | ✅ OK | 2026-12-29 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-29 | 0 |
-| TransUnion | workday | ✅ OK | 2026-12-29 | 0 |
-| Trimble | workday | ✅ OK | 2026-12-29 | 0 |
 | Truemeds | keka | ✅ OK | 2026-12-29 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
