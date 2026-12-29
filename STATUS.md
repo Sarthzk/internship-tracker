@@ -2,11 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 238 OK · 1 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 237 OK · 1 failing · 5 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1150 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1151 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
@@ -23,7 +24,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | BlackRock | workday | ✅ OK | 2026-12-29 | 0 |
 | Cadence | workday | ✅ OK | 2026-12-29 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-29 | 0 |
-| Cisco | workday | ✅ OK | 2026-12-29 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-29 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-29 | 0 |
