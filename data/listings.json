@@ -12482,7 +12482,7 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-11-27T19:20:48.635777Z",
+    "closed_at": null,
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -12499,14 +12499,14 @@
     "first_seen": "2026-11-26T12:20:45.561940Z",
     "id": "workday:johnson-controls:WD30286321",
     "is_remote": false,
-    "last_seen": "2026-11-27",
+    "last_seen": "2026-12-29",
     "locations": [
       "Bengaluru-Karnataka-India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "IT Intern",
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Bengaluru-Karnataka-India/IT-Intern_WD30286321"
   },
