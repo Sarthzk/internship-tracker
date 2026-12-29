@@ -5918,7 +5918,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-29T18:15:48.158113+00:00",
     "company": "F5",
     "company_slug": "f5",
     "date_posted": null,
@@ -5937,7 +5937,7 @@
       "Java"
     ],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Technical Intern",
