@@ -2,14 +2,17 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 238 OK · 1 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
+**243 companies tracked** · 235 OK · 1 failing · 7 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1205 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1206 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 5 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -116,7 +119,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freecharge | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Gainsight | ashby | ✅ OK | 2026-12-29 | 0 |
-| GE HealthCare | workday | ✅ OK | 2026-12-29 | 0 |
 | GE Vernova | workday | ✅ OK | 2026-12-29 | 2 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2026-12-29 | 2 |
 | GitLab | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -205,8 +207,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Snitch | keka | ✅ OK | 2026-12-29 | 0 |
 | Sprinklr | workday | ✅ OK | 2026-12-29 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-29 | 0 |
-| State Street | workday | ✅ OK | 2026-12-29 | 0 |
-| Stryker | workday | ✅ OK | 2026-12-29 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Target | workday | ✅ OK | 2026-12-29 | 2 |
