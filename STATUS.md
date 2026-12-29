@@ -2,12 +2,15 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 241 OK · 1 failing · 1 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 238 OK · 1 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1179 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1180 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-29 | 3 |
@@ -48,7 +51,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Twilio | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | Visa | workday | ✅ OK | 2026-12-29 | 0 |
-| Wells Fargo | workday | ✅ OK | 2026-12-29 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-29 | 0 |
 | Abbott | workday | ✅ OK | 2026-12-29 | 0 |
 | Accenture | workday | ✅ OK | 2026-12-29 | 0 |
@@ -65,7 +67,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-29 | 0 |
-| Baxter | workday | ✅ OK | 2026-12-29 | 0 |
 | BharatPe | freshteam | ✅ OK | 2026-12-29 | 0 |
 | Binance | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | BiteSpeed | keka | ✅ OK | 2026-12-29 | 0 |
@@ -219,7 +220,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thomson Reuters | workday | ✅ OK | 2026-12-29 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | TransUnion | workday | ✅ OK | 2026-12-29 | 0 |
-| Trimble | workday | ✅ OK | 2026-12-29 | 0 |
 | Truemeds | keka | ✅ OK | 2026-12-29 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
