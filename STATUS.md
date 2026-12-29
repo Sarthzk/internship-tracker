@@ -6,13 +6,13 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1201 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1202 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
@@ -38,6 +38,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Micron | workday | ✅ OK | 2026-12-29 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-29 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-29 | 0 |
+| Nvidia | workday | ✅ OK | 2026-12-29 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-29 | 3 |
 | Quadeye | custom | ✅ OK | 2026-12-29 | 2 |
@@ -81,7 +82,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cars24 | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Cerebras | ashby | ✅ OK | 2026-12-29 | 0 |
 | Certa | ashby | ✅ OK | 2026-12-29 | 0 |
-| Ciena | workday | ✅ OK | 2026-12-29 | 0 |
+| Cigna | workday | ✅ OK | 2026-12-29 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-29 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2026-12-29 | 0 |
 | CloudSEK | greenhouse | ✅ OK | 2026-12-29 | 4 |
@@ -124,7 +125,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Groww | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Guidepoint | greenhouse | ✅ OK | 2026-12-29 | 0 |
-| Guidewire | workday | ✅ OK | 2026-12-29 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-29 | 0 |
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-29 | 3 |
