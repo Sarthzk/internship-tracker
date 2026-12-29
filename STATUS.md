@@ -2,14 +2,16 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 236 OK · 2 failing · 5 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 234 OK · 2 failing · 7 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1115 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 78 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| AMD | custom | ⚠️ failing for 1116 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 79 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
 | Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 4 |
+| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 2 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
@@ -139,7 +141,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-29 | 1 |
 | JFrog | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | John Deere | eightfold | ✅ OK | 2026-12-29 | 0 |
-| Johnson Controls | workday | ✅ OK | 2026-12-29 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Jungleworks | zoho_recruit | ✅ OK | 2026-12-29 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-29 | 5 |
@@ -171,7 +172,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Newton School | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | Nomura | successfactors | ✅ OK | 2026-12-29 | 0 |
-| Northern Trust | workday | ✅ OK | 2026-12-29 | 0 |
 | Notion | ashby | ✅ OK | 2026-12-29 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Okta | greenhouse | ✅ OK | 2026-12-29 | 0 |
