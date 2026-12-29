@@ -2,18 +2,17 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 230 OK · 1 failing · 12 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 231 OK · 1 failing · 11 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1160 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| AMD | custom | ⚠️ failing for 1161 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 2 |
-| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 4 |
-| LSEG | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
@@ -33,6 +32,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Capital One | workday | ✅ OK | 2026-12-29 | 0 |
 | Cisco | workday | ✅ OK | 2026-12-29 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-29 | 0 |
+| Deutsche Bank | workday | ✅ OK | 2026-12-29 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-29 | 0 |
 | Google | custom | ✅ OK | 2026-12-29 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -81,12 +81,10 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Boston Consulting Group | phenom | ✅ OK | 2026-12-29 | 0 |
 | Boston Scientific | eightfold | ✅ OK | 2026-12-29 | 0 |
 | Broadcom | workday | ✅ OK | 2026-12-29 | 0 |
-| Broadridge | workday | ✅ OK | 2026-12-29 | 0 |
 | BrowserStack | workday | ✅ OK | 2026-12-29 | 0 |
 | Cars24 | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Cerebras | ashby | ✅ OK | 2026-12-29 | 0 |
 | Certa | ashby | ✅ OK | 2026-12-29 | 0 |
-| Ciena | workday | ✅ OK | 2026-12-29 | 0 |
 | Cigna | workday | ✅ OK | 2026-12-29 | 1 |
 | Citi | eightfold | ✅ OK | 2026-12-29 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2026-12-29 | 0 |
@@ -123,15 +121,16 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Gainsight | ashby | ✅ OK | 2026-12-29 | 0 |
 | GE HealthCare | workday | ✅ OK | 2026-12-29 | 0 |
+| GE Vernova | workday | ✅ OK | 2026-12-29 | 2 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2026-12-29 | 2 |
 | GitLab | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Glance | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Groww | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Guidepoint | greenhouse | ✅ OK | 2026-12-29 | 0 |
-| Guidewire | workday | ✅ OK | 2026-12-29 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-29 | 0 |
+| Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-29 | 4 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-29 | 1 |
 | HP | workday | ✅ OK | 2026-12-29 | 0 |
@@ -156,6 +155,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lokal | workable | ✅ OK | 2026-12-29 | 0 |
 | Loop Health | keka | ✅ OK | 2026-12-29 | 0 |
 | Lowe's | phenom | ✅ OK | 2026-12-29 | 0 |
+| LSEG | workday | ✅ OK | 2026-12-29 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2026-12-29 | 0 |
 | Medtronic | workday | ✅ OK | 2026-12-29 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-29 | 0 |

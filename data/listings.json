@@ -12490,10 +12490,14 @@
       "degree": "Bachelor's degree in engineering, Information Systems, or equivalent.",
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-11-26T12:23:46.957696Z",
+      "enriched_at": "2026-12-29T12:17:07.847797Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "SQL"
+      ],
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 3
     },
     "external_id": "WD30286321",
     "first_seen": "2026-11-26T12:20:45.561940Z",
