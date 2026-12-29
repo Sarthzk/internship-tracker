@@ -2,15 +2,15 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 234 OK · 1 failing · 8 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
+**243 companies tracked** · 234 OK · 4 failing · 5 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1202 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1203 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Lokal | workable | ⚠️ failing for 1 run: FetchError: HTTP 429 from apply.workable.com | 2026-12-29 | 0 |
+| Proximity Works | workable | ⚠️ failing for 1 run: FetchError: HTTP 429 from apply.workable.com | 2026-12-29 | 0 |
+| Richpanel | workable | ⚠️ failing for 1 run: FetchError: HTTP 429 from apply.workable.com | 2026-12-29 | 1 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
@@ -32,6 +32,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Goldman Sachs | custom | ✅ OK | 2026-12-29 | 0 |
 | Google | custom | ✅ OK | 2026-12-29 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-29 | 0 |
+| Intel | workday | ✅ OK | 2026-12-29 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-29 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-29 | 0 |
@@ -53,6 +54,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Twilio | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | Visa | workday | ✅ OK | 2026-12-29 | 0 |
+| Wells Fargo | workday | ✅ OK | 2026-12-29 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-29 | 0 |
 | Abbott | workday | ✅ OK | 2026-12-29 | 0 |
 | Accenture | workday | ✅ OK | 2026-12-29 | 0 |
@@ -69,6 +71,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-29 | 0 |
+| Baxter | workday | ✅ OK | 2026-12-29 | 0 |
 | BharatPe | freshteam | ✅ OK | 2026-12-29 | 0 |
 | Binance | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | BiteSpeed | keka | ✅ OK | 2026-12-29 | 0 |
@@ -148,7 +151,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | LambdaTest | keka | ✅ OK | 2026-12-29 | 0 |
 | Landor | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | LaunchDarkly | greenhouse | ✅ OK | 2026-12-29 | 0 |
-| Lokal | workable | ✅ OK | 2026-12-29 | 0 |
 | Loop Health | keka | ✅ OK | 2026-12-29 | 0 |
 | Lowe's | phenom | ✅ OK | 2026-12-29 | 0 |
 | LSEG | workday | ✅ OK | 2026-12-29 | 0 |
@@ -181,13 +183,11 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Plane | ashby | ✅ OK | 2026-12-29 | 0 |
 | Pocket FM | lever | ✅ OK | 2026-12-29 | 0 |
 | Postman | workday | ✅ OK | 2026-12-29 | 0 |
-| Proximity Works | workable | ✅ OK | 2026-12-29 | 0 |
 | PTC | workday | ✅ OK | 2026-12-29 | 0 |
 | PubMatic | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Reckitt | successfactors | ✅ OK | 2026-12-29 | 0 |
-| Richpanel | workable | ✅ OK | 2026-12-29 | 1 |
 | Roblox | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Rockwell Automation | workday | ✅ OK | 2026-12-29 | 0 |
 | RTX | phenom | ✅ OK | 2026-12-29 | 0 |
