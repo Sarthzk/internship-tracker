@@ -6859,7 +6859,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-29T20:31:03.022919+00:00",
     "company": "Johnson Controls",
     "company_slug": "johnson-controls",
     "date_posted": null,
@@ -6874,7 +6874,7 @@
       "SQL"
     ],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "IT Intern",
