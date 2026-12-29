@@ -6,8 +6,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1122 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 85 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| AMD | custom | ⚠️ failing for 1123 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 86 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -197,7 +197,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Samsara | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-12-29 | 1 |
 | Scale AI | greenhouse | ✅ OK | 2026-12-29 | 0 |
-| Shell | workday | ✅ OK | 2026-12-28 | 0 |
+| Shell | workday | ✅ OK | 2026-12-29 | 0 |
 | Sigmoid | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | SigNoz | ashby | ✅ OK | 2026-12-29 | 0 |
 | Signzy | keka | ✅ OK | 2026-12-29 | 0 |
@@ -235,7 +235,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Waymo | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Western Digital | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Wise | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
-| Wolters Kluwer | workday | ✅ OK | 2026-12-28 | 0 |
+| Wolters Kluwer | workday | ✅ OK | 2026-12-29 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | WPP | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | WPP Media | greenhouse | ✅ OK | 2026-12-29 | 0 |
