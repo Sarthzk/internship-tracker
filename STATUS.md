@@ -6,7 +6,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1180 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1181 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
