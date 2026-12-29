@@ -2,17 +2,19 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 229 OK · 1 failing · 13 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 227 OK · 1 failing · 15 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1156 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1157 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 2 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 4 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| LSEG | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Philips | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 2 |
@@ -40,7 +42,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Intel | workday | ✅ OK | 2026-12-29 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-29 | 5 |
-| Mastercard | workday | ✅ OK | 2026-12-29 | 0 |
 | Micron | workday | ✅ OK | 2026-12-29 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-29 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-29 | 0 |
@@ -157,7 +158,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lokal | workable | ✅ OK | 2026-12-29 | 0 |
 | Loop Health | keka | ✅ OK | 2026-12-29 | 0 |
 | Lowe's | phenom | ✅ OK | 2026-12-29 | 0 |
-| LSEG | workday | ✅ OK | 2026-12-29 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2026-12-29 | 0 |
 | Medtronic | workday | ✅ OK | 2026-12-29 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-29 | 0 |
