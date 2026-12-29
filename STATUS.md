@@ -7,16 +7,14 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
 | AMD | custom | ⚠️ failing for 1143 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
-| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
-| Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 5 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 4 |
+| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
+| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 2 |
+| Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
@@ -41,8 +39,10 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-29 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-29 | 0 |
+| Micron | workday | ✅ OK | 2026-12-29 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-29 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-29 | 0 |
+| Nvidia | workday | ✅ OK | 2026-12-29 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-29 | 3 |
 | Quadeye | custom | ✅ OK | 2026-12-29 | 2 |
@@ -66,6 +66,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Agoda | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Airbus | workday | ✅ OK | 2026-12-29 | 2 |
+| Ameriprise Financial | workday | ✅ OK | 2026-12-29 | 0 |
 | Amplitude | ashby | ✅ OK | 2026-12-29 | 0 |
 | Anaplan | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Anthropic | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -87,6 +88,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cerebras | ashby | ✅ OK | 2026-12-29 | 0 |
 | Certa | ashby | ✅ OK | 2026-12-29 | 1 |
 | Ciena | workday | ✅ OK | 2026-12-29 | 0 |
+| Cigna | workday | ✅ OK | 2026-12-29 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-29 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2026-12-29 | 0 |
 | CloudSEK | greenhouse | ✅ OK | 2026-12-29 | 4 |
@@ -132,6 +134,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Guidewire | workday | ✅ OK | 2026-12-29 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-29 | 0 |
+| Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-29 | 4 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-29 | 1 |
 | HP | workday | ✅ OK | 2026-12-29 | 0 |
@@ -208,6 +211,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Snitch | keka | ✅ OK | 2026-12-29 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | State Street | workday | ✅ OK | 2026-12-29 | 0 |
+| Stryker | workday | ✅ OK | 2026-12-29 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Target | workday | ✅ OK | 2026-12-29 | 2 |
