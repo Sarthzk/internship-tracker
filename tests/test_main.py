@@ -1,7 +1,9 @@
 from datetime import UTC, datetime, timedelta
 
+import pytest
 import respx
 
+from tracker.derive import STALE_AFTER_DAYS
 from tracker.http import make_client
 from tracker.main import main, run
 from tracker.models import Company
@@ -185,6 +187,43 @@ async def test_new_listing_is_sent_once_and_marked_notified(tmp_path):
     assert first.alerts_sent == 1 and second.alerts_sent == 0
     [li] = load_listings(tmp_path / "listings.json")
     assert li.notified is True
+
+
+def gh_dated(job_id: int, posted: str | None) -> dict:
+    jobs = gh_jobs(("Software Engineer Intern", "Pune"), first_id=job_id)
+    jobs["jobs"][0]["first_published"] = posted
+    return jobs
+
+
+@pytest.mark.parametrize(
+    ("age_days", "sends"), [(STALE_AFTER_DAYS, 1), (STALE_AFTER_DAYS + 1, 0), (None, 1)]
+)
+async def test_only_listings_over_the_age_limit_are_not_alerted(tmp_path, age_days, sends):
+    old_health(tmp_path)
+    sender = FakeSender()
+    posted = None if age_days is None else str(T0.date() - timedelta(days=age_days))
+    with respx.mock:
+        respx.get(GH).respond(200, json=gh_dated(100, posted))
+        respx.get(LV).respond(200, json=[])
+        summary = await go(tmp_path, sender=sender, pause=0)
+    assert len(sender.sent) == sends and summary.alerts_pending == 0
+    [li] = load_listings(tmp_path / "listings.json")
+    assert li.notified is True and li.status == "open"
+
+
+async def test_old_job_under_a_new_id_is_not_alerted_and_is_kept_open(tmp_path):
+    old_health(tmp_path)
+    sender = FakeSender()
+    posted = str(T0.date() - timedelta(days=200))
+    with respx.mock:
+        route = respx.get(GH)
+        respx.get(LV).respond(200, json=[])
+        route.respond(200, json=gh_dated(100, posted))
+        await go(tmp_path, sender=sender, pause=0)
+        route.respond(200, json=gh_dated(999, posted))  # re-indexed: same job, new id
+        second = await go(tmp_path, now=T0 + timedelta(minutes=15), sender=sender, pause=0)
+    assert sender.sent == [] and second.merge.new_ids == ["greenhouse:acme:999"]
+    assert [li.status for li in load_listings(tmp_path / "listings.json")] == ["open", "open"]
 
 
 async def test_failed_send_is_retried_next_run(tmp_path):

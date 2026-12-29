@@ -13,7 +13,7 @@ from collections.abc import Iterable, Mapping
 from datetime import UTC, date, datetime, timedelta, timezone
 from pathlib import Path
 
-from tracker.derive import effective_category, is_non_tech, is_unchecked
+from tracker.derive import effective_category, is_non_tech, is_stale, is_unchecked
 from tracker.health import is_verifying_drop
 from tracker.linkcheck import unexpected
 from tracker.models import Category, Company, HealthRecord, Listing, Status, Term, load_companies
@@ -128,7 +128,8 @@ def _posted(listing: Listing) -> date:
 
 
 def _age(listing: Listing, today: date) -> str:
-    return f"{max(0, (today - _posted(listing)).days)}d"
+    flag = " ⚠️" if is_stale(listing, today) else ""
+    return f"{max(0, (today - _posted(listing)).days)}d{flag}"
 
 
 def _count(n: int, singular: str, plural: str | None = None) -> str:

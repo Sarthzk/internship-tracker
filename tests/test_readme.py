@@ -90,6 +90,14 @@ def test_age_is_never_negative():
     assert "| 0d |" in text
 
 
+def test_age_is_flagged_only_past_the_limit():
+    today = date(2026, 10, 29)
+    at = listing(1, date_posted=today - timedelta(days=90))
+    over = listing(2, date_posted=today - timedelta(days=91))
+    text = render_listings([at, over], NOW)
+    assert "| 90d |" in text and "| 91d ⚠️ |" in text
+
+
 def test_batch_and_duration_from_enrichment():
     enrichment = Enrichment(
         eligible_batches=[2027, 2028], duration_months=6, model="m", enriched_at=NOW

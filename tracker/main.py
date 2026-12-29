@@ -19,7 +19,7 @@ import httpx
 
 from tracker import enrich as enrichment
 from tracker import fetchers, publish, quality, readme, site_export
-from tracker.derive import is_non_tech
+from tracker.derive import is_non_tech, is_stale
 from tracker.descriptions import can_fetch, fetch_description, to_text
 from tracker.diff import MergeResult, merge, prune_closed
 from tracker.fetchers.base import BlockedError
@@ -303,7 +303,11 @@ def alerts_sent_since(listings: Sequence[Listing], since: datetime, silent: set[
     recent = [
         li
         for li in listings
-        if li.notified and li.first_seen >= since and li.id not in silent and not is_non_tech(li)
+        if li.notified
+        and li.first_seen >= since
+        and li.id not in silent
+        and not is_non_tech(li)
+        and not is_stale(li, li.first_seen.date())
     ]
     batch = Counter((li.company_slug, li.first_seen) for li in recent)
     return sum(
@@ -392,9 +396,10 @@ async def _notify(
         if sender is not None and not await sender.send(format_churn(report)):
             log.warning("could not send the 'possible site change' message")
 
-    # The channel is for tech internships: the others are only on the website.
+    # The channel is for fresh tech internships. The rest are stored but never alerted.
+    today = (now or datetime.now(UTC)).date()
     for li in listings:
-        if is_non_tech(li) and not li.notified:
+        if (is_non_tech(li) or is_stale(li, today)) and not li.notified:
             li.notified = True
             silent.add(li.id)
 
