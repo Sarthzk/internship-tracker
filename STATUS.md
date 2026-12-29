@@ -2,15 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 237 OK · 2 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 240 OK · 2 failing · 1 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1126 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 89 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
-| GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 2 |
-| Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
-| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| AMD | custom | ⚠️ failing for 1127 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 90 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -119,12 +116,14 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Gainsight | ashby | ✅ OK | 2026-12-29 | 0 |
 | GE HealthCare | workday | ✅ OK | 2026-12-29 | 0 |
+| GE Vernova | workday | ✅ OK | 2026-12-29 | 2 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2026-12-29 | 2 |
 | GitLab | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Glance | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Groww | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Guidepoint | greenhouse | ✅ OK | 2026-12-29 | 0 |
+| Guidewire | workday | ✅ OK | 2026-12-29 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-29 | 0 |
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-29 | 4 |
@@ -154,6 +153,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lowe's | phenom | ✅ OK | 2026-12-29 | 0 |
 | LSEG | workday | ✅ OK | 2026-12-29 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2026-12-29 | 0 |
+| Medtronic | workday | ✅ OK | 2026-12-29 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-29 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-29 | 0 |
 | Minfy | keka | ✅ OK | 2026-12-29 | 1 |
