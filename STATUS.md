@@ -2,21 +2,19 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 231 OK · 1 failing · 11 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 233 OK · 1 failing · 9 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1137 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| AMD | custom | ⚠️ failing for 1138 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 5 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
-| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -28,6 +26,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Atlassian | custom | ✅ OK | 2026-12-29 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-29 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-29 | 0 |
+| Cadence | workday | ✅ OK | 2026-12-29 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-29 | 0 |
 | Cisco | workday | ✅ OK | 2026-12-29 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -35,6 +34,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Goldman Sachs | custom | ✅ OK | 2026-12-29 | 0 |
 | Google | custom | ✅ OK | 2026-12-29 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-29 | 0 |
+| Intel | workday | ✅ OK | 2026-12-29 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | Mastercard | workday | ✅ OK | 2026-12-29 | 0 |
 | Microsoft | eightfold | ✅ OK | 2026-12-29 | 2 |
@@ -53,6 +53,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Twilio | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | Visa | workday | ✅ OK | 2026-12-29 | 0 |
+| Wells Fargo | workday | ✅ OK | 2026-12-29 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-29 | 0 |
 | Abbott | workday | ✅ OK | 2026-12-29 | 0 |
 | Accenture | workday | ✅ OK | 2026-12-29 | 0 |
@@ -138,7 +139,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-29 | 1 |
 | JFrog | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | John Deere | eightfold | ✅ OK | 2026-12-29 | 0 |
-| Johnson Controls | workday | ✅ OK | 2026-12-29 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Jungleworks | zoho_recruit | ✅ OK | 2026-12-29 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-29 | 5 |
@@ -190,7 +190,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Reckitt | successfactors | ✅ OK | 2026-12-29 | 0 |
 | Richpanel | workable | ✅ OK | 2026-12-29 | 1 |
 | Roblox | greenhouse | ✅ OK | 2026-12-29 | 0 |
-| Rockwell Automation | workday | ✅ OK | 2026-12-29 | 0 |
 | RTX | phenom | ✅ OK | 2026-12-29 | 0 |
 | S&P Global | workday | ✅ OK | 2026-12-29 | 2 |
 | Sabre | workday | ✅ OK | 2026-12-29 | 0 |
@@ -220,6 +219,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Third Bridge | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Thomson Reuters | workday | ✅ OK | 2026-12-29 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-29 | 0 |
+| TransUnion | workday | ✅ OK | 2026-12-29 | 0 |
 | Trimble | workday | ✅ OK | 2026-12-29 | 0 |
 | Truemeds | keka | ✅ OK | 2026-12-29 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-29 | 0 |
