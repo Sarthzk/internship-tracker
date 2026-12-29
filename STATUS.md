@@ -2,17 +2,15 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 235 OK · 1 failing · 7 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 237 OK · 1 failing · 5 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1145 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1146 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 2 |
-| Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -192,6 +190,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Reckitt | successfactors | ✅ OK | 2026-12-29 | 0 |
 | Richpanel | workable | ✅ OK | 2026-12-29 | 1 |
 | Roblox | greenhouse | ✅ OK | 2026-12-29 | 0 |
+| Rockwell Automation | workday | ✅ OK | 2026-12-29 | 0 |
 | RTX | phenom | ✅ OK | 2026-12-29 | 0 |
 | S&P Global | workday | ✅ OK | 2026-12-29 | 2 |
 | Sabre | workday | ✅ OK | 2026-12-29 | 0 |
@@ -221,6 +220,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thomson Reuters | workday | ✅ OK | 2026-12-29 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | TransUnion | workday | ✅ OK | 2026-12-29 | 0 |
+| Trimble | workday | ✅ OK | 2026-12-29 | 0 |
 | Truemeds | keka | ✅ OK | 2026-12-29 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
