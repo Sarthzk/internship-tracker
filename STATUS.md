@@ -2,17 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 235 OK · 1 failing · 7 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
+**243 companies tracked** · 238 OK · 1 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1191 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| AMD | custom | ⚠️ failing for 1192 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 2 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 2 |
-| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -54,6 +51,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Twilio | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | Visa | workday | ✅ OK | 2026-12-29 | 0 |
+| Wells Fargo | workday | ✅ OK | 2026-12-29 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-29 | 0 |
 | Abbott | workday | ✅ OK | 2026-12-29 | 0 |
 | Accenture | workday | ✅ OK | 2026-12-29 | 0 |
@@ -174,6 +172,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Newton School | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | Nomura | successfactors | ✅ OK | 2026-12-29 | 0 |
+| Northern Trust | workday | ✅ OK | 2026-12-29 | 0 |
 | Notion | ashby | ✅ OK | 2026-12-29 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Okta | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -194,7 +193,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Richpanel | workable | ✅ OK | 2026-12-29 | 1 |
 | Roblox | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | RTX | phenom | ✅ OK | 2026-12-29 | 0 |
-| S&P Global | workday | ✅ OK | 2026-12-29 | 2 |
 | Sabre | workday | ✅ OK | 2026-12-29 | 0 |
 | SambaNova | greenhouse | ✅ OK | 2026-12-29 | 1 |
 | Samsara | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -211,6 +209,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Stryker | workday | ✅ OK | 2026-12-29 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
+| Target | workday | ✅ OK | 2026-12-29 | 2 |
 | Tekion | ashby | ✅ OK | 2026-12-29 | 0 |
 | Temporal | ashby | ✅ OK | 2026-12-29 | 0 |
 | Tenstorrent | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -220,6 +219,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Third Bridge | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Thomson Reuters | workday | ✅ OK | 2026-12-29 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-29 | 0 |
+| TransUnion | workday | ✅ OK | 2026-12-29 | 0 |
 | Trimble | workday | ✅ OK | 2026-12-29 | 0 |
 | Truemeds | keka | ✅ OK | 2026-12-29 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-29 | 0 |
