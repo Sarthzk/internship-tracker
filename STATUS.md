@@ -2,18 +2,19 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 232 OK · 1 failing · 10 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 231 OK · 1 failing · 11 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1136 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| AMD | custom | ⚠️ failing for 1137 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 5 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
+| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
@@ -21,6 +22,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-29 | 3 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
+| Analog Devices | workday | ✅ OK | 2026-12-29 | 0 |
 | Apple | custom | ✅ OK | 2026-12-29 | 0 |
 | Applied Materials | workday | ✅ OK | 2026-12-29 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-29 | 0 |
@@ -37,7 +39,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mastercard | workday | ✅ OK | 2026-12-29 | 0 |
 | Microsoft | eightfold | ✅ OK | 2026-12-29 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-29 | 0 |
-| Nvidia | workday | ✅ OK | 2026-12-29 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-29 | 3 |
 | Quadeye | custom | ✅ OK | 2026-12-29 | 2 |
@@ -75,7 +76,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Bosch | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Boston Consulting Group | phenom | ✅ OK | 2026-12-29 | 0 |
 | Boston Scientific | eightfold | ✅ OK | 2026-12-29 | 0 |
-| Broadcom | workday | ✅ OK | 2026-12-29 | 0 |
 | Broadridge | workday | ✅ OK | 2026-12-29 | 0 |
 | BrowserStack | workday | ✅ OK | 2026-12-29 | 0 |
 | Cars24 | smartrecruiters | ✅ OK | 2026-12-29 | 0 |

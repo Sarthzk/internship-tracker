@@ -15261,7 +15261,16 @@
     "company": "S&P Global",
     "company_slug": "sp-global",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "degree": "communications",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-29T06:17:26.527811Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "333698-2",
     "first_seen": "2026-12-29T06:01:17.464700Z",
     "id": "workday:sp-global:333698-2",
