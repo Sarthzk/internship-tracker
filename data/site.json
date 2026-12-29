@@ -8678,7 +8678,7 @@
     "cities": [
       "Hyderabad"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-29T21:31:04.434815+00:00",
     "company": "S&P Global",
     "company_slug": "sp-global",
     "date_posted": null,
@@ -8693,7 +8693,7 @@
       "SQL"
     ],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Apprentice",
