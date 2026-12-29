@@ -4971,7 +4971,7 @@
     "cities": [
       "Hyderabad"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-29T14:45:49.198717+00:00",
     "company": "Cigna",
     "company_slug": "cigna",
     "date_posted": null,
@@ -4989,7 +4989,7 @@
       "React"
     ],
     "start_year": 2027,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "HIH - Co-Op/Intern (Non-US Only)",
@@ -5021,6 +5021,38 @@
     "term": "unknown",
     "title": "HIH - Co-Op/Intern (Non-US Only)",
     "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013793"
+  },
+  {
+    "batches": [
+      2027
+    ],
+    "category": "swe",
+    "cities": [
+      "Hyderabad"
+    ],
+    "closed_at": null,
+    "company": "Cigna",
+    "company_slug": "cigna",
+    "date_posted": null,
+    "degrees": [
+      "UG"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-12-29T14:45:49.198717+00:00",
+    "id": "workday:cigna:26013795",
+    "is_remote": false,
+    "skills": [
+      "Machine learning",
+      "Python",
+      "Java",
+      "React"
+    ],
+    "start_year": 2027,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "HIH - Co-Op/Intern (Non-US Only)",
+    "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013795"
   },
   {
     "batches": [

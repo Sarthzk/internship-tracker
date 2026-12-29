@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**402 closed** · Last updated: 2026-12-29 (IST)
+**403 closed** · Last updated: 2026-12-29 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Cigna<br><sub>Consumer</sub> | HIH - Co-Op/Intern (Non-US Only)<br><sub>🎓 B.E./B.Tech</sub> | Hyderabad, India | — | 2027 | — | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013777) | 2026-11-09 | 2026-12-29 |
 | Certa<br><sub>SaaS</sub> | Frontend Engineer - Internship | India | 6 months | — | 6 mo | [Apply](https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e) | 2026-10-28 | 2026-12-29 |
 | Enveu<br><sub>SaaS</sub> | Full-Stack Developer Intern<br><sub>🎓 B.Tech / B.E. / MCA / B.Sc. in CS, IT, or related fields</sub> | Noida, India | 6 months | 2025, 2026 | 6 mo | [Apply](https://enveu.keka.com/careers/jobdetails/169958) | 2026-11-12 | 2026-12-29 |
 | Salesforce<br><sub>Big Tech</sub> | Summer 2027 Intern- Technical Support<br><sub>🎓 Computer Science, Data Science, or AI</sub> | India - Bangalore | Summer 2027 | — | — | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) | 2026-12-12 | 2026-12-29 |
