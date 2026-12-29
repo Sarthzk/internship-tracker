@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 1177,
+    "consecutive_failures": 1178,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
