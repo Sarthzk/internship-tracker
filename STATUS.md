@@ -2,19 +2,21 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 233 OK · 1 failing · 9 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 231 OK · 1 failing · 11 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1138 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1139 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 5 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 4 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -128,7 +130,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Guidewire | workday | ✅ OK | 2026-12-29 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-29 | 0 |
-| Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-29 | 4 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-29 | 1 |
 | HP | workday | ✅ OK | 2026-12-29 | 0 |
@@ -203,7 +204,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Signzy | keka | ✅ OK | 2026-12-29 | 0 |
 | Skyroot Aerospace | zoho_recruit | ✅ OK | 2026-12-29 | 0 |
 | Snitch | keka | ✅ OK | 2026-12-29 | 0 |
-| Sprinklr | workday | ✅ OK | 2026-12-29 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | State Street | workday | ✅ OK | 2026-12-29 | 0 |
 | Stryker | workday | ✅ OK | 2026-12-29 | 1 |
