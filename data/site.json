@@ -7978,7 +7978,7 @@
     "cities": [
       "Pune"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-29T15:31:00.931271+00:00",
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -7992,7 +7992,7 @@
     "is_remote": false,
     "skills": [],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Intern - HIC - Pune (Only for Selected Students - Others PLZ DO NOT APPLY)",
