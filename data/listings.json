@@ -4291,6 +4291,38 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "Emerson",
+    "company_slug": "emerson",
+    "date_posted": "2026-12-29",
+    "enrichment": {
+      "category": "core",
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-29T05:17:05.958613Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "26016127",
+    "first_seen": "2026-12-29T05:15:47.476638Z",
+    "id": "oracle_hcm:emerson:26016127",
+    "is_remote": false,
+    "last_seen": "2026-12-29",
+    "locations": [
+      "NOIDA, UTTAR PRADESH, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Intern-Renewables",
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016127"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-12-28T06:02:12.015994Z",
     "company": "Emerson",
     "company_slug": "emerson",
