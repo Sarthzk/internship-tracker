@@ -6,10 +6,10 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1144 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1145 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 2 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
@@ -23,7 +23,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Applied Materials | workday | ✅ OK | 2026-12-29 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-29 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-29 | 0 |
-| BlackRock | workday | ✅ OK | 2026-12-29 | 0 |
 | Cadence | workday | ✅ OK | 2026-12-29 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-29 | 0 |
 | Cisco | workday | ✅ OK | 2026-12-29 | 0 |
@@ -78,11 +77,12 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Bosch | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Boston Consulting Group | phenom | ✅ OK | 2026-12-29 | 0 |
 | Boston Scientific | eightfold | ✅ OK | 2026-12-29 | 0 |
+| Broadcom | workday | ✅ OK | 2026-12-29 | 0 |
 | Broadridge | workday | ✅ OK | 2026-12-29 | 0 |
 | BrowserStack | workday | ✅ OK | 2026-12-29 | 0 |
 | Cars24 | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Cerebras | ashby | ✅ OK | 2026-12-29 | 0 |
-| Certa | ashby | ✅ OK | 2026-12-29 | 1 |
+| Certa | ashby | ✅ OK | 2026-12-29 | 0 |
 | Ciena | workday | ✅ OK | 2026-12-29 | 0 |
 | Cigna | workday | ✅ OK | 2026-12-29 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-29 | 0 |
@@ -120,7 +120,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Gainsight | ashby | ✅ OK | 2026-12-29 | 0 |
 | GE HealthCare | workday | ✅ OK | 2026-12-29 | 0 |
-| GE Vernova | workday | ✅ OK | 2026-12-29 | 2 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2026-12-29 | 2 |
 | GitLab | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Glance | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -157,6 +156,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lowe's | phenom | ✅ OK | 2026-12-29 | 0 |
 | LSEG | workday | ✅ OK | 2026-12-29 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2026-12-29 | 0 |
+| Medtronic | workday | ✅ OK | 2026-12-29 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-29 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-29 | 0 |
 | Minfy | keka | ✅ OK | 2026-12-29 | 1 |

@@ -5,7 +5,7 @@
     "cities": [
       "India (multiple)"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-29T08:16:04.673146+00:00",
     "company": "Certa",
     "company_slug": "certa",
     "date_posted": "2026-10-28",
@@ -21,7 +21,7 @@
       "TypeScript"
     ],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "six_month",
     "title": "Frontend Engineer - Internship",

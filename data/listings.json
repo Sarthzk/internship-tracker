@@ -1,7 +1,7 @@
 [
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-29T08:16:04.673146Z",
     "company": "Certa",
     "company_slug": "certa",
     "date_posted": "2026-10-28",
@@ -30,10 +30,10 @@
     "locations": [
       "India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "ashby",
-    "status": "open",
+    "status": "closed",
     "title": "Frontend Engineer - Internship",
     "url": "https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e"
   },
