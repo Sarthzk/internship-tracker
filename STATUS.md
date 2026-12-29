@@ -2,11 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 228 OK · 1 failing · 14 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 226 OK · 1 failing · 16 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1140 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1141 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 5 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
@@ -15,10 +15,12 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 4 |
+| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Philips | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 2 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
@@ -158,7 +160,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lowe's | phenom | ✅ OK | 2026-12-29 | 0 |
 | LSEG | workday | ✅ OK | 2026-12-29 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2026-12-29 | 0 |
-| Medtronic | workday | ✅ OK | 2026-12-29 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-29 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-29 | 0 |
 | Minfy | keka | ✅ OK | 2026-12-29 | 1 |
@@ -207,7 +208,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Snitch | keka | ✅ OK | 2026-12-29 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | State Street | workday | ✅ OK | 2026-12-29 | 0 |
-| Stryker | workday | ✅ OK | 2026-12-29 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Tekion | ashby | ✅ OK | 2026-12-29 | 0 |
