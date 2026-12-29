@@ -2,22 +2,18 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 227 OK · 1 failing · 15 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 231 OK · 1 failing · 11 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1157 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1158 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 2 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 4 |
-| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | LSEG | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Philips | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
-| PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 2 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
@@ -145,6 +141,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-29 | 1 |
 | JFrog | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | John Deere | eightfold | ✅ OK | 2026-12-29 | 0 |
+| Johnson Controls | workday | ✅ OK | 2026-12-29 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Jungleworks | zoho_recruit | ✅ OK | 2026-12-29 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-29 | 5 |
@@ -182,11 +179,13 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | onsemi | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | OpenAI | ashby | ✅ OK | 2026-12-29 | 0 |
 | Paytm | lever | ✅ OK | 2026-12-29 | 0 |
+| Philips | workday | ✅ OK | 2026-12-29 | 1 |
 | PhonePe | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Plane | ashby | ✅ OK | 2026-12-29 | 0 |
 | Pocket FM | lever | ✅ OK | 2026-12-29 | 0 |
 | Postman | workday | ✅ OK | 2026-12-29 | 0 |
 | Proximity Works | workable | ✅ OK | 2026-12-29 | 0 |
+| PTC | workday | ✅ OK | 2026-12-29 | 0 |
 | PubMatic | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -195,6 +194,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Roblox | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Rockwell Automation | workday | ✅ OK | 2026-12-29 | 0 |
 | RTX | phenom | ✅ OK | 2026-12-29 | 0 |
+| S&P Global | workday | ✅ OK | 2026-12-29 | 2 |
 | Sabre | workday | ✅ OK | 2026-12-29 | 0 |
 | SambaNova | greenhouse | ✅ OK | 2026-12-29 | 1 |
 | Samsara | greenhouse | ✅ OK | 2026-12-29 | 0 |
