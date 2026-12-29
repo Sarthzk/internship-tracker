@@ -6,16 +6,16 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1153 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1154 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 2 |
-| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Philips | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-29 | 3 |
@@ -55,6 +55,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
+| Wells Fargo | workday | ✅ OK | 2026-12-29 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-29 | 0 |
 | Abbott | workday | ✅ OK | 2026-12-29 | 0 |
 | Accenture | workday | ✅ OK | 2026-12-29 | 0 |
@@ -133,7 +134,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-29 | 4 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-29 | 1 |
-| HP | workday | ✅ OK | 2026-12-29 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Impact Analytics | keka | ✅ OK | 2026-12-29 | 0 |
 | InMobi | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -173,13 +173,13 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Newton School | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | Nomura | successfactors | ✅ OK | 2026-12-29 | 0 |
+| Northern Trust | workday | ✅ OK | 2026-12-29 | 0 |
 | Notion | ashby | ✅ OK | 2026-12-29 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Okta | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | onsemi | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | OpenAI | ashby | ✅ OK | 2026-12-29 | 0 |
 | Paytm | lever | ✅ OK | 2026-12-29 | 0 |
-| Philips | workday | ✅ OK | 2026-12-29 | 1 |
 | PhonePe | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Plane | ashby | ✅ OK | 2026-12-29 | 0 |
 | Pocket FM | lever | ✅ OK | 2026-12-29 | 0 |
@@ -219,6 +219,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Third Bridge | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Thomson Reuters | workday | ✅ OK | 2026-12-29 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-29 | 0 |
+| TransUnion | workday | ✅ OK | 2026-12-29 | 0 |
 | Trimble | workday | ✅ OK | 2026-12-29 | 0 |
 | Truemeds | keka | ✅ OK | 2026-12-29 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -226,7 +227,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Unbox Robotics | keka | ✅ OK | 2026-12-29 | 0 |
 | Unisys | workday | ✅ OK | 2026-12-29 | 0 |
 | upGrad | freshteam | ✅ OK | 2026-12-29 | 0 |
-| US Bank | workday | ✅ OK | 2026-12-29 | 0 |
 | VaynerMedia | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Vedantu | zoho_recruit | ✅ OK | 2026-12-29 | 0 |
 | Veeva Systems | lever | ✅ OK | 2026-12-29 | 0 |
