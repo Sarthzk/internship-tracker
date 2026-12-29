@@ -2,12 +2,15 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 239 OK · 2 failing · 2 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 236 OK · 2 failing · 5 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1114 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 77 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| AMD | custom | ⚠️ failing for 1115 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 78 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
+| Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 4 |
+| Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 2 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
@@ -82,7 +85,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cerebras | ashby | ✅ OK | 2026-12-29 | 0 |
 | Certa | ashby | ✅ OK | 2026-12-29 | 1 |
 | Ciena | workday | ✅ OK | 2026-12-29 | 0 |
-| Cigna | workday | ✅ OK | 2026-12-29 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-29 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2026-12-29 | 0 |
 | CloudSEK | greenhouse | ✅ OK | 2026-12-29 | 4 |
@@ -127,7 +129,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Guidewire | workday | ✅ OK | 2026-12-29 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-29 | 0 |
-| Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-29 | 4 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-29 | 1 |
 | HP | workday | ✅ OK | 2026-12-29 | 0 |
@@ -204,10 +205,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Signzy | keka | ✅ OK | 2026-12-29 | 0 |
 | Skyroot Aerospace | zoho_recruit | ✅ OK | 2026-12-29 | 0 |
 | Snitch | keka | ✅ OK | 2026-12-29 | 0 |
-| Sprinklr | workday | ✅ OK | 2026-12-28 | 0 |
+| Sprinklr | workday | ✅ OK | 2026-12-29 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | State Street | workday | ✅ OK | 2026-12-29 | 0 |
-| Stryker | workday | ✅ OK | 2026-12-29 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Tekion | ashby | ✅ OK | 2026-12-29 | 0 |
