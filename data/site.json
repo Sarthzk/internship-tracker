@@ -1747,7 +1747,7 @@
     "cities": [
       "Noida"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-29T08:01:13.217706+00:00",
     "company": "Enveu",
     "company_slug": "enveu",
     "date_posted": "2026-11-12",
@@ -1767,7 +1767,7 @@
       "TypeScript"
     ],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "six_month",
     "title": "Full-Stack Developer Intern",
@@ -8307,7 +8307,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-29T08:01:13.217706+00:00",
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -8318,7 +8318,7 @@
     "is_remote": false,
     "skills": [],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Intern – Clinical Annotation Intern",
@@ -8358,7 +8358,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-29T08:01:13.217706+00:00",
     "company": "Salesforce",
     "company_slug": "salesforce",
     "date_posted": null,
@@ -8375,7 +8375,7 @@
       "Machine learning"
     ],
     "start_year": 2027,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "summer",
     "title": "Summer 2027 Intern- Technical Support",

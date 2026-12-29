@@ -2,19 +2,16 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 230 OK · 1 failing · 12 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 235 OK · 1 failing · 7 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1143 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 5 |
+| AMD | custom | ⚠️ failing for 1144 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 2 |
-| Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
@@ -48,7 +45,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Quadeye | custom | ✅ OK | 2026-12-29 | 2 |
 | Qualcomm | eightfold | ✅ OK | 2026-12-29 | 2 |
 | Rubrik | greenhouse | ✅ OK | 2026-12-29 | 3 |
-| Salesforce | workday | ✅ OK | 2026-12-29 | 1 |
+| Salesforce | workday | ✅ OK | 2026-12-29 | 0 |
 | ServiceNow | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Snowflake | ashby | ✅ OK | 2026-12-29 | 0 |
 | Stripe | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -56,7 +53,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
-| Visa | workday | ✅ OK | 2026-12-29 | 0 |
 | Wells Fargo | workday | ✅ OK | 2026-12-29 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-29 | 0 |
 | Abbott | workday | ✅ OK | 2026-12-29 | 0 |
@@ -108,7 +104,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Elastic | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Emerson | oracle_hcm | ✅ OK | 2026-12-29 | 1 |
 | Enterpret | greenhouse | ✅ OK | 2026-12-29 | 2 |
-| Enveu | keka | ✅ OK | 2026-12-29 | 2 |
+| Enveu | keka | ✅ OK | 2026-12-29 | 1 |
 | Ericsson | eightfold | ✅ OK | 2026-12-29 | 0 |
 | EXL | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | Extreme Networks | lever | ✅ OK | 2026-12-29 | 0 |

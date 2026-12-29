@@ -2,10 +2,12 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**401 closed** · Last updated: 2026-12-29 (IST)
+**403 closed** · Last updated: 2026-12-29 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Enveu<br><sub>SaaS</sub> | Full-Stack Developer Intern<br><sub>🎓 B.Tech / B.E. / MCA / B.Sc. in CS, IT, or related fields</sub> | Noida, India | 6 months | 2025, 2026 | 6 mo | [Apply](https://enveu.keka.com/careers/jobdetails/169958) | 2026-11-12 | 2026-12-29 |
+| Salesforce<br><sub>Big Tech</sub> | Summer 2027 Intern- Technical Support<br><sub>🎓 Computer Science, Data Science, or AI</sub> | India - Bangalore | Summer 2027 | — | — | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) | 2026-12-12 | 2026-12-29 |
 | Emerson<br><sub>Industrial</sub> | Intern-Renewables | NOIDA, UTTAR PRADESH, India | — | — | — | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016127) | 2026-12-29 | 2026-12-29 |
 | Cigna<br><sub>Consumer</sub> | HIH - Co-Op/Intern (Non-US Only) | Hyderabad, India | — | 2027 | — | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015537-1) | 2026-12-24 | 2026-12-29 |
 | GE Vernova<br><sub>Industrial</sub> | Gas Power PRACTICUM Intern | Bengaluru; Noida; Hyderabad | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Gas-Power-PRACTICUM-Intern_R5060897-2) | 2026-12-28 | 2026-12-29 |
