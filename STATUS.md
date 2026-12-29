@@ -2,14 +2,17 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 238 OK · 1 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
+**243 companies tracked** · 235 OK · 1 failing · 7 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1192 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1193 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
+| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 2 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -33,7 +36,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-29 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-29 | 0 |
-| Micron | workday | ✅ OK | 2026-12-29 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-29 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-29 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-29 | 1 |
@@ -83,7 +85,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cerebras | ashby | ✅ OK | 2026-12-29 | 0 |
 | Certa | ashby | ✅ OK | 2026-12-29 | 0 |
 | Ciena | workday | ✅ OK | 2026-12-29 | 0 |
-| Cigna | workday | ✅ OK | 2026-12-29 | 1 |
+| Cigna | workday | ✅ OK | 2026-12-29 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-29 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2026-12-29 | 0 |
 | CloudSEK | greenhouse | ✅ OK | 2026-12-29 | 4 |
@@ -156,7 +158,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lowe's | phenom | ✅ OK | 2026-12-29 | 0 |
 | LSEG | workday | ✅ OK | 2026-12-29 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2026-12-29 | 0 |
-| Medtronic | workday | ✅ OK | 2026-12-29 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-29 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-29 | 0 |
 | Minfy | keka | ✅ OK | 2026-12-29 | 1 |
@@ -205,7 +206,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Skyroot Aerospace | zoho_recruit | ✅ OK | 2026-12-29 | 0 |
 | Snitch | keka | ✅ OK | 2026-12-29 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-29 | 0 |
-| State Street | workday | ✅ OK | 2026-12-29 | 0 |
 | Stryker | workday | ✅ OK | 2026-12-29 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
