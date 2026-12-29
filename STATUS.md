@@ -2,14 +2,17 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 233 OK · 1 failing · 9 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 230 OK · 2 failing · 11 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1154 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1155 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| American Express | oracle_hcm | ⚠️ failing for 1 run: TimeoutError: no answer within 120s | 2026-12-29 | 0 |
+| Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 2 |
+| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 4 |
 | HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Philips | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
@@ -19,7 +22,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-29 | 3 |
-| American Express | oracle_hcm | ✅ OK | 2026-12-29 | 0 |
 | Analog Devices | workday | ✅ OK | 2026-12-29 | 0 |
 | Apple | custom | ✅ OK | 2026-12-29 | 0 |
 | Applied Materials | workday | ✅ OK | 2026-12-29 | 0 |
@@ -30,7 +32,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Capital One | workday | ✅ OK | 2026-12-29 | 0 |
 | Cisco | workday | ✅ OK | 2026-12-29 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-29 | 0 |
-| Deutsche Bank | workday | ✅ OK | 2026-12-29 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-29 | 0 |
 | Google | custom | ✅ OK | 2026-12-29 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -131,7 +132,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Guidewire | workday | ✅ OK | 2026-12-29 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-29 | 0 |
-| Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-29 | 4 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-29 | 1 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-29 | 0 |

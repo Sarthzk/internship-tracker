@@ -4967,7 +4967,7 @@
     "batches": [
       2027
     ],
-    "category": "other",
+    "category": "swe",
     "cities": [
       "Hyderabad"
     ],
@@ -4982,8 +4982,13 @@
     "first_seen": "2026-11-09T10:50:42.301865+00:00",
     "id": "workday:cigna:26013777",
     "is_remote": false,
-    "skills": [],
-    "start_year": null,
+    "skills": [
+      "Machine learning",
+      "Python",
+      "Java",
+      "React"
+    ],
+    "start_year": 2027,
     "status": "open",
     "stipend": null,
     "term": "unknown",

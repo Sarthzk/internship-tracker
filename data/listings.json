@@ -8708,15 +8708,24 @@
     "company_slug": "cigna",
     "date_posted": null,
     "enrichment": {
+      "category": "swe",
       "degree": "B.E./B.Tech",
       "duration_months": null,
       "eligible_batches": [
         2027
       ],
-      "enriched_at": "2026-11-09T10:51:51.048097Z",
+      "enriched_at": "2026-12-29T10:47:55.699579Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Machine learning",
+        "Python",
+        "Java",
+        "React"
+      ],
+      "start_year": 2027,
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 3
     },
     "external_id": "26013777",
     "first_seen": "2026-11-09T10:50:42.301865Z",
