@@ -9482,7 +9482,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:deutsche-bank:R0357981",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "(do not use) Mumbai Nirlon Know. Pk B4-B5",
       "Pune - Business Bay",
@@ -9517,7 +9517,7 @@
     "first_seen": "2026-12-26T21:15:44.292522Z",
     "id": "workday:deutsche-bank:R0415916",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "(do not use) Mumbai Nirlon Knowledge Pk B1",
       "Pune - Business Bay"
@@ -9830,7 +9830,7 @@
     "first_seen": "2026-12-26T21:15:44.292522Z",
     "id": "workday:deutsche-bank:R0456164-1",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Jaipur"
     ],
@@ -9864,7 +9864,7 @@
     "first_seen": "2026-12-26T21:15:44.292522Z",
     "id": "workday:deutsche-bank:R0456165-1",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Jaipur"
     ],
@@ -10286,7 +10286,7 @@
     "first_seen": "2026-12-26T21:15:44.292522Z",
     "id": "workday:deutsche-bank:R0458576",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
@@ -10325,7 +10325,7 @@
     "first_seen": "2026-12-26T21:15:44.292522Z",
     "id": "workday:deutsche-bank:R0459195-1",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
@@ -10364,7 +10364,7 @@
     "first_seen": "2026-12-26T21:15:44.292522Z",
     "id": "workday:deutsche-bank:R0460341",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
@@ -11020,7 +11020,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "workday:ge-vernova:R5027950-2",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Chennai"
     ],
@@ -11121,7 +11121,7 @@
     "first_seen": "2026-12-26T18:15:47.564561Z",
     "id": "workday:ge-vernova:R5050740",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Bengaluru"
     ],
@@ -11650,7 +11650,7 @@
     "first_seen": "2026-12-26T20:45:45.770356Z",
     "id": "workday:guidewire:15361",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "India - Bangalore"
     ],
@@ -11682,7 +11682,7 @@
     "first_seen": "2026-12-26T20:45:45.770356Z",
     "id": "workday:guidewire:15564",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "India - Bangalore"
     ],
@@ -11713,7 +11713,7 @@
     "first_seen": "2026-12-15T05:31:02.478882Z",
     "id": "workday:guidewire:15569",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "India - Bangalore"
     ],
@@ -11853,7 +11853,7 @@
     "first_seen": "2026-11-12T06:10:43.589728Z",
     "id": "workday:hpe:1191423",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -11890,7 +11890,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "workday:hpe:1211843-2",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -11927,7 +11927,7 @@
     "first_seen": "2026-11-18T04:50:45.448080Z",
     "id": "workday:hpe:1211844",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -12093,7 +12093,7 @@
     "first_seen": "2026-11-19T10:10:45.769931Z",
     "id": "workday:hpe:1215608-1",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -13243,7 +13243,7 @@
     "first_seen": "2026-11-19T07:31:01.063123Z",
     "id": "workday:lseg:R0125102",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Colombo, Sri Lanka",
       "IND-Bangalore-A, RMZ Infinity"
@@ -13460,7 +13460,7 @@
     "first_seen": "2026-12-26T20:31:02.410163Z",
     "id": "workday:medtronic:R73575-1",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Gurgaon, Haryana, India"
     ],
@@ -13522,7 +13522,7 @@
     "first_seen": "2026-12-21T10:45:49.355039Z",
     "id": "workday:micron:JR107412",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Sanand - 303A - AT/SSD/MOD, India"
     ],
@@ -13556,7 +13556,7 @@
     "first_seen": "2026-12-26T20:31:02.410163Z",
     "id": "workday:micron:JR107694",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Sanand - 303A - AT/SSD/MOD, India"
     ],
@@ -13864,7 +13864,7 @@
     "first_seen": "2026-12-14T09:30:59.618699Z",
     "id": "workday:motorola-solutions:R71591",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Bangalore, India"
     ],
@@ -14001,7 +14001,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "India, Bengaluru"
     ],
@@ -16574,7 +16574,7 @@
     "first_seen": "2026-12-03T17:50:43.475070Z",
     "id": "workday:stryker:R578272",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "Gurugram, India"
     ],
