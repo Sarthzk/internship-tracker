@@ -2,15 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 237 OK · 2 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
+**243 companies tracked** · 240 OK · 2 failing · 1 blocked by site protection · 27 not tracked · Last updated: 2026-12-29 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1131 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 94 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
-| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
-| S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 1 |
-| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
+| AMD | custom | ⚠️ failing for 1132 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 95 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-28 | 2 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-29 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -69,6 +66,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-29 | 0 |
+| Baxter | workday | ✅ OK | 2026-12-29 | 0 |
 | BharatPe | freshteam | ✅ OK | 2026-12-29 | 0 |
 | Binance | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | BiteSpeed | keka | ✅ OK | 2026-12-29 | 0 |
@@ -182,7 +180,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | PhonePe | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Plane | ashby | ✅ OK | 2026-12-29 | 0 |
 | Pocket FM | lever | ✅ OK | 2026-12-29 | 0 |
-| Postman | workday | ✅ OK | 2026-12-28 | 0 |
+| Postman | workday | ✅ OK | 2026-12-29 | 0 |
 | Proximity Works | workable | ✅ OK | 2026-12-29 | 0 |
 | PTC | workday | ✅ OK | 2026-12-29 | 0 |
 | PubMatic | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -193,6 +191,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Roblox | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Rockwell Automation | workday | ✅ OK | 2026-12-29 | 0 |
 | RTX | phenom | ✅ OK | 2026-12-29 | 0 |
+| S&P Global | workday | ✅ OK | 2026-12-29 | 1 |
 | Sabre | workday | ✅ OK | 2026-12-29 | 0 |
 | SambaNova | greenhouse | ✅ OK | 2026-12-29 | 1 |
 | Samsara | greenhouse | ✅ OK | 2026-12-29 | 0 |
@@ -220,12 +219,13 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Third Bridge | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Thomson Reuters | workday | ✅ OK | 2026-12-29 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-29 | 0 |
+| TransUnion | workday | ✅ OK | 2026-12-29 | 0 |
 | Trimble | workday | ✅ OK | 2026-12-29 | 0 |
 | Truemeds | keka | ✅ OK | 2026-12-29 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-29 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-29 | 0 |
 | Unbox Robotics | keka | ✅ OK | 2026-12-29 | 0 |
-| Unisys | workday | ✅ OK | 2026-12-28 | 0 |
+| Unisys | workday | ✅ OK | 2026-12-29 | 0 |
 | upGrad | freshteam | ✅ OK | 2026-12-29 | 0 |
 | US Bank | workday | ✅ OK | 2026-12-29 | 0 |
 | VaynerMedia | greenhouse | ✅ OK | 2026-12-29 | 0 |
