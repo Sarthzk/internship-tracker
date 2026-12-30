@@ -2,12 +2,15 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 239 OK · 1 failing · 3 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
+**243 companies tracked** · 236 OK · 1 failing · 6 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1217 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1218 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 3 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
 | Adobe | phenom | ✅ OK | 2026-12-30 | 1 |
@@ -32,7 +35,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-30 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-30 | 0 |
-| Micron | workday | ✅ OK | 2026-12-30 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-30 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-30 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-30 | 1 |
@@ -75,7 +77,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Boston Consulting Group | phenom | ✅ OK | 2026-12-30 | 0 |
 | Boston Scientific | eightfold | ✅ OK | 2026-12-30 | 0 |
 | Broadcom | workday | ✅ OK | 2026-12-30 | 0 |
-| Broadridge | workday | ✅ OK | 2026-12-30 | 0 |
 | BrowserStack | workday | ✅ OK | 2026-12-30 | 0 |
 | Cars24 | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
 | Cerebras | ashby | ✅ OK | 2026-12-30 | 0 |
@@ -127,7 +128,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Guidewire | workday | ✅ OK | 2026-12-30 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-30 | 0 |
-| Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-30 | 3 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-30 | 1 |
 | HP | workday | ✅ OK | 2026-12-30 | 0 |
