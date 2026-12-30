@@ -2,13 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 232 OK · 1 failing · 10 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
+**243 companies tracked** · 230 OK · 1 failing · 12 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1250 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1251 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 5 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
@@ -16,6 +17,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
+| S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-30 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-30 | 0 |
@@ -33,7 +35,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Goldman Sachs | custom | ✅ OK | 2026-12-30 | 0 |
 | Google | custom | ✅ OK | 2026-12-30 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-30 | 0 |
-| Intel | workday | ✅ OK | 2026-12-30 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
 | Mastercard | workday | ✅ OK | 2026-12-30 | 0 |
 | Micron | workday | ✅ OK | 2026-12-30 | 1 |
@@ -191,7 +192,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Roblox | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Rockwell Automation | workday | ✅ OK | 2026-12-30 | 0 |
 | RTX | phenom | ✅ OK | 2026-12-30 | 1 |
-| S&P Global | workday | ✅ OK | 2026-12-30 | 1 |
 | SambaNova | greenhouse | ✅ OK | 2026-12-30 | 1 |
 | Samsara | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-12-30 | 1 |
