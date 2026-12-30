@@ -29,7 +29,7 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**67 open internships** across 34 companies · Last updated: 2026-12-30 (IST)
+**68 open internships** across 35 companies · Last updated: 2026-12-30 (IST)
 
 ### Software Engineering (30)
 
@@ -101,10 +101,11 @@ Term, Batch and Duration show "—" unless the posting states them.
 | Qualcomm<br><sub>Semiconductor</sub> | Interim Engineering Intern\_2027\_HW<br><sub>🎓 Masters, Bachelors: Electrical Engineering , VLSI , Embedde…</sub> | Bangalore, India; Hyderabad, Telangāna, India | 2027 | — | — | [Apply](https://careers.qualcomm.com/careers/job/446719784824) | 112d ⚠️ |
 | Google<br><sub>Big Tech</sub> | Silicon Engineering Intern, PhD, Summer 2027 | Bengaluru, Karnataka, India; Hyderabad, Telangana, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/109375266236572358) | 114d ⚠️ |
 
-### Product (6)
+### Product (7)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
+| Cigna<br><sub>Consumer</sub> | User Experience Design -Co-Op/Intern (Non-US Only)- HIH<br><sub>🎓 Bachelor of Design (B.Des.)</sub> | Hyderabad, India | — | 2027 | — | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/User-Experience-Design--Co-Op-Intern--Non-US-Only---HIH_26013786) | 0d |
 | Ixigo<br><sub>Startup</sub> | Product Analyst - Intern<br><sub>🎓 Bachelor's degree in Computer Science, Engineering or relat…</sub> | Gurugram, HARYANA, India | — | — | — | [Apply](https://jobs.smartrecruiters.com/ixigo/744000169097389) | 2d |
 | Rubrik<br><sub>Big Tech</sub> | Product Management Intern<br><sub>🎓 MBA</sub> | Bangalore | 6 months | — | 6 mo | [Apply](https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024) | 6d |
 | CloudSEK<br><sub>SaaS</sub> | Product Specialist - Intern<br><sub>🎓 Bachelors degree in Technology (B.Tech) or any other gradua…</sub> | Bengaluru, Karnataka, India | 6 months | — | 6 mo | [Apply](https://job-boards.greenhouse.io/cloudsek/jobs/6272361004) | 33d |
@@ -125,7 +126,7 @@ Term, Batch and Duration show "—" unless the posting states them.
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
-| Cigna<br><sub>Consumer</sub> | User Experience Design -Co-Op/Intern (Non-US Only)- HIH | Hyderabad, India | — | — | — | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/User-Experience-Design--Co-Op-Intern--Non-US-Only---HIH_26013786) | 0d |
+| RTX<br><sub>Industrial</sub> | SAP BTP Integration Suite Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895425) | 0d |
 | S&P Global<br><sub>Finance</sub> | Apprentice<br><sub>🎓 communications</sub> | Gurugram, Haryana | — | — | — | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice_333698-2) | 1d |
 | Sarvam AI<br><sub>AI</sub> | Customer Experience Intern<br><sub>🎓 engineering or computer science</sub> | Bengaluru | — | — | 3 mo | [Apply](https://jobs.ashbyhq.com/sarvam/9b015b98-4dc8-4e28-9ea8-15152157a87e) | 2d |
 | Emerson<br><sub>Industrial</sub> | Apprentice | PUNE, MAHARASHTRA, India | — | — | — | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015998) | 8d |

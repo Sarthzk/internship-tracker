@@ -2,7 +2,7 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**408 closed** · Last updated: 2026-12-30 (IST)
+**407 closed** · Last updated: 2026-12-30 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
@@ -86,7 +86,6 @@ Listings that are no longer on the company's career page. [Back to the open inte
 | RTX<br><sub>Industrial</sub> | Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01894880) | 2026-12-18 | 2026-12-20 |
 | RTX<br><sub>Industrial</sub> | Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01894891) | 2026-12-18 | 2026-12-20 |
 | RTX<br><sub>Industrial</sub> | Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895180) | 2026-12-18 | 2026-12-20 |
-| RTX<br><sub>Industrial</sub> | SAP BTP Integration Suite Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895425) | 2026-12-18 | 2026-12-20 |
 | RTX<br><sub>Industrial</sub> | SAP ABAP Development Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895426) | 2026-12-18 | 2026-12-20 |
 | Fiserv<br><sub>Fintech</sub> | Technology Analyst Trainee (Apprentice) | Noida, Uttar Pradesh, India | — | — | — | [Apply](https://careers.fiserv.com/us/en/job/R-10406927) | 2026-12-18 | 2026-12-19 |
 | Cigna<br><sub>Consumer</sub> | HIH - Co-Op/Intern (Non-US Only)<br><sub>🎓 B.E./B.Tech</sub> | Hyderabad, India | — | 2027 | — | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013802) | 2026-12-17 | 2026-12-18 |

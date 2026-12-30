@@ -5526,23 +5526,23 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-19T22:15:50.597620Z",
+    "closed_at": null,
     "company": "RTX",
     "company_slug": "rtx",
-    "date_posted": "2026-12-18",
+    "date_posted": "2026-12-30",
     "enrichment": null,
     "external_id": "01895425",
     "first_seen": "2026-12-18T08:31:00.601913Z",
     "id": "phenom:rtx:01895425",
     "is_remote": false,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-30",
     "locations": [
       "bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "phenom",
-    "status": "closed",
+    "status": "open",
     "title": "SAP BTP Integration Suite Intern",
     "url": "https://careers.rtx.com/global/en/job/01895425"
   },
@@ -8930,7 +8930,23 @@
     "company": "Cigna",
     "company_slug": "cigna",
     "date_posted": null,
-    "enrichment": null,
+    "enrichment": {
+      "category": "product",
+      "degree": "Bachelor of Design (B.Des.)",
+      "duration_months": null,
+      "eligible_batches": [
+        2027
+      ],
+      "enriched_at": "2026-12-30T08:32:24.259100Z",
+      "model": "openai/gpt-oss-20b",
+      "skills": [
+        "Figma"
+      ],
+      "start_year": 2027,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
     "external_id": "26013786",
     "first_seen": "2026-12-30T07:45:46.538483Z",
     "id": "workday:cigna:26013786",

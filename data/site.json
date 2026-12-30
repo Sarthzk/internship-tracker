@@ -3763,10 +3763,10 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": "2026-12-19T22:15:50.597620+00:00",
+    "closed_at": null,
     "company": "RTX",
     "company_slug": "rtx",
-    "date_posted": "2026-12-18",
+    "date_posted": "2026-12-30",
     "degrees": [],
     "duration_months": null,
     "first_seen": "2026-12-18T08:31:00.601913+00:00",
@@ -3774,7 +3774,7 @@
     "is_remote": false,
     "skills": [],
     "start_year": null,
-    "status": "closed",
+    "status": "open",
     "stipend": null,
     "term": "unknown",
     "title": "SAP BTP Integration Suite Intern",
@@ -5019,8 +5019,10 @@
     "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013777"
   },
   {
-    "batches": [],
-    "category": "other",
+    "batches": [
+      2027
+    ],
+    "category": "product",
     "cities": [
       "Hyderabad"
     ],
@@ -5028,13 +5030,17 @@
     "company": "Cigna",
     "company_slug": "cigna",
     "date_posted": null,
-    "degrees": [],
+    "degrees": [
+      "UG"
+    ],
     "duration_months": null,
     "first_seen": "2026-12-30T07:45:46.538483+00:00",
     "id": "workday:cigna:26013786",
     "is_remote": false,
-    "skills": [],
-    "start_year": null,
+    "skills": [
+      "Figma"
+    ],
+    "start_year": 2027,
     "status": "open",
     "stipend": null,
     "term": "unknown",
