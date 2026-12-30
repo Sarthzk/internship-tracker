@@ -2,17 +2,15 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 236 OK · 1 failing · 6 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
+**243 companies tracked** · 238 OK · 1 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1237 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1238 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 2 |
-| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
-| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 2 |
 | Adobe | phenom | ✅ OK | 2026-12-30 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-30 | 3 |
@@ -140,6 +138,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-30 | 1 |
 | JFrog | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | John Deere | eightfold | ✅ OK | 2026-12-30 | 0 |
+| Johnson Controls | workday | ✅ OK | 2026-12-30 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Jungleworks | zoho_recruit | ✅ OK | 2026-12-30 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-30 | 5 |
@@ -209,6 +208,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | State Street | workday | ✅ OK | 2026-12-30 | 0 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
+| Target | workday | ✅ OK | 2026-12-30 | 2 |
 | Tekion | ashby | ✅ OK | 2026-12-30 | 0 |
 | Temporal | ashby | ✅ OK | 2026-12-30 | 0 |
 | Tenstorrent | greenhouse | ✅ OK | 2026-12-30 | 0 |
