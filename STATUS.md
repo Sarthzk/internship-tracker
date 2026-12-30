@@ -2,14 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 229 OK · 1 failing · 13 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
+**243 companies tracked** · 231 OK · 1 failing · 11 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1253 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| AMD | custom | ⚠️ failing for 1254 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
-| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 5 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
@@ -24,12 +22,14 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-30 | 3 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
+| Analog Devices | workday | ✅ OK | 2026-12-30 | 0 |
 | Apple | custom | ✅ OK | 2026-12-30 | 0 |
 | Applied Materials | workday | ✅ OK | 2026-12-30 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-30 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-30 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-30 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-30 | 0 |
+| Cisco | workday | ✅ OK | 2026-12-30 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-30 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-30 | 0 |
