@@ -2,13 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 240 OK · 2 failing · 1 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
+**243 companies tracked** · 242 OK · 1 failing · 27 not tracked · Last updated: 2026-12-30 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1283 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Google | custom | ⚠️ failing for 1 run: FetchError: google: results page has no data block | 2026-12-30 | 3 |
-| Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| AMD | custom | ⚠️ failing for 1284 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-30 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-30 | 3 |
@@ -25,6 +23,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Databricks | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-30 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-30 | 0 |
+| Google | custom | ✅ OK | 2026-12-30 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Intel | workday | ✅ OK | 2026-12-30 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
@@ -47,6 +46,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
+| Visa | workday | ✅ OK | 2026-12-30 | 0 |
 | Wells Fargo | workday | ✅ OK | 2026-12-30 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-30 | 0 |
 | Abbott | workday | ✅ OK | 2026-12-30 | 0 |
