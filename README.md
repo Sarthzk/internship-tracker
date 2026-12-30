@@ -35,9 +35,9 @@ Term, Batch and Duration show "—" unless the posting states them.
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
+| PayPal<br><sub>Fintech</sub> | Cyber Security Engineer – Intern | Bangalore, Karnataka, India | — | 2028 | 3 mo | [Apply](https://paypal.eightfold.ai/careers/job/274924182109) | 0d |
 | Amazon<br><sub>Big Tech</sub> | Technical Infrastructure Program Manager Intern | Mumbai, Maharashtra, India | — | — | — | [Apply](https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern) | 2d |
 | GeeksforGeeks<br><sub>Consumer</sub> | Technical Content Engineer Intern (System Design) | Noida, India | — | — | — | [Apply](https://geeksforgeeks.zohorecruit.in/jobs/Careers/61093000010108144) | 8d |
-| PayPal<br><sub>Fintech</sub> | Cyber Security Engineer – Intern | Bangalore, Karnataka, India | — | 2028 | 3 mo | [Apply](https://paypal.eightfold.ai/careers/job/274924182109) | 8d |
 | CloudSEK<br><sub>SaaS</sub> | Security Researcher - Intern | Bengaluru, Karnataka, India | — | — | — | [Apply](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) | 9d |
 | Micron<br><sub>Semiconductor</sub> | Automation Intern/Engineer<br><sub>🎓 B.E./ B. Tech</sub> | Sanand - 303A - AT/SSD/MOD, India | — | — | — | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412) | 9d |
 | Guidewire<br><sub>SaaS</sub> | Marketplace and Technology Alliance Operations Intern | India - Bangalore | 6 months | — | 6 mo | [Apply](https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569) | 15d |
@@ -69,10 +69,10 @@ Term, Batch and Duration show "—" unless the posting states them.
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
+| PayPal<br><sub>Fintech</sub> | Data Science Intern | Chennai, Tamil Nadu, India | — | 2028, 2029 | — | [Apply](https://paypal.eightfold.ai/careers/job/274924005687) | 0d |
+| PayPal<br><sub>Fintech</sub> | Machine Learning, AI Intern | Bangalore, Karnataka, India; Chennai, Tamil Nadu, India | — | — | 3 mo | [Apply](https://paypal.eightfold.ai/careers/job/274924213809) | 0d |
 | GE Vernova<br><sub>Industrial</sub> | Intern<br><sub>🎓 Master’s or Ph.D. program</sub> | Bengaluru | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Intern_R5050740) | 4d |
-| PayPal<br><sub>Fintech</sub> | Machine Learning, AI Intern | Bangalore, Karnataka, India; Chennai, Tamil Nadu, India | — | — | 3 mo | [Apply](https://paypal.eightfold.ai/careers/job/274924213809) | 8d |
 | Google<br><sub>Big Tech</sub> | Research Scientist PhD Intern, Summer 2027 | Hyderabad, Telangana, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/116926126638408390) | 12d |
-| PayPal<br><sub>Fintech</sub> | Data Science Intern | Chennai, Tamil Nadu, India | — | 2028, 2029 | — | [Apply](https://paypal.eightfold.ai/careers/job/274924005687) | 15d |
 | Microsoft<br><sub>Big Tech</sub> | Applied Sciences INTERN | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556917519) | 16d |
 | Hewlett Packard Enterprise<br><sub>Big Tech</sub> | Ph D/Research Intern - AI Research Lab<br><sub>🎓 PhD</sub> | Bengaluru, Karnātaka, India | 6 months | — | 6 mo | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Research-PhD_1191423) | 48d |
 | Marvell<br><sub>Semiconductor</sub> | Research Intern (PhD), AI-Scale Protocols & Simulation | Hyderabad | — | — | — | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255) | 62d |
