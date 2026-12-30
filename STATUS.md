@@ -6,13 +6,13 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1246 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1247 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 5 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
-| Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-30 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-30 | 3 |
@@ -153,7 +153,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lowe's | phenom | ✅ OK | 2026-12-30 | 0 |
 | LSEG | workday | ✅ OK | 2026-12-30 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2026-12-30 | 0 |
-| Medtronic | workday | ✅ OK | 2026-12-30 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-30 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-30 | 0 |
 | Minfy | keka | ✅ OK | 2026-12-30 | 1 |
@@ -236,6 +235,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Western Digital | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
 | Wise | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
 | Wolters Kluwer | workday | ✅ OK | 2026-12-30 | 0 |
+| Workday | workday | ✅ OK | 2026-12-30 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | WPP | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | WPP Media | greenhouse | ✅ OK | 2026-12-30 | 0 |
