@@ -2,12 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 238 OK · 1 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
+**243 companies tracked** · 239 OK · 1 failing · 3 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1226 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| AMD | custom | ⚠️ failing for 1227 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
@@ -77,6 +76,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Boston Consulting Group | phenom | ✅ OK | 2026-12-30 | 0 |
 | Boston Scientific | eightfold | ✅ OK | 2026-12-30 | 0 |
 | Broadcom | workday | ✅ OK | 2026-12-30 | 0 |
+| Broadridge | workday | ✅ OK | 2026-12-30 | 0 |
 | BrowserStack | workday | ✅ OK | 2026-12-30 | 0 |
 | Cars24 | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
 | Cerebras | ashby | ✅ OK | 2026-12-30 | 0 |
