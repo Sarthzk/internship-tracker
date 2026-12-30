@@ -6,7 +6,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1211 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1212 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-30 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-30 | 3 |
@@ -196,13 +196,13 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Samsara | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-12-30 | 1 |
 | Scale AI | greenhouse | ✅ OK | 2026-12-30 | 0 |
-| Shell | workday | ✅ OK | 2026-12-29 | 0 |
+| Shell | workday | ✅ OK | 2026-12-30 | 0 |
 | Sigmoid | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | SigNoz | ashby | ✅ OK | 2026-12-30 | 0 |
 | Signzy | keka | ✅ OK | 2026-12-30 | 0 |
 | Skyroot Aerospace | zoho_recruit | ✅ OK | 2026-12-30 | 0 |
 | Snitch | keka | ✅ OK | 2026-12-30 | 0 |
-| Sprinklr | workday | ✅ OK | 2026-12-29 | 0 |
+| Sprinklr | workday | ✅ OK | 2026-12-30 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | State Street | workday | ✅ OK | 2026-12-30 | 0 |
 | Stryker | workday | ✅ OK | 2026-12-30 | 1 |
@@ -234,7 +234,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Waymo | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Western Digital | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
 | Wise | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
-| Wolters Kluwer | workday | ✅ OK | 2026-12-29 | 0 |
+| Wolters Kluwer | workday | ✅ OK | 2026-12-30 | 0 |
 | Workday | workday | ✅ OK | 2026-12-29 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | WPP | greenhouse | ✅ OK | 2026-12-30 | 0 |
