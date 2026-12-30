@@ -6,14 +6,14 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1210 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1211 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-30 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-30 | 3 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
 | Analog Devices | workday | ✅ OK | 2026-12-30 | 0 |
 | Apple | custom | ✅ OK | 2026-12-30 | 0 |
-| Applied Materials | workday | ✅ OK | 2026-12-29 | 0 |
+| Applied Materials | workday | ✅ OK | 2026-12-30 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-30 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-30 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-30 | 0 |
@@ -188,7 +188,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Reckitt | successfactors | ✅ OK | 2026-12-30 | 0 |
 | Richpanel | workable | ✅ OK | 2026-12-30 | 1 |
 | Roblox | greenhouse | ✅ OK | 2026-12-30 | 0 |
-| Rockwell Automation | workday | ✅ OK | 2026-12-29 | 0 |
+| Rockwell Automation | workday | ✅ OK | 2026-12-30 | 0 |
 | RTX | phenom | ✅ OK | 2026-12-30 | 0 |
 | S&P Global | workday | ✅ OK | 2026-12-30 | 1 |
 | Sabre | workday | ✅ OK | 2026-12-29 | 0 |
@@ -226,7 +226,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Unbox Robotics | keka | ✅ OK | 2026-12-30 | 0 |
 | Unisys | workday | ✅ OK | 2026-12-29 | 0 |
 | upGrad | freshteam | ✅ OK | 2026-12-30 | 0 |
-| US Bank | workday | ✅ OK | 2026-12-29 | 0 |
+| US Bank | workday | ✅ OK | 2026-12-30 | 0 |
 | VaynerMedia | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Vedantu | zoho_recruit | ✅ OK | 2026-12-30 | 0 |
 | Veeva Systems | lever | ✅ OK | 2026-12-30 | 0 |
