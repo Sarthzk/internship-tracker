@@ -2,15 +2,17 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 238 OK · 1 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
+**243 companies tracked** · 236 OK · 1 failing · 6 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1238 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1239 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 2 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
+| Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-30 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-30 | 3 |
@@ -36,7 +38,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Micron | workday | ✅ OK | 2026-12-30 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-30 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-30 | 0 |
-| Nvidia | workday | ✅ OK | 2026-12-30 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-30 | 2 |
 | Quadeye | custom | ✅ OK | 2026-12-30 | 2 |
@@ -235,7 +236,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Western Digital | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
 | Wise | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
 | Wolters Kluwer | workday | ✅ OK | 2026-12-30 | 0 |
-| Workday | workday | ✅ OK | 2026-12-30 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | WPP | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | WPP Media | greenhouse | ✅ OK | 2026-12-30 | 0 |
