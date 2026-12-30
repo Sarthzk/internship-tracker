@@ -2,13 +2,16 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 240 OK · 1 failing · 2 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
+**243 companies tracked** · 237 OK · 1 failing · 5 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1287 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1288 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-30 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-30 | 3 |
@@ -66,7 +69,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-30 | 0 |
-| Baxter | workday | ✅ OK | 2026-12-30 | 0 |
 | BharatPe | freshteam | ✅ OK | 2026-12-30 | 0 |
 | Binance | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | BiteSpeed | keka | ✅ OK | 2026-12-30 | 0 |
@@ -218,8 +220,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Third Bridge | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Thomson Reuters | workday | ✅ OK | 2026-12-30 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-30 | 0 |
-| TransUnion | workday | ✅ OK | 2026-12-30 | 0 |
-| Trimble | workday | ✅ OK | 2026-12-30 | 0 |
 | Truemeds | keka | ✅ OK | 2026-12-30 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
