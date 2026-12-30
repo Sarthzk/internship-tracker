@@ -2,20 +2,18 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 237 OK · 1 failing · 5 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
+**243 companies tracked** · 240 OK · 1 failing · 2 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1292 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| AMD | custom | ⚠️ failing for 1293 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
-| Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
-| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-30 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-30 | 3 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
+| Analog Devices | workday | ✅ OK | 2026-12-30 | 0 |
 | Apple | custom | ✅ OK | 2026-12-30 | 0 |
 | Applied Materials | workday | ✅ OK | 2026-12-30 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-30 | 0 |
@@ -75,6 +73,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Bosch | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
 | Boston Consulting Group | phenom | ✅ OK | 2026-12-30 | 0 |
 | Boston Scientific | eightfold | ✅ OK | 2026-12-30 | 0 |
+| Broadcom | workday | ✅ OK | 2026-12-30 | 0 |
 | Broadridge | workday | ✅ OK | 2026-12-30 | 0 |
 | BrowserStack | workday | ✅ OK | 2026-12-30 | 0 |
 | Cars24 | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
@@ -154,6 +153,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lowe's | phenom | ✅ OK | 2026-12-30 | 0 |
 | LSEG | workday | ✅ OK | 2026-12-30 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2026-12-30 | 0 |
+| Medtronic | workday | ✅ OK | 2026-12-30 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-30 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-30 | 0 |
 | Minfy | keka | ✅ OK | 2026-12-30 | 1 |
