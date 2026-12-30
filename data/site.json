@@ -5417,31 +5417,6 @@
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns_R0455626"
   },
   {
-    "batches": [],
-    "category": "other",
-    "cities": [
-      "Pune"
-    ],
-    "closed_at": "2026-11-30T06:31:05.921387+00:00",
-    "company": "Deutsche Bank",
-    "company_slug": "deutsche-bank",
-    "date_posted": null,
-    "degrees": [
-      "UG"
-    ],
-    "duration_months": null,
-    "first_seen": "2026-11-27T11:50:46.225108+00:00",
-    "id": "workday:deutsche-bank:R0455693",
-    "is_remote": false,
-    "skills": [],
-    "start_year": 2027,
-    "status": "closed",
-    "stipend": null,
-    "term": "unknown",
-    "title": "BITS Interns Jan - June 2027",
-    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITS-Interns-Jan---June-2027_R0455693"
-  },
-  {
     "batches": [
       2026,
       2027
