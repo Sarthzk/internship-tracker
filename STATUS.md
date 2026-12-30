@@ -2,16 +2,19 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 237 OK · 1 failing · 5 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
+**243 companies tracked** · 234 OK · 1 failing · 8 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1296 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1297 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
+| Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
 | Adobe | phenom | ✅ OK | 2026-12-30 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-30 | 3 |
@@ -33,7 +36,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-30 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-30 | 0 |
-| Micron | workday | ✅ OK | 2026-12-30 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-30 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-30 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-30 | 1 |
@@ -162,7 +164,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mixpanel | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Monks | greenhouse | ✅ OK | 2026-12-30 | 0 |
-| Motorola Solutions | workday | ✅ OK | 2026-12-30 | 1 |
 | Nasdaq | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Navan | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Netomi | lever | ✅ OK | 2026-12-30 | 0 |
@@ -205,7 +206,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Sprinklr | workday | ✅ OK | 2026-12-30 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | State Street | workday | ✅ OK | 2026-12-30 | 0 |
-| Stryker | workday | ✅ OK | 2026-12-30 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
 | Target | workday | ✅ OK | 2026-12-30 | 2 |
