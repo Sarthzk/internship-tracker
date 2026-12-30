@@ -960,7 +960,7 @@
     "cities": [
       "Chennai"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-30T05:15:53.298711+00:00",
     "company": "PayPal",
     "company_slug": "paypal",
     "date_posted": "2026-12-30",
@@ -977,7 +977,7 @@
       "Algorithms"
     ],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Data Science Intern",

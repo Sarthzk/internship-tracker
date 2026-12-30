@@ -1229,7 +1229,7 @@
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "eightfold",
     "status": "open",
@@ -1557,7 +1557,7 @@
   },
   {
     "category": "data_ml",
-    "closed_at": null,
+    "closed_at": "2026-12-30T05:15:53.298711Z",
     "company": "PayPal",
     "company_slug": "paypal",
     "date_posted": "2026-12-30",
@@ -1590,10 +1590,10 @@
     "locations": [
       "Chennai, Tamil Nadu, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "eightfold",
-    "status": "open",
+    "status": "closed",
     "title": "Data Science Intern",
     "url": "https://paypal.eightfold.ai/careers/job/274924005687"
   },
