@@ -2,12 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 240 OK · 1 failing · 2 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
+**243 companies tracked** · 241 OK · 1 failing · 1 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1229 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| AMD | custom | ⚠️ failing for 1230 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-30 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-30 | 0 |
@@ -226,6 +225,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Turing | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
 | Unbox Robotics | keka | ✅ OK | 2026-12-30 | 0 |
+| Unisys | workday | ✅ OK | 2026-12-30 | 0 |
 | upGrad | freshteam | ✅ OK | 2026-12-30 | 0 |
 | US Bank | workday | ✅ OK | 2026-12-30 | 0 |
 | VaynerMedia | greenhouse | ✅ OK | 2026-12-30 | 0 |

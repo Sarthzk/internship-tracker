@@ -4178,6 +4178,29 @@
   },
   {
     "batches": [],
+    "category": "finance",
+    "cities": [
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "Deloitte India",
+    "company_slug": "deloitte-india",
+    "date_posted": "2026-12-19",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-30T05:01:11.922176+00:00",
+    "id": "successfactors:deloitte-india:62503544",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern | Income Tax Laws | Bengaluru | Business Tax",
+    "url": "https://southasiacareers.deloitte.com/job/Bengaluru-Intern-Income-Tax-Laws-Bengaluru-Business-Tax/62503544/"
+  },
+  {
+    "batches": [],
     "category": "business",
     "cities": [
       "Delhi"

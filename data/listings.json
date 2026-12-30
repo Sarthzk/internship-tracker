@@ -1590,7 +1590,7 @@
     "locations": [
       "Chennai, Tamil Nadu, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "eightfold",
     "status": "open",
@@ -5971,6 +5971,28 @@
     "status": "open",
     "title": "Intern | Not Applicable | Mumbai | Human Resources",
     "url": "https://southasiacareers.deloitte.com/job/Mumbai-Intern-Not-Applicable-Mumbai-Human-Resources/62161044/"
+  },
+  {
+    "category": "finance",
+    "closed_at": null,
+    "company": "Deloitte India",
+    "company_slug": "deloitte-india",
+    "date_posted": "2026-12-19",
+    "enrichment": null,
+    "external_id": "62503544",
+    "first_seen": "2026-12-30T05:01:11.922176Z",
+    "id": "successfactors:deloitte-india:62503544",
+    "is_remote": false,
+    "last_seen": "2026-12-30",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "successfactors",
+    "status": "open",
+    "title": "Intern | Income Tax Laws | Bengaluru | Business Tax",
+    "url": "https://southasiacareers.deloitte.com/job/Bengaluru-Intern-Income-Tax-Laws-Bengaluru-Business-Tax/62503544/"
   },
   {
     "category": "business",
