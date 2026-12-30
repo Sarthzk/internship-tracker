@@ -5019,6 +5019,29 @@
     "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013777"
   },
   {
+    "batches": [],
+    "category": "other",
+    "cities": [
+      "Hyderabad"
+    ],
+    "closed_at": null,
+    "company": "Cigna",
+    "company_slug": "cigna",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-30T07:45:46.538483+00:00",
+    "id": "workday:cigna:26013786",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "User Experience Design -Co-Op/Intern (Non-US Only)- HIH",
+    "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/User-Experience-Design--Co-Op-Intern--Non-US-Only---HIH_26013786"
+  },
+  {
     "batches": [
       2027
     ],
@@ -5053,7 +5076,7 @@
     "cities": [
       "Hyderabad"
     ],
-    "closed_at": "2026-12-29T20:15:49.996390+00:00",
+    "closed_at": null,
     "company": "Cigna",
     "company_slug": "cigna",
     "date_posted": null,
@@ -5071,7 +5094,7 @@
       "React"
     ],
     "start_year": 2027,
-    "status": "closed",
+    "status": "open",
     "stipend": null,
     "term": "unknown",
     "title": "HIH - Co-Op/Intern (Non-US Only)",
