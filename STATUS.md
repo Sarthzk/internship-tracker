@@ -2,27 +2,24 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 230 OK · 1 failing · 12 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
+**243 companies tracked** · 234 OK · 1 failing · 8 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1303 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
-| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| AMD | custom | ⚠️ failing for 1304 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 5 |
+| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
-| F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
-| GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 2 |
+| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 3 |
 | HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
-| Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
-| Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
-| Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
 | Adobe | phenom | ✅ OK | 2026-12-30 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-30 | 3 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
+| Analog Devices | workday | ✅ OK | 2026-12-30 | 0 |
 | Apple | custom | ✅ OK | 2026-12-30 | 0 |
 | Applied Materials | workday | ✅ OK | 2026-12-30 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-30 | 0 |
@@ -30,6 +27,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | BlackRock | workday | ✅ OK | 2026-12-30 | 0 |
 | Cadence | workday | ✅ OK | 2026-12-30 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-30 | 0 |
+| Cisco | workday | ✅ OK | 2026-12-30 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-30 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-30 | 0 |
@@ -38,7 +36,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Intel | workday | ✅ OK | 2026-12-30 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
 | Mastercard | workday | ✅ OK | 2026-12-30 | 0 |
-| Micron | workday | ✅ OK | 2026-12-30 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-30 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-30 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-30 | 1 |
@@ -86,7 +83,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cerebras | ashby | ✅ OK | 2026-12-30 | 0 |
 | Certa | ashby | ✅ OK | 2026-12-30 | 0 |
 | Ciena | workday | ✅ OK | 2026-12-30 | 0 |
-| Cigna | workday | ✅ OK | 2026-12-30 | 2 |
 | Citi | eightfold | ✅ OK | 2026-12-30 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2026-12-30 | 0 |
 | CloudSEK | greenhouse | ✅ OK | 2026-12-30 | 4 |
@@ -111,6 +107,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | EXL | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
 | Extreme Networks | lever | ✅ OK | 2026-12-30 | 0 |
 | EY | successfactors | ✅ OK | 2026-12-30 | 0 |
+| F5 | workday | ✅ OK | 2026-12-30 | 0 |
 | FamPay | lever | ✅ OK | 2026-12-30 | 0 |
 | Fastly | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Fidelity Investments | workday | ✅ OK | 2026-12-30 | 0 |
@@ -120,6 +117,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freecharge | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
 | Gainsight | ashby | ✅ OK | 2026-12-30 | 0 |
+| GE HealthCare | workday | ✅ OK | 2026-12-30 | 0 |
 | GE Vernova | workday | ✅ OK | 2026-12-30 | 2 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2026-12-30 | 2 |
 | GitLab | greenhouse | ✅ OK | 2026-12-30 | 0 |
@@ -130,7 +128,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Guidewire | workday | ✅ OK | 2026-12-30 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-30 | 0 |
-| Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-30 | 3 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-30 | 1 |
 | IMC Trading | greenhouse | ✅ OK | 2026-12-30 | 0 |
@@ -163,6 +160,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mixpanel | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Monks | greenhouse | ✅ OK | 2026-12-30 | 0 |
+| Motorola Solutions | workday | ✅ OK | 2026-12-30 | 1 |
 | Nasdaq | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Navan | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Netomi | lever | ✅ OK | 2026-12-30 | 0 |
@@ -204,8 +202,10 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Signzy | keka | ✅ OK | 2026-12-30 | 0 |
 | Skyroot Aerospace | zoho_recruit | ✅ OK | 2026-12-30 | 0 |
 | Snitch | keka | ✅ OK | 2026-12-30 | 0 |
+| Sprinklr | workday | ✅ OK | 2026-12-30 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | State Street | workday | ✅ OK | 2026-12-30 | 0 |
+| Stryker | workday | ✅ OK | 2026-12-30 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
 | Target | workday | ✅ OK | 2026-12-30 | 2 |
