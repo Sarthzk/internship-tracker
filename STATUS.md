@@ -2,15 +2,13 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 233 OK · 1 failing · 9 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
+**243 companies tracked** · 235 OK · 1 failing · 7 blocked by site protection · 27 not tracked · Last updated: 2026-12-30 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1224 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1225 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
-| Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
-| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
 | Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
@@ -85,6 +83,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cars24 | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
 | Cerebras | ashby | ✅ OK | 2026-12-30 | 0 |
 | Certa | ashby | ✅ OK | 2026-12-30 | 0 |
+| Ciena | workday | ✅ OK | 2026-12-30 | 0 |
 | Cigna | workday | ✅ OK | 2026-12-30 | 0 |
 | Citi | eightfold | ✅ OK | 2026-12-30 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2026-12-30 | 0 |
@@ -158,6 +157,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lowe's | phenom | ✅ OK | 2026-12-30 | 0 |
 | LSEG | workday | ✅ OK | 2026-12-30 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2026-12-30 | 0 |
+| Medtronic | workday | ✅ OK | 2026-12-30 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-30 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-30 | 0 |
 | Minfy | keka | ✅ OK | 2026-12-30 | 1 |
