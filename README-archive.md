@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**407 closed** · Last updated: 2026-12-31 (IST)
+**408 closed** · Last updated: 2026-12-31 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| RTX<br><sub>Industrial</sub> | SAP BTP Integration Suite Intern | bengaluru, Karnātaka, India | — | — | — | [Apply](https://careers.rtx.com/global/en/job/01895425) | 2026-12-30 | 2026-12-31 |
 | PayPal<br><sub>Fintech</sub> | Data Science Intern | Chennai, Tamil Nadu, India | — | 2028, 2029 | — | [Apply](https://paypal.eightfold.ai/careers/job/274924005687) | 2026-12-30 | 2026-12-30 |
 | S&P Global<br><sub>Finance</sub> | Apprentice<br><sub>🎓 Master’s degree in finance, economics, data science, or rel…</sub> | Hyderabad, Telangana | — | — | — | [Apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Hyderabad-Telangana/Apprentice_333911-1) | 2026-12-28 | 2026-12-30 |
 | Johnson Controls<br><sub>Industrial</sub> | IT Intern<br><sub>🎓 Bachelor's degree in engineering, Information Systems, or e…</sub> | Bengaluru-Karnataka-India | — | — | — | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Bengaluru-Karnataka-India/IT-Intern_WD30286321) | 2026-11-26 | 2026-12-30 |

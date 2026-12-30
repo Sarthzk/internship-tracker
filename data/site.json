@@ -3786,7 +3786,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-30T22:15:49.292797+00:00",
     "company": "RTX",
     "company_slug": "rtx",
     "date_posted": "2026-12-30",
@@ -3797,7 +3797,7 @@
     "is_remote": false,
     "skills": [],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "SAP BTP Integration Suite Intern",

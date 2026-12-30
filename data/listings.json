@@ -5558,7 +5558,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-30T22:15:49.292797Z",
     "company": "RTX",
     "company_slug": "rtx",
     "date_posted": "2026-12-30",
@@ -5571,10 +5571,10 @@
     "locations": [
       "bengaluru, Karnātaka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "phenom",
-    "status": "open",
+    "status": "closed",
     "title": "SAP BTP Integration Suite Intern",
     "url": "https://careers.rtx.com/global/en/job/01895425"
   },
