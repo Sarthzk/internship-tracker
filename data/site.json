@@ -6508,7 +6508,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-30T12:01:18.136475+00:00",
     "company": "HP",
     "company_slug": "hp",
     "date_posted": null,
@@ -6521,7 +6521,7 @@
       "Excel"
     ],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "College Intern",
