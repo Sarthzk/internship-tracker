@@ -1155,6 +1155,29 @@
   },
   {
     "batches": [],
+    "category": "business",
+    "cities": [
+      "India (multiple)"
+    ],
+    "closed_at": null,
+    "company": "Binance",
+    "company_slug": "binance",
+    "date_posted": "2026-12-30",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-30T15:31:01.686678+00:00",
+    "id": "greenhouse:binance:5085260101",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Binance Accelerator Program - VIP & Institutional Sales Intern",
+    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5085260101"
+  },
+  {
+    "batches": [],
     "category": "swe",
     "cities": [
       "Bengaluru"

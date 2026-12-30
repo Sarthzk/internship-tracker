@@ -1838,6 +1838,38 @@
     "url": "https://job-boards.greenhouse.io/agoda/jobs/6323041"
   },
   {
+    "category": "business",
+    "closed_at": null,
+    "company": "Binance",
+    "company_slug": "binance",
+    "date_posted": "2026-12-30",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-30T15:32:21.379048Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "5085260101",
+    "first_seen": "2026-12-30T15:31:01.686678Z",
+    "id": "greenhouse:binance:5085260101",
+    "is_remote": false,
+    "last_seen": "2026-12-30",
+    "locations": [
+      "India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "greenhouse",
+    "status": "open",
+    "title": "Binance Accelerator Program - VIP & Institutional Sales Intern",
+    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5085260101"
+  },
+  {
     "category": "swe",
     "closed_at": null,
     "company": "CloudSEK",
