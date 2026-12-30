@@ -6,8 +6,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1299 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| AMD | custom | ⚠️ failing for 1300 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
@@ -29,6 +29,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Goldman Sachs | custom | ✅ OK | 2026-12-30 | 0 |
 | Google | custom | ✅ OK | 2026-12-30 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-30 | 0 |
+| Intel | workday | ✅ OK | 2026-12-30 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-30 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-30 | 0 |
@@ -49,7 +50,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Twilio | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
-| Visa | workday | ✅ OK | 2026-12-30 | 0 |
 | Wells Fargo | workday | ✅ OK | 2026-12-30 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-30 | 0 |
 | Abbott | workday | ✅ OK | 2026-12-30 | 0 |
