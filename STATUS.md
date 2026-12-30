@@ -6,12 +6,12 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1297 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| AMD | custom | ⚠️ failing for 1298 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
-| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
@@ -25,6 +25,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Atlassian | custom | ✅ OK | 2026-12-30 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-30 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-30 | 0 |
+| Cadence | workday | ✅ OK | 2026-12-30 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-30 | 0 |
 | Cisco | workday | ✅ OK | 2026-12-30 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-30 | 0 |
@@ -32,7 +33,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Goldman Sachs | custom | ✅ OK | 2026-12-30 | 0 |
 | Google | custom | ✅ OK | 2026-12-30 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-30 | 0 |
-| Intel | workday | ✅ OK | 2026-12-30 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-30 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-30 | 0 |
@@ -141,7 +141,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-30 | 1 |
 | JFrog | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | John Deere | eightfold | ✅ OK | 2026-12-30 | 0 |
-| Johnson Controls | workday | ✅ OK | 2026-12-30 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Jungleworks | zoho_recruit | ✅ OK | 2026-12-30 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-30 | 5 |
@@ -172,6 +171,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Newton School | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
 | Nomura | successfactors | ✅ OK | 2026-12-30 | 0 |
+| Northern Trust | workday | ✅ OK | 2026-12-30 | 0 |
 | Notion | ashby | ✅ OK | 2026-12-30 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Okta | greenhouse | ✅ OK | 2026-12-30 | 0 |
