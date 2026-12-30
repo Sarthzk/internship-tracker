@@ -1203,7 +1203,7 @@
   },
   {
     "category": "finance",
-    "closed_at": null,
+    "closed_at": "2026-12-30T05:45:45.494328Z",
     "company": "Eaton",
     "company_slug": "eaton",
     "date_posted": "2026-11-30",
@@ -1229,10 +1229,10 @@
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "eightfold",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice-Finance",
     "url": "https://eaton.eightfold.ai/careers/job/687240559094"
   },
@@ -4251,7 +4251,7 @@
     "locations": [
       "PUNE, MAHARASHTRA, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "oracle_hcm",
     "status": "open",

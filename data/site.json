@@ -734,7 +734,7 @@
     "cities": [
       "Pune"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-30T05:45:45.494328+00:00",
     "company": "Eaton",
     "company_slug": "eaton",
     "date_posted": "2026-11-30",
@@ -747,7 +747,7 @@
       "Excel"
     ],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Apprentice-Finance",
