@@ -4914,30 +4914,6 @@
   },
   {
     "batches": [],
-    "category": "other",
-    "cities": [
-      "Chennai",
-      "Bengaluru"
-    ],
-    "closed_at": "2026-11-30T14:10:52.642268+00:00",
-    "company": "Caterpillar",
-    "company_slug": "caterpillar",
-    "date_posted": "2026-11-30",
-    "degrees": [],
-    "duration_months": null,
-    "first_seen": "2026-11-09T04:50:40.089129+00:00",
-    "id": "workday:caterpillar:R0000400270",
-    "is_remote": false,
-    "skills": [],
-    "start_year": null,
-    "status": "closed",
-    "stipend": null,
-    "term": "unknown",
-    "title": "Students & Graduates Intern",
-    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Chennai-Tamil-Nadu/Students---Graduates-Intern_R0000400270"
-  },
-  {
-    "batches": [],
     "category": "swe",
     "cities": [
       "Gurugram"
