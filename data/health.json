@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 1285,
+    "consecutive_failures": 1286,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -534,7 +534,7 @@
     "company_slug": "cummins",
     "consecutive_failures": 0,
     "failure_alerted": false,
-    "last_count": 81,
+    "last_count": 63,
     "last_error": null,
     "last_success": "2026-12-30",
     "zero_since": null
@@ -1398,7 +1398,7 @@
     "company_slug": "northern-trust",
     "consecutive_failures": 0,
     "failure_alerted": false,
-    "last_count": 30,
+    "last_count": 15,
     "last_error": null,
     "last_success": "2026-12-30",
     "zero_since": null
@@ -1506,7 +1506,7 @@
     "company_slug": "philips",
     "consecutive_failures": 0,
     "failure_alerted": true,
-    "last_count": 23,
+    "last_count": 17,
     "last_error": null,
     "last_success": "2026-12-30",
     "zero_since": null
@@ -1641,7 +1641,7 @@
     "company_slug": "rockwell-automation",
     "consecutive_failures": 0,
     "failure_alerted": false,
-    "last_count": 17,
+    "last_count": 9,
     "last_error": null,
     "last_success": "2026-12-30",
     "zero_since": null
@@ -2073,7 +2073,7 @@
     "company_slug": "us-bank",
     "consecutive_failures": 0,
     "failure_alerted": false,
-    "last_count": 37,
+    "last_count": 27,
     "last_error": null,
     "last_success": "2026-12-30",
     "zero_since": null
@@ -2145,7 +2145,7 @@
     "company_slug": "wells-fargo",
     "consecutive_failures": 0,
     "failure_alerted": false,
-    "last_count": 42,
+    "last_count": 29,
     "last_error": null,
     "last_success": "2026-12-30",
     "zero_since": null
