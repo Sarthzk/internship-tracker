@@ -2691,7 +2691,7 @@
     "cities": [
       "Pune"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-30T06:01:17.043656+00:00",
     "company": "Emerson",
     "company_slug": "emerson",
     "date_posted": "2026-12-08",
@@ -2702,7 +2702,7 @@
     "is_remote": false,
     "skills": [],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Intern or Co op",

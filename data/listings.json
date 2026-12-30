@@ -4228,7 +4228,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-30T06:01:17.043656Z",
     "company": "Emerson",
     "company_slug": "emerson",
     "date_posted": "2026-12-08",
@@ -4251,10 +4251,10 @@
     "locations": [
       "PUNE, MAHARASHTRA, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Intern or Co op",
     "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014729"
   },
