@@ -2,15 +2,18 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 235 OK · 1 failing · 7 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
+**243 companies tracked** · 232 OK · 1 failing · 10 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1289 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1290 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
+| PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
@@ -23,7 +26,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Applied Materials | workday | ✅ OK | 2026-12-30 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-30 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-30 | 0 |
-| Cadence | workday | ✅ OK | 2026-12-30 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-30 | 0 |
 | Cisco | workday | ✅ OK | 2026-12-30 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-30 | 0 |
@@ -171,7 +173,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Newton School | smartrecruiters | ✅ OK | 2026-12-30 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2026-12-30 | 0 |
 | Nomura | successfactors | ✅ OK | 2026-12-30 | 0 |
-| Northern Trust | workday | ✅ OK | 2026-12-30 | 0 |
 | Notion | ashby | ✅ OK | 2026-12-30 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Okta | greenhouse | ✅ OK | 2026-12-30 | 0 |
@@ -184,7 +185,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Pocket FM | lever | ✅ OK | 2026-12-30 | 0 |
 | Postman | workday | ✅ OK | 2026-12-30 | 0 |
 | Proximity Works | workable | ✅ OK | 2026-12-30 | 0 |
-| PTC | workday | ✅ OK | 2026-12-30 | 0 |
 | PubMatic | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2026-12-30 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-30 | 0 |
