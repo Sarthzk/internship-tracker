@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 1247,
+    "consecutive_failures": 1248,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -361,7 +361,7 @@
   },
   {
     "company_slug": "cadence",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 29,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1198,7 +1198,7 @@
   },
   {
     "company_slug": "marvell",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 14,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -2143,7 +2143,7 @@
   },
   {
     "company_slug": "wells-fargo",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 42,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
