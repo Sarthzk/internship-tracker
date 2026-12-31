@@ -2,16 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 236 OK · 1 failing · 7 blocked by site protection · 26 not tracked · Last updated: 2026-12-31 (IST)
+**244 companies tracked** · 238 OK · 1 failing · 5 blocked by site protection · 26 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1366 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
+| AMD | custom | ⚠️ failing for 1367 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 2 |
 | GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
-| S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-31 | 1 |
@@ -20,6 +18,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | American Express | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
 | Analog Devices | workday | ✅ OK | 2026-12-31 | 0 |
 | Apple | custom | ✅ OK | 2026-12-31 | 0 |
+| Applied Materials | workday | ✅ OK | 2026-12-31 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-31 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-31 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-31 | 0 |
@@ -194,6 +193,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Roblox | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Rockwell Automation | workday | ✅ OK | 2026-12-31 | 0 |
 | RTX | phenom | ✅ OK | 2026-12-31 | 0 |
+| S&P Global | workday | ✅ OK | 2026-12-31 | 1 |
 | Sabre | workday | ✅ OK | 2026-12-31 | 0 |
 | SambaNova | greenhouse | ✅ OK | 2026-12-31 | 1 |
 | Samsara | greenhouse | ✅ OK | 2026-12-31 | 0 |
