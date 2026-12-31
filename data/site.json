@@ -2756,6 +2756,31 @@
     "batches": [],
     "category": "core",
     "cities": [
+      "Pune"
+    ],
+    "closed_at": null,
+    "company": "Emerson",
+    "company_slug": "emerson",
+    "date_posted": "2026-12-31",
+    "degrees": [
+      "UG"
+    ],
+    "duration_months": null,
+    "first_seen": "2026-12-31T10:01:20.791370+00:00",
+    "id": "oracle_hcm:emerson:26016097",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern",
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016097"
+  },
+  {
+    "batches": [],
+    "category": "core",
+    "cities": [
       "Noida"
     ],
     "closed_at": "2026-12-29T07:01:14.545788+00:00",

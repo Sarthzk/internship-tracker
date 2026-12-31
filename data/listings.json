@@ -4355,6 +4355,38 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "Emerson",
+    "company_slug": "emerson",
+    "date_posted": "2026-12-31",
+    "enrichment": {
+      "category": "core",
+      "degree": "Bachelor in Mechanical / Instrumentation/ Chemical Engineering",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-31T10:02:40.651158Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "26016097",
+    "first_seen": "2026-12-31T10:01:20.791370Z",
+    "id": "oracle_hcm:emerson:26016097",
+    "is_remote": false,
+    "last_seen": "2026-12-31",
+    "locations": [
+      "PUNE, MAHARASHTRA, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Intern",
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016097"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-12-29T07:01:14.545788Z",
     "company": "Emerson",
     "company_slug": "emerson",
@@ -14381,7 +14413,7 @@
       "Bangalore",
       "Noida"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
