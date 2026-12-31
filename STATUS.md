@@ -2,15 +2,17 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 238 OK · 1 failing · 5 blocked by site protection · 26 not tracked · Last updated: 2026-12-31 (IST)
+**244 companies tracked** · 236 OK · 1 failing · 7 blocked by site protection · 26 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1372 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1373 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
+| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
+| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-31 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-31 | 0 |
@@ -170,7 +172,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Newton School | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
 | Nomura | successfactors | ✅ OK | 2026-12-31 | 0 |
-| Northern Trust | workday | ✅ OK | 2026-12-31 | 0 |
 | Notion | ashby | ✅ OK | 2026-12-31 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Okta | greenhouse | ✅ OK | 2026-12-31 | 0 |
@@ -221,7 +222,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thomson Reuters | workday | ✅ OK | 2026-12-31 | 0 |
 | Toast | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | TransUnion | workday | ✅ OK | 2026-12-31 | 0 |
-| Trimble | workday | ✅ OK | 2026-12-31 | 0 |
 | Truemeds | keka | ✅ OK | 2026-12-31 | 0 |
 | Turing | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
