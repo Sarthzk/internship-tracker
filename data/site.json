@@ -1020,7 +1020,7 @@
       "Bengaluru",
       "Chennai"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-31T02:46:02.658040+00:00",
     "company": "PayPal",
     "company_slug": "paypal",
     "date_posted": "2026-12-30",
@@ -1037,7 +1037,7 @@
       "Deep learning"
     ],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Machine Learning, AI Intern",

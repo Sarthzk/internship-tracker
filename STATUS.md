@@ -2,15 +2,17 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 235 OK · 1 failing · 7 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
+**243 companies tracked** · 233 OK · 1 failing · 9 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1319 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1320 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
+| LSEG | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
+| Shell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
@@ -41,7 +43,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-31 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-31 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
-| PayPal | eightfold | ✅ OK | 2026-12-31 | 1 |
+| PayPal | eightfold | ✅ OK | 2026-12-31 | 0 |
 | Quadeye | custom | ✅ OK | 2026-12-31 | 2 |
 | Qualcomm | eightfold | ✅ OK | 2026-12-31 | 2 |
 | Rubrik | greenhouse | ✅ OK | 2026-12-31 | 3 |
@@ -155,7 +157,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lokal | workable | ✅ OK | 2026-12-31 | 0 |
 | Loop Health | keka | ✅ OK | 2026-12-31 | 0 |
 | Lowe's | phenom | ✅ OK | 2026-12-31 | 0 |
-| LSEG | workday | ✅ OK | 2026-12-31 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2026-12-31 | 0 |
 | Medtronic | workday | ✅ OK | 2026-12-31 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-31 | 0 |
@@ -199,7 +200,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Samsara | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-12-31 | 1 |
 | Scale AI | greenhouse | ✅ OK | 2026-12-31 | 0 |
-| Shell | workday | ✅ OK | 2026-12-31 | 0 |
 | Sigmoid | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | SigNoz | ashby | ✅ OK | 2026-12-31 | 0 |
 | Signzy | keka | ✅ OK | 2026-12-31 | 0 |
