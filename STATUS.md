@@ -6,8 +6,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1332 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
+| AMD | custom | ⚠️ failing for 1333 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-31 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-31 | 3 |
@@ -57,7 +57,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Agoda | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Airbus | workday | ✅ OK | 2026-12-31 | 2 |
-| Ameriprise Financial | workday | ✅ OK | 2026-12-31 | 0 |
 | Amplitude | ashby | ✅ OK | 2026-12-31 | 0 |
 | Anaplan | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Anthropic | greenhouse | ✅ OK | 2026-12-31 | 0 |
@@ -160,6 +159,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mixpanel | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Monks | greenhouse | ✅ OK | 2026-12-31 | 0 |
+| Motorola Solutions | workday | ✅ OK | 2026-12-31 | 1 |
 | Nasdaq | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Navan | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Netomi | lever | ✅ OK | 2026-12-31 | 0 |
@@ -191,7 +191,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Rockwell Automation | workday | ✅ OK | 2026-12-31 | 0 |
 | RTX | phenom | ✅ OK | 2026-12-31 | 0 |
 | S&P Global | workday | ✅ OK | 2026-12-31 | 1 |
-| Sabre | workday | ✅ OK | 2026-12-30 | 0 |
+| Sabre | workday | ✅ OK | 2026-12-31 | 0 |
 | SambaNova | greenhouse | ✅ OK | 2026-12-31 | 1 |
 | Samsara | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2026-12-31 | 1 |
