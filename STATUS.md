@@ -2,26 +2,23 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 227 OK · 1 failing · 16 blocked by site protection · 26 not tracked · Last updated: 2026-12-31 (IST)
+**244 companies tracked** · 230 OK · 1 failing · 13 blocked by site protection · 26 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1352 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1353 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
-| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 2 |
 | Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
 | Accenture | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
-| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 2 |
 | F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
-| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
+| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
-| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 2 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-31 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-31 | 0 |
@@ -32,6 +29,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Atlassian | custom | ✅ OK | 2026-12-31 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-31 | 0 |
 | BlackRock | workday | ✅ OK | 2026-12-31 | 0 |
+| Cadence | workday | ✅ OK | 2026-12-31 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-31 | 0 |
 | Cisco | workday | ✅ OK | 2026-12-31 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-31 | 0 |
@@ -75,6 +73,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-31 | 0 |
+| Baxter | workday | ✅ OK | 2026-12-31 | 0 |
 | BharatPe | freshteam | ✅ OK | 2026-12-31 | 0 |
 | Binance | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | BiteSpeed | keka | ✅ OK | 2026-12-31 | 0 |
@@ -143,6 +142,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ixigo | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | JFrog | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | John Deere | eightfold | ✅ OK | 2026-12-31 | 0 |
+| Johnson Controls | workday | ✅ OK | 2026-12-31 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Jungleworks | zoho_recruit | ✅ OK | 2026-12-31 | 0 |
 | Juspay | custom | ✅ OK | 2026-12-31 | 5 |
@@ -173,7 +173,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Newton School | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
 | Nomura | successfactors | ✅ OK | 2026-12-31 | 0 |
-| Northern Trust | workday | ✅ OK | 2026-12-31 | 0 |
 | Notion | ashby | ✅ OK | 2026-12-31 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Okta | greenhouse | ✅ OK | 2026-12-31 | 0 |
@@ -211,6 +210,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
+| Target | workday | ✅ OK | 2026-12-31 | 2 |
 | Tekion | ashby | ✅ OK | 2026-12-31 | 0 |
 | Temporal | ashby | ✅ OK | 2026-12-31 | 0 |
 | Tenstorrent | greenhouse | ✅ OK | 2026-12-31 | 0 |
