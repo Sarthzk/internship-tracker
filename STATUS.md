@@ -2,12 +2,15 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 240 OK · 1 failing · 2 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
+**243 companies tracked** · 237 OK · 1 failing · 5 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1334 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1335 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
+| Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
+| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 3 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-31 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-31 | 0 |
@@ -21,7 +24,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | BlackRock | workday | ✅ OK | 2026-12-31 | 0 |
 | Cadence | workday | ✅ OK | 2026-12-31 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-31 | 0 |
-| Cisco | workday | ✅ OK | 2026-12-31 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-31 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-31 | 0 |
@@ -123,10 +125,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Groww | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Guidepoint | greenhouse | ✅ OK | 2026-12-31 | 0 |
-| Guidewire | workday | ✅ OK | 2026-12-31 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-31 | 0 |
-| Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-31 | 3 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-31 | 1 |
 | HP | workday | ✅ OK | 2026-12-31 | 0 |
