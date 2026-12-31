@@ -1629,7 +1629,7 @@
     "locations": [
       "Bangalore, Karnataka, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "eightfold",
     "status": "open",
@@ -11203,7 +11203,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "workday:ge-vernova:R5027950-2",
     "is_remote": false,
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "locations": [
       "Chennai"
     ],
@@ -11304,7 +11304,7 @@
     "first_seen": "2026-12-26T18:15:47.564561Z",
     "id": "workday:ge-vernova:R5050740",
     "is_remote": false,
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "locations": [
       "Bengaluru"
     ],
@@ -11833,7 +11833,7 @@
     "first_seen": "2026-12-26T20:45:45.770356Z",
     "id": "workday:guidewire:15361",
     "is_remote": false,
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "locations": [
       "India - Bangalore"
     ],
@@ -11865,7 +11865,7 @@
     "first_seen": "2026-12-26T20:45:45.770356Z",
     "id": "workday:guidewire:15564",
     "is_remote": false,
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "locations": [
       "India - Bangalore"
     ],
@@ -11896,7 +11896,7 @@
     "first_seen": "2026-12-15T05:31:02.478882Z",
     "id": "workday:guidewire:15569",
     "is_remote": false,
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "locations": [
       "India - Bangalore"
     ],
@@ -12036,7 +12036,7 @@
     "first_seen": "2026-11-12T06:10:43.589728Z",
     "id": "workday:hpe:1191423",
     "is_remote": false,
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -12073,7 +12073,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "workday:hpe:1211843-2",
     "is_remote": false,
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -12110,7 +12110,7 @@
     "first_seen": "2026-11-18T04:50:45.448080Z",
     "id": "workday:hpe:1211844",
     "is_remote": false,
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -13430,7 +13430,7 @@
     "first_seen": "2026-11-19T07:31:01.063123Z",
     "id": "workday:lseg:R0125102",
     "is_remote": false,
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "locations": [
       "Colombo, Sri Lanka",
       "IND-Bangalore-A, RMZ Infinity"
@@ -13709,7 +13709,7 @@
     "first_seen": "2026-12-21T10:45:49.355039Z",
     "id": "workday:micron:JR107412",
     "is_remote": false,
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "locations": [
       "Sanand - 303A - AT/SSD/MOD, India"
     ],
@@ -13743,7 +13743,7 @@
     "first_seen": "2026-12-26T20:31:02.410163Z",
     "id": "workday:micron:JR107694",
     "is_remote": false,
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "locations": [
       "Sanand - 303A - AT/SSD/MOD, India"
     ],
