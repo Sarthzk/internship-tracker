@@ -2,21 +2,20 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 230 OK · 1 failing · 13 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
+**244 companies tracked** · 231 OK · 1 failing · 12 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1392 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1393 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
+| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 2 |
 | Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
+| Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
-| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
-| Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
-| State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 2 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
@@ -40,7 +39,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-31 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-31 | 0 |
-| Micron | workday | ✅ OK | 2026-12-31 | 2 |
 | Microsoft | eightfold | ✅ OK | 2026-12-31 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-31 | 0 |
 | NXP | workday | ✅ OK | 2026-12-31 | 1 |
@@ -131,7 +129,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Groww | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Guidepoint | greenhouse | ✅ OK | 2026-12-31 | 0 |
-| Guidewire | workday | ✅ OK | 2026-12-31 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-31 | 0 |
 | Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-31 | 3 |
@@ -160,12 +157,14 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lowe's | phenom | ✅ OK | 2026-12-31 | 0 |
 | LSEG | workday | ✅ OK | 2026-12-31 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2026-12-31 | 0 |
+| Medtronic | workday | ✅ OK | 2026-12-31 | 0 |
 | Meesho | lever | ✅ OK | 2026-12-31 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-31 | 0 |
 | Minfy | keka | ✅ OK | 2026-12-31 | 1 |
 | Mixpanel | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Monks | greenhouse | ✅ OK | 2026-12-31 | 0 |
+| Motorola Solutions | workday | ✅ OK | 2026-12-31 | 1 |
 | Nasdaq | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Navan | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Netomi | lever | ✅ OK | 2026-12-31 | 0 |
@@ -209,6 +208,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Snitch | keka | ✅ OK | 2026-12-31 | 0 |
 | Sprinklr | workday | ✅ OK | 2026-12-31 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-31 | 0 |
+| State Street | workday | ✅ OK | 2026-12-31 | 0 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Tekion | ashby | ✅ OK | 2026-12-31 | 0 |
