@@ -4136,7 +4136,7 @@
     "cities": [
       "Bengaluru"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-31T19:05:15.808145+00:00",
     "company": "Deloitte India",
     "company_slug": "deloitte-india",
     "date_posted": "2026-12-30",
@@ -4147,7 +4147,7 @@
     "is_remote": false,
     "skills": [],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Intern | Income Tax Laws | Bengaluru | Business Tax",
