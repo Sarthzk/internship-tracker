@@ -2,15 +2,16 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 231 OK · 1 failing · 11 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
+**243 companies tracked** · 230 OK · 1 failing · 12 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1341 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1342 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 5 |
 | Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
+| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
@@ -54,7 +55,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Twilio | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
 | Visa | workday | ✅ OK | 2026-12-31 | 0 |
-| Wells Fargo | workday | ✅ OK | 2026-12-31 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-31 | 0 |
 | Abbott | workday | ✅ OK | 2026-12-31 | 0 |
 | Accenture | workday | ✅ OK | 2026-12-31 | 0 |
@@ -105,7 +105,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Elastic | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Emerson | oracle_hcm | ✅ OK | 2026-12-31 | 1 |
 | Enterpret | greenhouse | ✅ OK | 2026-12-31 | 2 |
-| Enveu | keka | ✅ OK | 2026-12-31 | 1 |
+| Enveu | keka | ✅ OK | 2026-12-31 | 0 |
 | Ericsson | eightfold | ✅ OK | 2026-12-31 | 0 |
 | EXL | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
 | Extreme Networks | lever | ✅ OK | 2026-12-31 | 0 |

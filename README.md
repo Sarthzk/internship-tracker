@@ -29,9 +29,9 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**66 open internships** across 33 companies · Last updated: 2026-12-31 (IST)
+**65 open internships** across 32 companies · Last updated: 2026-12-31 (IST)
 
-### Software Engineering (29)
+### Software Engineering (28)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
@@ -51,7 +51,6 @@ Term, Batch and Duration show "—" unless the posting states them.
 | SambaNova<br><sub>Semiconductor</sub> | Cloud Platform Engineer Intern (India)<br><sub>🎓 B.S. or M.S. in Computer Science, Computer Engineering, or…</sub> | Bengaluru, Karnataka, India | Summer | — | 3 mo | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004) | 27d |
 | Eaton<br><sub>Industrial</sub> | Apprentice. IT. Infrastructure Admin Program | Pune, Maharashtra, IND, 411014 | — | — | — | [Apply](https://eaton.eightfold.ai/careers/job/687239705382) | 28d |
 | Richpanel<br><sub>SaaS</sub> | Full Stack Developer Intern | Bengaluru, India | — | — | — | [Apply](https://apply.workable.com/richpanel-1/j/A77CD637AC/) | 30d |
-| Enveu<br><sub>SaaS</sub> | Devops Intern | Noida, India | — | — | — | [Apply](https://enveu.keka.com/careers/jobdetails/170726) | 43d |
 | Hewlett Packard Enterprise<br><sub>Big Tech</sub> | Intern | Bengaluru, Karnātaka, India | — | — | — | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Intern_1211844) | 43d |
 | Juspay<br><sub>Fintech</sub> | Quality Engineer Intern | Bangalore | — | — | — | [Apply](https://joinus.juspay.in/?jobId=QE05) | 44d |
 | Thales<br><sub>Industrial</sub> | Software Intern | Bangalore, 560027 | — | — | — | [Apply](https://careers.thalesgroup.com/global/en/job/R0347867) | 51d |

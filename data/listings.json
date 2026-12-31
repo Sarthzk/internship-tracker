@@ -2858,7 +2858,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-31T08:01:16.939153Z",
     "company": "Enveu",
     "company_slug": "enveu",
     "date_posted": "2026-11-18",
@@ -2887,10 +2887,10 @@
     "locations": [
       "Noida, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "keka",
-    "status": "open",
+    "status": "closed",
     "title": "Devops Intern",
     "url": "https://enveu.keka.com/careers/jobdetails/170726"
   },

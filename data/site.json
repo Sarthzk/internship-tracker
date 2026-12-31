@@ -1777,7 +1777,7 @@
     "cities": [
       "Noida"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-31T08:01:16.939153+00:00",
     "company": "Enveu",
     "company_slug": "enveu",
     "date_posted": "2026-11-18",
@@ -1794,7 +1794,7 @@
       "Docker"
     ],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Devops Intern",
