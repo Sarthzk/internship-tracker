@@ -2,18 +2,20 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 234 OK · 1 failing · 8 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
+**243 companies tracked** · 232 OK · 1 failing · 10 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1337 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1338 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
+| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 2 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 3 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 2 |
+| Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-31 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-31 | 0 |
@@ -53,7 +55,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Twilio | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
 | Visa | workday | ✅ OK | 2026-12-31 | 0 |
-| Wells Fargo | workday | ✅ OK | 2026-12-31 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-31 | 0 |
 | Abbott | workday | ✅ OK | 2026-12-31 | 0 |
 | Accenture | workday | ✅ OK | 2026-12-31 | 0 |
@@ -225,7 +226,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Turing | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Unbox Robotics | keka | ✅ OK | 2026-12-31 | 0 |
-| Unisys | workday | ✅ OK | 2026-12-31 | 0 |
 | upGrad | freshteam | ✅ OK | 2026-12-31 | 0 |
 | VaynerMedia | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Vedantu | zoho_recruit | ✅ OK | 2026-12-31 | 0 |
