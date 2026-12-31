@@ -6,7 +6,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1313 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1314 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
@@ -31,7 +31,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Intel | workday | ✅ OK | 2026-12-31 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-31 | 5 |
-| Mastercard | workday | ✅ OK | 2026-12-30 | 0 |
+| Mastercard | workday | ✅ OK | 2026-12-31 | 0 |
 | Micron | workday | ✅ OK | 2026-12-31 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-31 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-31 | 0 |
@@ -52,7 +52,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Visa | workday | ✅ OK | 2026-12-31 | 0 |
 | Wells Fargo | workday | ✅ OK | 2026-12-31 | 0 |
 | ABB | phenom | ✅ OK | 2026-12-31 | 0 |
-| Abbott | workday | ✅ OK | 2026-12-30 | 0 |
+| Abbott | workday | ✅ OK | 2026-12-31 | 0 |
 | Accenture | workday | ✅ OK | 2026-12-31 | 0 |
 | Adyen | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Agnikul Cosmos | zoho_recruit | ✅ OK | 2026-12-31 | 0 |
@@ -109,7 +109,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | F5 | workday | ✅ OK | 2026-12-31 | 0 |
 | FamPay | lever | ✅ OK | 2026-12-31 | 0 |
 | Fastly | greenhouse | ✅ OK | 2026-12-31 | 0 |
-| Fidelity Investments | workday | ✅ OK | 2026-12-30 | 0 |
+| Fidelity Investments | workday | ✅ OK | 2026-12-31 | 0 |
 | Figma | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Fiserv | phenom | ✅ OK | 2026-12-31 | 0 |
 | Fivetran | greenhouse | ✅ OK | 2026-12-31 | 0 |
@@ -235,7 +235,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Western Digital | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Wise | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Wolters Kluwer | workday | ✅ OK | 2026-12-31 | 0 |
-| Workday | workday | ✅ OK | 2026-12-30 | 0 |
+| Workday | workday | ✅ OK | 2026-12-31 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | WPP | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | WPP Media | greenhouse | ✅ OK | 2026-12-31 | 0 |
