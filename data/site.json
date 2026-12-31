@@ -1082,7 +1082,7 @@
     "cities": [
       "Hyderabad"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-31T17:15:49.508999+00:00",
     "company": "Qualcomm",
     "company_slug": "qualcomm",
     "date_posted": "2026-12-10",
@@ -1101,7 +1101,7 @@
       "C++"
     ],
     "start_year": 2027,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Interim Engineering Intern_2027_SW",

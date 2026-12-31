@@ -2,23 +2,20 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 235 OK · 1 failing · 8 blocked by site protection · 26 not tracked · Last updated: 2026-12-31 (IST)
+**244 companies tracked** · 239 OK · 1 failing · 4 blocked by site protection · 26 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1377 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
-| GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 2 |
+| AMD | custom | ⚠️ failing for 1378 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
-| Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
 | Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
-| Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-31 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-31 | 3 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
+| Analog Devices | workday | ✅ OK | 2026-12-31 | 0 |
 | Apple | custom | ✅ OK | 2026-12-31 | 0 |
 | Applied Materials | workday | ✅ OK | 2026-12-31 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-31 | 0 |
@@ -44,7 +41,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Oracle | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-31 | 0 |
 | Quadeye | custom | ✅ OK | 2026-12-31 | 2 |
-| Qualcomm | eightfold | ✅ OK | 2026-12-31 | 2 |
+| Qualcomm | eightfold | ✅ OK | 2026-12-31 | 1 |
 | Rubrik | greenhouse | ✅ OK | 2026-12-31 | 3 |
 | Salesforce | workday | ✅ OK | 2026-12-31 | 0 |
 | ServiceNow | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
@@ -123,6 +120,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Gainsight | ashby | ✅ OK | 2026-12-31 | 0 |
 | GE HealthCare | workday | ✅ OK | 2026-12-31 | 0 |
+| GE Vernova | workday | ✅ OK | 2026-12-31 | 2 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2026-12-31 | 2 |
 | GitLab | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Glance | greenhouse | ✅ OK | 2026-12-31 | 0 |
@@ -209,6 +207,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Sprinklr | workday | ✅ OK | 2026-12-31 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | State Street | workday | ✅ OK | 2026-12-31 | 0 |
+| Stryker | workday | ✅ OK | 2026-12-31 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Target | workday | ✅ OK | 2026-12-31 | 2 |
@@ -237,6 +236,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Western Digital | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Wise | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Wolters Kluwer | workday | ✅ OK | 2026-12-31 | 0 |
+| Workday | workday | ✅ OK | 2026-12-31 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | WPP | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | WPP Media | greenhouse | ✅ OK | 2026-12-31 | 0 |

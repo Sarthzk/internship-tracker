@@ -1718,7 +1718,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-31T17:15:49.508999Z",
     "company": "Qualcomm",
     "company_slug": "qualcomm",
     "date_posted": "2026-12-10",
@@ -1747,10 +1747,10 @@
     "locations": [
       "Hyderabad, Telangāna, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "eightfold",
-    "status": "open",
+    "status": "closed",
     "title": "Interim Engineering Intern_2027_SW",
     "url": "https://careers.qualcomm.com/careers/job/446719785836"
   },
