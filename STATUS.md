@@ -2,23 +2,20 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 234 OK · 1 failing · 8 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
+**243 companies tracked** · 238 OK · 1 failing · 4 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1330 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
-| GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
-| Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
-| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 3 |
+| AMD | custom | ⚠️ failing for 1331 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
+| Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
-| Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-31 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-31 | 3 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
+| Analog Devices | workday | ✅ OK | 2026-12-31 | 0 |
 | Apple | custom | ✅ OK | 2026-12-31 | 0 |
 | Applied Materials | workday | ✅ OK | 2026-12-31 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-31 | 0 |
@@ -121,6 +118,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freecharge | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Gainsight | ashby | ✅ OK | 2026-12-31 | 0 |
+| GE HealthCare | workday | ✅ OK | 2026-12-31 | 0 |
 | GE Vernova | workday | ✅ OK | 2026-12-31 | 2 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2026-12-31 | 2 |
 | GitLab | greenhouse | ✅ OK | 2026-12-31 | 0 |
@@ -128,8 +126,10 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Groww | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Guidepoint | greenhouse | ✅ OK | 2026-12-31 | 0 |
+| Guidewire | workday | ✅ OK | 2026-12-31 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-31 | 0 |
+| Hewlett Packard Enterprise | workday | ✅ OK | 2026-12-31 | 3 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2026-12-31 | 1 |
 | HP | workday | ✅ OK | 2026-12-31 | 0 |
@@ -162,7 +162,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mixpanel | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Monks | greenhouse | ✅ OK | 2026-12-31 | 0 |
-| Motorola Solutions | workday | ✅ OK | 2026-12-31 | 1 |
 | Nasdaq | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Navan | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Netomi | lever | ✅ OK | 2026-12-31 | 0 |
@@ -236,6 +235,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Western Digital | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Wise | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Wolters Kluwer | workday | ✅ OK | 2026-12-31 | 0 |
+| Workday | workday | ✅ OK | 2026-12-31 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | WPP | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | WPP Media | greenhouse | ✅ OK | 2026-12-31 | 0 |
