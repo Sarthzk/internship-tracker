@@ -6,11 +6,11 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1336 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
+| AMD | custom | ⚠️ failing for 1337 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
+| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
-| Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
+| GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 2 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 3 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 2 |
@@ -27,6 +27,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | BlackRock | workday | ✅ OK | 2026-12-31 | 0 |
 | Cadence | workday | ✅ OK | 2026-12-31 | 0 |
 | Capital One | workday | ✅ OK | 2026-12-31 | 0 |
+| Cisco | workday | ✅ OK | 2026-12-31 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2026-12-31 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-31 | 0 |
@@ -38,7 +39,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Micron | workday | ✅ OK | 2026-12-31 | 1 |
 | Microsoft | eightfold | ✅ OK | 2026-12-31 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-31 | 0 |
-| Nvidia | workday | ✅ OK | 2026-12-31 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-31 | 0 |
 | Quadeye | custom | ✅ OK | 2026-12-31 | 2 |
@@ -120,13 +120,13 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Gainsight | ashby | ✅ OK | 2026-12-31 | 0 |
 | GE HealthCare | workday | ✅ OK | 2026-12-31 | 0 |
-| GE Vernova | workday | ✅ OK | 2026-12-31 | 2 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2026-12-31 | 2 |
 | GitLab | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Glance | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Groww | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Guidepoint | greenhouse | ✅ OK | 2026-12-31 | 0 |
+| Guidewire | workday | ✅ OK | 2026-12-31 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Hevo Data | lever | ✅ OK | 2026-12-31 | 0 |
 | HighRadius | greenhouse | ✅ OK | 2026-12-31 | 0 |
