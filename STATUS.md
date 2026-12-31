@@ -2,16 +2,18 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 237 OK · 1 failing · 6 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
+**244 companies tracked** · 235 OK · 1 failing · 8 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1404 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1405 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
+| Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
+| State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-31 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-31 | 0 |
@@ -82,7 +84,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cars24 | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Cerebras | ashby | ✅ OK | 2026-12-31 | 0 |
 | Certa | ashby | ✅ OK | 2026-12-31 | 0 |
-| Ciena | workday | ✅ OK | 2026-12-31 | 0 |
 | Cigna | workday | ✅ OK | 2026-12-31 | 1 |
 | Citi | eightfold | ✅ OK | 2026-12-31 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2026-12-31 | 0 |
@@ -206,7 +207,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Snitch | keka | ✅ OK | 2026-12-31 | 0 |
 | Sprinklr | workday | ✅ OK | 2026-12-31 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2026-12-31 | 0 |
-| State Street | workday | ✅ OK | 2026-12-31 | 0 |
 | Stryker | workday | ✅ OK | 2026-12-31 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
