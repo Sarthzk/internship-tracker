@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 1350,
+    "consecutive_failures": 1351,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -181,7 +181,7 @@
   },
   {
     "company_slug": "applied-materials",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 71,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -244,10 +244,10 @@
   },
   {
     "company_slug": "baxter",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 8,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2026-12-31",
     "zero_since": null
   },
@@ -361,7 +361,7 @@
   },
   {
     "company_slug": "cadence",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 29,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -694,10 +694,10 @@
   },
   {
     "company_slug": "ey",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 20,
-    "last_error": "ConnectTimeout: ",
+    "last_error": null,
     "last_success": "2026-12-31",
     "zero_since": null
   },
@@ -1045,7 +1045,7 @@
   },
   {
     "company_slug": "johnson-controls",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 62,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1612,10 +1612,10 @@
   },
   {
     "company_slug": "reckitt",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 0,
-    "last_error": "ConnectTimeout: ",
+    "last_error": null,
     "last_success": "2026-12-31",
     "zero_since": null
   },
@@ -1873,7 +1873,7 @@
   },
   {
     "company_slug": "target",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 23,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",

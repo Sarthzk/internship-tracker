@@ -2,18 +2,17 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 230 OK · 3 failing · 11 blocked by site protection · 26 not tracked · Last updated: 2026-12-31 (IST)
+**244 companies tracked** · 231 OK · 1 failing · 12 blocked by site protection · 26 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1350 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| EY | successfactors | ⚠️ failing for 1 run: ConnectTimeout: | 2026-12-31 | 0 |
-| Reckitt | successfactors | ⚠️ failing for 1 run: ConnectTimeout: | 2026-12-31 | 0 |
+| AMD | custom | ⚠️ failing for 1351 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
 | Accenture | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
+| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 2 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
@@ -73,7 +72,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-31 | 0 |
-| Baxter | workday | ✅ OK | 2026-12-31 | 0 |
 | BharatPe | freshteam | ✅ OK | 2026-12-31 | 0 |
 | Binance | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | BiteSpeed | keka | ✅ OK | 2026-12-31 | 0 |
@@ -110,6 +108,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ericsson | eightfold | ✅ OK | 2026-12-31 | 0 |
 | EXL | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
 | Extreme Networks | lever | ✅ OK | 2026-12-31 | 0 |
+| EY | successfactors | ✅ OK | 2026-12-31 | 0 |
 | F5 | workday | ✅ OK | 2026-12-31 | 0 |
 | FamPay | lever | ✅ OK | 2026-12-31 | 0 |
 | Fastly | greenhouse | ✅ OK | 2026-12-31 | 0 |
@@ -190,6 +189,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | PubMatic | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2026-12-31 | 0 |
+| Reckitt | successfactors | ✅ OK | 2026-12-31 | 0 |
 | Richpanel | workable | ✅ OK | 2026-12-31 | 1 |
 | Roblox | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Rockwell Automation | workday | ✅ OK | 2026-12-31 | 0 |
