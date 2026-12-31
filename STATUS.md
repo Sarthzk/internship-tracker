@@ -2,16 +2,13 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 235 OK · 1 failing · 8 blocked by site protection · 26 not tracked · Last updated: 2026-12-31 (IST)
+**244 companies tracked** · 238 OK · 1 failing · 5 blocked by site protection · 26 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1371 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1372 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
-| Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
-| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 2 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
-| GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 2 |
 | HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
@@ -28,6 +25,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Capital One | workday | ✅ OK | 2026-12-31 | 0 |
 | Cisco | workday | ✅ OK | 2026-12-31 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-31 | 0 |
+| Deutsche Bank | workday | ✅ OK | 2026-12-31 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-31 | 0 |
 | Google | custom | ✅ OK | 2026-12-31 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-31 | 0 |
@@ -35,6 +33,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-31 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-31 | 0 |
+| Micron | workday | ✅ OK | 2026-12-31 | 2 |
 | Microsoft | eightfold | ✅ OK | 2026-12-31 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-31 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-31 | 1 |
@@ -120,6 +119,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Gainsight | ashby | ✅ OK | 2026-12-31 | 0 |
 | GE HealthCare | workday | ✅ OK | 2026-12-31 | 0 |
+| GE Vernova | workday | ✅ OK | 2026-12-31 | 2 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2026-12-31 | 2 |
 | GitLab | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Glance | greenhouse | ✅ OK | 2026-12-31 | 0 |
