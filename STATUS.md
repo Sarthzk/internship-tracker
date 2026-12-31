@@ -2,15 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 235 OK · 1 failing · 7 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
+**243 companies tracked** · 236 OK · 1 failing · 6 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1327 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1328 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 3 |
-| Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Shell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
@@ -192,6 +191,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Reckitt | successfactors | ✅ OK | 2026-12-31 | 0 |
 | Richpanel | workable | ✅ OK | 2026-12-31 | 1 |
 | Roblox | greenhouse | ✅ OK | 2026-12-31 | 0 |
+| Rockwell Automation | workday | ✅ OK | 2026-12-31 | 0 |
 | RTX | phenom | ✅ OK | 2026-12-31 | 0 |
 | S&P Global | workday | ✅ OK | 2026-12-31 | 1 |
 | Sabre | workday | ✅ OK | 2026-12-30 | 0 |
