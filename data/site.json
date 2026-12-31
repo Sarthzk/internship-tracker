@@ -7517,6 +7517,29 @@
   },
   {
     "batches": [],
+    "category": "core",
+    "cities": [
+      "India (multiple)"
+    ],
+    "closed_at": null,
+    "company": "Micron",
+    "company_slug": "micron",
+    "date_posted": null,
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-31T07:15:44.673070+00:00",
+    "id": "workday:micron:JR109257",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Intern,Manufacturing",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257"
+  },
+  {
+    "batches": [],
     "category": "product",
     "cities": [
       "India (multiple)"

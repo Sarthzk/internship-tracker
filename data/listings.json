@@ -13819,6 +13819,37 @@
     "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Intern_JR108596"
   },
   {
+    "category": "core",
+    "closed_at": null,
+    "company": "Micron",
+    "company_slug": "micron",
+    "date_posted": null,
+    "enrichment": {
+      "degree": "degree in a related field (Engineering, Manufacturing, etc.)",
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-31T07:17:56.601357Z",
+      "model": "openai/gpt-oss-20b",
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "JR109257",
+    "first_seen": "2026-12-31T07:15:44.673070Z",
+    "id": "workday:micron:JR109257",
+    "is_remote": false,
+    "last_seen": "2026-12-31",
+    "locations": [
+      "Sanand - 303A - AT/SSD/MOD, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern,Manufacturing",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern-Manufacturing_JR109257"
+  },
+  {
     "category": "other",
     "closed_at": "2026-12-22T10:45:48.111509Z",
     "company": "Micron",
