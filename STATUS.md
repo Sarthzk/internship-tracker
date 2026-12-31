@@ -2,20 +2,24 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 233 OK · 1 failing · 9 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
+**244 companies tracked** · 230 OK · 2 failing · 12 blocked by site protection · 26 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1346 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1347 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| NXP | workday | ⚠️ failing for 900 runs: FetchError: HTTP 422 from nxp.wd3.myworkdayjobs.com | 2026-11-07 | 0 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 2 |
+| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
+| Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 2 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 1 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 2 |
+| Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-31 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-31 | 3 |
@@ -37,7 +41,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mastercard | workday | ✅ OK | 2026-12-31 | 0 |
 | Microsoft | eightfold | ✅ OK | 2026-12-31 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-31 | 0 |
-| Nvidia | workday | ✅ OK | 2026-12-31 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
 | PayPal | eightfold | ✅ OK | 2026-12-31 | 0 |
 | Quadeye | custom | ✅ OK | 2026-12-31 | 2 |
@@ -82,7 +85,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cerebras | ashby | ✅ OK | 2026-12-31 | 0 |
 | Certa | ashby | ✅ OK | 2026-12-31 | 0 |
 | Ciena | workday | ✅ OK | 2026-12-31 | 0 |
-| Cigna | workday | ✅ OK | 2026-12-31 | 2 |
 | Citi | eightfold | ✅ OK | 2026-12-31 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2026-12-31 | 0 |
 | CloudSEK | greenhouse | ✅ OK | 2026-12-31 | 4 |
@@ -235,7 +237,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Western Digital | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Wise | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Wolters Kluwer | workday | ✅ OK | 2026-12-31 | 0 |
-| Workday | workday | ✅ OK | 2026-12-31 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | WPP | greenhouse | ✅ OK | 2026-12-31 | 0 |
 | WPP Media | greenhouse | ✅ OK | 2026-12-31 | 0 |
@@ -254,7 +255,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | D. E. Shaw | unknown | ⏸ not tracked | — | 0 |
 | Intuit | unknown | ⏸ not tracked | — | 0 |
 | Nutanix | unknown | ⏸ not tracked | — | 0 |
-| NXP | workday | ⏸ not tracked | 2026-11-07 | 0 |
 | Walmart Global Tech | unknown | ⏸ not tracked | — | 0 |
 | Bank of America | workday | ⏸ not tracked | 2026-12-15 | 0 |
 | Boeing | workday | ⏸ not tracked | 2026-12-15 | 0 |

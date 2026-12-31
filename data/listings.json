@@ -14330,13 +14330,16 @@
     "company_slug": "nxp",
     "date_posted": "2025-08-14",
     "enrichment": {
+      "category": "hardware",
       "degree": null,
       "duration_months": null,
       "eligible_batches": null,
-      "enriched_at": "2026-10-31T17:21:26.425732Z",
+      "enriched_at": "2026-12-31T09:17:04.321534Z",
       "model": "openai/gpt-oss-20b",
+      "start_year": 2026,
       "stipend": null,
-      "term": "unknown"
+      "term": "unknown",
+      "version": 3
     },
     "external_id": "R-10052538",
     "first_seen": "2026-10-29T09:10:42.406658Z",
