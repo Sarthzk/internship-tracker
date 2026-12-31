@@ -5796,7 +5796,7 @@
   },
   {
     "category": "product",
-    "closed_at": null,
+    "closed_at": "2026-12-31T08:45:46.648031Z",
     "company": "Ixigo",
     "company_slug": "ixigo",
     "date_posted": "2026-12-28",
@@ -5823,10 +5823,10 @@
     "locations": [
       "Gurugram, HARYANA, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "smartrecruiters",
-    "status": "open",
+    "status": "closed",
     "title": "Product Analyst - Intern",
     "url": "https://jobs.smartrecruiters.com/ixigo/744000169097389"
   },

@@ -3991,7 +3991,7 @@
     "cities": [
       "Gurugram"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-31T08:45:46.648031+00:00",
     "company": "Ixigo",
     "company_slug": "ixigo",
     "date_posted": "2026-12-28",
@@ -4007,7 +4007,7 @@
       "Python"
     ],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Product Analyst - Intern",
