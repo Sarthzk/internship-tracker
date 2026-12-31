@@ -2019,6 +2019,29 @@
   },
   {
     "batches": [],
+    "category": "non_tech",
+    "cities": [
+      "Pune"
+    ],
+    "closed_at": null,
+    "company": "Unbox Robotics",
+    "company_slug": "unbox-robotics",
+    "date_posted": "2026-12-31",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-12-31T06:01:14.577516+00:00",
+    "id": "keka:unbox-robotics:151361",
+    "is_remote": false,
+    "skills": [],
+    "start_year": null,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "CS Management Trainee (Intern)",
+    "url": "https://unboxrobotics.keka.com/careers/jobdetails/151361"
+  },
+  {
+    "batches": [],
     "category": "hr",
     "cities": [
       "Bengaluru"
@@ -10155,29 +10178,6 @@
     "term": "unknown",
     "title": "2027 CIB Commercial Real Estate Internship Program – Early Careers",
     "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/XMLNAME-2026-CIB-Commercial-Real-Estate-Internship-Program---Early-Careers-_R-571924"
-  },
-  {
-    "batches": [],
-    "category": "swe",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-12-01T06:01:16.518284+00:00",
-    "company": "Zebra Technologies",
-    "company_slug": "zebra-technologies",
-    "date_posted": null,
-    "degrees": [],
-    "duration_months": 6,
-    "first_seen": "2026-11-18T06:20:45.037459+00:00",
-    "id": "workday:zebra-technologies:JR103480",
-    "is_remote": false,
-    "skills": [],
-    "start_year": 2027,
-    "status": "closed",
-    "stipend": null,
-    "term": "six_month",
-    "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
-    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103480"
   },
   {
     "batches": [],

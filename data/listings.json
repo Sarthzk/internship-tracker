@@ -3196,6 +3196,38 @@
     "url": "https://snitch.keka.com/careers/jobdetails/98406"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Unbox Robotics",
+    "company_slug": "unbox-robotics",
+    "date_posted": "2026-12-31",
+    "enrichment": {
+      "degree": null,
+      "duration_months": null,
+      "eligible_batches": null,
+      "enriched_at": "2026-12-31T06:02:33.638594Z",
+      "model": "openai/gpt-oss-20b",
+      "non_tech": true,
+      "stipend": null,
+      "term": "unknown",
+      "version": 3
+    },
+    "external_id": "151361",
+    "first_seen": "2026-12-31T06:01:14.577516Z",
+    "id": "keka:unbox-robotics:151361",
+    "is_remote": false,
+    "last_seen": "2026-12-31",
+    "locations": [
+      "Pune, India"
+    ],
+    "missed_runs": 0,
+    "notified": true,
+    "source": "keka",
+    "status": "open",
+    "title": "CS Management Trainee (Intern)",
+    "url": "https://unboxrobotics.keka.com/careers/jobdetails/151361"
+  },
+  {
     "category": "hr",
     "closed_at": null,
     "company": "FamPay",
