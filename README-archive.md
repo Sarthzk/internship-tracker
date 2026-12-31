@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**412 closed** · Last updated: 2027-01-01 (IST)
+**413 closed** · Last updated: 2027-01-01 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Cigna<br><sub>Consumer</sub> | HIH - Co-Op/Intern (Non-US Only)<br><sub>🎓 B.E./B.Tech</sub> | Hyderabad, India | — | 2027 | — | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013795) | 2026-12-29 | 2027-01-01 |
 | Qualcomm<br><sub>Semiconductor</sub> | Interim Engineering Intern\_2027\_SW<br><sub>🎓 Masters, Bachelors: Computer Science Engineering, Communica…</sub> | Hyderabad, Telangāna, India | 2027 | — | — | [Apply](https://careers.qualcomm.com/careers/job/446719785836) | 2026-12-10 | 2026-12-31 |
 | Ixigo<br><sub>Startup</sub> | Product Analyst - Intern<br><sub>🎓 Bachelor's degree in Computer Science, Engineering or relat…</sub> | Gurugram, HARYANA, India | — | — | — | [Apply](https://jobs.smartrecruiters.com/ixigo/744000169097389) | 2026-12-28 | 2026-12-31 |
 | Enveu<br><sub>SaaS</sub> | Devops Intern | Noida, India | — | — | — | [Apply](https://enveu.keka.com/careers/jobdetails/170726) | 2026-11-18 | 2026-12-31 |

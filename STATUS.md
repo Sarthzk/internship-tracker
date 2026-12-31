@@ -6,7 +6,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1400 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1401 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
@@ -81,7 +81,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cerebras | ashby | ✅ OK | 2026-12-31 | 0 |
 | Certa | ashby | ✅ OK | 2026-12-31 | 0 |
 | Ciena | workday | ✅ OK | 2026-12-31 | 0 |
-| Cigna | workday | ✅ OK | 2026-12-31 | 2 |
+| Cigna | workday | ✅ OK | 2026-12-31 | 1 |
 | Citi | eightfold | ✅ OK | 2026-12-31 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2026-12-31 | 0 |
 | CloudSEK | greenhouse | ✅ OK | 2026-12-31 | 4 |

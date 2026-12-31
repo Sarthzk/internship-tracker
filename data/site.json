@@ -5055,7 +5055,7 @@
     "cities": [
       "Hyderabad"
     ],
-    "closed_at": null,
+    "closed_at": "2026-12-31T22:45:47.170049+00:00",
     "company": "Cigna",
     "company_slug": "cigna",
     "date_posted": null,
@@ -5073,7 +5073,7 @@
       "React"
     ],
     "start_year": 2027,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "HIH - Co-Op/Intern (Non-US Only)",
