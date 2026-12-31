@@ -2,11 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**243 companies tracked** · 227 OK · 1 failing · 15 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
+**243 companies tracked** · 226 OK · 1 failing · 16 blocked by site protection · 27 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1322 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1323 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
@@ -16,6 +16,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 3 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | LSEG | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
+| Philips | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Shell | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
@@ -181,7 +182,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | onsemi | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
 | OpenAI | ashby | ✅ OK | 2026-12-31 | 0 |
 | Paytm | lever | ✅ OK | 2026-12-31 | 0 |
-| Philips | workday | ✅ OK | 2026-12-31 | 0 |
 | PhonePe | smartrecruiters | ✅ OK | 2026-12-31 | 0 |
 | Plane | ashby | ✅ OK | 2026-12-31 | 0 |
 | Pocket FM | lever | ✅ OK | 2026-12-31 | 0 |
