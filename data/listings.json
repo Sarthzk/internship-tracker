@@ -14853,7 +14853,7 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-12-21T09:31:04.799094Z",
+    "closed_at": null,
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -14872,14 +14872,14 @@
     "first_seen": "2026-12-21T06:15:58.071626Z",
     "id": "workday:philips:594774",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-31",
     "locations": [
       "Chennai (ex Madras)"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Intern - Software developer",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern----Software-developer_594774"
   },

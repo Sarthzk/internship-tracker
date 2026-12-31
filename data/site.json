@@ -8127,7 +8127,7 @@
     "cities": [
       "Chennai"
     ],
-    "closed_at": "2026-12-21T09:31:04.799094+00:00",
+    "closed_at": null,
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -8138,7 +8138,7 @@
     "is_remote": false,
     "skills": [],
     "start_year": null,
-    "status": "closed",
+    "status": "open",
     "stipend": null,
     "term": "unknown",
     "title": "Intern - Software developer",
