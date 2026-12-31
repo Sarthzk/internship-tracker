@@ -1599,7 +1599,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-31T02:31:02.830070Z",
     "company": "PayPal",
     "company_slug": "paypal",
     "date_posted": "2026-12-30",
@@ -1629,10 +1629,10 @@
     "locations": [
       "Bangalore, Karnataka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "eightfold",
-    "status": "open",
+    "status": "closed",
     "title": "Cyber Security Engineer – Intern",
     "url": "https://paypal.eightfold.ai/careers/job/274924182109"
   },
@@ -1669,7 +1669,7 @@
       "Bangalore, Karnataka, India",
       "Chennai, Tamil Nadu, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "eightfold",
     "status": "open",
