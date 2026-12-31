@@ -14864,9 +14864,16 @@
       "eligible_batches": null,
       "enriched_at": "2026-12-21T06:34:17.286721Z",
       "model": "openai/gpt-oss-20b",
+      "skills": [
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS"
+      ],
       "stipend": null,
       "term": "unknown",
-      "version": 2
+      "version": 3
     },
     "external_id": "594774",
     "first_seen": "2026-12-21T06:15:58.071626Z",

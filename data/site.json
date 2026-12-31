@@ -8136,7 +8136,13 @@
     "first_seen": "2026-12-21T06:15:58.071626+00:00",
     "id": "workday:philips:594774",
     "is_remote": false,
-    "skills": [],
+    "skills": [
+      "React",
+      "JavaScript",
+      "TypeScript",
+      "HTML",
+      "CSS"
+    ],
     "start_year": null,
     "status": "open",
     "stipend": null,
