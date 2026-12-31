@@ -14345,7 +14345,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:nxp:R-10052538",
     "is_remote": false,
-    "last_seen": "2026-11-07",
+    "last_seen": "2026-12-31",
     "locations": [
       "Noida",
       "Bangalore"
@@ -14355,7 +14355,7 @@
     "source": "workday",
     "status": "open",
     "title": "Technical Internship (2026)",
-    "url": "https://nxp.wd3.myworkdayjobs.com/careers/job/Noida/Internship----SoC--IP-Design---2024-_R-10052538"
+    "url": "https://nxp.myworkdayjobs.com/careers/job/Noida/Internship----SoC--IP-Design---2024-_R-10052538"
   },
   {
     "category": "swe",
@@ -14381,7 +14381,7 @@
       "Bangalore",
       "Noida"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",

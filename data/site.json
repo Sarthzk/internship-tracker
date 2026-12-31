@@ -7838,6 +7838,30 @@
   },
   {
     "batches": [],
+    "category": "swe",
+    "cities": [
+      "Noida",
+      "Bengaluru"
+    ],
+    "closed_at": null,
+    "company": "NXP",
+    "company_slug": "nxp",
+    "date_posted": "2025-08-14",
+    "degrees": [],
+    "duration_months": null,
+    "first_seen": "2026-10-29T09:10:42.406658+00:00",
+    "id": "workday:nxp:R-10052538",
+    "is_remote": false,
+    "skills": [],
+    "start_year": 2026,
+    "status": "open",
+    "stipend": null,
+    "term": "unknown",
+    "title": "Technical Internship (2026)",
+    "url": "https://nxp.myworkdayjobs.com/careers/job/Noida/Internship----SoC--IP-Design---2024-_R-10052538"
+  },
+  {
+    "batches": [],
     "category": "other",
     "cities": [
       "Pune"

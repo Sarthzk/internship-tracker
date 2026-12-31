@@ -29,9 +29,9 @@ Sorted newest first. **Age** is days since the company posted it (or since we fi
 Term, Batch and Duration show "—" unless the posting states them.
 
 <!-- LISTINGS:START -->
-**64 open internships** across 31 companies · Last updated: 2026-12-31 (IST)
+**65 open internships** across 32 companies · Last updated: 2026-12-31 (IST)
 
-### Software Engineering (28)
+### Software Engineering (29)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
@@ -63,6 +63,7 @@ Term, Batch and Duration show "—" unless the posting states them.
 | Enterpret<br><sub>AI</sub> | \[Backend, Onsite\] Software Engineering Intern<br><sub>🎓 Computer Science or Engineering</sub> | Bengaluru, Onsite | — | — | — | [Apply](https://job-boards.greenhouse.io/enterpret/jobs/7847134003) | 143d ⚠️ |
 | CloudSEK<br><sub>SaaS</sub> | Security Consultant Intern<br><sub>🎓 Computer Science, Information Security, or related field</sub> | Bengaluru, Karnataka, India | — | — | — | [Apply](https://job-boards.greenhouse.io/cloudsek/jobs/6115382004) | 170d ⚠️ |
 | Quadeye<br><sub>Quant</sub> | Intern - Systems Engineer | Gurgaon, Haryana, India | — | — | — | [Apply](https://quadeye.zohorecruit.in/jobs/Careers/199893000002318430) | 185d ⚠️ |
+| NXP<br><sub>Semiconductor</sub> | Technical Internship (2026) | Noida; Bangalore | 2026 | — | — | [Apply](https://nxp.myworkdayjobs.com/careers/job/Noida/Internship----SoC--IP-Design---2024-_R-10052538) | 504d ⚠️ |
 
 ### Data & ML (11)
 
