@@ -28,8 +28,11 @@ def find_id_churn(
         listing = by_id[listing_id]
         if listing.company_slug not in first_fetch:
             new_by_company[listing.company_slug].append(listing_id)
+    closed_ids = set(result.closed_ids)
     vanished = Counter(
-        li.company_slug for li in result.listings if li.status == Status.open and li.missed_runs > 0
+        li.company_slug
+        for li in result.listings
+        if (li.status == Status.open and li.missed_runs > 0) or li.id in closed_ids
     )
     return {
         slug: (ids, vanished[slug])
