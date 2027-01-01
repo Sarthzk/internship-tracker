@@ -2,15 +2,21 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 239 OK · 1 failing · 4 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
+**244 companies tracked** · 233 OK · 4 failing · 7 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1410 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1411 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Lokal | workable | ⚠️ failing for 1 run: FetchError: HTTP 429 from apply.workable.com | 2027-01-01 | 0 |
+| Proximity Works | workable | ⚠️ failing for 1 run: FetchError: HTTP 429 from apply.workable.com | 2027-01-01 | 0 |
+| Richpanel | workable | ⚠️ failing for 1 run: FetchError: HTTP 429 from apply.workable.com | 2027-01-01 | 1 |
+| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
+| S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
 | Adobe | phenom | ✅ OK | 2027-01-01 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-01 | 3 |
@@ -21,7 +27,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Atlassian | custom | ✅ OK | 2027-01-01 | 0 |
 | Barclays | custom | ✅ OK | 2027-01-01 | 0 |
 | BlackRock | workday | ✅ OK | 2027-01-01 | 0 |
-| Cadence | workday | ✅ OK | 2027-01-01 | 0 |
 | Capital One | workday | ✅ OK | 2027-01-01 | 0 |
 | Cisco | workday | ✅ OK | 2027-01-01 | 0 |
 | Databricks | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -29,7 +34,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Goldman Sachs | custom | ✅ OK | 2027-01-01 | 0 |
 | Google | custom | ✅ OK | 2027-01-01 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2027-01-01 | 0 |
-| Intel | workday | ✅ OK | 2027-01-01 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
 | Marvell | workday | ✅ OK | 2027-01-01 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-31 | 0 |
@@ -149,7 +153,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | LambdaTest | keka | ✅ OK | 2027-01-01 | 0 |
 | Landor | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | LaunchDarkly | greenhouse | ✅ OK | 2027-01-01 | 0 |
-| Lokal | workable | ✅ OK | 2027-01-01 | 0 |
 | Loop Health | keka | ✅ OK | 2027-01-01 | 0 |
 | Lowe's | phenom | ✅ OK | 2027-01-01 | 0 |
 | LSEG | workday | ✅ OK | 2027-01-01 | 0 |
@@ -182,16 +185,13 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Plane | ashby | ✅ OK | 2027-01-01 | 0 |
 | Pocket FM | lever | ✅ OK | 2027-01-01 | 0 |
 | Postman | workday | ✅ OK | 2026-12-31 | 0 |
-| Proximity Works | workable | ✅ OK | 2027-01-01 | 0 |
 | PubMatic | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Reckitt | successfactors | ✅ OK | 2027-01-01 | 0 |
-| Richpanel | workable | ✅ OK | 2027-01-01 | 1 |
 | Roblox | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Rockwell Automation | workday | ✅ OK | 2027-01-01 | 0 |
 | RTX | phenom | ✅ OK | 2027-01-01 | 0 |
-| S&P Global | workday | ✅ OK | 2027-01-01 | 1 |
 | Sabre | workday | ✅ OK | 2026-12-31 | 0 |
 | SambaNova | greenhouse | ✅ OK | 2027-01-01 | 1 |
 | Samsara | greenhouse | ✅ OK | 2027-01-01 | 0 |
