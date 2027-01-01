@@ -2,11 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 243 OK · 1 failing · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 240 OK · 1 failing · 3 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1501 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1502 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 3 |
 | Adobe | phenom | ✅ OK | 2027-01-01 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-01 | 3 |
@@ -16,7 +19,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Applied Materials | workday | ✅ OK | 2027-01-01 | 0 |
 | Atlassian | custom | ✅ OK | 2027-01-01 | 0 |
 | Barclays | custom | ✅ OK | 2027-01-01 | 0 |
-| BlackRock | workday | ✅ OK | 2027-01-01 | 0 |
 | Cadence | workday | ✅ OK | 2027-01-01 | 0 |
 | Capital One | workday | ✅ OK | 2027-01-01 | 0 |
 | Cisco | workday | ✅ OK | 2027-01-01 | 0 |
@@ -115,7 +117,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freecharge | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Gainsight | ashby | ✅ OK | 2027-01-01 | 0 |
-| GE HealthCare | workday | ✅ OK | 2027-01-01 | 0 |
 | GE Vernova | workday | ✅ OK | 2027-01-01 | 1 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2027-01-01 | 2 |
 | GitLab | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -126,7 +127,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Guidewire | workday | ✅ OK | 2027-01-01 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Hevo Data | lever | ✅ OK | 2027-01-01 | 0 |
-| Hewlett Packard Enterprise | workday | ✅ OK | 2027-01-01 | 3 |
 | HighRadius | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2027-01-01 | 1 |
 | HP | workday | ✅ OK | 2027-01-01 | 0 |
