@@ -2,18 +2,16 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 232 OK · 1 failing · 11 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 234 OK · 1 failing · 9 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1484 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| AMD | custom | ⚠️ failing for 1485 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 5 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
-| Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
-| LSEG | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Shell | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
@@ -22,11 +20,11 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-01 | 3 |
 | American Express | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
+| Analog Devices | workday | ✅ OK | 2027-01-01 | 0 |
 | Apple | custom | ✅ OK | 2027-01-01 | 0 |
 | Applied Materials | workday | ✅ OK | 2027-01-01 | 0 |
 | Atlassian | custom | ✅ OK | 2027-01-01 | 0 |
 | Barclays | custom | ✅ OK | 2027-01-01 | 0 |
-| BlackRock | workday | ✅ OK | 2027-01-01 | 0 |
 | Cadence | workday | ✅ OK | 2027-01-01 | 0 |
 | Capital One | workday | ✅ OK | 2027-01-01 | 0 |
 | Cisco | workday | ✅ OK | 2027-01-01 | 0 |
@@ -86,7 +84,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cars24 | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Cerebras | ashby | ✅ OK | 2027-01-01 | 0 |
 | Certa | ashby | ✅ OK | 2027-01-01 | 0 |
-| Ciena | workday | ✅ OK | 2027-01-01 | 0 |
 | Cigna | workday | ✅ OK | 2027-01-01 | 1 |
 | Citi | eightfold | ✅ OK | 2027-01-01 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2027-01-01 | 0 |
@@ -123,12 +120,14 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freshworks | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Gainsight | ashby | ✅ OK | 2027-01-01 | 0 |
 | GE HealthCare | workday | ✅ OK | 2027-01-01 | 0 |
+| GE Vernova | workday | ✅ OK | 2027-01-01 | 2 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2027-01-01 | 2 |
 | GitLab | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Glance | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Grafana Labs | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Groww | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Guidepoint | greenhouse | ✅ OK | 2027-01-01 | 0 |
+| Guidewire | workday | ✅ OK | 2027-01-01 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Hevo Data | lever | ✅ OK | 2027-01-01 | 0 |
 | Hewlett Packard Enterprise | workday | ✅ OK | 2027-01-01 | 3 |
@@ -156,6 +155,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lokal | workable | ✅ OK | 2027-01-01 | 0 |
 | Loop Health | keka | ✅ OK | 2027-01-01 | 0 |
 | Lowe's | phenom | ✅ OK | 2027-01-01 | 0 |
+| LSEG | workday | ✅ OK | 2027-01-01 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2027-01-01 | 0 |
 | Medtronic | workday | ✅ OK | 2027-01-01 | 0 |
 | Meesho | lever | ✅ OK | 2027-01-01 | 0 |

@@ -2641,7 +2641,7 @@
     "cities": [
       "Gurugram"
     ],
-    "closed_at": null,
+    "closed_at": "2027-01-01T19:15:41.751632+00:00",
     "company": "American Express",
     "company_slug": "american-express",
     "date_posted": "2026-12-23",
@@ -2654,7 +2654,7 @@
     "is_remote": false,
     "skills": [],
     "start_year": null,
-    "status": "open",
+    "status": "closed",
     "stipend": null,
     "term": "unknown",
     "title": "Apprentice",
