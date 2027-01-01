@@ -6,17 +6,17 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1418 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| AMD | custom | ⚠️ failing for 1419 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 5 |
+| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
-| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
+| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
-| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-01 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-01 | 3 |
@@ -35,8 +35,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Goldman Sachs | custom | ✅ OK | 2027-01-01 | 0 |
 | Google | custom | ✅ OK | 2027-01-01 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2027-01-01 | 0 |
+| Intel | workday | ✅ OK | 2027-01-01 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
-| Marvell | workday | ✅ OK | 2027-01-01 | 5 |
 | Mastercard | workday | ✅ OK | 2027-01-01 | 0 |
 | Micron | workday | ✅ OK | 2027-01-01 | 2 |
 | Microsoft | eightfold | ✅ OK | 2027-01-01 | 2 |
@@ -57,7 +57,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Twilio | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
 | Visa | workday | ✅ OK | 2027-01-01 | 0 |
-| Wells Fargo | workday | ✅ OK | 2027-01-01 | 0 |
 | ABB | phenom | ✅ OK | 2027-01-01 | 0 |
 | Abbott | workday | ✅ OK | 2027-01-01 | 0 |
 | Accenture | workday | ✅ OK | 2027-01-01 | 0 |
@@ -74,6 +73,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Atlan | ashby | ✅ OK | 2027-01-01 | 0 |
+| Baxter | workday | ✅ OK | 2027-01-01 | 0 |
 | BharatPe | freshteam | ✅ OK | 2027-01-01 | 0 |
 | Binance | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | BiteSpeed | keka | ✅ OK | 2027-01-01 | 0 |
@@ -142,6 +142,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ixigo | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | JFrog | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | John Deere | eightfold | ✅ OK | 2027-01-01 | 0 |
+| Johnson Controls | workday | ✅ OK | 2027-01-01 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Jungleworks | zoho_recruit | ✅ OK | 2027-01-01 | 0 |
 | Juspay | custom | ✅ OK | 2027-01-01 | 5 |
@@ -171,7 +172,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Newton School | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
 | Nomura | successfactors | ✅ OK | 2027-01-01 | 0 |
-| Northern Trust | workday | ✅ OK | 2027-01-01 | 0 |
 | Notion | ashby | ✅ OK | 2027-01-01 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Okta | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -220,12 +220,12 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Third Bridge | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Thomson Reuters | workday | ✅ OK | 2026-12-31 | 0 |
 | Toast | greenhouse | ✅ OK | 2027-01-01 | 0 |
+| TransUnion | workday | ✅ OK | 2027-01-01 | 0 |
 | Trimble | workday | ✅ OK | 2027-01-01 | 0 |
 | Truemeds | keka | ✅ OK | 2027-01-01 | 0 |
 | Turing | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Unbox Robotics | keka | ✅ OK | 2027-01-01 | 0 |
-| Unisys | workday | ✅ OK | 2026-12-31 | 0 |
 | upGrad | freshteam | ✅ OK | 2027-01-01 | 0 |
 | US Bank | workday | ✅ OK | 2027-01-01 | 0 |
 | VaynerMedia | greenhouse | ✅ OK | 2027-01-01 | 0 |
