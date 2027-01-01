@@ -2,16 +2,19 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 233 OK · 1 failing · 10 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
+**244 companies tracked** · 230 OK · 1 failing · 13 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1448 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1449 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
+| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
 | Sprinklr | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
@@ -28,7 +31,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Barclays | custom | ✅ OK | 2027-01-01 | 0 |
 | BlackRock | workday | ✅ OK | 2027-01-01 | 0 |
 | Capital One | workday | ✅ OK | 2027-01-01 | 0 |
-| Cisco | workday | ✅ OK | 2027-01-01 | 0 |
 | Databricks | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2027-01-01 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2027-01-01 | 0 |
@@ -39,7 +41,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mastercard | workday | ✅ OK | 2027-01-01 | 0 |
 | Microsoft | eightfold | ✅ OK | 2027-01-01 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2027-01-01 | 0 |
-| Nvidia | workday | ✅ OK | 2027-01-01 | 1 |
 | NXP | workday | ✅ OK | 2027-01-01 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
 | PayPal | eightfold | ✅ OK | 2027-01-01 | 0 |
@@ -84,7 +85,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cars24 | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Cerebras | ashby | ✅ OK | 2027-01-01 | 0 |
 | Certa | ashby | ✅ OK | 2027-01-01 | 0 |
-| Ciena | workday | ✅ OK | 2027-01-01 | 0 |
 | Cigna | workday | ✅ OK | 2027-01-01 | 1 |
 | Citi | eightfold | ✅ OK | 2027-01-01 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2027-01-01 | 0 |
