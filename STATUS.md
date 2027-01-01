@@ -2,15 +2,16 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 235 OK · 1 failing · 8 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 234 OK · 1 failing · 9 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1486 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| AMD | custom | ⚠️ failing for 1487 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Shell | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
@@ -24,6 +25,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Applied Materials | workday | ✅ OK | 2027-01-01 | 0 |
 | Atlassian | custom | ✅ OK | 2027-01-01 | 0 |
 | Barclays | custom | ✅ OK | 2027-01-01 | 0 |
+| BlackRock | workday | ✅ OK | 2027-01-01 | 0 |
 | Cadence | workday | ✅ OK | 2027-01-01 | 0 |
 | Capital One | workday | ✅ OK | 2027-01-01 | 0 |
 | Cisco | workday | ✅ OK | 2027-01-01 | 0 |
@@ -64,7 +66,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Agoda | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Airbus | workday | ✅ OK | 2027-01-01 | 2 |
-| Ameriprise Financial | workday | ✅ OK | 2027-01-01 | 0 |
 | Amplitude | ashby | ✅ OK | 2027-01-01 | 0 |
 | Anaplan | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Anthropic | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -196,7 +197,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Roblox | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | RTX | phenom | ✅ OK | 2027-01-01 | 0 |
 | S&P Global | workday | ✅ OK | 2027-01-01 | 1 |
-| Sabre | workday | ✅ OK | 2027-01-01 | 0 |
 | SambaNova | greenhouse | ✅ OK | 2027-01-01 | 1 |
 | Samsara | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2027-01-01 | 1 |
