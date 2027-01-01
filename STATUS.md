@@ -2,13 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 230 OK · 1 failing · 13 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
+**244 companies tracked** · 228 OK · 1 failing · 15 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1465 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1466 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 5 |
 | Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
@@ -16,10 +15,13 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 3 |
+| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-01 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-01 | 3 |
@@ -39,6 +41,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Google | custom | ✅ OK | 2027-01-01 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
+| Marvell | workday | ✅ OK | 2027-01-01 | 5 |
 | Mastercard | workday | ✅ OK | 2027-01-01 | 0 |
 | Micron | workday | ✅ OK | 2027-01-01 | 2 |
 | Microsoft | eightfold | ✅ OK | 2027-01-01 | 2 |
@@ -173,7 +176,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Newton School | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
 | Nomura | successfactors | ✅ OK | 2027-01-01 | 0 |
-| Northern Trust | workday | ✅ OK | 2027-01-01 | 0 |
 | Notion | ashby | ✅ OK | 2027-01-01 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Okta | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -193,7 +195,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Reckitt | successfactors | ✅ OK | 2027-01-01 | 0 |
 | Richpanel | workable | ✅ OK | 2027-01-01 | 1 |
 | Roblox | greenhouse | ✅ OK | 2027-01-01 | 0 |
-| Rockwell Automation | workday | ✅ OK | 2027-01-01 | 0 |
 | RTX | phenom | ✅ OK | 2027-01-01 | 0 |
 | S&P Global | workday | ✅ OK | 2027-01-01 | 1 |
 | SambaNova | greenhouse | ✅ OK | 2027-01-01 | 1 |
@@ -227,7 +228,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Unbox Robotics | keka | ✅ OK | 2027-01-01 | 0 |
 | Unisys | workday | ✅ OK | 2027-01-01 | 0 |
 | upGrad | freshteam | ✅ OK | 2027-01-01 | 0 |
-| US Bank | workday | ✅ OK | 2027-01-01 | 0 |
 | VaynerMedia | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Vedantu | zoho_recruit | ✅ OK | 2027-01-01 | 0 |
 | Veeva Systems | lever | ✅ OK | 2027-01-01 | 0 |
