@@ -2,11 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 243 OK · 1 failing · 26 not tracked · Last updated: 2027-01-01 (IST)
+**244 companies tracked** · 240 OK · 1 failing · 3 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1430 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1431 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
+| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-01 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-01 | 3 |
@@ -47,7 +50,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Twilio | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
-| Visa | workday | ✅ OK | 2027-01-01 | 0 |
 | Wells Fargo | workday | ✅ OK | 2027-01-01 | 0 |
 | ABB | phenom | ✅ OK | 2027-01-01 | 0 |
 | Abbott | workday | ✅ OK | 2027-01-01 | 0 |
@@ -191,7 +193,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Roblox | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Rockwell Automation | workday | ✅ OK | 2027-01-01 | 0 |
 | RTX | phenom | ✅ OK | 2027-01-01 | 0 |
-| S&P Global | workday | ✅ OK | 2027-01-01 | 1 |
 | Sabre | workday | ✅ OK | 2027-01-01 | 0 |
 | SambaNova | greenhouse | ✅ OK | 2027-01-01 | 1 |
 | Samsara | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -220,7 +221,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thomson Reuters | workday | ✅ OK | 2027-01-01 | 0 |
 | Toast | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | TransUnion | workday | ✅ OK | 2027-01-01 | 0 |
-| Trimble | workday | ✅ OK | 2027-01-01 | 0 |
 | Truemeds | keka | ✅ OK | 2027-01-01 | 0 |
 | Turing | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
