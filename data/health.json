@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 1503,
+    "consecutive_failures": 1504,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -298,7 +298,7 @@
   },
   {
     "company_slug": "blackrock",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 5,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -802,10 +802,10 @@
   },
   {
     "company_slug": "ge-healthcare",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 65,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2027-01-01",
     "zero_since": null
   },
@@ -964,10 +964,10 @@
   },
   {
     "company_slug": "hpe",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 150,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2027-01-01",
     "zero_since": null
   },
