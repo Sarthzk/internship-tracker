@@ -2,20 +2,17 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 234 OK · 1 failing · 9 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
+**244 companies tracked** · 237 OK · 1 failing · 6 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1473 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 5 |
+| AMD | custom | ⚠️ failing for 1474 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Zebra Technologies | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-01 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-01 | 3 |
@@ -36,6 +33,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Graviton Research Capital | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Intel | workday | ✅ OK | 2027-01-01 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
+| Marvell | workday | ✅ OK | 2027-01-01 | 5 |
 | Mastercard | workday | ✅ OK | 2027-01-01 | 0 |
 | Micron | workday | ✅ OK | 2027-01-01 | 2 |
 | Microsoft | eightfold | ✅ OK | 2027-01-01 | 2 |
@@ -72,7 +70,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Atlan | ashby | ✅ OK | 2027-01-01 | 0 |
-| Baxter | workday | ✅ OK | 2027-01-01 | 0 |
 | BharatPe | freshteam | ✅ OK | 2027-01-01 | 0 |
 | Binance | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | BiteSpeed | keka | ✅ OK | 2027-01-01 | 0 |
@@ -193,6 +190,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Reckitt | successfactors | ✅ OK | 2027-01-01 | 0 |
 | Richpanel | workable | ✅ OK | 2027-01-01 | 1 |
 | Roblox | greenhouse | ✅ OK | 2027-01-01 | 0 |
+| Rockwell Automation | workday | ✅ OK | 2027-01-01 | 0 |
 | RTX | phenom | ✅ OK | 2027-01-01 | 0 |
 | S&P Global | workday | ✅ OK | 2027-01-01 | 1 |
 | Sabre | workday | ✅ OK | 2027-01-01 | 0 |
@@ -229,6 +227,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Unacademy | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Unbox Robotics | keka | ✅ OK | 2027-01-01 | 0 |
 | upGrad | freshteam | ✅ OK | 2027-01-01 | 0 |
+| US Bank | workday | ✅ OK | 2027-01-01 | 0 |
 | VaynerMedia | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Vedantu | zoho_recruit | ✅ OK | 2027-01-01 | 0 |
 | Veeva Systems | lever | ✅ OK | 2027-01-01 | 0 |
@@ -242,6 +241,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | WPP | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | WPP Media | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Zapier | ashby | ✅ OK | 2027-01-01 | 0 |
+| Zebra Technologies | workday | ✅ OK | 2027-01-01 | 0 |
 | Zenoti | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Zeta | lever | ✅ OK | 2027-01-01 | 0 |
 | Zeta Global | greenhouse | ✅ OK | 2027-01-01 | 0 |
