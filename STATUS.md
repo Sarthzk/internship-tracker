@@ -2,11 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 243 OK · 1 failing · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 242 OK · 1 failing · 1 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1498 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1499 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-01 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-01 | 3 |
@@ -48,7 +49,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Twilio | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
 | Visa | workday | ✅ OK | 2027-01-01 | 0 |
-| Wells Fargo | workday | ✅ OK | 2027-01-01 | 0 |
 | ABB | phenom | ✅ OK | 2027-01-01 | 0 |
 | Abbott | workday | ✅ OK | 2027-01-01 | 0 |
 | Accenture | workday | ✅ OK | 2027-01-01 | 0 |
