@@ -759,29 +759,6 @@
     "batches": [],
     "category": "data_ml",
     "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-12-02T13:50:45.083208+00:00",
-    "company": "Microsoft",
-    "company_slug": "microsoft",
-    "date_posted": "2026-12-02",
-    "degrees": [],
-    "duration_months": null,
-    "first_seen": "2026-12-02T10:20:45.124357+00:00",
-    "id": "eightfold:microsoft:1970393556638637",
-    "is_remote": false,
-    "skills": [],
-    "start_year": null,
-    "status": "closed",
-    "stipend": null,
-    "term": "summer",
-    "title": "Research Sciences INTERN",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393556638637"
-  },
-  {
-    "batches": [],
-    "category": "data_ml",
-    "cities": [
       "India (multiple)"
     ],
     "closed_at": null,
