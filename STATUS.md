@@ -2,11 +2,13 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 241 OK · 1 failing · 2 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
+**244 companies tracked** · 239 OK · 1 failing · 4 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1427 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1428 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
+| Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-01 | 1 |
@@ -31,7 +33,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
 | Marvell | workday | ✅ OK | 2027-01-01 | 5 |
 | Mastercard | workday | ✅ OK | 2027-01-01 | 0 |
-| Micron | workday | ✅ OK | 2027-01-01 | 2 |
 | Microsoft | eightfold | ✅ OK | 2027-01-01 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2027-01-01 | 0 |
 | Nvidia | workday | ✅ OK | 2027-01-01 | 1 |
@@ -162,7 +163,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mixpanel | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Monks | greenhouse | ✅ OK | 2027-01-01 | 0 |
-| Motorola Solutions | workday | ✅ OK | 2027-01-01 | 1 |
 | Nasdaq | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Navan | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Netomi | lever | ✅ OK | 2027-01-01 | 0 |
