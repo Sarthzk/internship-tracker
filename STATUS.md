@@ -2,11 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 220 OK · 1 failing · 23 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
+**244 companies tracked** · 218 OK · 1 failing · 25 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1452 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1453 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
@@ -19,6 +19,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
+| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 3 |
 | LSEG | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
@@ -30,6 +31,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Wolters Kluwer | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-01 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-01 | 3 |
@@ -137,7 +139,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Guidepoint | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | HackerRank | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Hevo Data | lever | ✅ OK | 2027-01-01 | 0 |
-| Hewlett Packard Enterprise | workday | ✅ OK | 2027-01-01 | 3 |
 | HighRadius | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2027-01-01 | 1 |
 | HP | workday | ✅ OK | 2027-01-01 | 0 |
@@ -236,7 +237,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Waymo | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Western Digital | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Wise | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
-| Workday | workday | ✅ OK | 2027-01-01 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | WPP | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | WPP Media | greenhouse | ✅ OK | 2027-01-01 | 0 |
