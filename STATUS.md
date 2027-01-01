@@ -6,7 +6,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1454 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1455 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
@@ -17,9 +17,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
+| Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
+| GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 3 |
-| LSEG | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
@@ -95,7 +95,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cars24 | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Cerebras | ashby | ✅ OK | 2027-01-01 | 0 |
 | Certa | ashby | ✅ OK | 2027-01-01 | 0 |
-| Cigna | workday | ✅ OK | 2027-01-01 | 1 |
 | Citi | eightfold | ✅ OK | 2027-01-01 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2027-01-01 | 0 |
 | CloudSEK | greenhouse | ✅ OK | 2027-01-01 | 4 |
@@ -131,13 +130,13 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freshworks | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Gainsight | ashby | ✅ OK | 2027-01-01 | 0 |
 | GE HealthCare | workday | ✅ OK | 2027-01-01 | 0 |
-| GE Vernova | workday | ✅ OK | 2027-01-01 | 2 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2027-01-01 | 2 |
 | GitLab | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Glance | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Grafana Labs | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Groww | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Guidepoint | greenhouse | ✅ OK | 2027-01-01 | 0 |
+| Guidewire | workday | ✅ OK | 2027-01-01 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Hevo Data | lever | ✅ OK | 2027-01-01 | 0 |
 | HighRadius | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -164,6 +163,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lokal | workable | ✅ OK | 2027-01-01 | 0 |
 | Loop Health | keka | ✅ OK | 2027-01-01 | 0 |
 | Lowe's | phenom | ✅ OK | 2027-01-01 | 0 |
+| LSEG | workday | ✅ OK | 2027-01-01 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2027-01-01 | 0 |
 | Meesho | lever | ✅ OK | 2027-01-01 | 0 |
 | Mindtickle | lever | ✅ OK | 2027-01-01 | 0 |
