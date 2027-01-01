@@ -6,17 +6,17 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1471 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1472 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 5 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Zebra Technologies | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-01 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-01 | 3 |
@@ -36,7 +36,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Google | custom | ✅ OK | 2027-01-01 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
-| Marvell | workday | ✅ OK | 2027-01-01 | 5 |
 | Mastercard | workday | ✅ OK | 2027-01-01 | 0 |
 | Micron | workday | ✅ OK | 2027-01-01 | 2 |
 | Microsoft | eightfold | ✅ OK | 2027-01-01 | 2 |
@@ -136,6 +135,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hewlett Packard Enterprise | workday | ✅ OK | 2027-01-01 | 3 |
 | HighRadius | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2027-01-01 | 1 |
+| HP | workday | ✅ OK | 2027-01-01 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Impact Analytics | keka | ✅ OK | 2027-01-01 | 0 |
 | InMobi | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -213,6 +213,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Stryker | workday | ✅ OK | 2027-01-01 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
+| Target | workday | ✅ OK | 2027-01-01 | 2 |
 | Tekion | ashby | ✅ OK | 2027-01-01 | 0 |
 | Temporal | ashby | ✅ OK | 2027-01-01 | 0 |
 | Tenstorrent | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -241,7 +242,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | WPP | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | WPP Media | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Zapier | ashby | ✅ OK | 2027-01-01 | 0 |
-| Zebra Technologies | workday | ✅ OK | 2027-01-01 | 0 |
 | Zenoti | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Zeta | lever | ✅ OK | 2027-01-01 | 0 |
 | Zeta Global | greenhouse | ✅ OK | 2027-01-01 | 0 |
