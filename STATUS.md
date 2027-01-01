@@ -2,18 +2,16 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 236 OK · 1 failing · 7 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
+**244 companies tracked** · 238 OK · 1 failing · 5 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1475 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1476 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-01 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-01 | 3 |
@@ -71,6 +69,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Atlan | ashby | ✅ OK | 2027-01-01 | 0 |
+| Baxter | workday | ✅ OK | 2027-01-01 | 0 |
 | BharatPe | freshteam | ✅ OK | 2027-01-01 | 0 |
 | Binance | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | BiteSpeed | keka | ✅ OK | 2027-01-01 | 0 |
@@ -226,6 +225,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Turing | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Unbox Robotics | keka | ✅ OK | 2027-01-01 | 0 |
+| Unisys | workday | ✅ OK | 2027-01-01 | 0 |
 | upGrad | freshteam | ✅ OK | 2027-01-01 | 0 |
 | US Bank | workday | ✅ OK | 2027-01-01 | 0 |
 | VaynerMedia | greenhouse | ✅ OK | 2027-01-01 | 0 |
