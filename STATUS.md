@@ -2,18 +2,15 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 236 OK · 1 failing · 7 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 239 OK · 1 failing · 4 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1493 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| AMD | custom | ⚠️ failing for 1494 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Zebra Technologies | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
 | Adobe | phenom | ✅ OK | 2027-01-01 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-01 | 3 |
@@ -24,6 +21,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Atlassian | custom | ✅ OK | 2027-01-01 | 0 |
 | Barclays | custom | ✅ OK | 2027-01-01 | 0 |
 | BlackRock | workday | ✅ OK | 2027-01-01 | 0 |
+| Cadence | workday | ✅ OK | 2027-01-01 | 0 |
 | Capital One | workday | ✅ OK | 2027-01-01 | 0 |
 | Cisco | workday | ✅ OK | 2027-01-01 | 0 |
 | Databricks | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -173,6 +171,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Newton School | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
 | Nomura | successfactors | ✅ OK | 2027-01-01 | 0 |
+| Northern Trust | workday | ✅ OK | 2027-01-01 | 0 |
 | Notion | ashby | ✅ OK | 2027-01-01 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Okta | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -194,6 +193,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Roblox | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Rockwell Automation | workday | ✅ OK | 2027-01-01 | 0 |
 | RTX | phenom | ✅ OK | 2027-01-01 | 0 |
+| S&P Global | workday | ✅ OK | 2027-01-01 | 1 |
 | SambaNova | greenhouse | ✅ OK | 2027-01-01 | 1 |
 | Samsara | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2027-01-01 | 1 |
@@ -210,7 +210,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Stryker | workday | ✅ OK | 2027-01-01 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
-| Target | workday | ✅ OK | 2027-01-01 | 2 |
 | Tekion | ashby | ✅ OK | 2027-01-01 | 0 |
 | Temporal | ashby | ✅ OK | 2027-01-01 | 0 |
 | Tenstorrent | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -242,6 +241,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | WPP | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | WPP Media | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Zapier | ashby | ✅ OK | 2027-01-01 | 0 |
+| Zebra Technologies | workday | ✅ OK | 2027-01-01 | 0 |
 | Zenoti | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Zeta | lever | ✅ OK | 2027-01-01 | 0 |
 | Zeta Global | greenhouse | ✅ OK | 2027-01-01 | 0 |
