@@ -6,11 +6,11 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1447 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1448 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
-| Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
@@ -54,7 +54,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Tower Research Capital | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Twilio | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
-| Wells Fargo | workday | ✅ OK | 2027-01-01 | 0 |
+| Visa | workday | ✅ OK | 2027-01-01 | 0 |
 | ABB | phenom | ✅ OK | 2027-01-01 | 0 |
 | Abbott | workday | ✅ OK | 2027-01-01 | 0 |
 | Accenture | workday | ✅ OK | 2027-01-01 | 0 |
