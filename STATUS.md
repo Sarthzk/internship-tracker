@@ -2,11 +2,13 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 241 OK · 1 failing · 2 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
+**244 companies tracked** · 239 OK · 1 failing · 4 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1409 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1410 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
+| GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-01 | 1 |
@@ -31,7 +33,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
 | Marvell | workday | ✅ OK | 2027-01-01 | 5 |
 | Mastercard | workday | ✅ OK | 2026-12-31 | 0 |
-| Micron | workday | ✅ OK | 2027-01-01 | 2 |
 | Microsoft | eightfold | ✅ OK | 2027-01-01 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2027-01-01 | 0 |
 | Nvidia | workday | ✅ OK | 2027-01-01 | 1 |
@@ -118,7 +119,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freshworks | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Gainsight | ashby | ✅ OK | 2027-01-01 | 0 |
 | GE HealthCare | workday | ✅ OK | 2027-01-01 | 0 |
-| GE Vernova | workday | ✅ OK | 2027-01-01 | 2 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2027-01-01 | 2 |
 | GitLab | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Glance | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -197,13 +197,13 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Samsara | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2027-01-01 | 1 |
 | Scale AI | greenhouse | ✅ OK | 2027-01-01 | 0 |
-| Shell | workday | ✅ OK | 2026-12-31 | 0 |
+| Shell | workday | ✅ OK | 2027-01-01 | 0 |
 | Sigmoid | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | SigNoz | ashby | ✅ OK | 2027-01-01 | 0 |
 | Signzy | keka | ✅ OK | 2027-01-01 | 0 |
 | Skyroot Aerospace | zoho_recruit | ✅ OK | 2027-01-01 | 0 |
 | Snitch | keka | ✅ OK | 2027-01-01 | 0 |
-| Sprinklr | workday | ✅ OK | 2026-12-31 | 0 |
+| Sprinklr | workday | ✅ OK | 2027-01-01 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | State Street | workday | ✅ OK | 2027-01-01 | 0 |
 | Stryker | workday | ✅ OK | 2027-01-01 | 1 |
@@ -235,7 +235,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Waymo | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Western Digital | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Wise | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
-| Wolters Kluwer | workday | ✅ OK | 2026-12-31 | 0 |
+| Wolters Kluwer | workday | ✅ OK | 2027-01-01 | 0 |
 | Workday | workday | ✅ OK | 2026-12-31 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | WPP | greenhouse | ✅ OK | 2027-01-01 | 0 |
