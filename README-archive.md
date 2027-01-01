@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**414 closed** · Last updated: 2027-01-02 (IST)
+**415 closed** · Last updated: 2027-01-02 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Philips<br><sub>Industrial</sub> | Intern - Software developer | Chennai (ex Madras) | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern----Software-developer_594774) | 2026-12-21 | 2027-01-02 |
 | GE Vernova<br><sub>Industrial</sub> | Intern<br><sub>🎓 Master’s or Ph.D. program</sub> | Bengaluru | — | — | — | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Intern_R5050740) | 2026-12-26 | 2027-01-02 |
 | Cigna<br><sub>Consumer</sub> | HIH - Co-Op/Intern (Non-US Only)<br><sub>🎓 B.E./B.Tech</sub> | Hyderabad, India | — | 2027 | — | [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013795) | 2026-12-29 | 2027-01-01 |
 | Qualcomm<br><sub>Semiconductor</sub> | Interim Engineering Intern\_2027\_SW<br><sub>🎓 Masters, Bachelors: Computer Science Engineering, Communica…</sub> | Hyderabad, Telangāna, India | 2027 | — | — | [Apply](https://careers.qualcomm.com/careers/job/446719785836) | 2026-12-10 | 2026-12-31 |
