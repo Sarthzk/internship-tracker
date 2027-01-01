@@ -2,21 +2,15 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 230 OK · 1 failing · 13 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
+**244 companies tracked** · 236 OK · 1 failing · 7 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1415 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1416 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
-| F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
-| Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
-| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 3 |
+| Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-31 | 0 |
-| Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
@@ -43,6 +37,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Micron | workday | ✅ OK | 2027-01-01 | 2 |
 | Microsoft | eightfold | ✅ OK | 2027-01-01 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2027-01-01 | 0 |
+| Nvidia | workday | ✅ OK | 2027-01-01 | 1 |
 | NXP | workday | ✅ OK | 2027-01-01 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
 | PayPal | eightfold | ✅ OK | 2027-01-01 | 0 |
@@ -84,7 +79,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Boston Consulting Group | phenom | ✅ OK | 2027-01-01 | 0 |
 | Boston Scientific | eightfold | ✅ OK | 2027-01-01 | 0 |
 | Broadcom | workday | ✅ OK | 2027-01-01 | 0 |
-| Broadridge | workday | ✅ OK | 2027-01-01 | 0 |
 | BrowserStack | workday | ✅ OK | 2027-01-01 | 0 |
 | Cars24 | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Cerebras | ashby | ✅ OK | 2027-01-01 | 0 |
@@ -115,6 +109,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | EXL | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
 | Extreme Networks | lever | ✅ OK | 2027-01-01 | 0 |
 | EY | successfactors | ✅ OK | 2027-01-01 | 0 |
+| F5 | workday | ✅ OK | 2027-01-01 | 0 |
 | FamPay | lever | ✅ OK | 2027-01-01 | 0 |
 | Fastly | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Fidelity Investments | workday | ✅ OK | 2027-01-01 | 0 |
@@ -124,14 +119,18 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freecharge | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Gainsight | ashby | ✅ OK | 2027-01-01 | 0 |
+| GE HealthCare | workday | ✅ OK | 2027-01-01 | 0 |
+| GE Vernova | workday | ✅ OK | 2027-01-01 | 2 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2027-01-01 | 2 |
 | GitLab | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Glance | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Grafana Labs | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Groww | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Guidepoint | greenhouse | ✅ OK | 2027-01-01 | 0 |
+| Guidewire | workday | ✅ OK | 2027-01-01 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Hevo Data | lever | ✅ OK | 2027-01-01 | 0 |
+| Hewlett Packard Enterprise | workday | ✅ OK | 2027-01-01 | 3 |
 | HighRadius | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2027-01-01 | 1 |
 | HP | workday | ✅ OK | 2027-01-01 | 0 |
@@ -164,6 +163,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mixpanel | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Monks | greenhouse | ✅ OK | 2027-01-01 | 0 |
+| Motorola Solutions | workday | ✅ OK | 2027-01-01 | 1 |
 | Nasdaq | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Navan | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Netomi | lever | ✅ OK | 2027-01-01 | 0 |
