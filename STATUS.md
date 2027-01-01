@@ -2,12 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 237 OK · 1 failing · 6 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
+**244 companies tracked** · 234 OK · 1 failing · 9 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1472 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1473 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 5 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
@@ -78,7 +80,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Bosch | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Boston Consulting Group | phenom | ✅ OK | 2027-01-01 | 0 |
 | Boston Scientific | eightfold | ✅ OK | 2027-01-01 | 0 |
-| Broadcom | workday | ✅ OK | 2027-01-01 | 0 |
 | BrowserStack | workday | ✅ OK | 2027-01-01 | 0 |
 | Cars24 | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Cerebras | ashby | ✅ OK | 2027-01-01 | 0 |
