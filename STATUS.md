@@ -2,15 +2,17 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 236 OK · 1 failing · 7 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
+**244 companies tracked** · 234 OK · 1 failing · 9 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1432 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1433 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
@@ -69,7 +71,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Atlan | ashby | ✅ OK | 2027-01-01 | 0 |
-| Baxter | workday | ✅ OK | 2027-01-01 | 0 |
 | BharatPe | freshteam | ✅ OK | 2027-01-01 | 0 |
 | Binance | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | BiteSpeed | keka | ✅ OK | 2027-01-01 | 0 |
@@ -132,7 +133,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hewlett Packard Enterprise | workday | ✅ OK | 2027-01-01 | 3 |
 | HighRadius | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2027-01-01 | 1 |
-| HP | workday | ✅ OK | 2027-01-01 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Impact Analytics | keka | ✅ OK | 2027-01-01 | 0 |
 | InMobi | greenhouse | ✅ OK | 2027-01-01 | 0 |
