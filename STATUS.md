@@ -2,27 +2,24 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 223 OK · 1 failing · 20 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
+**244 companies tracked** · 226 OK · 1 failing · 17 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1468 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1469 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 5 |
-| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
 | F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
+| Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
@@ -50,6 +47,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Micron | workday | ✅ OK | 2027-01-01 | 2 |
 | Microsoft | eightfold | ✅ OK | 2027-01-01 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2027-01-01 | 0 |
+| Nvidia | workday | ✅ OK | 2027-01-01 | 1 |
 | NXP | workday | ✅ OK | 2027-01-01 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
 | PayPal | eightfold | ✅ OK | 2027-01-01 | 0 |
@@ -91,6 +89,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cars24 | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Cerebras | ashby | ✅ OK | 2027-01-01 | 0 |
 | Certa | ashby | ✅ OK | 2027-01-01 | 0 |
+| Ciena | workday | ✅ OK | 2027-01-01 | 0 |
+| Cigna | workday | ✅ OK | 2027-01-01 | 1 |
 | Citi | eightfold | ✅ OK | 2027-01-01 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2027-01-01 | 0 |
 | CloudSEK | greenhouse | ✅ OK | 2027-01-01 | 4 |
@@ -131,7 +131,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Grafana Labs | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Groww | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Guidepoint | greenhouse | ✅ OK | 2027-01-01 | 0 |
-| Guidewire | workday | ✅ OK | 2027-01-01 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Hevo Data | lever | ✅ OK | 2027-01-01 | 0 |
 | Hewlett Packard Enterprise | workday | ✅ OK | 2027-01-01 | 3 |
@@ -210,6 +209,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Snitch | keka | ✅ OK | 2027-01-01 | 0 |
 | Sprinklr | workday | ✅ OK | 2027-01-01 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2027-01-01 | 0 |
+| State Street | workday | ✅ OK | 2027-01-01 | 0 |
 | Sumo Logic | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Target | workday | ✅ OK | 2027-01-01 | 2 |
