@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 1417,
+    "consecutive_failures": 1418,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -703,10 +703,10 @@
   },
   {
     "company_slug": "f5",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 15,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2027-01-01",
     "zero_since": null
   },
@@ -1216,10 +1216,10 @@
   },
   {
     "company_slug": "medtronic",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 26,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2027-01-01",
     "zero_since": null
   },
@@ -1306,10 +1306,10 @@
   },
   {
     "company_slug": "motorola-solutions",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": true,
     "last_count": 13,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2027-01-01",
     "zero_since": null
   },
@@ -1846,10 +1846,10 @@
   },
   {
     "company_slug": "stryker",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 38,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2027-01-01",
     "zero_since": null
   },
