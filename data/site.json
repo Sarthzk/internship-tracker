@@ -57,29 +57,6 @@
   },
   {
     "batches": [],
-    "category": "data_ml",
-    "cities": [
-      "Chennai"
-    ],
-    "closed_at": "2026-12-02T06:40:45.131908+00:00",
-    "company": "Amazon",
-    "company_slug": "amazon",
-    "date_posted": "2026-11-24",
-    "degrees": [],
-    "duration_months": null,
-    "first_seen": "2026-11-24T05:10:45.987967+00:00",
-    "id": "custom:amazon:10443572",
-    "is_remote": false,
-    "skills": [],
-    "start_year": null,
-    "status": "closed",
-    "stipend": null,
-    "term": "unknown",
-    "title": "Data Scientist I 6M Intern",
-    "url": "https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern"
-  },
-  {
-    "batches": [],
     "category": "finance",
     "cities": [
       "Bengaluru"
