@@ -6,7 +6,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1499 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1500 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-01 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-01 | 0 |
