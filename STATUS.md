@@ -2,13 +2,17 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 240 OK · 1 failing · 3 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
+**244 companies tracked** · 236 OK · 1 failing · 7 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1431 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1432 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
+| State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-01 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -19,7 +23,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Applied Materials | workday | ✅ OK | 2027-01-01 | 0 |
 | Atlassian | custom | ✅ OK | 2027-01-01 | 0 |
 | Barclays | custom | ✅ OK | 2027-01-01 | 0 |
-| BlackRock | workday | ✅ OK | 2027-01-01 | 0 |
 | Cadence | workday | ✅ OK | 2027-01-01 | 0 |
 | Capital One | workday | ✅ OK | 2027-01-01 | 0 |
 | Cisco | workday | ✅ OK | 2027-01-01 | 0 |
@@ -32,7 +35,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
 | Marvell | workday | ✅ OK | 2027-01-01 | 5 |
 | Mastercard | workday | ✅ OK | 2027-01-01 | 0 |
-| Micron | workday | ✅ OK | 2027-01-01 | 2 |
 | Microsoft | eightfold | ✅ OK | 2027-01-01 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2027-01-01 | 0 |
 | Nvidia | workday | ✅ OK | 2027-01-01 | 1 |
@@ -75,7 +77,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Bosch | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Boston Consulting Group | phenom | ✅ OK | 2027-01-01 | 0 |
 | Boston Scientific | eightfold | ✅ OK | 2027-01-01 | 0 |
-| Broadcom | workday | ✅ OK | 2027-01-01 | 0 |
 | Broadridge | workday | ✅ OK | 2027-01-01 | 0 |
 | BrowserStack | workday | ✅ OK | 2027-01-01 | 0 |
 | Cars24 | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
@@ -206,7 +207,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Snitch | keka | ✅ OK | 2027-01-01 | 0 |
 | Sprinklr | workday | ✅ OK | 2027-01-01 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2027-01-01 | 0 |
-| State Street | workday | ✅ OK | 2027-01-01 | 0 |
 | Stryker | workday | ✅ OK | 2027-01-01 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
