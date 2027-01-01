@@ -2,14 +2,18 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 239 OK · 1 failing · 4 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
+**244 companies tracked** · 235 OK · 1 failing · 8 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1435 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1436 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-01 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -32,7 +36,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
 | Marvell | workday | ✅ OK | 2027-01-01 | 5 |
 | Mastercard | workday | ✅ OK | 2027-01-01 | 0 |
-| Micron | workday | ✅ OK | 2027-01-01 | 2 |
 | Microsoft | eightfold | ✅ OK | 2027-01-01 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2027-01-01 | 0 |
 | Nvidia | workday | ✅ OK | 2027-01-01 | 1 |
@@ -106,7 +109,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | EXL | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
 | Extreme Networks | lever | ✅ OK | 2027-01-01 | 0 |
 | EY | successfactors | ✅ OK | 2027-01-01 | 0 |
-| F5 | workday | ✅ OK | 2027-01-01 | 0 |
 | FamPay | lever | ✅ OK | 2027-01-01 | 0 |
 | Fastly | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Fidelity Investments | workday | ✅ OK | 2027-01-01 | 0 |
@@ -116,7 +118,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freecharge | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Gainsight | ashby | ✅ OK | 2027-01-01 | 0 |
-| GE HealthCare | workday | ✅ OK | 2027-01-01 | 0 |
 | GE Vernova | workday | ✅ OK | 2027-01-01 | 2 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2027-01-01 | 2 |
 | GitLab | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -154,7 +155,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lowe's | phenom | ✅ OK | 2027-01-01 | 0 |
 | LSEG | workday | ✅ OK | 2027-01-01 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2027-01-01 | 0 |
-| Medtronic | workday | ✅ OK | 2027-01-01 | 0 |
 | Meesho | lever | ✅ OK | 2027-01-01 | 0 |
 | Mindtickle | lever | ✅ OK | 2027-01-01 | 0 |
 | Minfy | keka | ✅ OK | 2027-01-01 | 1 |
