@@ -2,25 +2,23 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 226 OK · 1 failing · 17 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
+**244 companies tracked** · 228 OK · 1 failing · 15 blocked by site protection · 26 not tracked · Last updated: 2027-01-01 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1469 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1470 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 5 |
-| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
-| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
-| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
+| PTC | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
+| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
@@ -43,6 +41,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Google | custom | ✅ OK | 2027-01-01 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
+| Marvell | workday | ✅ OK | 2027-01-01 | 5 |
 | Mastercard | workday | ✅ OK | 2027-01-01 | 0 |
 | Micron | workday | ✅ OK | 2027-01-01 | 2 |
 | Microsoft | eightfold | ✅ OK | 2027-01-01 | 2 |
@@ -63,12 +62,14 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Twilio | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
 | Visa | workday | ✅ OK | 2027-01-01 | 0 |
+| Wells Fargo | workday | ✅ OK | 2027-01-01 | 0 |
 | ABB | phenom | ✅ OK | 2027-01-01 | 0 |
 | Accenture | workday | ✅ OK | 2027-01-01 | 0 |
 | Adyen | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Agnikul Cosmos | zoho_recruit | ✅ OK | 2027-01-01 | 0 |
 | Agoda | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2027-01-01 | 0 |
+| Airbus | workday | ✅ OK | 2027-01-01 | 2 |
 | Ameriprise Financial | workday | ✅ OK | 2027-01-01 | 0 |
 | Amplitude | ashby | ✅ OK | 2027-01-01 | 0 |
 | Anaplan | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -77,6 +78,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Atlan | ashby | ✅ OK | 2027-01-01 | 0 |
+| Baxter | workday | ✅ OK | 2027-01-01 | 0 |
 | BharatPe | freshteam | ✅ OK | 2027-01-01 | 0 |
 | Binance | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | BiteSpeed | keka | ✅ OK | 2027-01-01 | 0 |
@@ -136,7 +138,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hewlett Packard Enterprise | workday | ✅ OK | 2027-01-01 | 3 |
 | HighRadius | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2027-01-01 | 1 |
-| HP | workday | ✅ OK | 2027-01-01 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Impact Analytics | keka | ✅ OK | 2027-01-01 | 0 |
 | InMobi | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -176,6 +177,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Newton School | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
 | Nomura | successfactors | ✅ OK | 2027-01-01 | 0 |
+| Northern Trust | workday | ✅ OK | 2027-01-01 | 0 |
 | Notion | ashby | ✅ OK | 2027-01-01 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Okta | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -188,7 +190,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Pocket FM | lever | ✅ OK | 2027-01-01 | 0 |
 | Postman | workday | ✅ OK | 2027-01-01 | 0 |
 | Proximity Works | workable | ✅ OK | 2027-01-01 | 0 |
-| PTC | workday | ✅ OK | 2027-01-01 | 0 |
 | PubMatic | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -212,7 +213,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | State Street | workday | ✅ OK | 2027-01-01 | 0 |
 | Sumo Logic | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
-| Target | workday | ✅ OK | 2027-01-01 | 2 |
 | Tekion | ashby | ✅ OK | 2027-01-01 | 0 |
 | Temporal | ashby | ✅ OK | 2027-01-01 | 0 |
 | Tenstorrent | greenhouse | ✅ OK | 2027-01-01 | 0 |
