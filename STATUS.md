@@ -2,20 +2,18 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 230 OK · 1 failing · 13 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 232 OK · 1 failing · 11 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1483 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1484 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 5 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 2 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
 | LSEG | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Philips | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 1 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Shell | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
@@ -65,6 +63,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Agnikul Cosmos | zoho_recruit | ✅ OK | 2027-01-01 | 0 |
 | Agoda | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2027-01-01 | 0 |
+| Airbus | workday | ✅ OK | 2027-01-01 | 2 |
 | Ameriprise Financial | workday | ✅ OK | 2027-01-01 | 0 |
 | Amplitude | ashby | ✅ OK | 2027-01-01 | 0 |
 | Anaplan | greenhouse | ✅ OK | 2027-01-01 | 0 |
@@ -181,6 +180,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | onsemi | oracle_hcm | ✅ OK | 2027-01-01 | 0 |
 | OpenAI | ashby | ✅ OK | 2027-01-01 | 0 |
 | Paytm | lever | ✅ OK | 2027-01-01 | 0 |
+| Philips | workday | ✅ OK | 2027-01-01 | 1 |
 | PhonePe | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Plane | ashby | ✅ OK | 2027-01-01 | 0 |
 | Pocket FM | lever | ✅ OK | 2027-01-01 | 0 |

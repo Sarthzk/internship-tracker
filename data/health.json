@@ -73,10 +73,10 @@
   },
   {
     "company_slug": "airbus",
-    "consecutive_failures": 2,
+    "consecutive_failures": 0,
     "failure_alerted": true,
     "last_count": 132,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2027-01-01",
     "zero_since": null
   },
@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 1483,
+    "consecutive_failures": 1484,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -1000,7 +1000,7 @@
   },
   {
     "company_slug": "intel",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 16,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1198,7 +1198,7 @@
   },
   {
     "company_slug": "marvell",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "failure_alerted": false,
     "last_count": 14,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1504,10 +1504,10 @@
   },
   {
     "company_slug": "philips",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": true,
     "last_count": 17,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2027-01-01",
     "zero_since": null
   },
@@ -2143,7 +2143,7 @@
   },
   {
     "company_slug": "wells-fargo",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "failure_alerted": false,
     "last_count": 29,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
