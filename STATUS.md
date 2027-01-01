@@ -2,16 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 238 OK · 1 failing · 5 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 240 OK · 1 failing · 3 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1490 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1491 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Shell | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
-| Wolters Kluwer | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-01 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-01 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-01 | 3 |
@@ -199,6 +197,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Samsara | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Sarvam AI | ashby | ✅ OK | 2027-01-01 | 1 |
 | Scale AI | greenhouse | ✅ OK | 2027-01-01 | 0 |
+| Shell | workday | ✅ OK | 2027-01-01 | 0 |
 | Sigmoid | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | SigNoz | ashby | ✅ OK | 2027-01-01 | 0 |
 | Signzy | keka | ✅ OK | 2027-01-01 | 0 |
@@ -236,6 +235,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Waymo | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | Western Digital | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
 | Wise | smartrecruiters | ✅ OK | 2027-01-01 | 0 |
+| Wolters Kluwer | workday | ✅ OK | 2027-01-01 | 0 |
 | Workday | workday | ✅ OK | 2027-01-01 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2027-01-01 | 0 |
 | WPP | greenhouse | ✅ OK | 2027-01-01 | 0 |
