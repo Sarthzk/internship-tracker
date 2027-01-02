@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 1529,
+    "consecutive_failures": 1530,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -334,10 +334,10 @@
   },
   {
     "company_slug": "broadcom",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 15,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -568,10 +568,10 @@
   },
   {
     "company_slug": "deutsche-bank",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": true,
     "last_count": 125,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -640,7 +640,7 @@
   },
   {
     "company_slug": "enterpret",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 16,
     "last_error": "FetchError: HTTP 404 from boards-api.greenhouse.io",
@@ -946,10 +946,10 @@
   },
   {
     "company_slug": "honeywell",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 63,
-    "last_error": null,
+    "last_error": "FetchError: HTTP 503 from ibqbjb.fa.ocs.oraclecloud.com",
     "last_success": "2027-01-02",
     "zero_since": null
   },

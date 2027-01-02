@@ -2,13 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 240 OK · 2 failing · 2 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 239 OK · 3 failing · 2 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1529 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 1 run: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
-| Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
+| AMD | custom | ⚠️ failing for 1530 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 2 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
+| Honeywell | oracle_hcm | ⚠️ failing for 1 run: FetchError: HTTP 503 from ibqbjb.fa.ocs.oraclecloud.com | 2027-01-02 | 1 |
+| Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-02 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -24,6 +25,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Capital One | workday | ✅ OK | 2027-01-02 | 0 |
 | Cisco | workday | ✅ OK | 2027-01-02 | 0 |
 | Databricks | greenhouse | ✅ OK | 2027-01-02 | 0 |
+| Deutsche Bank | workday | ✅ OK | 2027-01-02 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2027-01-02 | 0 |
 | Google | custom | ✅ OK | 2027-01-02 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -75,7 +77,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Bosch | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
 | Boston Consulting Group | phenom | ✅ OK | 2027-01-02 | 0 |
 | Boston Scientific | eightfold | ✅ OK | 2027-01-02 | 0 |
-| Broadcom | workday | ✅ OK | 2027-01-02 | 0 |
 | Broadridge | workday | ✅ OK | 2027-01-02 | 0 |
 | BrowserStack | workday | ✅ OK | 2027-01-02 | 0 |
 | Cars24 | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
@@ -129,7 +130,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hevo Data | lever | ✅ OK | 2027-01-02 | 0 |
 | Hewlett Packard Enterprise | workday | ✅ OK | 2027-01-02 | 3 |
 | HighRadius | greenhouse | ✅ OK | 2027-01-02 | 0 |
-| Honeywell | oracle_hcm | ✅ OK | 2027-01-02 | 1 |
 | HP | workday | ✅ OK | 2027-01-02 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Impact Analytics | keka | ✅ OK | 2027-01-02 | 0 |
