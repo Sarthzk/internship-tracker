@@ -2,16 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 211 OK · 32 failing · 1 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 212 OK · 28 failing · 4 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1538 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1539 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Analog Devices | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | BlackRock | workday | ⚠️ failing for 3 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| Cadence | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Deutsche Bank | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| Intel | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Marvell | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 5 |
 | Mastercard | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Micron | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2027-01-02 | 2 |
@@ -21,16 +19,14 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Airbus | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 2 |
 | Baxter | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Broadcom | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 10 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
+| Enterpret | greenhouse | ⚠️ failing for 11 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
 | Fidelity Investments | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | HP | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Invesco | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Johnson Controls | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Medtronic | workday | ⚠️ failing for 3 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Northern Trust | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| Philips | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | PTC | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| S&P Global | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 1 |
 | State Street | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Stryker | workday | ⚠️ failing for 3 runs: FetchError: Workday maintenance | 2027-01-02 | 1 |
 | Target | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 2 |
@@ -38,7 +34,10 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | TransUnion | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Trimble | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Workday | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
+| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
+| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
+| S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 1 |
 | Adobe | phenom | ✅ OK | 2027-01-02 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-02 | 3 |
@@ -186,6 +185,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | onsemi | oracle_hcm | ✅ OK | 2027-01-02 | 0 |
 | OpenAI | ashby | ✅ OK | 2027-01-02 | 0 |
 | Paytm | lever | ✅ OK | 2027-01-02 | 0 |
+| Philips | workday | ✅ OK | 2027-01-02 | 0 |
 | PhonePe | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
 | Plane | ashby | ✅ OK | 2027-01-02 | 0 |
 | Pocket FM | lever | ✅ OK | 2027-01-02 | 0 |
