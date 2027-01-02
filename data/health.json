@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 1545,
+    "consecutive_failures": 1546,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -640,7 +640,7 @@
   },
   {
     "company_slug": "enterpret",
-    "consecutive_failures": 17,
+    "consecutive_failures": 18,
     "failure_alerted": false,
     "last_count": 16,
     "last_error": "FetchError: HTTP 404 from boards-api.greenhouse.io",
@@ -1009,10 +1009,10 @@
   },
   {
     "company_slug": "invesco",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 37,
-    "last_error": "FetchError: Workday maintenance",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -2125,10 +2125,10 @@
   },
   {
     "company_slug": "visa",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 37,
-    "last_error": "FetchError: Workday maintenance",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
