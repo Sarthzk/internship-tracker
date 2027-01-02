@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 1535,
+    "consecutive_failures": 1536,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -118,10 +118,10 @@
   },
   {
     "company_slug": "ameriprise-financial",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 10,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -298,10 +298,10 @@
   },
   {
     "company_slug": "blackrock",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 5,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": "FetchError: Workday maintenance",
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -640,7 +640,7 @@
   },
   {
     "company_slug": "enterpret",
-    "consecutive_failures": 7,
+    "consecutive_failures": 8,
     "failure_alerted": false,
     "last_count": 16,
     "last_error": "FetchError: HTTP 404 from boards-api.greenhouse.io",
@@ -703,7 +703,7 @@
   },
   {
     "company_slug": "f5",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 15,
     "last_error": "FetchError: Workday maintenance",
@@ -802,7 +802,7 @@
   },
   {
     "company_slug": "ge-healthcare",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 65,
     "last_error": "FetchError: Workday maintenance",
@@ -1216,10 +1216,10 @@
   },
   {
     "company_slug": "medtronic",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 26,
-    "last_error": "FetchError: Workday maintenance",
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -1234,7 +1234,7 @@
   },
   {
     "company_slug": "micron",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "failure_alerted": false,
     "last_count": 332,
     "last_error": "FetchError: Workday maintenance",
@@ -1306,7 +1306,7 @@
   },
   {
     "company_slug": "motorola-solutions",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": true,
     "last_count": 13,
     "last_error": "FetchError: Workday maintenance",
@@ -1828,7 +1828,7 @@
   },
   {
     "company_slug": "state-street",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "failure_alerted": false,
     "last_count": 56,
     "last_error": "FetchError: Workday maintenance",
@@ -1846,10 +1846,10 @@
   },
   {
     "company_slug": "stryker",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 38,
-    "last_error": "FetchError: Workday maintenance",
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2027-01-02",
     "zero_since": null
   },
