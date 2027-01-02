@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 1539,
+    "consecutive_failures": 1540,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -298,10 +298,10 @@
   },
   {
     "company_slug": "blackrock",
-    "consecutive_failures": 3,
+    "consecutive_failures": 4,
     "failure_alerted": false,
     "last_count": 5,
-    "last_error": "FetchError: Workday maintenance",
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -424,10 +424,10 @@
   },
   {
     "company_slug": "cigna",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 66,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -568,10 +568,10 @@
   },
   {
     "company_slug": "deutsche-bank",
-    "consecutive_failures": 2,
+    "consecutive_failures": 0,
     "failure_alerted": true,
     "last_count": 125,
-    "last_error": "FetchError: Workday maintenance",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -640,7 +640,7 @@
   },
   {
     "company_slug": "enterpret",
-    "consecutive_failures": 11,
+    "consecutive_failures": 12,
     "failure_alerted": false,
     "last_count": 16,
     "last_error": "FetchError: HTTP 404 from boards-api.greenhouse.io",
@@ -964,10 +964,10 @@
   },
   {
     "company_slug": "hpe",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": false,
     "last_count": 150,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -1216,10 +1216,10 @@
   },
   {
     "company_slug": "medtronic",
-    "consecutive_failures": 3,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 26,
-    "last_error": "FetchError: Workday maintenance",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -1234,10 +1234,10 @@
   },
   {
     "company_slug": "micron",
-    "consecutive_failures": 4,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 332,
-    "last_error": "FetchError: Workday maintenance",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -1828,10 +1828,10 @@
   },
   {
     "company_slug": "state-street",
-    "consecutive_failures": 4,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 56,
-    "last_error": "FetchError: Workday maintenance",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -1846,10 +1846,10 @@
   },
   {
     "company_slug": "stryker",
-    "consecutive_failures": 3,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 38,
-    "last_error": "FetchError: Workday maintenance",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
