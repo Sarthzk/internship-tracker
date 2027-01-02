@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 1551,
+    "consecutive_failures": 1552,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -640,7 +640,7 @@
   },
   {
     "company_slug": "enterpret",
-    "consecutive_failures": 23,
+    "consecutive_failures": 24,
     "failure_alerted": false,
     "last_count": 16,
     "last_error": "FetchError: HTTP 404 from boards-api.greenhouse.io",
@@ -1198,7 +1198,7 @@
   },
   {
     "company_slug": "marvell",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "failure_alerted": false,
     "last_count": 14,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1396,7 +1396,7 @@
   },
   {
     "company_slug": "northern-trust",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 8,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -2143,7 +2143,7 @@
   },
   {
     "company_slug": "wells-fargo",
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "failure_alerted": false,
     "last_count": 23,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
