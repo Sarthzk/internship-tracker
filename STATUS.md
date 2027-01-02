@@ -2,16 +2,19 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 236 OK · 3 failing · 5 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 233 OK · 2 failing · 9 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1531 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 3 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
-| Honeywell | oracle_hcm | ⚠️ failing for 2 runs: FetchError: HTTP 302 from ibqbjb.fa.ocs.oraclecloud.com | 2027-01-02 | 1 |
+| AMD | custom | ⚠️ failing for 1532 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 4 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
+| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
+| Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 2 |
+| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 1 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 1 |
+| State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-02 | 1 |
@@ -26,7 +29,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | BlackRock | workday | ✅ OK | 2027-01-02 | 0 |
 | Cadence | workday | ✅ OK | 2027-01-02 | 0 |
 | Capital One | workday | ✅ OK | 2027-01-02 | 0 |
-| Cisco | workday | ✅ OK | 2027-01-02 | 0 |
 | Databricks | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2027-01-02 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2027-01-02 | 0 |
@@ -35,10 +37,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2027-01-02 | 0 |
 | Marvell | workday | ✅ OK | 2027-01-02 | 5 |
 | Mastercard | workday | ✅ OK | 2027-01-02 | 0 |
-| Micron | workday | ✅ OK | 2027-01-02 | 2 |
 | Microsoft | eightfold | ✅ OK | 2027-01-02 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2027-01-02 | 0 |
-| Nvidia | workday | ✅ OK | 2027-01-02 | 1 |
 | NXP | workday | ✅ OK | 2027-01-02 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2027-01-02 | 0 |
 | PayPal | eightfold | ✅ OK | 2027-01-02 | 0 |
@@ -132,6 +132,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hevo Data | lever | ✅ OK | 2027-01-02 | 0 |
 | Hewlett Packard Enterprise | workday | ✅ OK | 2027-01-02 | 3 |
 | HighRadius | greenhouse | ✅ OK | 2027-01-02 | 0 |
+| Honeywell | oracle_hcm | ✅ OK | 2027-01-02 | 1 |
 | HP | workday | ✅ OK | 2027-01-02 | 0 |
 | IMC Trading | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Impact Analytics | keka | ✅ OK | 2027-01-02 | 0 |
@@ -207,7 +208,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Snitch | keka | ✅ OK | 2027-01-02 | 0 |
 | Sprinklr | workday | ✅ OK | 2027-01-02 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2027-01-02 | 0 |
-| State Street | workday | ✅ OK | 2027-01-02 | 0 |
 | Stryker | workday | ✅ OK | 2027-01-02 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
