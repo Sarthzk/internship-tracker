@@ -2,14 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 225 OK · 6 failing · 13 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 224 OK · 6 failing · 14 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1549 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1550 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Mastercard | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Broadcom | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 21 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
+| Enterpret | greenhouse | ⚠️ failing for 22 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
 | Fidelity Investments | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Workday | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
@@ -23,6 +23,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 1 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 3 |
+| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-02 | 1 |
@@ -172,7 +173,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Newton School | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2027-01-02 | 0 |
 | Nomura | successfactors | ✅ OK | 2027-01-02 | 0 |
-| Northern Trust | workday | ✅ OK | 2027-01-02 | 0 |
 | Notion | ashby | ✅ OK | 2027-01-02 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Okta | greenhouse | ✅ OK | 2027-01-02 | 0 |
