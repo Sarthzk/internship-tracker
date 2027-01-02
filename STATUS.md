@@ -2,54 +2,43 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 200 OK · 40 failing · 4 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 211 OK · 32 failing · 1 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1537 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Analog Devices | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| BlackRock | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
+| AMD | custom | ⚠️ failing for 1538 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Analog Devices | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
+| BlackRock | workday | ⚠️ failing for 3 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Cadence | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| Cisco | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| Deutsche Bank | workday | ⚠️ failing for 1 run: FetchError: HTTP 500 from db.wd3.myworkdayjobs.com | 2027-01-02 | 0 |
+| Deutsche Bank | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Intel | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Marvell | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 5 |
 | Mastercard | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| Micron | workday | ⚠️ failing for 3 runs: FetchError: Workday maintenance | 2027-01-02 | 2 |
-| Nvidia | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 1 |
+| Micron | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2027-01-02 | 2 |
 | Visa | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Wells Fargo | workday | ⚠️ failing for 3 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Abbott | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Airbus | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 2 |
 | Baxter | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| Ciena | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| Cigna | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 1 |
-| Enterpret | greenhouse | ⚠️ failing for 9 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
-| F5 | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
+| Broadcom | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 10 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
 | Fidelity Investments | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| GE HealthCare | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| GE Vernova | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 1 |
-| Guidewire | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 1 |
-| Hewlett Packard Enterprise | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 3 |
 | HP | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Invesco | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Johnson Controls | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| LSEG | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| Motorola Solutions | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 1 |
+| Medtronic | workday | ⚠️ failing for 3 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Northern Trust | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Philips | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | PTC | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | S&P Global | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 1 |
-| State Street | workday | ⚠️ failing for 3 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
+| State Street | workday | ⚠️ failing for 4 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
+| Stryker | workday | ⚠️ failing for 3 runs: FetchError: Workday maintenance | 2027-01-02 | 1 |
 | Target | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 2 |
 | Thomson Reuters | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | TransUnion | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Trimble | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Workday | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
-| Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
-| Medtronic | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
-| Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 1 |
 | Adobe | phenom | ✅ OK | 2027-01-02 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-02 | 3 |
@@ -59,6 +48,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Atlassian | custom | ✅ OK | 2027-01-02 | 0 |
 | Barclays | custom | ✅ OK | 2027-01-02 | 0 |
 | Capital One | workday | ✅ OK | 2027-01-02 | 0 |
+| Cisco | workday | ✅ OK | 2027-01-02 | 0 |
 | Databricks | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2027-01-02 | 0 |
 | Google | custom | ✅ OK | 2027-01-02 | 3 |
@@ -66,6 +56,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2027-01-02 | 0 |
 | Microsoft | eightfold | ✅ OK | 2027-01-02 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2027-01-02 | 0 |
+| Nvidia | workday | ✅ OK | 2027-01-02 | 1 |
 | NXP | workday | ✅ OK | 2027-01-02 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2027-01-02 | 0 |
 | PayPal | eightfold | ✅ OK | 2027-01-02 | 0 |
@@ -105,6 +96,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cars24 | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
 | Cerebras | ashby | ✅ OK | 2027-01-02 | 0 |
 | Certa | ashby | ✅ OK | 2027-01-02 | 0 |
+| Ciena | workday | ✅ OK | 2027-01-02 | 0 |
+| Cigna | workday | ✅ OK | 2027-01-02 | 1 |
 | Citi | eightfold | ✅ OK | 2027-01-02 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2027-01-02 | 0 |
 | CloudSEK | greenhouse | ✅ OK | 2027-01-02 | 4 |
@@ -128,6 +121,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | EXL | oracle_hcm | ✅ OK | 2027-01-02 | 0 |
 | Extreme Networks | lever | ✅ OK | 2027-01-02 | 0 |
 | EY | successfactors | ✅ OK | 2027-01-02 | 0 |
+| F5 | workday | ✅ OK | 2027-01-02 | 0 |
 | FamPay | lever | ✅ OK | 2027-01-02 | 0 |
 | Fastly | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Figma | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -136,14 +130,18 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freecharge | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
 | Gainsight | ashby | ✅ OK | 2027-01-02 | 0 |
+| GE HealthCare | workday | ✅ OK | 2027-01-02 | 0 |
+| GE Vernova | workday | ✅ OK | 2027-01-02 | 1 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2027-01-02 | 2 |
 | GitLab | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Glance | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Grafana Labs | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Groww | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Guidepoint | greenhouse | ✅ OK | 2027-01-02 | 0 |
+| Guidewire | workday | ✅ OK | 2027-01-02 | 1 |
 | HackerRank | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Hevo Data | lever | ✅ OK | 2027-01-02 | 0 |
+| Hewlett Packard Enterprise | workday | ✅ OK | 2027-01-02 | 3 |
 | HighRadius | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2027-01-02 | 1 |
 | IMC Trading | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -165,6 +163,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Lokal | workable | ✅ OK | 2027-01-02 | 0 |
 | Loop Health | keka | ✅ OK | 2027-01-02 | 0 |
 | Lowe's | phenom | ✅ OK | 2027-01-02 | 0 |
+| LSEG | workday | ✅ OK | 2027-01-02 | 0 |
 | Marsh McLennan | phenom | ✅ OK | 2027-01-02 | 0 |
 | Meesho | lever | ✅ OK | 2027-01-02 | 0 |
 | Mindtickle | lever | ✅ OK | 2027-01-02 | 0 |
@@ -172,6 +171,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mixpanel | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | MongoDB | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Monks | greenhouse | ✅ OK | 2027-01-02 | 0 |
+| Motorola Solutions | workday | ✅ OK | 2027-01-02 | 1 |
 | Nasdaq | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Navan | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Netomi | lever | ✅ OK | 2027-01-02 | 0 |
