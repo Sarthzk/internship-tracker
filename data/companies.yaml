@@ -2357,7 +2357,7 @@ companies:
     tier: 2
     tag: Consulting
     ats: phenom
-    ats_config: {host: careers.marsh.com}
+    ats_config: {host: careers.marsh.com, locale: global/en}
     careers_url: https://careers.marsh.com
     non_tech_titles: [*no_tech_word]
     enabled: true
