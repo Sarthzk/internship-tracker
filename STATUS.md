@@ -2,21 +2,22 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 233 OK · 1 failing · 10 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 232 OK · 3 failing · 9 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1526 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1527 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Salesforce | workday | ⚠️ failing for 1 run: FetchError: HTTP 502 from salesforce.wd12.myworkdayjobs.com | 2027-01-02 | 0 |
+| Zebra Technologies | workday | ⚠️ failing for 1 run: Timeout: Failed to perform, curl: (28) Operation timed out after 20000 | 2027-01-02 | 0 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 2 |
 | Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 1 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
-| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
+| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 1 |
+| S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 1 |
 | State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
-| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 2 |
-| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
-| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
+| Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-02 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-02 | 3 |
@@ -46,7 +47,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Quadeye | custom | ✅ OK | 2027-01-02 | 2 |
 | Qualcomm | eightfold | ✅ OK | 2027-01-02 | 1 |
 | Rubrik | greenhouse | ✅ OK | 2027-01-02 | 3 |
-| Salesforce | workday | ✅ OK | 2027-01-02 | 0 |
 | ServiceNow | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
 | Snowflake | ashby | ✅ OK | 2027-01-02 | 0 |
 | Stripe | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -71,7 +71,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Atlan | ashby | ✅ OK | 2027-01-02 | 0 |
-| Baxter | workday | ✅ OK | 2027-01-02 | 0 |
 | BharatPe | freshteam | ✅ OK | 2027-01-02 | 0 |
 | Binance | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | BiteSpeed | keka | ✅ OK | 2027-01-02 | 0 |
@@ -143,6 +142,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Ixigo | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
 | JFrog | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | John Deere | eightfold | ✅ OK | 2027-01-02 | 0 |
+| Johnson Controls | workday | ✅ OK | 2027-01-02 | 0 |
 | Jump Trading | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Jungleworks | zoho_recruit | ✅ OK | 2027-01-02 | 0 |
 | Juspay | custom | ✅ OK | 2027-01-02 | 5 |
@@ -195,7 +195,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Roblox | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Rockwell Automation | workday | ✅ OK | 2027-01-02 | 0 |
 | RTX | phenom | ✅ OK | 2027-01-02 | 0 |
-| S&P Global | workday | ✅ OK | 2027-01-02 | 1 |
 | Sabre | workday | ✅ OK | 2027-01-01 | 0 |
 | SambaNova | greenhouse | ✅ OK | 2027-01-02 | 1 |
 | Samsara | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -212,6 +211,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Stryker | workday | ✅ OK | 2027-01-02 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
+| Target | workday | ✅ OK | 2027-01-02 | 2 |
 | Tekion | ashby | ✅ OK | 2027-01-02 | 0 |
 | Temporal | ashby | ✅ OK | 2027-01-02 | 0 |
 | Tenstorrent | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -219,8 +219,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thermo Fisher Scientific | phenom | ✅ OK | 2027-01-02 | 0 |
 | Think41 | keka | ✅ OK | 2027-01-02 | 0 |
 | Third Bridge | greenhouse | ✅ OK | 2027-01-02 | 0 |
-| Thomson Reuters | workday | ✅ OK | 2027-01-02 | 0 |
 | Toast | greenhouse | ✅ OK | 2027-01-02 | 0 |
+| TransUnion | workday | ✅ OK | 2027-01-02 | 0 |
+| Trimble | workday | ✅ OK | 2027-01-02 | 0 |
 | Truemeds | keka | ✅ OK | 2027-01-02 | 0 |
 | Turing | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
@@ -241,7 +242,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | WPP | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | WPP Media | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Zapier | ashby | ✅ OK | 2027-01-02 | 0 |
-| Zebra Technologies | workday | ✅ OK | 2027-01-02 | 0 |
 | Zenoti | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Zeta | lever | ✅ OK | 2027-01-02 | 0 |
 | Zeta Global | greenhouse | ✅ OK | 2027-01-02 | 0 |
