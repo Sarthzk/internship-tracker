@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 1525,
+    "consecutive_failures": 1526,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -1234,7 +1234,7 @@
   },
   {
     "company_slug": "micron",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 332,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1306,7 +1306,7 @@
   },
   {
     "company_slug": "motorola-solutions",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": true,
     "last_count": 13,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
@@ -1828,7 +1828,7 @@
   },
   {
     "company_slug": "state-street",
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alerted": false,
     "last_count": 56,
     "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",

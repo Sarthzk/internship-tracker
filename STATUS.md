@@ -6,7 +6,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1525 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1526 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 2 |
 | Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 1 |
