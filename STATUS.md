@@ -2,15 +2,18 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 239 OK · 3 failing · 2 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 236 OK · 3 failing · 5 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1530 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 2 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
-| Honeywell | oracle_hcm | ⚠️ failing for 1 run: FetchError: HTTP 503 from ibqbjb.fa.ocs.oraclecloud.com | 2027-01-02 | 1 |
+| AMD | custom | ⚠️ failing for 1531 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 3 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
+| Honeywell | oracle_hcm | ⚠️ failing for 2 runs: FetchError: HTTP 302 from ibqbjb.fa.ocs.oraclecloud.com | 2027-01-02 | 1 |
+| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Broadcom | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
+| S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 1 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
+| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-02 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-02 | 3 |
@@ -29,7 +32,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Goldman Sachs | custom | ✅ OK | 2027-01-02 | 0 |
 | Google | custom | ✅ OK | 2027-01-02 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2027-01-02 | 0 |
-| Intel | workday | ✅ OK | 2027-01-02 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2027-01-02 | 0 |
 | Marvell | workday | ✅ OK | 2027-01-02 | 5 |
 | Mastercard | workday | ✅ OK | 2027-01-02 | 0 |
@@ -192,7 +194,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Roblox | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Rockwell Automation | workday | ✅ OK | 2027-01-02 | 0 |
 | RTX | phenom | ✅ OK | 2027-01-02 | 0 |
-| S&P Global | workday | ✅ OK | 2027-01-02 | 1 |
 | Sabre | workday | ✅ OK | 2027-01-02 | 0 |
 | SambaNova | greenhouse | ✅ OK | 2027-01-02 | 1 |
 | Samsara | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -220,7 +221,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Third Bridge | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Toast | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | TransUnion | workday | ✅ OK | 2027-01-02 | 0 |
-| Trimble | workday | ✅ OK | 2027-01-02 | 0 |
 | Truemeds | keka | ✅ OK | 2027-01-02 | 0 |
 | Turing | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
