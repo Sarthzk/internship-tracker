@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 1527,
+    "consecutive_failures": 1528,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -136,10 +136,10 @@
   },
   {
     "company_slug": "analog-devices",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 13,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -568,10 +568,10 @@
   },
   {
     "company_slug": "deutsche-bank",
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "failure_alerted": true,
     "last_count": 125,
-    "last_error": null,
+    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -1234,10 +1234,10 @@
   },
   {
     "company_slug": "micron",
-    "consecutive_failures": 2,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 332,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -1306,10 +1306,10 @@
   },
   {
     "company_slug": "motorola-solutions",
-    "consecutive_failures": 2,
+    "consecutive_failures": 0,
     "failure_alerted": true,
     "last_count": 13,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -1414,10 +1414,10 @@
   },
   {
     "company_slug": "nvidia",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 71,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -1670,7 +1670,7 @@
     "failure_alerted": false,
     "last_count": 13,
     "last_error": null,
-    "last_success": "2027-01-01",
+    "last_success": "2027-01-02",
     "zero_since": null
   },
   {
@@ -1828,10 +1828,10 @@
   },
   {
     "company_slug": "state-street",
-    "consecutive_failures": 2,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 56,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
