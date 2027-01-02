@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 1520,
+    "consecutive_failures": 1521,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -244,10 +244,10 @@
   },
   {
     "company_slug": "baxter",
-    "consecutive_failures": 2,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 8,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -361,10 +361,10 @@
   },
   {
     "company_slug": "cadence",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 29,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -1396,10 +1396,10 @@
   },
   {
     "company_slug": "northern-trust",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 8,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -1801,10 +1801,10 @@
   },
   {
     "company_slug": "sp-global",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 58,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -1981,10 +1981,10 @@
   },
   {
     "company_slug": "transunion",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": true,
     "last_count": 5,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
@@ -2125,10 +2125,10 @@
   },
   {
     "company_slug": "visa",
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "failure_alerted": false,
     "last_count": 37,
-    "last_error": "BlockedError: blocked by site protection (Cloudflare challenge)",
+    "last_error": null,
     "last_success": "2027-01-02",
     "zero_since": null
   },
