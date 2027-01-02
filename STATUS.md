@@ -7,14 +7,15 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
 | AMD | custom | ⚠️ failing for 1516 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 2 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
-| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
+| Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
+| State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
+| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-02 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-02 | 3 |
@@ -24,6 +25,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Applied Materials | workday | ✅ OK | 2027-01-02 | 0 |
 | Atlassian | custom | ✅ OK | 2027-01-02 | 0 |
 | Barclays | custom | ✅ OK | 2027-01-02 | 0 |
+| BlackRock | workday | ✅ OK | 2027-01-02 | 0 |
 | Cadence | workday | ✅ OK | 2027-01-02 | 0 |
 | Capital One | workday | ✅ OK | 2027-01-02 | 0 |
 | Cisco | workday | ✅ OK | 2027-01-02 | 0 |
@@ -205,7 +207,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Snitch | keka | ✅ OK | 2027-01-02 | 0 |
 | Sprinklr | workday | ✅ OK | 2027-01-02 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2027-01-02 | 0 |
-| State Street | workday | ✅ OK | 2027-01-02 | 0 |
 | Stryker | workday | ✅ OK | 2027-01-02 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
