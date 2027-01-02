@@ -6,7 +6,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1510 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1511 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-02 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-02 | 3 |
@@ -182,7 +182,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Pocket FM | lever | ✅ OK | 2027-01-02 | 0 |
 | Postman | workday | ✅ OK | 2027-01-02 | 0 |
 | Proximity Works | workable | ✅ OK | 2027-01-02 | 0 |
-| PTC | workday | ✅ OK | 2027-01-01 | 0 |
+| PTC | workday | ✅ OK | 2027-01-02 | 0 |
 | PubMatic | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -217,7 +217,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thermo Fisher Scientific | phenom | ✅ OK | 2027-01-02 | 0 |
 | Think41 | keka | ✅ OK | 2027-01-02 | 0 |
 | Third Bridge | greenhouse | ✅ OK | 2027-01-02 | 0 |
-| Thomson Reuters | workday | ✅ OK | 2027-01-01 | 0 |
+| Thomson Reuters | workday | ✅ OK | 2027-01-02 | 0 |
 | Toast | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | TransUnion | workday | ✅ OK | 2027-01-02 | 0 |
 | Trimble | workday | ✅ OK | 2027-01-02 | 0 |

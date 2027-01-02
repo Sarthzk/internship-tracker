@@ -100,7 +100,7 @@
   },
   {
     "company_slug": "amd",
-    "consecutive_failures": 1510,
+    "consecutive_failures": 1511,
     "failure_alerted": true,
     "last_count": 12,
     "last_error": "ConnectTimeout: ",
@@ -1562,7 +1562,7 @@
     "failure_alerted": false,
     "last_count": 9,
     "last_error": null,
-    "last_success": "2027-01-01",
+    "last_success": "2027-01-02",
     "zero_since": null
   },
   {
@@ -1958,7 +1958,7 @@
     "failure_alerted": false,
     "last_count": 16,
     "last_error": null,
-    "last_success": "2027-01-01",
+    "last_success": "2027-01-02",
     "zero_since": null
   },
   {
