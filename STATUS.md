@@ -2,27 +2,28 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 222 OK · 5 failing · 17 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 221 OK · 5 failing · 18 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1557 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1558 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Broadcom | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 29 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
+| Enterpret | greenhouse | ⚠️ failing for 30 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
 | Fidelity Investments | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Workday | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
+| Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 5 |
 | Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
-| Airbus | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 2 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
+| Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Sabre | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 2 |
 | TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
@@ -46,7 +47,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Graviton Research Capital | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Intel | workday | ✅ OK | 2027-01-02 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2027-01-02 | 0 |
-| Marvell | workday | ✅ OK | 2027-01-02 | 5 |
 | Micron | workday | ✅ OK | 2027-01-02 | 2 |
 | Microsoft | eightfold | ✅ OK | 2027-01-02 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2027-01-02 | 0 |
@@ -72,6 +72,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Agnikul Cosmos | zoho_recruit | ✅ OK | 2027-01-02 | 0 |
 | Agoda | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2027-01-02 | 0 |
+| Airbus | workday | ✅ OK | 2027-01-02 | 2 |
 | Amplitude | ashby | ✅ OK | 2027-01-02 | 0 |
 | Anaplan | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Anthropic | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -175,7 +176,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Newton School | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
 | Nokia | oracle_hcm | ✅ OK | 2027-01-02 | 0 |
 | Nomura | successfactors | ✅ OK | 2027-01-02 | 0 |
-| Northern Trust | workday | ✅ OK | 2027-01-02 | 0 |
 | Notion | ashby | ✅ OK | 2027-01-02 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Okta | greenhouse | ✅ OK | 2027-01-02 | 0 |
