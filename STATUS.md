@@ -2,11 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 243 OK · 1 failing · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 240 OK · 1 failing · 3 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1511 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1512 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
+| State Street | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
+| Stryker | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 1 |
 | Adobe | phenom | ✅ OK | 2027-01-02 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-02 | 3 |
@@ -57,7 +60,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Agoda | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Airbnb | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Airbus | workday | ✅ OK | 2027-01-02 | 2 |
-| Ameriprise Financial | workday | ✅ OK | 2027-01-01 | 0 |
+| Ameriprise Financial | workday | ✅ OK | 2027-01-02 | 0 |
 | Amplitude | ashby | ✅ OK | 2027-01-02 | 0 |
 | Anaplan | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Anthropic | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -115,7 +118,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Freecharge | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
 | Gainsight | ashby | ✅ OK | 2027-01-02 | 0 |
-| GE HealthCare | workday | ✅ OK | 2027-01-02 | 0 |
 | GE Vernova | workday | ✅ OK | 2027-01-02 | 1 |
 | GeeksforGeeks | zoho_recruit | ✅ OK | 2027-01-02 | 2 |
 | GitLab | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -205,8 +207,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Snitch | keka | ✅ OK | 2027-01-02 | 0 |
 | Sprinklr | workday | ✅ OK | 2027-01-02 | 0 |
 | Squarepoint Capital | greenhouse | ✅ OK | 2027-01-02 | 0 |
-| State Street | workday | ✅ OK | 2027-01-02 | 0 |
-| Stryker | workday | ✅ OK | 2027-01-02 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
 | Target | workday | ✅ OK | 2027-01-02 | 2 |
