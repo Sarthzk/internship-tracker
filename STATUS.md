@@ -2,11 +2,11 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 215 OK · 16 failing · 13 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 220 OK · 13 failing · 11 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1542 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1543 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Analog Devices | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Marvell | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 5 |
 | Mastercard | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
@@ -14,17 +14,12 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Wells Fargo | workday | ⚠️ failing for 3 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Airbus | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 2 |
 | Broadcom | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 14 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
+| Enterpret | greenhouse | ⚠️ failing for 15 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
 | Fidelity Investments | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Invesco | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Northern Trust | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| PTC | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| Thomson Reuters | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| TransUnion | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Workday | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
-| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
-| Intel | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 2 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
@@ -33,8 +28,8 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 3 |
 | HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
-| S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 1 |
-| Trimble | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
+| Target | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 2 |
+| TransUnion | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-02 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-02 | 3 |
@@ -43,6 +38,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Applied Materials | workday | ✅ OK | 2027-01-02 | 0 |
 | Atlassian | custom | ✅ OK | 2027-01-02 | 0 |
 | Barclays | custom | ✅ OK | 2027-01-02 | 0 |
+| Cadence | workday | ✅ OK | 2027-01-02 | 0 |
 | Capital One | workday | ✅ OK | 2027-01-02 | 0 |
 | Cisco | workday | ✅ OK | 2027-01-02 | 0 |
 | Databricks | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -50,6 +46,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Goldman Sachs | custom | ✅ OK | 2027-01-02 | 0 |
 | Google | custom | ✅ OK | 2027-01-02 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2027-01-02 | 0 |
+| Intel | workday | ✅ OK | 2027-01-02 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2027-01-02 | 0 |
 | Microsoft | eightfold | ✅ OK | 2027-01-02 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2027-01-02 | 0 |
@@ -188,6 +185,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Pocket FM | lever | ✅ OK | 2027-01-02 | 0 |
 | Postman | workday | ✅ OK | 2027-01-02 | 0 |
 | Proximity Works | workable | ✅ OK | 2027-01-02 | 0 |
+| PTC | workday | ✅ OK | 2027-01-02 | 0 |
 | PubMatic | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Pure Storage | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Razorpay | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -196,6 +194,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Roblox | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Rockwell Automation | workday | ✅ OK | 2027-01-02 | 0 |
 | RTX | phenom | ✅ OK | 2027-01-02 | 0 |
+| S&P Global | workday | ✅ OK | 2027-01-02 | 1 |
 | Sabre | workday | ✅ OK | 2027-01-02 | 0 |
 | SambaNova | greenhouse | ✅ OK | 2027-01-02 | 1 |
 | Samsara | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -213,7 +212,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Stryker | workday | ✅ OK | 2027-01-02 | 1 |
 | Sumo Logic | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Swiggy | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
-| Target | workday | ✅ OK | 2027-01-02 | 2 |
 | Tekion | ashby | ✅ OK | 2027-01-02 | 0 |
 | Temporal | ashby | ✅ OK | 2027-01-02 | 0 |
 | Tenstorrent | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -221,7 +219,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Thermo Fisher Scientific | phenom | ✅ OK | 2027-01-02 | 0 |
 | Think41 | keka | ✅ OK | 2027-01-02 | 0 |
 | Third Bridge | greenhouse | ✅ OK | 2027-01-02 | 0 |
+| Thomson Reuters | workday | ✅ OK | 2027-01-02 | 0 |
 | Toast | greenhouse | ✅ OK | 2027-01-02 | 0 |
+| Trimble | workday | ✅ OK | 2027-01-02 | 0 |
 | Truemeds | keka | ✅ OK | 2027-01-02 | 0 |
 | Turing | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Unacademy | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
