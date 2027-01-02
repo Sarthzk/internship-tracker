@@ -6,7 +6,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1509 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1510 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-02 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Amazon | custom | ✅ OK | 2027-01-02 | 3 |
@@ -28,7 +28,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Intel | workday | ✅ OK | 2027-01-02 | 0 |
 | JPMorgan Chase | oracle_hcm | ✅ OK | 2027-01-02 | 0 |
 | Marvell | workday | ✅ OK | 2027-01-02 | 5 |
-| Mastercard | workday | ✅ OK | 2027-01-01 | 0 |
+| Mastercard | workday | ✅ OK | 2027-01-02 | 0 |
 | Micron | workday | ✅ OK | 2027-01-02 | 2 |
 | Microsoft | eightfold | ✅ OK | 2027-01-02 | 2 |
 | Morgan Stanley | eightfold | ✅ OK | 2027-01-02 | 0 |
@@ -50,7 +50,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Visa | workday | ✅ OK | 2027-01-02 | 0 |
 | Wells Fargo | workday | ✅ OK | 2027-01-02 | 0 |
 | ABB | phenom | ✅ OK | 2027-01-02 | 0 |
-| Abbott | workday | ✅ OK | 2027-01-01 | 0 |
+| Abbott | workday | ✅ OK | 2027-01-02 | 0 |
 | Accenture | workday | ✅ OK | 2027-01-02 | 0 |
 | Adyen | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Agnikul Cosmos | zoho_recruit | ✅ OK | 2027-01-02 | 0 |
@@ -108,7 +108,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | F5 | workday | ✅ OK | 2027-01-02 | 0 |
 | FamPay | lever | ✅ OK | 2027-01-02 | 0 |
 | Fastly | greenhouse | ✅ OK | 2027-01-02 | 0 |
-| Fidelity Investments | workday | ✅ OK | 2027-01-01 | 0 |
+| Fidelity Investments | workday | ✅ OK | 2027-01-02 | 0 |
 | Figma | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Fiserv | phenom | ✅ OK | 2027-01-02 | 0 |
 | Fivetran | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -236,7 +236,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Western Digital | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
 | Wise | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
 | Wolters Kluwer | workday | ✅ OK | 2027-01-02 | 0 |
-| Workday | workday | ✅ OK | 2027-01-01 | 0 |
+| Workday | workday | ✅ OK | 2027-01-02 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | WPP | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | WPP Media | greenhouse | ✅ OK | 2027-01-02 | 0 |
