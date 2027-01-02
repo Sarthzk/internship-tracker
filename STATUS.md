@@ -2,23 +2,27 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 229 OK · 6 failing · 9 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 225 OK · 6 failing · 13 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1548 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| AMD | custom | ⚠️ failing for 1549 runs: ConnectTimeout: | 2026-12-17 | 0 |
 | Mastercard | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Broadcom | workday | ⚠️ failing for 2 runs: FetchError: Workday maintenance | 2027-01-02 | 0 |
-| Enterpret | greenhouse | ⚠️ failing for 20 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
+| Enterpret | greenhouse | ⚠️ failing for 21 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
 | Fidelity Investments | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
 | Workday | workday | ⚠️ failing for 1 run: FetchError: Workday maintenance | 2027-01-02 | 0 |
+| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Marvell | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 5 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Abbott | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Ameriprise Financial | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Broadridge | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
+| Ciena | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
+| Cigna | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 1 |
 | F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 1 |
+| Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 3 |
 | Rockwell Automation | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-02 | 1 |
@@ -33,7 +37,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | BlackRock | workday | ✅ OK | 2027-01-02 | 0 |
 | Cadence | workday | ✅ OK | 2027-01-02 | 0 |
 | Capital One | workday | ✅ OK | 2027-01-02 | 0 |
-| Cisco | workday | ✅ OK | 2027-01-02 | 0 |
 | Databricks | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Deutsche Bank | workday | ✅ OK | 2027-01-02 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2027-01-02 | 0 |
@@ -86,8 +89,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cars24 | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
 | Cerebras | ashby | ✅ OK | 2027-01-02 | 0 |
 | Certa | ashby | ✅ OK | 2027-01-02 | 0 |
-| Ciena | workday | ✅ OK | 2027-01-02 | 0 |
-| Cigna | workday | ✅ OK | 2027-01-02 | 1 |
 | Citi | eightfold | ✅ OK | 2027-01-02 | 0 |
 | Clinikally | zoho_recruit | ✅ OK | 2027-01-02 | 0 |
 | CloudSEK | greenhouse | ✅ OK | 2027-01-02 | 4 |
@@ -129,7 +130,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Guidepoint | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | HackerRank | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Hevo Data | lever | ✅ OK | 2027-01-02 | 0 |
-| Hewlett Packard Enterprise | workday | ✅ OK | 2027-01-02 | 3 |
 | HighRadius | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Honeywell | oracle_hcm | ✅ OK | 2027-01-02 | 1 |
 | HP | workday | ✅ OK | 2027-01-02 | 0 |
