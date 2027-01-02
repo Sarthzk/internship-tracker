@@ -2,17 +2,13 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**244 companies tracked** · 236 OK · 3 failing · 5 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
+**244 companies tracked** · 240 OK · 2 failing · 2 blocked by site protection · 26 not tracked · Last updated: 2027-01-02 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 1528 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Salesforce | workday | ⚠️ failing for 1 run: FetchError: HTTP 502 from salesforce.wd12.myworkdayjobs.com | 2027-01-02 | 0 |
-| Zebra Technologies | workday | ⚠️ failing for 1 run: Timeout: Failed to perform, curl: (28) Operation timed out after 20000 | 2027-01-02 | 0 |
+| AMD | custom | ⚠️ failing for 1529 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Enterpret | greenhouse | ⚠️ failing for 1 run: FetchError: HTTP 404 from boards-api.greenhouse.io | 2027-01-02 | 2 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
-| Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
-| Baxter | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
-| S&P Global | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 1 |
 | Thomson Reuters | workday | 🛡️ blocked by the site's bot protection, will retry | 2027-01-02 | 0 |
 | Adobe | phenom | ✅ OK | 2027-01-02 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -45,6 +41,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Quadeye | custom | ✅ OK | 2027-01-02 | 2 |
 | Qualcomm | eightfold | ✅ OK | 2027-01-02 | 1 |
 | Rubrik | greenhouse | ✅ OK | 2027-01-02 | 3 |
+| Salesforce | workday | ✅ OK | 2027-01-02 | 0 |
 | ServiceNow | smartrecruiters | ✅ OK | 2027-01-02 | 0 |
 | Snowflake | ashby | ✅ OK | 2027-01-02 | 0 |
 | Stripe | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -53,6 +50,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Twilio | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Uber | oracle_hcm | ✅ OK | 2027-01-02 | 0 |
 | Visa | workday | ✅ OK | 2027-01-02 | 0 |
+| Wells Fargo | workday | ✅ OK | 2027-01-02 | 0 |
 | ABB | phenom | ✅ OK | 2027-01-02 | 0 |
 | Abbott | workday | ✅ OK | 2027-01-02 | 0 |
 | Accenture | workday | ✅ OK | 2027-01-02 | 0 |
@@ -69,6 +67,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AppsFlyer | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | AQR Capital | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Atlan | ashby | ✅ OK | 2027-01-02 | 0 |
+| Baxter | workday | ✅ OK | 2027-01-02 | 0 |
 | BharatPe | freshteam | ✅ OK | 2027-01-02 | 0 |
 | Binance | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | BiteSpeed | keka | ✅ OK | 2027-01-02 | 0 |
@@ -102,7 +101,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Eka Care | keka | ✅ OK | 2027-01-02 | 0 |
 | Elastic | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Emerson | oracle_hcm | ✅ OK | 2027-01-02 | 2 |
-| Enterpret | greenhouse | ✅ OK | 2027-01-02 | 2 |
 | Enveu | keka | ✅ OK | 2027-01-02 | 0 |
 | Ericsson | eightfold | ✅ OK | 2027-01-02 | 0 |
 | EXL | oracle_hcm | ✅ OK | 2027-01-02 | 0 |
@@ -194,6 +192,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Roblox | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Rockwell Automation | workday | ✅ OK | 2027-01-02 | 0 |
 | RTX | phenom | ✅ OK | 2027-01-02 | 0 |
+| S&P Global | workday | ✅ OK | 2027-01-02 | 1 |
 | Sabre | workday | ✅ OK | 2027-01-02 | 0 |
 | SambaNova | greenhouse | ✅ OK | 2027-01-02 | 1 |
 | Samsara | greenhouse | ✅ OK | 2027-01-02 | 0 |
@@ -242,6 +241,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | WPP | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | WPP Media | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Zapier | ashby | ✅ OK | 2027-01-02 | 0 |
+| Zebra Technologies | workday | ✅ OK | 2027-01-02 | 0 |
 | Zenoti | greenhouse | ✅ OK | 2027-01-02 | 0 |
 | Zeta | lever | ✅ OK | 2027-01-02 | 0 |
 | Zeta Global | greenhouse | ✅ OK | 2027-01-02 | 0 |
